@@ -1,125 +1,609 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
-  date: "01/12/2026",
-  quote: {
-    pt:"“Tudo vale a pena se a alma não é pequena.” — Fernando Pessoa",
-    it:"“Tutto vale la pena se l’anima non è piccola.” — Fernando Pessoa",
-    en:"“Everything is worthwhile if the soul is not small.” — Fernando Pessoa",
-    fr:"« Tout vaut la peine si l’âme n’est pas petite. » — Fernando Pessoa",
-    de:"„Alles ist der Mühe wert, wenn die Seele nicht klein ist.“ — Fernando Pessoa",
-    es:"“Todo vale la pena si el alma no es pequeña.” — Fernando Pessoa"
+ "date": "02/12/2026",
+ "quote": {
+  "pt": "“Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.” — Sêneca",
+  "it": "“Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.” — Seneca",
+  "en": "“It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.” — Seneca",
+  "fr": "« Ce n’est pas parce que les choses sont difficiles que nous n’osons pas ; c’est parce que nous n’osons pas qu’elles sont difficiles. » — Sénèque",
+  "de": "„Nicht weil es schwer ist, wagen wir es nicht; weil wir es nicht wagen, ist es schwer.“ — Seneca",
+  "es": "“No es porque las cosas sean difíciles que no nos atrevemos; es porque no nos atrevemos que son difíciles.” — Séneca"
+ },
+ "hero": {
+  "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/01/xi-accoglie-kim-a-pechino-cerimonia-alla-grande-sala-del-popolo_219d4dc8-6c88-4766-9aba-84c0cd783e44.html",
+  "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&q=75",
+  "src": "ANSA",
+  "t": {
+   "pt": "Kim Jong-un chega a Pequim; Xi promete apoio “inabalável”",
+   "it": "Il treno di Kim arriva a Pechino: Xi rilancia l’asse con Pyongyang",
+   "en": "Kim Jong-un arrives in Beijing; Xi pledges “unshakable” support",
+   "fr": "Kim Jong-un arrive à Pékin ; Xi promet un soutien « indéfectible »",
+   "de": "Kim Jong-un in Peking eingetroffen; Xi sagt „unerschütterliche“ Unterstützung zu",
+   "es": "Kim Jong-un llega a Pekín; Xi promete apoyo “inquebrantable”"
   },
-  hero: {
-    url:"https://www.ansa.it/sito/notizie/mondo/2026/11/30/la-spagna-vira-a-destra-sanchez-si-dimette-da-segretario-del-psoe-e-da-deputato-saro_e41c1862-04f9-41a9-b40b-943413160914.html",
-    img:"https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&q=75",
-    src:"ANSA",
-    t:{pt:"Espanha: Sánchez deixa o comando do PSOE e o Parlamento",it:"Spagna: Sánchez lascia la guida del Psoe e il Parlamento",en:"Spain: Sánchez quits PSOE leadership and Parliament",fr:"Espagne : Sánchez quitte la tête du PSOE et le Parlement",de:"Spanien: Sánchez gibt PSOE-Vorsitz und Mandat auf",es:"España: Sánchez deja la dirección del PSOE y el Congreso"},
-    s:{pt:"Um dia depois da derrota nas urnas, Pedro Sánchez anunciou na segunda-feira (30) que deixa a secretaria-geral do PSOE, a cadeira de deputado e a presidência da Internacional Socialista: promete ser “um militante como os outros”. O voto, com participação perto de 80%, entregou a Espanha à direita. Por que importa: encerra-se um ciclo de oito anos de governo, o PP e o Vox sondam uma aliança e a esquerda abre a disputa pela sucessão.",it:"Il giorno dopo la sconfitta alle urne, lunedì (30) Pedro Sánchez ha annunciato che lascia la segreteria generale del Psoe, il seggio da deputato e la presidenza dell’Internazionale socialista: sarà “un militante come gli altri”. Il voto, con un’affluenza vicina all’80%, ha consegnato la Spagna alla destra. Perché conta: si chiude un ciclo di otto anni di governo, Pp e Vox sondano l’alleanza e a sinistra si apre la resa dei conti sulla successione.",en:"A day after the election defeat, Pedro Sánchez announced on Monday (30) that he is giving up the PSOE leadership, his seat in Parliament and the presidency of the Socialist International, vowing to be “a party member like any other”. The vote, with turnout near 80%, handed Spain to the right. Why it matters: it closes eight years in government, the PP and Vox are sounding out an alliance and the left faces a succession fight.",fr:"Au lendemain de la défaite électorale, Pedro Sánchez a annoncé lundi (30) qu’il quitte la direction du PSOE, son siège de député et la présidence de l’Internationale socialiste, promettant d’être « un militant comme les autres ». Le scrutin, avec une participation proche de 80 %, a livré l’Espagne à la droite. Pourquoi c’est important : huit ans de gouvernement s’achèvent, le PP et Vox sondent une alliance et la gauche ouvre la bataille de la succession.",de:"Einen Tag nach der Wahlniederlage kündigte Pedro Sánchez am Montag (30.) an, den PSOE-Vorsitz, sein Abgeordnetenmandat und die Präsidentschaft der Sozialistischen Internationale aufzugeben: Er wolle „ein Parteimitglied wie jedes andere“ sein. Die Wahl mit fast 80 % Beteiligung hat Spanien an die Rechte übergeben. Warum es zählt: Acht Regierungsjahre enden, PP und Vox loten ein Bündnis aus und die Linke streitet um die Nachfolge.",es:"Un día después de la derrota en las urnas, Pedro Sánchez anunció el lunes (30) que deja la secretaría general del PSOE, su escaño y la presidencia de la Internacional Socialista, y prometió ser “un militante como los demás”. La votación, con una participación cercana al 80%, entregó España a la derecha. Por qué importa: se cierran ocho años de gobierno, el PP y Vox sondean una alianza y la izquierda abre la pelea por la sucesión."}
+  "s": {
+   "pt": "O líder norte-coreano chegou de trem a Pequim para uma visita de Estado e foi recebido por Xi Jinping no Grande Salão do Povo. Xi disse que o apoio da China à liderança de Kim “permanece inalterado”. Por que importa: o encontro reforça o eixo Pequim–Pyongyang duas semanas antes do encontro previsto entre Xi e Donald Trump no G20 de Miami, em 14 e 15 de dezembro.",
+   "it": "Il leader nordcoreano è arrivato in treno a Pechino per una visita di Stato ed è stato accolto da Xi Jinping alla Grande Sala del Popolo. Xi ha ribadito che il sostegno cinese alla leadership di Kim “rimane immutato”. Perché conta: il vertice rilancia l’asse Pechino–Pyongyang due settimane prima dell’incontro previsto tra Xi e Donald Trump al G20 di Miami, il 14 e 15 dicembre.",
+   "en": "The North Korean leader arrived in Beijing by train for a state visit and was received by Xi Jinping at the Great Hall of the People. Xi said China’s support for Kim’s leadership “remains unchanged”. Why it matters: the summit reinforces the Beijing–Pyongyang axis two weeks before the planned Xi–Donald Trump meeting at the G20 in Miami on December 14–15.",
+   "fr": "Le dirigeant nord-coréen est arrivé en train à Pékin pour une visite d’État et a été reçu par Xi Jinping au Grand Palais du Peuple. Xi a affirmé que le soutien de la Chine à la direction de Kim « reste inchangé ». Pourquoi c’est important : le sommet renforce l’axe Pékin–Pyongyang deux semaines avant la rencontre prévue entre Xi et Donald Trump au G20 de Miami, les 14 et 15 décembre.",
+   "de": "Nordkoreas Machthaber kam per Zug zu einem Staatsbesuch in Peking an und wurde von Xi Jinping in der Großen Halle des Volkes empfangen. Xi erklärte, Chinas Unterstützung für Kims Führung bleibe „unverändert“. Warum es zählt: Das Treffen stärkt die Achse Peking–Pjöngjang zwei Wochen vor dem geplanten Treffen von Xi und Donald Trump beim G20 in Miami am 14. und 15. Dezember.",
+   "es": "El líder norcoreano llegó en tren a Pekín para una visita de Estado y fue recibido por Xi Jinping en el Gran Palacio del Pueblo. Xi dijo que el apoyo de China a la dirección de Kim “permanece inalterado”. Por qué importa: la cumbre refuerza el eje Pekín–Pyongyang dos semanas antes del encuentro previsto entre Xi y Donald Trump en el G20 de Miami, el 14 y 15 de diciembre."
+  }
+ },
+ "sections": [
+  {
+   "key": "brasil",
+   "icon": "🇧🇷",
+   "title": {
+    "pt": "Brasil & Economia",
+    "it": "Brasile & Economia",
+    "en": "Brazil & Economy",
+    "fr": "Brésil & Économie",
+    "de": "Brasilien & Wirtschaft",
+    "es": "Brasil & Economía"
+   },
+   "items": [
+    {
+     "url": "https://www.infomoney.com.br/mercados/ibovespa-primeiro-pregao-dezembro-2026-fala-trabuco/",
+     "img": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&q=70",
+     "src": "InfoMoney",
+     "t": {
+      "pt": "Ibovespa cai 2,08% com a estreia de Trabuco; dólar vai a R$ 5,59",
+      "it": "L’Ibovespa cede il 2,08% al debutto di Trabuco; dollaro a R$ 5,59",
+      "en": "Ibovespa drops 2.08% on Trabuco’s debut speech; dollar at R$5.59",
+      "fr": "L’Ibovespa recule de 2,08 % après le discours de Trabuco ; dollar à R$ 5,59",
+      "de": "Ibovespa fällt nach Trabucos erster Rede um 2,08 %; Dollar bei R$ 5,59",
+      "es": "El Ibovespa cae 2,08% con el estreno de Trabuco; dólar a R$ 5,59"
+     },
+     "s": {
+      "pt": "No primeiro pregão de dezembro (terça, 1º), o Ibovespa recuou 2,08%, aos 174.631 pontos, e o dólar subiu 0,29%, a R$ 5,586. O futuro ministro da Fazenda, Luiz Carlos Trabuco, falou pela primeira vez em público, no evento da Febraban, sem anunciar medidas, e os investidores realizaram lucros. Por que importa: a bolsa vinha de alta de mais de 6% em novembro e o petróleo Brent saltou 4,8%, a US$ 94,79.",
+      "it": "Nel primo scambio di dicembre (martedì 1) l’Ibovespa ha perso il 2,08%, a 174.631 punti, e il dollaro è salito dello 0,29%, a R$ 5,586. Il futuro ministro delle Finanze Luiz Carlos Trabuco ha parlato per la prima volta in pubblico, all’evento della Febraban, senza annunciare misure, e gli investitori hanno incassato i profitti. Perché conta: la Borsa veniva da un rialzo di oltre il 6% a novembre e il petrolio Brent è balzato del 4,8%, a 94,79 dollari.",
+      "en": "In the first session of December (Tuesday, 1st) the Ibovespa fell 2.08% to 174,631 points and the dollar rose 0.29% to R$5.586. Incoming Finance Minister Luiz Carlos Trabuco spoke in public for the first time, at the Febraban event, announcing no measures, and investors took profits. Why it matters: stocks were coming off a gain of more than 6% in November, and Brent crude jumped 4.8% to US$94.79.",
+      "fr": "À la première séance de décembre (mardi 1er), l’Ibovespa a perdu 2,08 %, à 174 631 points, et le dollar a gagné 0,29 %, à R$ 5,586. Le futur ministre des Finances, Luiz Carlos Trabuco, s’est exprimé pour la première fois en public, à l’événement de la Febraban, sans annoncer de mesures, et les investisseurs ont pris leurs bénéfices. Pourquoi c’est important : la Bourse sortait d’un novembre à plus de 6 % et le Brent a bondi de 4,8 %, à 94,79 dollars.",
+      "de": "Am ersten Handelstag im Dezember (Dienstag, 1.) fiel der Ibovespa um 2,08 % auf 174.631 Punkte, der Dollar stieg um 0,29 % auf R$ 5,586. Der designierte Finanzminister Luiz Carlos Trabuco sprach bei der Veranstaltung der Febraban erstmals öffentlich, ohne Maßnahmen anzukündigen; Anleger nahmen Gewinne mit. Warum es zählt: Die Börse kam von einem Plus von über 6 % im November, und Brent sprang um 4,8 % auf 94,79 Dollar.",
+      "es": "En la primera sesión de diciembre (martes 1) el Ibovespa cayó 2,08%, hasta 174.631 puntos, y el dólar subió 0,29%, a R$ 5,586. El futuro ministro de Hacienda, Luiz Carlos Trabuco, habló por primera vez en público, en el evento de la Febraban, sin anunciar medidas, y los inversores recogieron beneficios. Por qué importa: la Bolsa venía de una subida de más del 6% en noviembre y el Brent se disparó 4,8%, a US$ 94,79."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/%20governo-de-sp-utiliza-4-bi-para-conter-reajuste-nas-tarifas-de-agua",
+     "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
+     "src": "Agência Brasil",
+     "t": {
+      "pt": "Conta de água da Sabesp sobe 6,2% em janeiro de 2027",
+      "it": "Bolletta dell’acqua Sabesp: +6,2% a gennaio 2027",
+      "en": "Sabesp water bills to rise 6.2% in January 2027",
+      "fr": "Facture d’eau Sabesp : +6,2 % en janvier 2027",
+      "de": "Sabesp-Wasserrechnung steigt im Januar 2027 um 6,2 %",
+      "es": "La factura de agua de Sabesp sube 6,2% en enero de 2027"
+     },
+     "s": {
+      "pt": "O governo de São Paulo definiu um reajuste de 6,2% nas tarifas de água e esgoto dos clientes da Sabesp, a valer em janeiro de 2027. O percentual corresponde à inflação dos 12 meses até outubro (4,6%) mais um ganho real de 1,5%. Por que importa: afeta o orçamento de milhões de famílias e empresas paulistas e é o segundo reajuste anual após a privatização.",
+      "it": "Il governo di San Paolo ha fissato un aumento del 6,2% delle tariffe di acqua e fognature per i clienti Sabesp, in vigore da gennaio 2027. La percentuale corrisponde all’inflazione dei 12 mesi fino a ottobre (4,6%) più un aumento reale dell’1,5%. Perché conta: pesa sul bilancio di milioni di famiglie e imprese paulistane ed è il secondo aumento annuale dopo la privatizzazione.",
+      "en": "The São Paulo state government set a 6.2% increase in water and sewage tariffs for Sabesp customers, effective January 2027. The figure matches 12-month inflation through October (4.6%) plus a 1.5% real gain. Why it matters: it hits the budgets of millions of São Paulo households and businesses and is the second annual adjustment since privatization.",
+      "fr": "Le gouvernement de São Paulo a fixé une hausse de 6,2 % des tarifs d’eau et d’assainissement des clients de Sabesp, applicable en janvier 2027. Ce taux correspond à l’inflation sur 12 mois à octobre (4,6 %) plus un gain réel de 1,5 %. Pourquoi c’est important : cela pèse sur le budget de millions de ménages et d’entreprises et marque le deuxième ajustement annuel depuis la privatisation.",
+      "de": "Die Regierung von São Paulo hat für Sabesp-Kunden eine Erhöhung der Wasser- und Abwassertarife um 6,2 % ab Januar 2027 festgelegt. Sie entspricht der Inflation der zwölf Monate bis Oktober (4,6 %) plus einem realen Zuschlag von 1,5 %. Warum es zählt: Das belastet das Budget von Millionen Haushalten und Betrieben und ist die zweite jährliche Anpassung seit der Privatisierung.",
+      "es": "El gobierno de São Paulo fijó un reajuste del 6,2% en las tarifas de agua y alcantarillado de los clientes de Sabesp, a regir en enero de 2027. El porcentaje equivale a la inflación de los 12 meses hasta octubre (4,6%) más una ganancia real del 1,5%. Por qué importa: afecta el presupuesto de millones de familias y empresas paulistas y es el segundo ajuste anual tras la privatización."
+     }
+    },
+    {
+     "url": "https://tvsimbrasil.com.br/brasil/economia/noticia/2026/12/01/por-que-pib-deve-cair-pela-primeira-vez",
+     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
+     "src": "TV Sim Brasil",
+     "t": {
+      "pt": "PIB sai hoje: mercado vê queda de 0,2%, a primeira desde 2021",
+      "it": "Pil in uscita oggi: il mercato prevede -0,2%, il primo calo dal 2021",
+      "en": "GDP out today: market sees a 0.2% drop, the first since 2021",
+      "fr": "PIB publié aujourd’hui : le marché attend -0,2 %, une première depuis 2021",
+      "de": "BIP heute: Markt erwartet Minus von 0,2 %, das erste seit 2021",
+      "es": "El PIB sale hoy: el mercado prevé una caída de 0,2%, la primera desde 2021"
+     },
+     "s": {
+      "pt": "O IBGE divulga nesta quarta-feira (2) o PIB do 3º trimestre. A mediana de 63 projeções aponta recuo de 0,2% sobre o trimestre anterior, o primeiro desde 2021. Economistas citam a combinação de juros altos (Selic a 13,75% ao ano), endividamento recorde das famílias e fraqueza na agropecuária e na indústria. Por que importa: confirmaria a perda de fôlego da economia e reforça o debate sobre quando os juros podem cair.",
+      "it": "L’IBGE pubblica oggi (mercoledì 2) il Pil del terzo trimestre. La mediana di 63 previsioni indica un calo dello 0,2% sul trimestre precedente, il primo dal 2021. Gli economisti citano tassi alti (Selic al 13,75% annuo), indebitamento record delle famiglie e debolezza di agricoltura e industria. Perché conta: confermerebbe la perdita di slancio dell’economia e alimenta il dibattito su quando i tassi potranno scendere.",
+      "en": "IBGE releases third-quarter GDP today (Wednesday, 2). The median of 63 forecasts points to a 0.2% contraction from the previous quarter, the first since 2021. Economists cite high interest rates (Selic at 13.75% a year), record household debt and weakness in agriculture and industry. Why it matters: it would confirm the economy is losing steam and fuels the debate over when rates can come down.",
+      "fr": "L’IBGE publie aujourd’hui (mercredi 2) le PIB du 3e trimestre. La médiane de 63 prévisions indique un recul de 0,2 % sur le trimestre précédent, le premier depuis 2021. Les économistes citent des taux élevés (Selic à 13,75 % par an), un endettement record des ménages et la faiblesse de l’agriculture et de l’industrie. Pourquoi c’est important : cela confirmerait l’essoufflement de l’économie et relance le débat sur la baisse des taux.",
+      "de": "Das Statistikamt IBGE veröffentlicht heute (Mittwoch, 2.) das BIP des 3. Quartals. Der Median von 63 Prognosen deutet auf ein Minus von 0,2 % zum Vorquartal hin, das erste seit 2021. Ökonomen verweisen auf hohe Zinsen (Selic bei 13,75 % pro Jahr), Rekordverschuldung der Haushalte und Schwäche in Landwirtschaft und Industrie. Warum es zählt: Es würde die Abschwächung bestätigen und die Debatte über Zinssenkungen anheizen.",
+      "es": "El IBGE publica hoy (miércoles 2) el PIB del tercer trimestre. La mediana de 63 proyecciones apunta a un retroceso de 0,2% frente al trimestre anterior, el primero desde 2021. Los economistas citan tipos altos (Selic al 13,75% anual), endeudamiento récord de las familias y debilidad en agro e industria. Por qué importa: confirmaría la pérdida de impulso de la economía y alimenta el debate sobre cuándo podrán bajar los tipos."
+     }
+    }
+   ]
   },
-  sections: [
-   {key:"brasil",icon:"🇧🇷",title:{pt:"Brasil & Economia",it:"Brasile & Economia",en:"Brazil & Economy",fr:"Brésil & Économie",de:"Brasilien & Wirtschaft",es:"Brasil & Economía"},items:[
-    {url:"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/bolsa-avanca-1-e-registra-melhor-desempenho-mensal-desde-janeiro",
-     img:"https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&q=70",src:"Agência Brasil",
-     t:{pt:"Bolsa sobe 6,21% em novembro; dólar fecha a R$ 5,57",it:"La Borsa brasiliana sale del 6,21% a novembre; dollaro a R$ 5,57",en:"Brazil stocks gain 6.21% in November; dollar closes at R$5.57",fr:"La Bourse brésilienne gagne 6,21 % en novembre ; dollar à R$ 5,57",de:"Brasiliens Börse legt im November 6,21 % zu; Dollar bei R$ 5,57",es:"La Bolsa brasileña sube 6,21% en noviembre; el dólar cierra a R$ 5,57"},
-     s:{pt:"O Ibovespa subiu 1,01% na segunda-feira (30), aos 178.348 pontos, e fechou novembro com alta de 6,21%, o melhor mês desde janeiro. O dólar avançou 1%, a R$ 5,57, e acumulou 2,28% no mês. Por que importa: a bolsa segue em recuperação após a indicação de Trabuco para a Fazenda, mas os estrangeiros retiraram R$ 10,2 bilhões em novembro até o dia 26.",it:"L’Ibovespa è salito dell’1,01% lunedì (30), a 178.348 punti, e ha chiuso novembre in rialzo del 6,21%, il mese migliore da gennaio. Il dollaro è avanzato dell’1%, a R$ 5,57, con un +2,28% nel mese. Perché conta: la Borsa continua a recuperare dopo l’indicazione di Trabuco alle Finanze, ma gli stranieri hanno ritirato R$ 10,2 miliardi a novembre fino al giorno 26.",en:"The Ibovespa rose 1.01% on Monday (30) to 178,348 points, ending November up 6.21%, its best month since January. The dollar gained 1% to R$5.57, up 2.28% for the month. Why it matters: stocks keep recovering after Trabuco was tapped for Finance Minister, but foreign investors pulled out a net R$10.2 billion in November up to the 26th.",fr:"L’Ibovespa a gagné 1,01 % lundi (30), à 178 348 points, et termine novembre en hausse de 6,21 %, son meilleur mois depuis janvier. Le dollar a avancé de 1 %, à R$ 5,57, soit +2,28 % sur le mois. Pourquoi c’est important : la Bourse poursuit son redressement après le choix de Trabuco aux Finances, mais les étrangers ont retiré R$ 10,2 milliards en novembre jusqu’au 26.",de:"Der Ibovespa stieg am Montag (30.) um 1,01 % auf 178.348 Punkte und beendete den November mit 6,21 % Plus, dem besten Monat seit Januar. Der Dollar legte um 1 % auf R$ 5,57 zu, im Monat um 2,28 %. Warum es zählt: Die Börse erholt sich weiter, seit Trabuco als Finanzminister benannt wurde, doch Ausländer zogen im November bis zum 26. netto R$ 10,2 Milliarden ab.",es:"El Ibovespa subió 1,01% el lunes (30), hasta 178.348 puntos, y cerró noviembre con un alza de 6,21%, el mejor mes desde enero. El dólar avanzó 1%, a R$ 5,57, y sumó 2,28% en el mes. Por qué importa: la Bolsa sigue recuperándose tras la designación de Trabuco para Hacienda, pero los extranjeros retiraron R$ 10.200 millones en noviembre hasta el día 26."}},
-    {url:"https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/caged-brasil-cria-32-mil-empregos-de-carteira-assinada-em-outubro",
-     img:"https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",src:"Agência Brasil",
-     t:{pt:"Caged: Brasil cria só 3,2 mil vagas formais em outubro",it:"Lavoro in Brasile: solo 3.200 posti regolari creati a ottobre",en:"Brazil adds just 3,200 formal jobs in October",fr:"Brésil : seulement 3 200 emplois formels créés en octobre",de:"Brasilien: nur 3.200 neue reguläre Jobs im Oktober",es:"Brasil crea solo 3.200 empleos formales en octubre"},
-     s:{pt:"O saldo de outubro foi de 3.271 empregos com carteira assinada, contra 121,3 mil em setembro: o pior resultado de 2026 e o pior outubro da metodologia atual, iniciada em 2020. No ano, o país soma 1.263.935 vagas. Por que importa: é um sinal forte de esfriamento do mercado de trabalho, e o ministro Luiz Marinho aponta os juros altos como fator importante.",it:"A ottobre il saldo è stato di 3.271 posti regolari, contro i 121.300 di settembre: il peggior risultato del 2026 e il peggior ottobre con l’attuale metodologia, avviata nel 2020. Da inizio anno il Paese conta 1.263.935 nuovi posti. Perché conta: è un segnale netto di raffreddamento del mercato del lavoro, e il ministro Luiz Marinho indica i tassi alti tra i fattori importanti.",en:"October’s net gain was 3,271 formal jobs, down from 121,300 in September: the worst result of 2026 and the weakest October under the current methodology, introduced in 2020. Year to date, the country has added 1,263,935 jobs. Why it matters: it is a strong sign of a cooling labor market, and Labor Minister Luiz Marinho cites high interest rates as a major factor.",fr:"En octobre, le solde s’établit à 3 271 emplois formels, contre 121 300 en septembre : le pire résultat de 2026 et le pire mois d’octobre depuis la méthode actuelle, lancée en 2020. Depuis janvier, le pays compte 1 263 935 emplois créés. Pourquoi c’est important : c’est un net signal de refroidissement du marché du travail, et le ministre Luiz Marinho met en cause les taux élevés.",de:"Im Oktober entstanden netto 3.271 reguläre Stellen nach 121.300 im September: der schlechteste Wert 2026 und der schwächste Oktober seit Einführung der aktuellen Methode 2020. Seit Jahresbeginn sind es 1.263.935 Stellen. Warum es zählt: ein deutliches Zeichen für die Abkühlung des Arbeitsmarkts; Arbeitsminister Luiz Marinho nennt die hohen Zinsen als wichtigen Faktor.",es:"El saldo de octubre fue de 3.271 empleos registrados, frente a 121.300 en septiembre: el peor resultado de 2026 y el peor octubre con la metodología actual, iniciada en 2020. En el año se han creado 1.263.935 puestos. Por qué importa: es una señal fuerte de enfriamiento del mercado laboral, y el ministro Luiz Marinho apunta a los tipos altos como factor importante."}},
-    {url:"https://www.infomoney.com.br/economia/previa-pib-3-trimestre-2026-o-que-esperar/",
-     img:"https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",src:"InfoMoney",
-     t:{pt:"PIB sai nesta quarta e mercado espera primeira queda desde 2021",it:"Pil in uscita mercoledì: atteso il primo calo dal 2021",en:"GDP due Wednesday: first drop since 2021 expected",fr:"PIB attendu mercredi : première baisse prévue depuis 2021",de:"BIP am Mittwoch: erstes Minus seit 2021 erwartet",es:"El PIB sale el miércoles: se espera la primera caída desde 2021"},
-     s:{pt:"O IBGE divulga na quarta-feira (2) o PIB do 3º trimestre. Bancos e consultorias projetam retração entre 0,07% e 0,3% sobre o trimestre anterior, após altas de 1,1% e 0,5% no primeiro semestre. Por que importa: seria a primeira variação trimestral negativa desde 2021, reflexo de juros altos, famílias endividadas e perda de fôlego nos três grandes setores.",it:"L’istituto di statistica IBGE pubblica mercoledì (2) il Pil del terzo trimestre. Banche e società di consulenza prevedono un calo tra lo 0,07% e lo 0,3% sul trimestre precedente, dopo il +1,1% e il +0,5% del primo semestre. Perché conta: sarebbe la prima variazione trimestrale negativa dal 2021, effetto di tassi alti, famiglie indebitate e frenata nei tre grandi settori.",en:"Statistics agency IBGE releases third-quarter GDP on Wednesday (2). Banks and consultancies forecast a contraction of 0.07% to 0.3% from the previous quarter, after gains of 1.1% and 0.5% in the first half. Why it matters: it would be the first negative quarter since 2021, reflecting high interest rates, indebted households and a slowdown across all three major sectors.",fr:"L’institut IBGE publie mercredi (2) le PIB du 3e trimestre. Banques et cabinets prévoient un recul de 0,07 % à 0,3 % sur le trimestre précédent, après +1,1 % et +0,5 % au premier semestre. Pourquoi c’est important : ce serait le premier trimestre négatif depuis 2021, reflet des taux élevés, de l’endettement des ménages et de l’essoufflement des trois grands secteurs.",de:"Das Statistikamt IBGE veröffentlicht am Mittwoch (2.) das BIP für das 3. Quartal. Banken und Beratungen erwarten ein Minus von 0,07 % bis 0,3 % zum Vorquartal, nach +1,1 % und +0,5 % im ersten Halbjahr. Warum es zählt: Es wäre das erste negative Quartal seit 2021, Folge hoher Zinsen, verschuldeter Haushalte und einer Abkühlung in allen drei großen Sektoren.",es:"El instituto IBGE publica el miércoles (2) el PIB del tercer trimestre. Bancos y consultoras prevén una contracción de entre 0,07% y 0,3% frente al trimestre anterior, tras subidas de 1,1% y 0,5% en el primer semestre. Por qué importa: sería el primer trimestre negativo desde 2021, reflejo de tipos altos, familias endeudadas y frenazo en los tres grandes sectores."}}
-   ]},
-   {key:"gostoso",icon:"🏖️",title:{pt:"São Miguel do Gostoso & RN",it:"São Miguel do Gostoso & RN",en:"São Miguel do Gostoso & RN",fr:"São Miguel do Gostoso & RN",de:"São Miguel do Gostoso & RN",es:"São Miguel do Gostoso & RN"},items:[
-    {url:"https://portaln10.com.br/cidades/festival-eita-camarao-gostoso-2026-programacao-358357/",
-     img:"https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",src:"Portal N10",
-     t:{pt:"Eita Camarão Gostoso: festival de 4 a 12/12 em São Miguel do Gostoso",it:"Eita Camarão Gostoso: festival dal 4 al 12/12 a São Miguel do Gostoso",en:"Eita Camarão Gostoso: shrimp festival in São Miguel do Gostoso, Dec 4–12",fr:"Eita Camarão Gostoso : festival du 4 au 12/12 à São Miguel do Gostoso",de:"Eita Camarão Gostoso: Garnelenfestival vom 4. bis 12.12. in São Miguel do Gostoso",es:"Eita Camarão Gostoso: festival del 4 al 12/12 en São Miguel do Gostoso"},
-     s:{pt:"A 6ª edição leva pratos de camarão a restaurantes e barracas de praia de São Miguel do Gostoso (RN) de 4 a 12 de dezembro. Nos dias 11 e 12 há shows a partir das 18h, com Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Por que importa: o festival abre o circuito Sabores Potiguares, da Abrasel, e movimenta a cidade antes da alta temporada.",it:"La 6ª edizione porta i piatti di gamberi nei ristoranti e nei chioschi di spiaggia di São Miguel do Gostoso (RN) dal 4 al 12 dicembre. L’11 e il 12 concerti dalle 18 con Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Perché conta: il festival inaugura il circuito Sabores Potiguares dell’Abrasel e anima la città prima dell’alta stagione.",en:"The 6th edition brings shrimp dishes to restaurants and beach stalls in São Miguel do Gostoso (RN) from December 4 to 12. On the 11th and 12th there are shows from 6 pm with Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo and DJ Galix. Why it matters: the festival launches Abrasel’s Sabores Potiguares food circuit and draws visitors before high season.",fr:"La 6e édition propose des plats de crevettes dans les restaurants et paillotes de São Miguel do Gostoso (RN) du 4 au 12 décembre. Les 11 et 12, concerts dès 18 h avec Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo et DJ Galix. Pourquoi c’est important : le festival lance le circuit Sabores Potiguares de l’Abrasel et anime la ville avant la haute saison.",de:"Die 6. Ausgabe bringt vom 4. bis 12. Dezember Garnelengerichte in Restaurants und Strandbuden von São Miguel do Gostoso (RN). Am 11. und 12. gibt es ab 18 Uhr Konzerte mit Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo und DJ Galix. Warum es zählt: Das Festival eröffnet die Gastro-Route Sabores Potiguares der Abrasel und belebt den Ort vor der Hochsaison.",es:"La 6.ª edición lleva platos de camarón a restaurantes y chiringuitos de São Miguel do Gostoso (RN) del 4 al 12 de diciembre. Los días 11 y 12 hay conciertos desde las 18 h con Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo y DJ Galix. Por qué importa: el festival estrena el circuito Sabores Potiguares de Abrasel y anima la ciudad antes de la temporada alta."}},
-    {url:"https://www.bnewsrn.com.br/noticias/politica/eleicao-extraordinaria-coloca-dois-grupos-politicos-frente-a-frente-em-sao-miguel-do-gostoso.html",
-     img:"https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",src:"BNews RN",
-     t:{pt:"São Miguel do Gostoso escolhe novo prefeito neste domingo (6)",it:"São Miguel do Gostoso sceglie il nuovo sindaco domenica 6",en:"São Miguel do Gostoso picks a new mayor this Sunday (6)",fr:"São Miguel do Gostoso élit un nouveau maire ce dimanche 6",de:"São Miguel do Gostoso wählt am Sonntag (6.) neuen Bürgermeister",es:"São Miguel do Gostoso elige nuevo alcalde este domingo (6)"},
-     s:{pt:"A eleição suplementar de 6 de dezembro tem dois candidatos: Jean dos Morros (PSD), atual prefeito interino, e Katiana de Lula (PT). A nova votação foi convocada depois que a Justiça Eleitoral cassou o prefeito e o vice eleitos em 2024 por abuso de poder político e econômico. Por que importa: o resultado define quem passa a comandar o município às vésperas da alta temporada.",it:"Le elezioni suppletive del 6 dicembre hanno due candidati: Jean dos Morros (PSD), attuale sindaco ad interim, e Katiana de Lula (PT). Il nuovo voto è stato indetto dopo che la giustizia elettorale ha annullato il mandato del sindaco e del vice eletti nel 2024 per abuso di potere politico ed economico. Perché conta: il risultato decide chi guiderà il comune alla vigilia dell’alta stagione.",en:"The December 6 special election has two candidates: Jean dos Morros (PSD), the interim mayor, and Katiana de Lula (PT). The new vote was called after the electoral courts removed the mayor and deputy mayor elected in 2024 for abuse of political and economic power. Why it matters: the result decides who will run the town on the eve of high season.",fr:"L’élection partielle du 6 décembre oppose deux candidats : Jean dos Morros (PSD), maire par intérim, et Katiana de Lula (PT). Le nouveau scrutin a été convoqué après la destitution par la justice électorale du maire et de son adjoint élus en 2024, pour abus de pouvoir politique et économique. Pourquoi c’est important : il désignera qui dirigera la commune à la veille de la haute saison.",de:"Zur Nachwahl am 6. Dezember treten zwei Kandidaten an: Jean dos Morros (PSD), derzeit Interimsbürgermeister, und Katiana de Lula (PT). Neu gewählt wird, weil die Wahljustiz den 2024 gewählten Bürgermeister und seinen Stellvertreter wegen Missbrauchs politischer und wirtschaftlicher Macht abgesetzt hat. Warum es zählt: Das Ergebnis entscheidet, wer den Ort vor der Hochsaison führt.",es:"La elección extraordinaria del 6 de diciembre tiene dos candidatos: Jean dos Morros (PSD), actual alcalde interino, y Katiana de Lula (PT). La nueva votación se convocó después de que la Justicia Electoral destituyera al alcalde y al vicealcalde elegidos en 2024 por abuso de poder político y económico. Por qué importa: el resultado define quién dirigirá el municipio en vísperas de la temporada alta."}},
-    {url:"https://egobrazil.com.br/lets-pipa-evento-de-reveillon-reune-shows-experiencias-e-publico-de-diferentes-regioes-do-pais/",
-     img:"https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",src:"EGOBrazil",
-     t:{pt:"Let’s Pipa: Réveillon com Nattan e Menos é Mais, de 27/12 a 2/1",it:"Let’s Pipa: Capodanno con Nattan e Menos é Mais dal 27/12 al 2/1",en:"Let’s Pipa: New Year’s festival with Nattan, Dec 27–Jan 2",fr:"Let’s Pipa : Réveillon avec Nattan du 27/12 au 2/1",de:"Let’s Pipa: Silvesterfestival mit Nattan vom 27.12. bis 2.1.",es:"Let’s Pipa: Fin de Año con Nattan del 27/12 al 2/1"},
-     s:{pt:"A 10ª edição do Let’s Pipa vai de 27 de dezembro de 2026 a 2 de janeiro de 2027, em Pipa, Tibau do Sul (RN), com festas noturnas de 27 a 31 para até 4 mil pessoas. Estão confirmados Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro e Cat Dealers, além de beach club, passeio de barco e arena de bem-estar. Por que importa: a virada atrai público de vários estados ao litoral potiguar.",it:"La 10ª edizione del Let’s Pipa va dal 27 dicembre 2026 al 2 gennaio 2027 a Pipa, Tibau do Sul (RN), con feste notturne dal 27 al 31 per un massimo di 4.000 persone. Confermati Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro e Cat Dealers, oltre a beach club, gita in barca e area benessere. Perché conta: porta sul litorale potiguar pubblico da diversi Stati del Brasile.",en:"The 10th Let’s Pipa runs from December 27, 2026 to January 2, 2027 in Pipa, Tibau do Sul (RN), with night parties from the 27th to the 31st for up to 4,000 people. Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro and Cat Dealers are confirmed, plus a beach club, boat trips and a wellness arena. Why it matters: it draws crowds from several Brazilian states to the RN coast.",fr:"La 10e édition de Let’s Pipa se tient du 27 décembre 2026 au 2 janvier 2027 à Pipa, Tibau do Sul (RN), avec des soirées du 27 au 31 pour 4 000 personnes maximum. Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro et Cat Dealers sont confirmés, avec beach club, sortie en bateau et espace bien-être. Pourquoi c’est important : l’événement attire sur la côte un public de plusieurs États.",de:"Das 10. Let’s Pipa läuft vom 27. Dezember 2026 bis 2. Januar 2027 in Pipa, Tibau do Sul (RN), mit Partynächten vom 27. bis 31. für bis zu 4.000 Gäste. Bestätigt sind Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro und Cat Dealers, dazu Beachclub, Bootstour und Wellness-Arena. Warum es zählt: Es lockt Publikum aus mehreren Bundesstaaten an die Küste von RN.",es:"La 10.ª edición de Let’s Pipa va del 27 de diciembre de 2026 al 2 de enero de 2027 en Pipa, Tibau do Sul (RN), con fiestas nocturnas del 27 al 31 para hasta 4.000 personas. Están confirmados Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro y Cat Dealers, además de beach club, paseo en barco y zona de bienestar. Por qué importa: atrae a la costa potiguar público de varios estados."}}
-   ]},
-   {key:"gossip",icon:"💅",title:{pt:"Gossip",it:"Gossip",en:"Gossip",fr:"Gossip",de:"Gossip",es:"Gossip"},items:[
-    {url:"https://vogue.globo.com/celebridades/noticia/2026/11/penelope-cruz-revela-susto-com-suspeita-de-aneurisma-cerebral-durante-gravacoes-de-filme.ghtml",
-     img:"https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",src:"Vogue Brasil",
-     t:{pt:"Penélope Cruz revela susto com suspeita de aneurisma",it:"Penélope Cruz racconta lo spavento per un sospetto aneurisma",en:"Penélope Cruz reveals brain aneurysm scare",fr:"Penélope Cruz raconte sa frayeur d’un possible anévrisme",de:"Penélope Cruz: Schreck wegen Aneurysma-Verdacht",es:"Penélope Cruz revela el susto por un posible aneurisma"},
-     s:{pt:"Ao Los Angeles Times, a atriz de 52 anos contou que recebeu do médico a suspeita de aneurisma cerebral durante as filmagens de “La Bola Negra” e gravou a cena com autorização dele. Exames posteriores descartaram o problema: foi um alarme falso. Por que importa: Cruz diz que atuar foi a sua salvação naquele dia e que passou a querer entender melhor a condição.",it:"Al Los Angeles Times l’attrice 52enne ha raccontato di aver saputo dal medico di un sospetto aneurisma cerebrale durante le riprese di “La Bola Negra” e di aver girato la scena con il suo via libera. Gli esami successivi lo hanno escluso: era un falso allarme. Perché conta: Cruz dice che recitare è stata la sua salvezza quel giorno e che ha voluto informarsi sulla patologia.",en:"Speaking to the Los Angeles Times, the 52-year-old actress said her doctor told her of a suspected brain aneurysm while she was filming “La Bola Negra”, and she shot the scene with his approval. Further tests ruled it out: a false alarm. Why it matters: Cruz says acting was her salvation that day, and the scare led her to learn more about the condition.",fr:"Au Los Angeles Times, l’actrice de 52 ans a confié que son médecin lui avait annoncé un possible anévrisme cérébral pendant le tournage de « La Bola Negra » et qu’elle a joué la scène avec son accord. D’autres examens ont écarté le diagnostic : fausse alerte. Pourquoi c’est important : elle dit que jouer l’a sauvée ce jour-là et qu’elle s’est documentée sur cette affection.",de:"Der Los Angeles Times erzählte die 52-Jährige, ihr Arzt habe ihr während der Dreharbeiten zu „La Bola Negra“ den Verdacht auf ein Hirnaneurysma mitgeteilt; sie drehte die Szene mit seiner Erlaubnis. Weitere Untersuchungen gaben Entwarnung: falscher Alarm. Warum es zählt: Das Spielen habe sie an jenem Tag gerettet, seither befasst sie sich mit der Erkrankung.",es:"Al Los Angeles Times, la actriz de 52 años contó que su médico le avisó de un posible aneurisma cerebral durante el rodaje de “La Bola Negra” y que grabó la escena con su autorización. Pruebas posteriores lo descartaron: fue una falsa alarma. Por qué importa: Cruz afirma que actuar fue su salvación aquel día y que el susto la llevó a informarse sobre la afección."}},
-    {url:"https://glamour.globo.com/entretenimento/celebridades/noticia/2026/11/gio-ewbank-encontra-fe-paes-leme-e-fala-sobre-polemica-entre-as-duas.ghtml",
-     img:"https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",src:"Glamour",
-     t:{pt:"Gio Ewbank minimiza rumores sobre amizade com Fê Paes Leme",it:"Gio Ewbank ridimensiona le voci sull’amicizia con Fê Paes Leme",en:"Gio Ewbank plays down rift rumors with Fê Paes Leme",fr:"Gio Ewbank relativise les rumeurs de brouille avec Fê Paes Leme",de:"Gio Ewbank spielt Gerüchte um Zwist mit Fê Paes Leme herunter",es:"Gio Ewbank resta importancia a los rumores con Fê Paes Leme"},
-     s:{pt:"Na segunda-feira (30), no evento de 35 anos da marca Animale, as duas posaram juntas e Giovanna Ewbank disse que elas já se encontraram várias vezes desde o fim do podcast “Quem Pode, Pod”. Segundo a apresentadora, divergências são normais e sempre foram resolvidas. Por que importa: a fala responde a um dos boatos de amizade desfeita mais comentados entre famosas brasileiras.",it:"Lunedì (30), all’evento per i 35 anni del marchio Animale, le due hanno posato insieme e Giovanna Ewbank ha detto che si sono viste molte volte dalla fine del podcast “Quem Pode, Pod”. Secondo la conduttrice, le divergenze sono normali e sono sempre state risolte. Perché conta: è la risposta a uno dei gossip su amicizie finite più commentati tra le famose brasiliane.",en:"On Monday (30), at the Animale brand’s 35th anniversary event, the two posed together and Giovanna Ewbank said they have met many times since their podcast “Quem Pode, Pod” ended. Disagreements are normal, she said, and were always settled. Why it matters: it answers one of the most talked-about friendship-split rumors among Brazilian celebrities.",fr:"Lundi (30), à la soirée des 35 ans de la marque Animale, les deux ont posé ensemble et Giovanna Ewbank a assuré qu’elles se sont revues de nombreuses fois depuis la fin du podcast « Quem Pode, Pod ». Les divergences sont normales, dit-elle, et ont toujours été réglées. Pourquoi c’est important : elle répond à l’une des rumeurs de rupture amicale les plus commentées au Brésil.",de:"Beim 35-jährigen Jubiläum der Marke Animale am Montag (30.) posierten die beiden gemeinsam, und Giovanna Ewbank sagte, man habe sich seit dem Ende des Podcasts „Quem Pode, Pod“ oft getroffen. Meinungsverschiedenheiten seien normal und stets geklärt worden. Warum es zählt: Sie reagiert damit auf eines der meistdiskutierten Zerwürfnis-Gerüchte unter Brasiliens Stars.",es:"El lunes (30), en el evento por los 35 años de la marca Animale, ambas posaron juntas y Giovanna Ewbank dijo que se han visto muchas veces desde el final del pódcast “Quem Pode, Pod”. Según la presentadora, las diferencias son normales y siempre se resolvieron. Por qué importa: responde a uno de los rumores de amistad rota más comentados entre las famosas brasileñas."}},
-    {url:"https://portalleodias.com/musica/as-vesperas-do-embarque-melody-tem-turne-europeia-adiada-saiba-o-motivo",
-     img:"https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",src:"Portal LeoDias",
-     t:{pt:"Melody adia turnê europeia às vésperas do embarque",it:"Melody rinvia il tour europeo alla vigilia della partenza",en:"Melody postpones European tour just before departure",fr:"Melody reporte sa tournée européenne à la veille du départ",de:"Melody verschiebt Europatournee kurz vor der Abreise",es:"Melody aplaza su gira europea en vísperas del viaje"},
-     s:{pt:"A equipe da cantora anunciou na segunda-feira (30) o adiamento dos shows previstos para 3, 4, 5 e 6 de dezembro, alegando descumprimento de cláusulas contratuais pela produtora Eurofunk. A turnê será remarcada para 2027, com datas ainda a divulgar. Por que importa: o recuo frustra o plano da artista de encerrar o ano em palcos europeus e expõe um impasse com a produtora.",it:"Lo staff della cantante ha annunciato lunedì (30) il rinvio dei concerti previsti il 3, 4, 5 e 6 dicembre, per il mancato rispetto di clausole contrattuali da parte della società Eurofunk. Il tour sarà riprogrammato nel 2027, con date da comunicare. Perché conta: salta il piano di chiudere l’anno sui palchi europei ed emerge uno scontro con il produttore.",en:"The singer’s team announced on Monday (30) that the shows set for December 3, 4, 5 and 6 are postponed, citing a breach of contract clauses by the promoter Eurofunk. The tour will be rescheduled for 2027, with dates still to come. Why it matters: it derails her plan to end the year on European stages and exposes a dispute with the promoter.",fr:"L’équipe de la chanteuse a annoncé lundi (30) le report des concerts prévus les 3, 4, 5 et 6 décembre, invoquant le non-respect de clauses contractuelles par le producteur Eurofunk. La tournée sera reprogrammée en 2027, à des dates à préciser. Pourquoi c’est important : son projet de finir l’année sur les scènes européennes tombe à l’eau, sur fond de litige.",de:"Das Team der Sängerin gab am Montag (30.) bekannt, dass die Shows am 3., 4., 5. und 6. Dezember verschoben werden, weil der Veranstalter Eurofunk Vertragsklauseln nicht erfüllt habe. Die Tour soll 2027 nachgeholt werden, Termine folgen. Warum es zählt: Der geplante Jahresabschluss auf europäischen Bühnen fällt aus, und ein Streit mit dem Veranstalter wird sichtbar.",es:"El equipo de la cantante anunció el lunes (30) el aplazamiento de los conciertos previstos para el 3, 4, 5 y 6 de diciembre, alegando incumplimiento de cláusulas del contrato por la productora Eurofunk. La gira se reprogramará para 2027, con fechas por confirmar. Por qué importa: se frustra su plan de cerrar el año en escenarios europeos y aflora un conflicto con la productora."}}
-   ]},
-   {key:"mundo",icon:"🌍",title:{pt:"Mundo",it:"Mondo",en:"World",fr:"Monde",de:"Welt",es:"Mundo"},items:[
-    {url:"https://www.ansa.it/sito/notizie/cronaca/2026/11/30/garlasco-la-procura-generale-chiede-la-revisione-cinque-elementi-scagionano-stasi_3925b9da-766a-4745-8836-0540f8715cd3.html",
-     img:"https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",src:"ANSA",
-     t:{pt:"Caso Garlasco: procuradoria pede revisão da condenação de Stasi",it:"Garlasco, la Procura generale chiede la revisione per Stasi",en:"Garlasco case: prosecutors seek review of Stasi conviction",fr:"Affaire Garlasco : le parquet général demande la révision pour Stasi",de:"Fall Garlasco: Generalstaatsanwaltschaft will Revision für Stasi",es:"Caso Garlasco: la fiscalía pide revisar la condena de Stasi"},
-     s:{pt:"A Procuradoria-Geral de Milão pediu à Corte de Apelação de Brescia a revisão da condenação de Alberto Stasi, condenado a 16 anos pelo assassinato de Chiara Poggi, apontando cinco elementos que o inocentariam. A defesa também apresentou pedido; a nova investigação de Pavia mira Andrea Sempio. Por que importa: um dos casos criminais mais acompanhados da Itália pode ser reaberto na Justiça.",it:"La Procura generale di Milano ha chiesto alla Corte d’Appello di Brescia la revisione della condanna di Alberto Stasi, 16 anni per l’omicidio di Chiara Poggi, indicando cinque elementi che lo scagionerebbero. Anche la difesa ha presentato istanza; la nuova inchiesta di Pavia punta su Andrea Sempio. Perché conta: uno dei casi di cronaca più seguiti d’Italia può riaprirsi in tribunale.",en:"Milan’s chief prosecutor’s office has asked the Brescia Court of Appeal to review the conviction of Alberto Stasi, sentenced to 16 years for the murder of Chiara Poggi, citing five elements it says clear him. His defense filed too; a new Pavia inquiry targets Andrea Sempio. Why it matters: one of Italy’s most closely followed criminal cases could be reopened in court.",fr:"Le parquet général de Milan a demandé à la cour d’appel de Brescia la révision de la condamnation d’Alberto Stasi, 16 ans pour le meurtre de Chiara Poggi, citant cinq éléments qui le disculperaient. La défense a aussi saisi la cour ; la nouvelle enquête de Pavie vise Andrea Sempio. Pourquoi c’est important : l’une des affaires les plus suivies d’Italie pourrait être rouverte.",de:"Die Mailänder Generalstaatsanwaltschaft hat beim Berufungsgericht Brescia die Wiederaufnahme für Alberto Stasi beantragt, der wegen Mordes an Chiara Poggi zu 16 Jahren verurteilt wurde; fünf Punkte sollen ihn entlasten. Auch die Verteidigung stellte einen Antrag; neue Ermittlungen in Pavia richten sich gegen Andrea Sempio. Warum es zählt: Einer der bekanntesten Fälle Italiens könnte neu aufgerollt werden.",es:"La Fiscalía General de Milán pidió al Tribunal de Apelación de Brescia revisar la condena de Alberto Stasi, a 16 años por el asesinato de Chiara Poggi, al señalar cinco elementos que lo exculparían. La defensa también presentó un recurso; la nueva investigación de Pavía apunta a Andrea Sempio. Por qué importa: uno de los casos criminales más seguidos de Italia puede reabrirse."}},
-    {url:"https://www.ansa.it/sito/notizie/mondo/europa/2026/11/30/era-pronto-per-un-attentato-suicida-lo-studente-fermato-a-treviri_169b7304-bec6-4a27-972e-d24ff64f0930.html",
-     img:"https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",src:"ANSA",
-     t:{pt:"Alemanha frustra plano de ataque a mercado de Natal em Trier",it:"Germania, sventato attentato al mercatino di Natale di Treviri",en:"Germany foils plot against Christmas market in Trier",fr:"Allemagne : attentat déjoué contre le marché de Noël de Trèves",de:"Anschlag auf Weihnachtsmarkt in Trier vereitelt",es:"Alemania frustra un atentado contra el mercado navideño de Tréveris"},
-     s:{pt:"A polícia deteve na segunda-feira (30), em Trier, um estudante jordaniano de 22 anos que, segundo as primeiras informações, planejava um atentado suicida de matriz islamista no mercado de Natal. Ele havia divulgado um vídeo de despedida no Instagram, e as barracas foram fechadas após o alerta. Por que importa: o caso reacende a preocupação com a segurança dos mercados natalinos na Europa.",it:"La polizia di Treviri ha fermato lunedì (30) uno studente giordano di 22 anni che, secondo le prime informazioni, pianificava un attentato suicida di matrice islamista al mercatino di Natale. Aveva diffuso un video di addio su Instagram; dopo l’allarme gli stand sono stati chiusi. Perché conta: il caso riaccende il timore per la sicurezza dei mercatini natalizi in Europa.",en:"Police in Trier detained a 22-year-old Jordanian student on Monday (30) who, according to early reports, was planning an Islamist suicide attack on the Christmas market. He had posted a farewell video on Instagram, and the stalls were shut after the alert. Why it matters: the case revives security concerns at Christmas markets across Europe.",fr:"La police de Trèves a interpellé lundi (30) un étudiant jordanien de 22 ans qui, selon les premières informations, préparait un attentat suicide islamiste contre le marché de Noël. Il avait diffusé une vidéo d’adieu sur Instagram ; les stands ont été fermés après l’alerte. Pourquoi c’est important : l’affaire ravive l’inquiétude pour la sécurité des marchés de Noël en Europe.",de:"Die Polizei nahm am Montag (30.) in Trier einen 22-jährigen jordanischen Studenten fest, der ersten Angaben zufolge einen islamistischen Selbstmordanschlag auf den Weihnachtsmarkt geplant haben soll. Er hatte ein Abschiedsvideo auf Instagram verbreitet; nach dem Alarm wurden die Stände geschlossen. Warum es zählt: Der Fall facht die Sorge um die Sicherheit der Weihnachtsmärkte in Europa an.",es:"La policía detuvo el lunes (30) en Tréveris a un estudiante jordano de 22 años que, según las primeras informaciones, planeaba un atentado suicida islamista en el mercado navideño. Había difundido un vídeo de despedida en Instagram y los puestos se cerraron tras la alerta. Por qué importa: el caso reaviva la preocupación por la seguridad de los mercados navideños en Europa."}},
-    {url:"https://www.ansa.it/sito/notizie/mondo/2026/12/01/tre-chiese-incendiate-in-un-attacco-di-coloni-in-cisgiordania-a-taybeh-e-aboud_70fc4c0c-9137-412f-bc37-3b236f6e3a1b.html",
-     img:"https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=70",src:"ANSA",
-     t:{pt:"Cisjordânia: três igrejas são atacadas e Itália condena",it:"Cisgiordania, attaccate tre chiese: Tajani condanna",en:"West Bank: three churches attacked, Italy condemns",fr:"Cisjordanie : trois églises attaquées, l’Italie condamne",de:"Westjordanland: drei Kirchen angegriffen, Italien verurteilt",es:"Cisjordania: atacan tres iglesias e Italia condena"},
-     s:{pt:"Na madrugada desta terça (1º), suspeitos de serem colonos israelenses extremistas atacaram igrejas em Taybeh e Aboud, perto de Ramallah, e a igreja ortodoxa russa de São Caritão, do século IV, no mosteiro de Faran. O chanceler italiano Antonio Tajani condenou os ataques. Por que importa: ele quer que a União Europeia avalie reforçar as sanções contra colonos violentos.",it:"Nella notte, sospetti coloni estremisti israeliani hanno preso di mira due chiese a Taybeh e Aboud, vicino a Ramallah, e la chiesa ortodossa russa di San Caritone, del IV secolo, nel monastero di Faran. Il ministro degli Esteri Antonio Tajani ha condannato con fermezza. Perché conta: vuole che il prossimo Consiglio Affari Esteri dell’UE valuti sanzioni più dure contro i coloni violenti.",en:"Overnight, suspected extremist Israeli settlers targeted two churches in Taybeh and Aboud, near Ramallah, and the 4th-century Russian Orthodox church of St Chariton at the Faran monastery. Italian Foreign Minister Antonio Tajani firmly condemned the attacks. Why it matters: he wants the next EU Foreign Affairs Council to consider tougher sanctions on violent settlers.",fr:"Dans la nuit, des colons israéliens extrémistes présumés ont visé deux églises à Taybeh et Aboud, près de Ramallah, ainsi que l’église orthodoxe russe Saint-Chariton, du IVe siècle, au monastère de Faran. Le chef de la diplomatie italienne, Antonio Tajani, a fermement condamné. Pourquoi c’est important : il veut que l’UE envisage des sanctions renforcées contre les colons violents.",de:"In der Nacht griffen mutmaßlich extremistische israelische Siedler zwei Kirchen in Taybeh und Aboud bei Ramallah sowie die russisch-orthodoxe Chariton-Kirche aus dem 4. Jahrhundert im Kloster Faran an. Italiens Außenminister Antonio Tajani verurteilte die Taten scharf. Warum es zählt: Er will, dass die EU-Außenminister härtere Sanktionen gegen gewalttätige Siedler prüfen.",es:"Durante la noche, presuntos colonos israelíes extremistas atacaron dos iglesias en Taybeh y Aboud, cerca de Ramala, y la iglesia ortodoxa rusa de San Caritón, del siglo IV, en el monasterio de Faran. El ministro italiano Antonio Tajani condenó con firmeza los hechos. Por qué importa: quiere que la UE estudie endurecer las sanciones contra los colonos violentos."}}
-   ]},
-   {key:"moda",icon:"👗",title:{pt:"Moda & Lifestyle",it:"Moda & Lifestyle",en:"Fashion & Lifestyle",fr:"Mode & Lifestyle",de:"Mode & Lifestyle",es:"Moda & Lifestyle"},items:[
-    {url:"https://theimpression.com/fashion-awards-2026-winners/",
-     img:"https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",src:"The Impression",
-     t:{pt:"Fashion Awards: Matthieu Blazy, da Chanel, é o estilista do ano",it:"Fashion Awards: Matthieu Blazy di Chanel stilista dell’anno",en:"Fashion Awards: Chanel’s Matthieu Blazy is Designer of the Year",fr:"Fashion Awards : Matthieu Blazy (Chanel), créateur de l’année",de:"Fashion Awards: Chanels Matthieu Blazy ist Designer des Jahres",es:"Fashion Awards: Matthieu Blazy, de Chanel, diseñador del año"},
-     s:{pt:"Na segunda-feira (30), no Royal Albert Hall, em Londres, Matthieu Blazy levou o prêmio principal por seu trabalho na Chanel. Louise Trotter (Bottega Veneta) venceu na moda feminina britânica, Simone Rocha na masculina, e Awar Odhiang foi a modelo do ano. Por que importa: a premiação do British Fashion Council indica os nomes que estão ditando o rumo da moda.",it:"Lunedì (30), alla Royal Albert Hall di Londra, Matthieu Blazy ha vinto il premio principale per il lavoro in Chanel. Louise Trotter (Bottega Veneta) si è imposta nella moda donna britannica, Simone Rocha nell’uomo, e Awar Odhiang è la modella dell’anno. Perché conta: i premi del British Fashion Council indicano i nomi che stanno dettando la direzione della moda.",en:"On Monday (30) at London’s Royal Albert Hall, Matthieu Blazy took the top prize for his work at Chanel. Louise Trotter (Bottega Veneta) won British womenswear, Simone Rocha menswear, and Awar Odhiang was named Model of the Year. Why it matters: the British Fashion Council’s awards show who is setting fashion’s direction.",fr:"Lundi (30), au Royal Albert Hall de Londres, Matthieu Blazy a remporté le prix principal pour son travail chez Chanel. Louise Trotter (Bottega Veneta) s’impose en mode femme britannique, Simone Rocha en mode homme, et Awar Odhiang est mannequin de l’année. Pourquoi c’est important : les prix du British Fashion Council désignent ceux qui donnent le cap à la mode.",de:"Am Montag (30.) gewann Matthieu Blazy in der Londoner Royal Albert Hall den Hauptpreis für seine Arbeit bei Chanel. Louise Trotter (Bottega Veneta) siegte bei der britischen Damenmode, Simone Rocha bei der Herrenmode, Awar Odhiang ist Model des Jahres. Warum es zählt: Die Preise des British Fashion Council zeigen, wer in der Mode die Richtung vorgibt.",es:"El lunes (30), en el Royal Albert Hall de Londres, Matthieu Blazy ganó el premio principal por su trabajo en Chanel. Louise Trotter (Bottega Veneta) venció en moda femenina británica, Simone Rocha en la masculina y Awar Odhiang fue la modelo del año. Por qué importa: los premios del British Fashion Council señalan quién marca el rumbo de la moda."}},
-    {url:"https://vogue.globo.com/wellness/noticia/2026/11/nao-basta-treinar-a-nova-tendencia-e-fazer-do-esporte-uma-experiencia-coletiva.ghtml",
-     img:"https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=70",src:"Vogue Brasil",
-     t:{pt:"Treinar em grupo: o esporte vira experiência coletiva",it:"Allenarsi insieme: lo sport diventa esperienza collettiva",en:"Training together: sport becomes a shared experience",fr:"S’entraîner à plusieurs : le sport devient collectif",de:"Gemeinsam trainieren: Sport wird zum Gruppenerlebnis",es:"Entrenar en grupo: el deporte se vuelve experiencia colectiva"},
-     s:{pt:"Clubes de corrida, aulas coletivas e corridas com DJ transformam o exercício em ponto de encontro. Segundo o Strava, os clubes no aplicativo quase quadruplicaram em 2025 e passaram de 1 milhão no mundo; no Brasil, sete dos dez principais atletas verificados são mulheres. Por que importa: o bem-estar ganha dimensão social e abre espaço para marcas, eventos e turismo esportivo.",it:"Running club, lezioni di gruppo e corse con DJ trasformano l’esercizio in occasione d’incontro. Secondo Strava, i club sull’app sono quasi quadruplicati nel 2025, superando il milione nel mondo; in Brasile sette dei dieci principali atleti verificati sono donne. Perché conta: il benessere diventa sociale e apre spazio a marchi, eventi e turismo sportivo.",en:"Running clubs, group classes and runs with DJs are turning exercise into a meeting point. According to Strava, clubs on the app nearly quadrupled in 2025 to more than 1 million worldwide; in Brazil, seven of the top ten verified athletes are women. Why it matters: wellness is becoming social, opening room for brands, events and sports tourism.",fr:"Clubs de course, cours collectifs et runs avec DJ font de l’exercice un lieu de rencontre. Selon Strava, les clubs sur l’application ont presque quadruplé en 2025, dépassant le million dans le monde ; au Brésil, sept des dix principaux athlètes vérifiés sont des femmes. Pourquoi c’est important : le bien-être devient social et ouvre un espace aux marques et au tourisme sportif.",de:"Laufclubs, Gruppenkurse und Läufe mit DJs machen aus Sport einen Treffpunkt. Laut Strava haben sich die Clubs in der App 2025 fast vervierfacht, auf über 1 Million weltweit; in Brasilien sind sieben der zehn wichtigsten verifizierten Athleten Frauen. Warum es zählt: Wellness wird sozial und öffnet Raum für Marken, Events und Sporttourismus.",es:"Clubes de running, clases colectivas y carreras con DJ convierten el ejercicio en punto de encuentro. Según Strava, los clubes en la app casi se cuadruplicaron en 2025 y superan el millón en el mundo; en Brasil, siete de los diez principales atletas verificados son mujeres. Por qué importa: el bienestar se vuelve social y abre espacio a marcas, eventos y turismo deportivo."}},
-    {url:"https://elle.com.br/lifestyle/paris-no-frio-11-dicas-imperdiveis",
-     img:"https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=600&q=70",src:"Elle Brasil",
-     t:{pt:"Paris em dezembro: arte, jazz e boas mesas no frio",it:"Parigi a dicembre: arte, jazz e buona tavola al freddo",en:"Paris in December: art, jazz and good tables",fr:"Paris en décembre : art, jazz et bonnes tables",de:"Paris im Dezember: Kunst, Jazz und gutes Essen",es:"París en diciembre: arte, jazz y buena mesa"},
-     s:{pt:"O roteiro da Elle reúne 11 dicas para o inverno parisiense, entre elas a primeira individual da brasileira Rosana Paulino na cidade, no Marais, e a mostra “Jane”, com fotos de Jane Birkin feitas pelo irmão, em cartaz até 21 de fevereiro. Há ainda restaurantes, lojas e um novo clube de jazz. Por que importa: dezembro é um bom momento para planejar viagens culturais à capital francesa.",it:"L’itinerario di Elle raccoglie 11 consigli per l’inverno parigino, tra cui la prima personale in città della brasiliana Rosana Paulino, nel Marais, e la mostra “Jane”, con le foto di Jane Birkin scattate dal fratello, fino al 21 febbraio. Ci sono anche ristoranti, negozi e un nuovo jazz club. Perché conta: offre spunti pronti per un viaggio culturale nella capitale francese.",en:"Elle’s guide gathers 11 tips for a Paris winter, including Brazilian artist Rosana Paulino’s first solo show in the city, in the Marais, and “Jane”, an exhibition of photos of Jane Birkin taken by her brother, open until February 21. It also lists restaurants, shops and a new jazz club. Why it matters: it is a ready-made plan for a cultural trip to the French capital.",fr:"Le guide d’Elle réunit 11 conseils pour l’hiver parisien, dont la première exposition personnelle à Paris de la Brésilienne Rosana Paulino, dans le Marais, et « Jane », des photos de Jane Birkin prises par son frère, jusqu’au 21 février. S’y ajoutent restaurants, boutiques et un nouveau club de jazz. Pourquoi c’est important : un programme clé en main pour une escapade culturelle.",de:"Der Elle-Guide bietet 11 Tipps für den Pariser Winter, darunter die erste Einzelausstellung der Brasilianerin Rosana Paulino in der Stadt, im Marais, und „Jane“ mit Fotos von Jane Birkin, aufgenommen von ihrem Bruder, bis 21. Februar. Dazu Restaurants, Läden und ein neuer Jazzclub. Warum es zählt: ein fertiges Programm für eine Kulturreise in die französische Hauptstadt.",es:"La guía de Elle reúne 11 consejos para el invierno parisino, entre ellos la primera individual en la ciudad de la brasileña Rosana Paulino, en el Marais, y la muestra “Jane”, con fotos de Jane Birkin tomadas por su hermano, hasta el 21 de febrero. Suma restaurantes, tiendas y un nuevo club de jazz. Por qué importa: es un plan listo para un viaje cultural a la capital francesa."}}
-   ]},
-   {key:"tech",icon:"🤖",title:{pt:"Tecnologia",it:"Tecnologia",en:"Technology",fr:"Technologie",de:"Technologie",es:"Tecnología"},items:[
-    {url:"https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
-     img:"https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",src:"TechCrunch",
-     t:{pt:"Anthropic adia próximo modelo e pede lei para frear a IA",it:"Anthropic rinvia il prossimo modello e chiede leggi per frenare l’IA",en:"Anthropic delays next model and urges laws to slow AI",fr:"Anthropic retarde son prochain modèle et réclame des lois sur l’IA",de:"Anthropic verschiebt nächstes Modell und fordert KI-Gesetze",es:"Anthropic aplaza su próximo modelo y pide leyes para frenar la IA"},
-     s:{pt:"O CEO Dario Amodei informou que o pré-treinamento do próximo modelo foi adiado em pelo menos seis semanas, de novembro para janeiro, e que mais de 100 técnicos passaram a projetos de segurança e alinhamento. Ele defende testes obrigatórios e limites legais. Por que importa: atraso é caro na corrida da IA, e críticos questionam o lobby da empresa sobre a futura regulação.",it:"Il ceo Dario Amodei ha comunicato che il pre-addestramento del prossimo modello è rinviato di almeno sei settimane, da novembre a gennaio, e che oltre 100 tecnici sono passati a progetti di sicurezza e allineamento. Chiede test obbligatori e limiti di legge. Perché conta: nella corsa all’IA un ritardo costa, e i critici mettono in dubbio il lobbying dell’azienda sulle future regole.",en:"CEO Dario Amodei said pre-training of the next model has been delayed by at least six weeks, from November to January, with more than 100 technical staff moved to safety and alignment work. He advocates mandatory testing and legal limits. Why it matters: delay is costly in the AI race, and critics question the company’s lobbying on future regulation.",fr:"Le PDG Dario Amodei indique que le pré-entraînement du prochain modèle est repoussé d’au moins six semaines, de novembre à janvier, et que plus de 100 techniciens passent à la sécurité et à l’alignement. Il défend des tests obligatoires et des limites légales. Pourquoi c’est important : tout retard coûte cher dans la course à l’IA, et des critiques contestent son lobbying.",de:"Laut CEO Dario Amodei wird das Vortraining des nächsten Modells um mindestens sechs Wochen von November auf Januar verschoben; über 100 Fachkräfte wechseln zu Sicherheits- und Alignment-Projekten. Er fordert Pflichttests und gesetzliche Grenzen. Warum es zählt: Verzug ist im KI-Wettlauf teuer, und Kritiker hinterfragen die Lobbyarbeit der Firma zur Regulierung.",es:"El director ejecutivo Dario Amodei informó que el preentrenamiento del próximo modelo se retrasa al menos seis semanas, de noviembre a enero, y que más de 100 técnicos pasan a proyectos de seguridad y alineamiento. Defiende pruebas obligatorias y límites legales. Por qué importa: un retraso es caro en la carrera de la IA, y los críticos cuestionan su cabildeo sobre la regulación."}},
-    {url:"https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
-     img:"https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",src:"TechCrunch",
-     t:{pt:"Google recua e separa histórico de busca do treino de IA",it:"Google fa marcia indietro sull’uso delle ricerche per l’IA",en:"Google backtracks on using search history to train AI",fr:"Google recule sur l’usage de l’historique pour entraîner son IA",de:"Google rudert beim KI-Training mit Suchverlauf zurück",es:"Google rectifica y separa el historial de búsqueda del entrenamiento de IA"},
-     s:{pt:"O Google anunciou uma opção própria para impedir que a atividade futura nos serviços de busca treine seus modelos de IA generativa, sem precisar desligar o histórico. O ajuste chega ao mundo todo nos próximos meses, após críticas de entidades de defesa do consumidor e da privacidade. Por que importa: o usuário recupera controle sobre dados que antes eram um tudo ou nada.",it:"Google ha annunciato un’opzione separata per impedire che le attività future nei servizi di ricerca addestrino i suoi modelli di IA generativa, senza dover disattivare la cronologia. Arriverà in tutto il mondo nei prossimi mesi, dopo le critiche di associazioni di consumatori e per la privacy. Perché conta: l’utente recupera controllo su una scelta che prima era tutto o niente.",en:"Google announced a stand-alone setting to keep future activity in its Search services out of generative AI training, without having to switch off search history. It rolls out globally over the coming months, after criticism from consumer and privacy groups. Why it matters: users regain control over what used to be an all-or-nothing choice.",fr:"Google annonce un réglage distinct pour empêcher que l’activité future sur ses services de recherche entraîne ses modèles d’IA générative, sans devoir désactiver l’historique. Il sera déployé dans le monde dans les prochains mois, après les critiques d’associations de consommateurs et de défense de la vie privée. Pourquoi c’est important : fini le tout ou rien.",de:"Google kündigte eine eigene Einstellung an, mit der künftige Aktivitäten in den Suchdiensten vom Training generativer KI ausgenommen werden, ohne den Verlauf abzuschalten. Sie kommt in den nächsten Monaten weltweit, nach Kritik von Verbraucher- und Datenschützern. Warum es zählt: Nutzer gewinnen Kontrolle zurück, wo bisher nur alles oder nichts ging.",es:"Google anunció un ajuste independiente para impedir que la actividad futura en sus servicios de búsqueda entrene sus modelos de IA generativa, sin tener que desactivar el historial. Llegará a todo el mundo en los próximos meses, tras críticas de grupos de consumidores y privacidad. Por qué importa: el usuario recupera control sobre una elección que antes era todo o nada."}},
-    {url:"https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
-     img:"https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=70",src:"TechCrunch",
-     t:{pt:"Apple fecha acordos com a imprensa para melhorar a Siri AI",it:"Apple si accorda con gli editori per potenziare Siri AI",en:"Apple signs news publishers to boost Siri AI",fr:"Apple s’allie à des médias pour renforcer Siri AI",de:"Apple holt Medienhäuser für Siri AI an Bord",es:"Apple pacta con medios para mejorar Siri AI"},
-     s:{pt:"Parcerias anunciadas na segunda-feira (30) com veículos como AP, BBC, CNN, The Guardian e The Washington Post permitirão à Siri AI responder com informações mais atuais e links para as fontes. Os valores não foram divulgados. Por que importa: enquanto outras empresas de IA enfrentam processos pelo uso de notícias, a Apple aposta em um caminho negociado com os editores.",it:"Le partnership annunciate lunedì (30) con testate come AP, BBC, CNN, The Guardian e The Washington Post permetteranno a Siri AI di rispondere con informazioni più aggiornate e link alle fonti. Le cifre non sono state rese note. Perché conta: mentre altre aziende di IA affrontano cause per l’uso delle notizie, Apple sceglie la via dell’accordo con gli editori.",en:"Partnerships announced on Monday (30) with outlets including AP, BBC, CNN, The Guardian and The Washington Post will let Siri AI answer with more up-to-date information and links to sources. Terms were not disclosed. Why it matters: while other AI companies face lawsuits over their use of news, Apple is betting on a negotiated route with publishers.",fr:"Les partenariats annoncés lundi (30) avec notamment AP, la BBC, CNN, The Guardian et The Washington Post permettront à Siri AI de répondre avec des informations plus fraîches et des liens vers les sources. Les montants restent secrets. Pourquoi c’est important : quand d’autres acteurs de l’IA sont poursuivis pour l’usage d’articles, Apple choisit l’accord avec les éditeurs.",de:"Die am Montag (30.) angekündigten Partnerschaften mit Medien wie AP, BBC, CNN, Guardian und Washington Post sollen Siri AI aktuellere Antworten mit Quellenlinks ermöglichen. Konditionen wurden nicht genannt. Warum es zählt: Während andere KI-Firmen wegen der Nutzung von Nachrichten verklagt werden, setzt Apple auf Verträge mit den Verlagen.",es:"Las alianzas anunciadas el lunes (30) con medios como AP, BBC, CNN, The Guardian y The Washington Post permitirán a Siri AI responder con información más actual y enlaces a las fuentes. No se revelaron las condiciones. Por qué importa: mientras otras empresas de IA afrontan demandas por el uso de noticias, Apple apuesta por una vía pactada con los editores."}}
-   ]},
-   {key:"imoveis",icon:"🏠",title:{pt:"Imóveis & Casa",it:"Immobili & Casa",en:"Real Estate & Home",fr:"Immobilier & Maison",de:"Immobilien & Zuhause",es:"Inmuebles & Casa"},items:[
-    {url:"https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/quinta-avenida-ruas-comerciais-mais-caras-mundo/",
-     img:"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=70",src:"Forbes Brasil",
-     t:{pt:"Quinta Avenida volta a ser a rua de lojas mais cara do mundo",it:"La Quinta Strada torna la via dello shopping più cara al mondo",en:"Fifth Avenue is again the world’s priciest shopping street",fr:"La 5e Avenue redevient la rue commerçante la plus chère du monde",de:"Fifth Avenue wieder teuerste Einkaufsstraße der Welt",es:"La Quinta Avenida vuelve a ser la calle comercial más cara del mundo"},
-     s:{pt:"Segundo o relatório 2026 da Cushman & Wakefield, o aluguel no trecho nobre da avenida em Nova York subiu 35%, para US$ 29 mil por m² ao ano, superando New Bond Street, em Londres, e a Via Montenapoleone, em Milão. Nas 147 ruas analisadas, a alta média foi de 3%. Por que importa: a escassez de bons pontos sustenta preços e mostra a força das lojas físicas.",it:"Secondo il rapporto 2026 di Cushman & Wakefield, gli affitti nel tratto di pregio di New York sono saliti del 35%, a 29.000 dollari al m² l’anno, superando New Bond Street a Londra e via Montenapoleone a Milano. Nelle 147 vie analizzate l’aumento medio è del 3%. Perché conta: la scarsità di posizioni top sostiene i prezzi e conferma la forza dei negozi fisici.",en:"According to Cushman & Wakefield’s 2026 report, rents on the prime New York stretch jumped 35% to US$29,000 per m² a year, overtaking London’s New Bond Street and Milan’s Via Montenapoleone. Across the 147 streets studied, the average rise was 3%. Why it matters: scarce prime space props up prices and shows the strength of physical stores.",fr:"Selon le rapport 2026 de Cushman & Wakefield, les loyers du tronçon prime new-yorkais ont bondi de 35 %, à 29 000 dollars le m² par an, devant New Bond Street à Londres et la via Montenapoleone à Milan. Sur les 147 artères étudiées, la hausse moyenne est de 3 %. Pourquoi c’est important : la rareté des emplacements soutient les prix et confirme le poids des boutiques.",de:"Laut dem Report 2026 von Cushman & Wakefield stiegen die Mieten im New Yorker Spitzenabschnitt um 35 % auf 29.000 US-Dollar pro m² und Jahr, vor New Bond Street in London und Via Montenapoleone in Mailand. Im Schnitt der 147 Straßen waren es 3 %. Warum es zählt: Knappe Toplagen stützen die Preise und zeigen die Stärke stationärer Läden.",es:"Según el informe 2026 de Cushman & Wakefield, el alquiler en el tramo prime de Nueva York subió 35%, hasta US$ 29.000 por m² al año, por delante de New Bond Street, en Londres, y la Via Montenapoleone, en Milán. En las 147 calles analizadas el alza media fue del 3%. Por qué importa: la escasez de buenos locales sostiene los precios y muestra la fuerza de la tienda física."}},
-    {url:"https://forbes.com.br/forbes-money/forbes-real-estate/2026/11/licoes-mercado-imobiliario-monaco/",
-     img:"https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",src:"Forbes Brasil",
-     t:{pt:"Mônaco mostra como gerar valor quando falta terreno",it:"Monaco insegna a creare valore quando il terreno finisce",en:"Monaco shows how to create value when land runs out",fr:"Monaco montre comment créer de la valeur sans terrain",de:"Monaco zeigt, wie Wert entsteht, wenn Bauland fehlt",es:"Mónaco muestra cómo crear valor cuando falta suelo"},
-     s:{pt:"Com menos de 2,6 km² e até 98% do território construído, o principado movimentou cerca de € 5,9 bilhões em imóveis em 2025, a € 57.569 por m² em média. As saídas são construir para o alto e avançar sobre o mar, como no bairro Mareterra. Por que importa: para investidores, a escassez ensina a extrair mais valor dos ativos que já existem.",it:"Con meno di 2,6 km² e fino al 98% del territorio edificato, nel 2025 il principato ha registrato compravendite per circa 5,9 miliardi di euro, a una media di 57.569 euro al m². Le soluzioni sono costruire in altezza e avanzare sul mare, come nel quartiere Mareterra. Perché conta: per gli investitori la scarsità insegna a estrarre più valore dagli immobili esistenti.",en:"With under 2.6 km² and up to 98% of its land built on, the principality saw about €5.9 billion in property deals in 2025, at an average €57,569 per m². The answers are building upward and reclaiming the sea, as in the Mareterra district. Why it matters: for investors, scarcity teaches how to draw more value from existing assets.",fr:"Avec moins de 2,6 km² et jusqu’à 98 % du territoire construit, la principauté a enregistré environ 5,9 milliards d’euros de transactions en 2025, à 57 569 € le m² en moyenne. Les réponses : bâtir en hauteur et gagner sur la mer, comme à Mareterra. Pourquoi c’est important : pour les investisseurs, la rareté apprend à tirer plus de valeur de l’existant.",de:"Auf unter 2,6 km², zu bis zu 98 % bebaut, wurden im Fürstentum 2025 Immobilien für rund 5,9 Milliarden Euro gehandelt, im Schnitt zu 57.569 € je m². Die Antworten: in die Höhe bauen und dem Meer Land abgewinnen, wie im Viertel Mareterra. Warum es zählt: Knappheit lehrt Anleger, mehr Wert aus bestehenden Objekten zu holen.",es:"Con menos de 2,6 km² y hasta un 98% del territorio edificado, el principado movió unos 5.900 millones de euros en inmuebles en 2025, a una media de 57.569 € por m². Las salidas son construir en altura y ganar terreno al mar, como en el barrio Mareterra. Por qué importa: a los inversores, la escasez les enseña a sacar más valor de los activos existentes."}}
-   ]},
-   {key:"eventos",icon:"🎭",title:{pt:"Eventos & Cultura",it:"Eventi & Cultura",en:"Events & Culture",fr:"Événements & Culture",de:"Events & Kultur",es:"Eventos & Cultura"},items:[
-    {url:"https://www.ansa.it/sito/notizie/sport/tennis/speciali/coppa-davis/2026/11/30/italia-regina-del-tennis-musetti-ora-punto-al-numero-tre-al-mondo_0027c7fd-27a7-4f26-b1b5-61f4b9e8e3f4.html",
-     img:"https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",src:"ANSA",
-     t:{pt:"Itália conquista a quarta Copa Davis seguida",it:"Italia nella storia: quarta Coppa Davis di fila",en:"Italy wins fourth straight Davis Cup",fr:"L’Italie remporte une quatrième Coupe Davis d’affilée",de:"Italien holt den vierten Davis Cup in Serie",es:"Italia gana su cuarta Copa Davis consecutiva"},
-     s:{pt:"Mesmo sem Jannik Sinner, recém-operado no joelho, a Itália superou a Espanha de Carlos Alcaraz e levou o quarto título seguido, com Lorenzo Musetti como protagonista. Na Rai1, a final teve 3,55 milhões de espectadores, e o torneio decisivo reuniu 56 mil pessoas. Por que importa: o feito consolida o país como potência do tênis e impulsiona audiência e número de praticantes.",it:"Anche senza Jannik Sinner, operato al ginocchio, l’Italia ha battuto la Spagna di Carlos Alcaraz e conquistato il quarto titolo consecutivo, con Lorenzo Musetti protagonista. La finale su Rai1 ha avuto 3,55 milioni di spettatori e le Final 8 hanno richiamato 56 mila persone. Perché conta: il trionfo consacra il Paese regina del tennis e fa volare ascolti e tesserati.",en:"Even without Jannik Sinner, recovering from knee surgery, Italy beat Carlos Alcaraz’s Spain for a fourth straight title, with Lorenzo Musetti in the lead role. The final drew 3.55 million viewers on Rai1 and the Final 8 attracted 56,000 spectators. Why it matters: the win cements Italy as a tennis powerhouse, boosting audiences and player registrations.",fr:"Même sans Jannik Sinner, opéré du genou, l’Italie a dominé l’Espagne de Carlos Alcaraz pour un quatrième titre consécutif, portée par Lorenzo Musetti. La finale a réuni 3,55 millions de téléspectateurs sur la Rai1 et la phase finale 56 000 personnes. Pourquoi c’est important : ce sacre confirme l’Italie comme reine du tennis et dope audiences et licenciés.",de:"Auch ohne den am Knie operierten Jannik Sinner bezwang Italien das Spanien von Carlos Alcaraz und holte mit Lorenzo Musetti als Leistungsträger den vierten Titel in Folge. Das Finale sahen auf Rai1 3,55 Millionen, zur Endrunde kamen 56.000 Zuschauer. Warum es zählt: Der Triumph festigt Italiens Rang als Tennismacht und treibt Quoten und Mitgliederzahlen.",es:"Incluso sin Jannik Sinner, operado de la rodilla, Italia superó a la España de Carlos Alcaraz y logró su cuarto título seguido, con Lorenzo Musetti como protagonista. La final tuvo 3,55 millones de espectadores en Rai1 y la fase final reunió a 56.000 personas. Por qué importa: el triunfo consagra al país como potencia del tenis y dispara audiencias y federados."}},
-    {url:"https://www.abc.net.au/news/2026-12-01/slopaganda-named-oxford-2026-word-of-the-year/107446432",
-     img:"https://images.unsplash.com/photo-1620712943543-bcc4688e7485?w=600&q=70",src:"ABC News",
-     t:{pt:"“Slopaganda” é a palavra do ano de Oxford",it:"“Slopaganda” è la parola dell’anno di Oxford",en:"“Slopaganda” is Oxford’s word of the year",fr:"« Slopaganda », mot de l’année d’Oxford",de:"„Slopaganda“ ist Oxfords Wort des Jahres",es:"“Slopaganda” es la palabra del año de Oxford"},
-     s:{pt:"A Oxford University Press anunciou nesta terça (1º) a escolha do termo que junta “AI slop”, conteúdo ruim feito por IA, e propaganda. O uso cresceu 1.300% em um ano, e a palavra superou “doomerism”, “microdrama” e “post-literate”. Por que importa: ela resume a preocupação com imagens absurdas geradas em massa para influenciar opiniões.",it:"La Oxford University Press ha annunciato martedì (1) la scelta del termine che unisce “AI slop”, contenuti scadenti fatti con l’IA, e propaganda. L’uso è cresciuto del 1.300% in un anno e la parola ha battuto “doomerism”, “microdrama” e “post-literate”. Perché conta: riassume il timore per le immagini assurde prodotte in massa per influenzare le opinioni.",en:"Oxford University Press announced on Tuesday (1) its pick, a blend of “AI slop”, low-quality AI-made content, and propaganda. Use of the word rose 1,300% in a year, and it beat “doomerism”, “microdrama” and “post-literate”. Why it matters: it captures concern about absurd images mass-produced to sway people’s views.",fr:"Oxford University Press a annoncé mardi (1er) ce mot-valise mêlant « AI slop », les contenus médiocres générés par IA, et propagande. Son usage a bondi de 1 300 % en un an ; il a devancé « doomerism », « microdrama » et « post-literate ». Pourquoi c’est important : il résume l’inquiétude face aux images absurdes produites en masse pour influencer l’opinion.",de:"Oxford University Press gab am Dienstag (1.) die Wahl bekannt: ein Mischwort aus „AI slop“, minderwertigen KI-Inhalten, und Propaganda. Die Nutzung stieg binnen eines Jahres um 1.300 %; es setzte sich gegen „doomerism“, „microdrama“ und „post-literate“ durch. Warum es zählt: Es bündelt die Sorge vor massenhaft erzeugten absurden Bildern, die Meinungen lenken sollen.",es:"Oxford University Press anunció el martes (1) su elección, que une “AI slop”, contenido de baja calidad hecho con IA, y propaganda. Su uso creció un 1.300% en un año y superó a “doomerism”, “microdrama” y “post-literate”. Por qué importa: resume la preocupación por las imágenes absurdas producidas en masa para influir en la opinión."}}
-   ]}
-  ]
+  {
+   "key": "gostoso",
+   "icon": "🏖️",
+   "title": {
+    "pt": "São Miguel do Gostoso & RN",
+    "it": "São Miguel do Gostoso & RN",
+    "en": "São Miguel do Gostoso & RN",
+    "fr": "São Miguel do Gostoso & RN",
+    "de": "São Miguel do Gostoso & RN",
+    "es": "São Miguel do Gostoso & RN"
+   },
+   "items": [
+    {
+     "url": "https://agorarn.com.br/ultimas/sao-miguel-do-gostoso-nova-eleicao-prefeito/",
+     "img": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",
+     "src": "Agora RN",
+     "t": {
+      "pt": "Gostoso vota domingo (6) para escolher prefeito e vice",
+      "it": "Gostoso al voto domenica (6) per sindaco e vice",
+      "en": "Gostoso votes Sunday (6) for mayor and deputy mayor",
+      "fr": "Gostoso vote dimanche (6) pour son maire et son adjoint",
+      "de": "Gostoso wählt am Sonntag (6.) Bürgermeister und Vize",
+      "es": "Gostoso vota el domingo (6) para elegir alcalde y vicealcalde"
+     },
+     "s": {
+      "pt": "A eleição suplementar do TRE-RN acontece de 8h às 17h do dia 6 de dezembro, após a cassação do prefeito Léo de Doquinha e do vice João Eudes. A proclamação deve sair até 15 de dezembro, a diplomação até 29 e os eleitos ficam no cargo até 31 de dezembro de 2028. Por que importa: o município é governado de forma interina por Jean dos Morros (PSD) desde julho, às vésperas da alta temporada.",
+      "it": "Le elezioni suppletive del TRE-RN si tengono dalle 8 alle 17 del 6 dicembre, dopo la destituzione del sindaco Léo de Doquinha e del vice João Eudes. La proclamazione è attesa entro il 15 dicembre, il rilascio dei diplomi entro il 29 e gli eletti resteranno in carica fino al 31 dicembre 2028. Perché conta: dal luglio scorso il comune è guidato ad interim da Jean dos Morros (PSD), alla vigilia dell’alta stagione.",
+      "en": "The TRE-RN special election runs from 8 am to 5 pm on December 6, after the removal of Mayor Léo de Doquinha and deputy mayor João Eudes. Winners are due to be proclaimed by December 15, certified by December 29, and serve until December 31, 2028. Why it matters: the town has been run by interim mayor Jean dos Morros (PSD) since July, on the eve of high season.",
+      "fr": "L’élection partielle organisée par le TRE-RN se tient de 8 h à 17 h le 6 décembre, après la destitution du maire Léo de Doquinha et de son adjoint João Eudes. La proclamation doit intervenir avant le 15 décembre, la remise des diplômes avant le 29, et les élus resteront en poste jusqu’au 31 décembre 2028. Pourquoi c’est important : la commune est dirigée par intérim par Jean dos Morros (PSD) depuis juillet, à la veille de la haute saison.",
+      "de": "Die Nachwahl des TRE-RN findet am 6. Dezember von 8 bis 17 Uhr statt, nachdem Bürgermeister Léo de Doquinha und sein Vize João Eudes abgesetzt wurden. Die Proklamation soll bis 15. Dezember erfolgen, die Beurkundung bis 29., die Gewählten amtieren bis 31. Dezember 2028. Warum es zählt: Seit Juli führt Jean dos Morros (PSD) den Ort kommissarisch, kurz vor der Hochsaison.",
+      "es": "La elección extraordinaria del TRE-RN se celebra de 8 h a 17 h el 6 de diciembre, tras la destitución del alcalde Léo de Doquinha y del vicealcalde João Eudes. La proclamación debe darse hasta el 15 de diciembre, la diplomación hasta el 29, y los electos ejercerán hasta el 31 de diciembre de 2028. Por qué importa: el municipio está gobernado de forma interina por Jean dos Morros (PSD) desde julio, en vísperas de la temporada alta."
+     }
+    },
+    {
+     "url": "https://portaln10.com.br/cidades/festival-eita-camarao-gostoso-2026-programacao-358357/",
+     "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
+     "src": "Portal N10",
+     "t": {
+      "pt": "Eita Camarão Gostoso: festival de 4 a 12/12 em São Miguel do Gostoso",
+      "it": "Eita Camarão Gostoso: festival dal 4 al 12/12 a São Miguel do Gostoso",
+      "en": "Eita Camarão Gostoso: shrimp festival in São Miguel do Gostoso, Dec 4–12",
+      "fr": "Eita Camarão Gostoso : festival du 4 au 12/12 à São Miguel do Gostoso",
+      "de": "Eita Camarão Gostoso: Garnelenfestival vom 4. bis 12.12. in São Miguel do Gostoso",
+      "es": "Eita Camarão Gostoso: festival del 4 al 12/12 en São Miguel do Gostoso"
+     },
+     "s": {
+      "pt": "A 6ª edição leva pratos de camarão a restaurantes e barracas de praia de São Miguel do Gostoso (RN) de 4 a 12 de dezembro. Nos dias 11 e 12 há shows a partir das 18h, com Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Por que importa: o festival abre o circuito Sabores Potiguares, da Abrasel, e movimenta a cidade antes da alta temporada.",
+      "it": "La 6ª edizione porta i piatti di gamberi nei ristoranti e nei chioschi di spiaggia di São Miguel do Gostoso (RN) dal 4 al 12 dicembre. L’11 e il 12 concerti dalle 18 con Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Perché conta: il festival inaugura il circuito Sabores Potiguares dell’Abrasel e anima la città prima dell’alta stagione.",
+      "en": "The 6th edition brings shrimp dishes to restaurants and beach stalls in São Miguel do Gostoso (RN) from December 4 to 12. On the 11th and 12th there are shows from 6 pm with Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo and DJ Galix. Why it matters: the festival launches Abrasel’s Sabores Potiguares food circuit and draws visitors before high season.",
+      "fr": "La 6e édition propose des plats de crevettes dans les restaurants et paillotes de São Miguel do Gostoso (RN) du 4 au 12 décembre. Les 11 et 12, concerts dès 18 h avec Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo et DJ Galix. Pourquoi c’est important : le festival lance le circuit Sabores Potiguares de l’Abrasel et anime la ville avant la haute saison.",
+      "de": "Die 6. Ausgabe bringt vom 4. bis 12. Dezember Garnelengerichte in Restaurants und Strandbuden von São Miguel do Gostoso (RN). Am 11. und 12. gibt es ab 18 Uhr Konzerte mit Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo und DJ Galix. Warum es zählt: Das Festival eröffnet die Gastro-Route Sabores Potiguares der Abrasel und belebt den Ort vor der Hochsaison.",
+      "es": "La 6.ª edición lleva platos de camarón a restaurantes y chiringuitos de São Miguel do Gostoso (RN) del 4 al 12 de diciembre. Los días 11 y 12 hay conciertos desde las 18 h con Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo y DJ Galix. Por qué importa: el festival estrena el circuito Sabores Potiguares de Abrasel y anima la ciudad antes de la temporada alta."
+     }
+    },
+    {
+     "url": "https://agorarn.com.br/natal/carnatal-2026-anuncia-18-atracoes/",
+     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
+     "src": "Agora RN",
+     "t": {
+      "pt": "Carnatal 2026: Anitta, Ivete e Cláudia Leitte na Arena das Dunas, de 4 a 6/12",
+      "it": "Carnatal 2026: Anitta, Ivete e Cláudia Leitte all’Arena das Dunas, 4-6/12",
+      "en": "Carnatal 2026: Anitta, Ivete and Cláudia Leitte at Arena das Dunas, Dec 4–6",
+      "fr": "Carnatal 2026 : Anitta, Ivete et Cláudia Leitte à l’Arena das Dunas, 4-6/12",
+      "de": "Carnatal 2026: Anitta, Ivete und Cláudia Leitte in der Arena das Dunas, 4.–6.12.",
+      "es": "Carnatal 2026: Anitta, Ivete y Cláudia Leitte en la Arena das Dunas, 4-6/12"
+     },
+     "s": {
+      "pt": "A 35ª edição do Carnatal acontece de 4 a 6 de dezembro na Arena das Dunas, em Natal. Na sexta (4) os blocos têm Anitta, Banda Grafith e Bell Marques; no sábado (5), Cláudia Leitte, Léo Santana e Bell Marques; no domingo (6), Banda Grafith, Bell Marques e Ivete Sangalo. Por que importa: a retirada dos abadás começou no Midway Mall, e a festa é uma das maiores vitrines turísticas do RN antes da alta temporada.",
+      "it": "La 35ª edizione del Carnatal si tiene dal 4 al 6 dicembre all’Arena das Dunas, a Natal. Venerdì (4) i blocos hanno Anitta, Banda Grafith e Bell Marques; sabato (5) Cláudia Leitte, Léo Santana e Bell Marques; domenica (6) Banda Grafith, Bell Marques e Ivete Sangalo. Perché conta: il ritiro dei abadás è iniziato al Midway Mall e la festa è una delle maggiori vetrine turistiche del RN prima dell’alta stagione.",
+      "en": "The 35th Carnatal takes place December 4–6 at Arena das Dunas in Natal. On Friday (4) the blocos feature Anitta, Banda Grafith and Bell Marques; Saturday (5), Cláudia Leitte, Léo Santana and Bell Marques; Sunday (6), Banda Grafith, Bell Marques and Ivete Sangalo. Why it matters: abadá pickup has begun at Midway Mall, and the festival is one of RN’s biggest tourist showcases before high season.",
+      "fr": "La 35e édition du Carnatal a lieu du 4 au 6 décembre à l’Arena das Dunas, à Natal. Vendredi (4), les blocos accueillent Anitta, Banda Grafith et Bell Marques ; samedi (5), Cláudia Leitte, Léo Santana et Bell Marques ; dimanche (6), Banda Grafith, Bell Marques et Ivete Sangalo. Pourquoi c’est important : le retrait des abadás a commencé au Midway Mall et la fête est l’une des grandes vitrines touristiques du RN avant la haute saison.",
+      "de": "Das 35. Carnatal findet vom 4. bis 6. Dezember in der Arena das Dunas in Natal statt. Freitag (4) treten bei den Blocos Anitta, Banda Grafith und Bell Marques auf; Samstag (5) Cláudia Leitte, Léo Santana und Bell Marques; Sonntag (6) Banda Grafith, Bell Marques und Ivete Sangalo. Warum es zählt: Die Abadá-Ausgabe im Midway Mall läuft, und das Fest ist eines der größten Schaufenster für den Tourismus in RN vor der Hochsaison.",
+      "es": "La 35.ª edición del Carnatal se celebra del 4 al 6 de diciembre en la Arena das Dunas, en Natal. El viernes (4) los blocos cuentan con Anitta, Banda Grafith y Bell Marques; el sábado (5), Cláudia Leitte, Léo Santana y Bell Marques; el domingo (6), Banda Grafith, Bell Marques e Ivete Sangalo. Por qué importa: la entrega de abadás ya empezó en el Midway Mall y la fiesta es una de las grandes vitrinas turísticas del RN antes de la temporada alta."
+     }
+    }
+   ]
+  },
+  {
+   "key": "gossip",
+   "icon": "💅",
+   "title": {
+    "pt": "Gossip",
+    "it": "Gossip",
+    "en": "Gossip",
+    "fr": "Gossip",
+    "de": "Gossip",
+    "es": "Gossip"
+   },
+   "items": [
+    {
+     "url": "https://caras.com.br/atualidades/ex-bbb-revela-que-nao-ve-a-mae-ha-25-anos-e-relembra-abandono-na-infancia-foi-embora.phtml",
+     "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
+     "src": "CARAS Brasil",
+     "t": {
+      "pt": "Pyong Lee conta que não vê a mãe há 25 anos",
+      "it": "Pyong Lee racconta di non vedere la madre da 25 anni",
+      "en": "Pyong Lee says he hasn’t seen his mother in 25 years",
+      "fr": "Pyong Lee dit ne pas avoir vu sa mère depuis 25 ans",
+      "de": "Pyong Lee: seit 25 Jahren keinen Kontakt zur Mutter",
+      "es": "Pyong Lee cuenta que no ve a su madre desde hace 25 años"
+     },
+     "s": {
+      "pt": "O ex-BBB e influenciador revelou que não encontra a mãe há 25 anos e relembrou o abandono vivido na infância: “Foi embora”. Em setembro ele anunciou que será pai pela segunda vez, e o casal oficializou a união em uma cerimônia no Chile. Por que importa: o relato dá contexto emocional a um momento de família em expansão e gera debate sobre abandono e superação.",
+      "it": "L’ex concorrente del Grande Fratello brasiliano e influencer ha rivelato di non incontrare la madre da 25 anni e ha ricordato l’abbandono vissuto da bambino: “Se n’è andata”. A settembre ha annunciato che diventerà padre per la seconda volta e la coppia ha ufficializzato l’unione con una cerimonia in Cile. Perché conta: il racconto dà un contesto emotivo a un momento di famiglia in crescita e apre il dibattito su abbandono e riscatto.",
+      "en": "The former BBB contestant and influencer revealed he hasn’t met his mother in 25 years and recalled the abandonment of his childhood: “She left”. In September he announced he will be a father for the second time, and the couple made their union official in a ceremony in Chile. Why it matters: the account adds emotional context to an expanding family and sparks debate about abandonment and resilience.",
+      "fr": "L’ex-candidat de BBB et influenceur a révélé qu’il ne voit plus sa mère depuis 25 ans et évoqué l’abandon vécu enfant : « Elle est partie ». En septembre, il a annoncé qu’il serait père pour la deuxième fois, et le couple a officialisé son union lors d’une cérémonie au Chili. Pourquoi c’est important : le récit donne un contexte émotionnel à une famille qui s’agrandit et nourrit le débat sur l’abandon et la résilience.",
+      "de": "Der Ex-BBB-Kandidat und Influencer verriet, dass er seine Mutter seit 25 Jahren nicht gesehen hat, und erinnerte an die Verlassenheit in der Kindheit: „Sie ist gegangen“. Im September gab er bekannt, zum zweiten Mal Vater zu werden; das Paar besiegelte seine Verbindung in einer Zeremonie in Chile. Warum es zählt: Der Bericht gibt einer wachsenden Familie emotionalen Hintergrund und regt eine Debatte über Verlassenwerden und Resilienz an.",
+      "es": "El exparticipante de BBB e influencer reveló que no ve a su madre desde hace 25 años y recordó el abandono de su infancia: “Se fue”. En septiembre anunció que será padre por segunda vez, y la pareja oficializó su unión en una ceremonia en Chile. Por qué importa: el relato da contexto emocional a una familia que crece y abre el debate sobre el abandono y la superación."
+     }
+    },
+    {
+     "url": "https://billboard.com.br/xuxa-show-ultimo-voo-nave-maracana/",
+     "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
+     "src": "Billboard Brasil",
+     "t": {
+      "pt": "Xuxa fecha a turnê de despedida no Maracanã em 20/12, com Ivete",
+      "it": "Xuxa chiude il tour d’addio al Maracanã il 20/12, con Ivete",
+      "en": "Xuxa ends her farewell tour at Maracanã on Dec 20, with Ivete",
+      "fr": "Xuxa clôt sa tournée d’adieu au Maracanã le 20/12, avec Ivete",
+      "de": "Xuxa beendet ihre Abschiedstour am 20.12. im Maracanã, mit Ivete",
+      "es": "Xuxa cierra su gira de despedida en el Maracanã el 20/12, con Ivete"
+     },
+     "s": {
+      "pt": "O show “O Último Voo da Nave” encerra a turnê de despedida de Xuxa no domingo, 20 de dezembro, no Maracanã, no Rio, com portões abertos às 16h. Ivete Sangalo já confirmou participação e os ingressos estavam esgotados desde agosto. Por que importa: é o adeus de uma das maiores apresentadoras da TV brasileira e um dos shows mais aguardados do fim do ano.",
+      "it": "Lo show “O Último Voo da Nave” chiude il tour d’addio di Xuxa domenica 20 dicembre al Maracanã, a Rio, con apertura dei cancelli alle 16. Ivete Sangalo ha già confermato la partecipazione e i biglietti erano esauriti da agosto. Perché conta: è l’addio di una delle più grandi conduttrici della tv brasiliana e uno degli show più attesi di fine anno.",
+      "en": "The show “O Último Voo da Nave” closes Xuxa’s farewell tour on Sunday, December 20, at Maracanã in Rio, with doors opening at 4 pm. Ivete Sangalo has confirmed she will take part, and tickets were reported sold out since August. Why it matters: it is the farewell of one of Brazilian TV’s biggest hosts and one of the most anticipated year-end shows.",
+      "fr": "Le spectacle « O Último Voo da Nave » clôt la tournée d’adieu de Xuxa le dimanche 20 décembre au Maracanã, à Rio, portes ouvertes à 16 h. Ivete Sangalo a confirmé sa participation et les billets étaient épuisés depuis août. Pourquoi c’est important : c’est l’adieu d’une des plus grandes animatrices de la télé brésilienne et l’un des spectacles les plus attendus de fin d’année.",
+      "de": "Die Show „O Último Voo da Nave“ beschließt Xuxas Abschiedstour am Sonntag, 20. Dezember, im Maracanã in Rio, Einlass ab 16 Uhr. Ivete Sangalo hat ihre Teilnahme zugesagt, die Tickets waren laut Berichten seit August ausverkauft. Warum es zählt: Es ist der Abschied einer der größten Moderatorinnen des brasilianischen Fernsehens und eine der am meisten erwarteten Shows zum Jahresende.",
+      "es": "El show “O Último Voo da Nave” cierra la gira de despedida de Xuxa el domingo 20 de diciembre en el Maracanã, en Río, con apertura de puertas a las 16 h. Ivete Sangalo ya confirmó su participación y las entradas estaban agotadas desde agosto. Por qué importa: es el adiós de una de las mayores presentadoras de la TV brasileña y uno de los shows más esperados de fin de año."
+     }
+    },
+    {
+     "url": "https://abcdoabc.com.br/victor-e-leo-anunciam-show-turne-sao-paulo/",
+     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
+     "src": "ABC do ABC",
+     "t": {
+      "pt": "Victor & Leo anunciam último show da turnê em SP, dia 20/12",
+      "it": "Victor & Leo annunciano l’ultimo show del tour a San Paolo, il 20/12",
+      "en": "Victor & Leo announce final tour show in São Paulo on Dec 20",
+      "fr": "Victor & Leo annoncent le dernier concert de la tournée à São Paulo, le 20/12",
+      "de": "Victor & Leo kündigen letzte Tour-Show in São Paulo am 20.12. an",
+      "es": "Victor & Leo anuncian el último show de la gira en São Paulo, el 20/12"
+     },
+     "s": {
+      "pt": "A dupla sertaneja escolheu São Paulo para encerrar a turnê de retorno iniciada em 2024: o último show será no domingo, 20 de dezembro, no Suhai Music Hall, na Av. das Nações Unidas, com ingressos pelo Ticket360. Por que importa: marca o fim de um ciclo de reencontro com o público depois de cinco anos de pausa; vale confirmar nos canais oficiais o nome do espetáculo.",
+      "it": "Il duo sertanejo ha scelto San Paolo per chiudere il tour del ritorno iniziato nel 2024: l’ultimo show sarà domenica 20 dicembre al Suhai Music Hall, in Av. das Nações Unidas, con biglietti su Ticket360. Perché conta: segna la fine di un ciclo di ritrovo con il pubblico dopo cinque anni di pausa; conviene verificare sui canali ufficiali il nome dello spettacolo.",
+      "en": "The sertanejo duo chose São Paulo to close the comeback tour that began in 2024: the final show is Sunday, December 20, at Suhai Music Hall on Av. das Nações Unidas, with tickets via Ticket360. Why it matters: it ends a cycle of reunion with fans after a five-year break; check the official channels for the show’s exact name.",
+      "fr": "Le duo sertanejo a choisi São Paulo pour clore la tournée du retour lancée en 2024 : le dernier concert aura lieu le dimanche 20 décembre au Suhai Music Hall, avenue das Nações Unidas, billets sur Ticket360. Pourquoi c’est important : il marque la fin d’un cycle de retrouvailles avec le public après cinq ans de pause ; mieux vaut vérifier le nom du spectacle sur les canaux officiels.",
+      "de": "Das Sertanejo-Duo hat São Paulo gewählt, um die 2024 begonnene Comeback-Tour zu beenden: Die letzte Show ist am Sonntag, 20. Dezember, im Suhai Music Hall an der Av. das Nações Unidas, Tickets über Ticket360. Warum es zählt: Es beendet einen Zyklus des Wiedersehens mit den Fans nach fünf Jahren Pause; den genauen Show-Namen am besten auf den offiziellen Kanälen prüfen.",
+      "es": "El dúo sertanejo eligió São Paulo para cerrar la gira de regreso iniciada en 2024: el último show será el domingo 20 de diciembre en el Suhai Music Hall, en la Av. das Nações Unidas, con entradas por Ticket360. Por qué importa: marca el fin de un ciclo de reencuentro con el público tras cinco años de pausa; conviene confirmar en los canales oficiales el nombre del espectáculo."
+     }
+    }
+   ]
+  },
+  {
+   "key": "mundo",
+   "icon": "🌍",
+   "title": {
+    "pt": "Mundo",
+    "it": "Mondo",
+    "en": "World",
+    "fr": "Monde",
+    "de": "Welt",
+    "es": "Mundo"
+   },
+   "items": [
+    {
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/01/zelensky-almeno-5-morti-nei-raid-russi-su-kiev.-lanciati-40-missili-e-100_0d231e6b-66ac-4109-9b97-bf3f273208c6.html",
+     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Raide russo sobre Kiev deixa ao menos 5 mortos",
+      "it": "Raid russo su Kiev: almeno 5 morti, 40 missili e 100 droni",
+      "en": "Russian raid on Kyiv leaves at least 5 dead",
+      "fr": "Raid russe sur Kiev : au moins 5 morts",
+      "de": "Russischer Angriff auf Kiew: mindestens 5 Tote",
+      "es": "Ataque ruso sobre Kiev deja al menos 5 muertos"
+     },
+     "s": {
+      "pt": "Zelensky informou que ao menos cinco pessoas morreram no ataque maciço lançado na manhã de terça (1º): dados preliminares falam de 4 mísseis balísticos, 36 mísseis de cruzeiro e quase 100 drones. Uma ponte em Cherkasy foi atingida e a residência do embaixador britânico em Kiev ficou danificada, sem vítimas entre a equipe. Por que importa: Zelensky alerta que Moscou se prepara para seguir atingindo a infraestrutura logística e de transportes.",
+      "it": "Zelensky ha riferito che almeno cinque persone sono morte nel massiccio attacco lanciato martedì mattina (1): i dati preliminari parlano di 4 missili balistici, 36 missili da crociera e quasi 100 droni. Colpito un ponte a Cherkasy e danneggiata la residenza dell’ambasciatore britannico a Kiev, senza vittime tra il personale. Perché conta: Zelensky avverte che Mosca si prepara a continuare a colpire le infrastrutture logistiche e di trasporto.",
+      "en": "Zelensky said at least five people died in the massive attack launched on Tuesday morning (1st): preliminary data point to 4 ballistic missiles, 36 cruise missiles and nearly 100 drones. A bridge in Cherkasy was hit and the British ambassador’s residence in Kyiv was damaged, with no casualties among staff. Why it matters: Zelensky warns Moscow is preparing to keep striking logistics and transport infrastructure.",
+      "fr": "Zelensky a indiqué qu’au moins cinq personnes sont mortes dans l’attaque massive lancée mardi matin (1er) : les données préliminaires font état de 4 missiles balistiques, 36 missiles de croisière et près de 100 drones. Un pont à Tcherkassy a été touché et la résidence de l’ambassadeur britannique à Kiev endommagée, sans victime parmi le personnel. Pourquoi c’est important : Zelensky avertit que Moscou prépare de nouvelles frappes sur la logistique et les transports.",
+      "de": "Selenskyj teilte mit, bei dem massiven Angriff am Dienstagmorgen (1.) seien mindestens fünf Menschen gestorben: Vorläufige Angaben nennen 4 ballistische Raketen, 36 Marschflugkörper und fast 100 Drohnen. In Tscherkassy wurde eine Brücke getroffen, die Residenz des britischen Botschafters in Kiew beschädigt, ohne Opfer unter dem Personal. Warum es zählt: Selenskyj warnt, Moskau bereite weitere Schläge gegen Logistik- und Verkehrsinfrastruktur vor.",
+      "es": "Zelenski informó de que al menos cinco personas murieron en el ataque masivo lanzado la mañana del martes (1): los datos preliminares hablan de 4 misiles balísticos, 36 misiles de crucero y casi 100 drones. Un puente en Cherkasy fue alcanzado y la residencia del embajador británico en Kiev resultó dañada, sin víctimas entre el personal. Por qué importa: Zelenski advierte de que Moscú se prepara para seguir golpeando la infraestructura logística y de transporte."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/01/papa-leone-potrebbe-essere-il-relatore-principale-a-davos_f9ed2be5-9568-4454-8a60-4ae9226a9a50.html",
+     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Papa Leão XIV pode ser o orador principal em Davos",
+      "it": "Papa Leone potrebbe essere il relatore principale a Davos",
+      "en": "Pope Leo XIV could be keynote speaker at Davos",
+      "fr": "Le pape Léon XIV pourrait être l’orateur principal à Davos",
+      "de": "Papst Leo XIV könnte Hauptredner in Davos sein",
+      "es": "El papa León XIV podría ser el orador principal en Davos"
+     },
+     "s": {
+      "pt": "O Fórum Econômico Mundial convidou Leão XIV para falar na abertura do encontro de janeiro, em Davos, e o Vaticano avalia o convite. Por que importa: a presença do papa levaria a voz da Igreja ao centro do debate econômico global, em um momento de tensões geopolíticas e de discussão sobre os efeitos da IA.",
+      "it": "Il World Economic Forum ha invitato Leone XIV a intervenire come relatore principale all’incontro di gennaio a Davos e il Vaticano sta valutando l’invito. Perché conta: la presenza del papa porterebbe la voce della Chiesa al centro del dibattito economico globale, in una fase di tensioni geopolitiche e di discussione sugli effetti dell’IA.",
+      "en": "The World Economic Forum has invited Leo XIV to speak as keynote at its January meeting in Davos, and the Vatican is weighing the invitation. Why it matters: the pope’s presence would put the Church’s voice at the center of the global economic debate, amid geopolitical tension and discussion of AI’s effects.",
+      "fr": "Le Forum économique mondial a invité Léon XIV à intervenir comme orateur principal à sa réunion de janvier à Davos, et le Vatican étudie l’invitation. Pourquoi c’est important : la présence du pape placerait la voix de l’Église au cœur du débat économique mondial, en pleines tensions géopolitiques et débats sur l’IA.",
+      "de": "Das Weltwirtschaftsforum hat Leo XIV als Hauptredner zum Januar-Treffen in Davos eingeladen, der Vatikan prüft die Einladung. Warum es zählt: Der Papst würde die Stimme der Kirche in die Mitte der globalen Wirtschaftsdebatte tragen, inmitten geopolitischer Spannungen und der Diskussion über KI.",
+      "es": "El Foro Económico Mundial invitó a León XIV a intervenir como orador principal en su reunión de enero en Davos, y el Vaticano estudia la invitación. Por qué importa: la presencia del papa llevaría la voz de la Iglesia al centro del debate económico global, en plena tensión geopolítica y discusión sobre los efectos de la IA."
+     }
+    },
+    {
+     "url": "https://ansa.it/sito/notizie/topnews/2026/12/01/israele-stanzia-281-mila-euro-per-riparare-la-chiesa-di-taybeh-incendiata_63d21ec9-d745-43cd-bbc7-fea52bbce77c.html",
+     "img": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Israel destina € 281 mil para reparar a igreja de Taybeh",
+      "it": "Israele stanzia 281 mila euro per riparare la chiesa di Taybeh",
+      "en": "Israel earmarks €281,000 to repair Taybeh church",
+      "fr": "Israël débloque 281 000 € pour réparer l’église de Taybeh",
+      "de": "Israel stellt 281.000 Euro für die Reparatur der Kirche in Taybeh bereit",
+      "es": "Israel destina 281.000 euros a reparar la iglesia de Taybeh"
+     },
+     "s": {
+      "pt": "Israel anunciou verba de 281 mil euros para reparar a igreja de Taybeh, na Cisjordânia, incendiada por colonos na madrugada de terça (1º), quando também foram atacadas outras igrejas na região. Por que importa: é a primeira resposta concreta ao episódio que a Itália e outros países condenaram, em meio à pressão para sancionar colonos violentos.",
+      "it": "Israele ha stanziato 281 mila euro per riparare la chiesa di Taybeh, in Cisgiordania, incendiata da coloni nella notte di martedì (1), quando sono state prese di mira anche altre chiese della zona. Perché conta: è la prima risposta concreta a un episodio condannato dall’Italia e da altri Paesi, mentre cresce la pressione per sanzionare i coloni violenti.",
+      "en": "Israel has earmarked €281,000 to repair the church in Taybeh, in the West Bank, set on fire by settlers overnight on Tuesday (1st), when other churches in the area were also attacked. Why it matters: it is the first concrete response to an episode condemned by Italy and others, amid pressure to sanction violent settlers.",
+      "fr": "Israël a débloqué 281 000 euros pour réparer l’église de Taybeh, en Cisjordanie, incendiée par des colons dans la nuit de mardi (1er), lors d’attaques visant aussi d’autres églises de la région. Pourquoi c’est important : c’est la première réponse concrète à un épisode condamné par l’Italie et d’autres pays, sur fond de pressions pour sanctionner les colons violents.",
+      "de": "Israel hat 281.000 Euro für die Reparatur der Kirche in Taybeh im Westjordanland bereitgestellt, die in der Nacht zu Dienstag (1.) von Siedlern in Brand gesetzt wurde; auch andere Kirchen der Gegend wurden angegriffen. Warum es zählt: Es ist die erste konkrete Reaktion auf einen von Italien und anderen verurteilten Vorfall, während der Druck wächst, gewalttätige Siedler zu sanktionieren.",
+      "es": "Israel destinó 281.000 euros a reparar la iglesia de Taybeh, en Cisjordania, incendiada por colonos en la madrugada del martes (1), cuando también fueron atacadas otras iglesias de la zona. Por qué importa: es la primera respuesta concreta a un episodio condenado por Italia y otros países, en medio de la presión para sancionar a los colonos violentos."
+     }
+    }
+   ]
+  },
+  {
+   "key": "moda",
+   "icon": "👗",
+   "title": {
+    "pt": "Moda & Lifestyle",
+    "it": "Moda & Lifestyle",
+    "en": "Fashion & Lifestyle",
+    "fr": "Mode & Lifestyle",
+    "de": "Mode & Lifestyle",
+    "es": "Moda & Lifestyle"
+   },
+   "items": [
+    {
+     "url": "https://theimpression.com/fashion-awards-2026-winners/",
+     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
+     "src": "The Impression",
+     "t": {
+      "pt": "Fashion Awards: Matthieu Blazy, da Chanel, é o estilista do ano",
+      "it": "Fashion Awards: Matthieu Blazy di Chanel stilista dell’anno",
+      "en": "Fashion Awards: Chanel’s Matthieu Blazy is Designer of the Year",
+      "fr": "Fashion Awards : Matthieu Blazy (Chanel), créateur de l’année",
+      "de": "Fashion Awards: Chanels Matthieu Blazy ist Designer des Jahres",
+      "es": "Fashion Awards: Matthieu Blazy, de Chanel, diseñador del año"
+     },
+     "s": {
+      "pt": "Na segunda-feira (30), no Royal Albert Hall, em Londres, Matthieu Blazy levou o prêmio principal por seu trabalho na Chanel. Louise Trotter (Bottega Veneta) venceu na moda feminina britânica, Simone Rocha na masculina, e Awar Odhiang foi a modelo do ano. Por que importa: a premiação do British Fashion Council indica os nomes que estão ditando o rumo da moda.",
+      "it": "Lunedì (30), alla Royal Albert Hall di Londra, Matthieu Blazy ha vinto il premio principale per il lavoro in Chanel. Louise Trotter (Bottega Veneta) si è imposta nella moda donna britannica, Simone Rocha nell’uomo, e Awar Odhiang è la modella dell’anno. Perché conta: i premi del British Fashion Council indicano i nomi che stanno dettando la direzione della moda.",
+      "en": "On Monday (30) at London’s Royal Albert Hall, Matthieu Blazy took the top prize for his work at Chanel. Louise Trotter (Bottega Veneta) won British womenswear, Simone Rocha menswear, and Awar Odhiang was named Model of the Year. Why it matters: the British Fashion Council’s awards show who is setting fashion’s direction.",
+      "fr": "Lundi (30), au Royal Albert Hall de Londres, Matthieu Blazy a remporté le prix principal pour son travail chez Chanel. Louise Trotter (Bottega Veneta) s’impose en mode femme britannique, Simone Rocha en mode homme, et Awar Odhiang est mannequin de l’année. Pourquoi c’est important : les prix du British Fashion Council désignent ceux qui donnent le cap à la mode.",
+      "de": "Am Montag (30.) gewann Matthieu Blazy in der Londoner Royal Albert Hall den Hauptpreis für seine Arbeit bei Chanel. Louise Trotter (Bottega Veneta) siegte bei der britischen Damenmode, Simone Rocha bei der Herrenmode, Awar Odhiang ist Model des Jahres. Warum es zählt: Die Preise des British Fashion Council zeigen, wer in der Mode die Richtung vorgibt.",
+      "es": "El lunes (30), en el Royal Albert Hall de Londres, Matthieu Blazy ganó el premio principal por su trabajo en Chanel. Louise Trotter (Bottega Veneta) venció en moda femenina británica, Simone Rocha en la masculina y Awar Odhiang fue la modelo del año. Por qué importa: los premios del British Fashion Council señalan quién marca el rumbo de la moda."
+     }
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/lifestyle/cores-de-2027-apontam-moda-otimista-criativa-e-conectada-ao-bem-estar/",
+     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
+     "src": "CNN Brasil",
+     "t": {
+      "pt": "Cores de 2027 apontam moda otimista e ligada ao bem-estar",
+      "it": "I colori del 2027 indicano una moda ottimista e legata al benessere",
+      "en": "2027 colors point to optimistic, wellness-driven fashion",
+      "fr": "Les couleurs 2027 annoncent une mode optimiste, liée au bien-être",
+      "de": "Farben 2027: optimistische, wellnessnahe Mode",
+      "es": "Los colores de 2027 apuntan a una moda optimista y ligada al bienestar"
+     },
+     "s": {
+      "pt": "Para a primavera-verão 2027, a consultoria citada pela CNN Brasil destaca o Meadowland Green, verde associado a bem-estar e sustentabilidade, dentro de uma paleta descrita como otimista, criativa e conectada à saúde. Por que importa: as cores de tendência orientam coleções, vitrines e compras do varejo com meses de antecedência.",
+      "it": "Per la primavera-estate 2027 la società di consulenza citata dalla CNN Brasil indica il Meadowland Green, un verde legato a benessere e sostenibilità, in una palette descritta come ottimista, creativa e connessa alla salute. Perché conta: i colori di tendenza orientano collezioni, vetrine e acquisti del retail con mesi di anticipo.",
+      "en": "For spring-summer 2027, the consultancy cited by CNN Brasil highlights Meadowland Green, a green tied to wellness and sustainability, within a palette described as optimistic, creative and health-minded. Why it matters: trend colors steer collections, window displays and retail buying months in advance.",
+      "fr": "Pour le printemps-été 2027, le cabinet cité par CNN Brasil met en avant le Meadowland Green, un vert associé au bien-être et à la durabilité, au sein d’une palette décrite comme optimiste, créative et tournée vers la santé. Pourquoi c’est important : les couleurs de tendance guident collections, vitrines et achats du commerce des mois à l’avance.",
+      "de": "Für Frühjahr/Sommer 2027 hebt die von CNN Brasil zitierte Beratung Meadowland Green hervor, ein Grün für Wohlbefinden und Nachhaltigkeit, in einer als optimistisch, kreativ und gesundheitsbewusst beschriebenen Palette. Warum es zählt: Trendfarben steuern Kollektionen, Schaufenster und Handelseinkauf monatelang im Voraus.",
+      "es": "Para la primavera-verano 2027, la consultora citada por CNN Brasil destaca el Meadowland Green, un verde asociado al bienestar y la sostenibilidad, dentro de una paleta descrita como optimista, creativa y conectada con la salud. Por qué importa: los colores de tendencia orientan colecciones, escaparates y compras del comercio con meses de antelación."
+     }
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/viagemegastronomia/viagem/tendencias-de-viagem-para-2027-destinos-em-alta-e-desejos-dos-viajantes/",
+     "img": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=70",
+     "src": "CNN Brasil",
+     "t": {
+      "pt": "Viagens em 2027: bem-estar, detox digital e escapadas curtas",
+      "it": "Viaggi nel 2027: benessere, detox digitale e fughe brevi",
+      "en": "Travel in 2027: wellness, digital detox and short breaks",
+      "fr": "Voyages en 2027 : bien-être, détox numérique et escapades courtes",
+      "de": "Reisen 2027: Wellness, digitaler Detox und Kurztrips",
+      "es": "Viajes en 2027: bienestar, detox digital y escapadas cortas"
+     },
+     "s": {
+      "pt": "Segundo o Skyscanner, bem-estar e saúde lideram a procura por viagens solo e 74% dos viajantes dizem que se sentiriam mais presentes sem o mundo digital. Entre os brasileiros, 92% planejam ao menos uma estadia de uma noite no próximo ano (79% no mundo), e a Hilton aponta o contato com a natureza como essencial para relaxar. Por que importa: o turismo de curta duração e de bem-estar abre espaço para destinos de praia e natureza, como o litoral potiguar.",
+      "it": "Secondo Skyscanner, benessere e salute guidano la ricerca di viaggi in solitaria e il 74% dei viaggiatori dice che si sentirebbe più presente senza il mondo digitale. Tra i brasiliani il 92% prevede almeno un soggiorno di una notte il prossimo anno (79% nel mondo) e Hilton indica il contatto con la natura come essenziale per rilassarsi. Perché conta: il turismo breve e di benessere apre spazio a mete di mare e natura, come il litorale del RN.",
+      "en": "According to Skyscanner, wellness and health lead solo-travel searches and 74% of travelers say they would feel more present offline. Among Brazilians, 92% plan at least one overnight stay next year (79% worldwide), and Hilton points to nature as essential for relaxing. Why it matters: short and wellness travel favors beach and nature destinations such as the Rio Grande do Norte coast.",
+      "fr": "Selon Skyscanner, bien-être et santé dominent les recherches de voyages en solo et 74 % des voyageurs se sentiraient plus présents sans le monde numérique. Chez les Brésiliens, 92 % prévoient au moins une nuit hors de chez eux l’an prochain (79 % dans le monde), et Hilton cite la nature comme essentielle pour se détendre. Pourquoi c’est important : les séjours courts et de bien-être profitent aux destinations de plage et de nature, comme le littoral du RN.",
+      "de": "Laut Skyscanner führen Wellness und Gesundheit die Suche nach Solo-Reisen an, und 74 % der Reisenden würden sich ohne digitale Welt präsenter fühlen. Unter Brasilianern planen 92 mindestens eine Übernachtung im nächsten Jahr (weltweit 79 %), und Hilton nennt Natur als wichtig zur Entspannung. Warum es zählt: Kurz- und Wellnessreisen begünstigen Strand- und Naturziele wie die Küste von Rio Grande do Norte.",
+      "es": "Según Skyscanner, el bienestar y la salud lideran la búsqueda de viajes en solitario y el 74% de los viajeros dice que se sentiría más presente sin el mundo digital. Entre los brasileños, el 92% planea al menos una estancia de una noche el próximo año (79% en el mundo), y Hilton señala el contacto con la naturaleza como esencial para relajarse. Por qué importa: el turismo corto y de bienestar abre espacio a destinos de playa y naturaleza, como el litoral potiguar."
+     }
+    }
+   ]
+  },
+  {
+   "key": "tech",
+   "icon": "🤖",
+   "title": {
+    "pt": "Tecnologia",
+    "it": "Tecnologia",
+    "en": "Technology",
+    "fr": "Technologie",
+    "de": "Technologie",
+    "es": "Tecnología"
+   },
+   "items": [
+    {
+     "url": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
+     "src": "TechCrunch",
+     "t": {
+      "pt": "Character.AI, falida, vai vender dados de usuários por US$ 10 milhões",
+      "it": "Character.AI, fallita, sta per vendere i dati degli utenti per 10 milioni di dollari",
+      "en": "Bankrupt Character.AI poised to sell user data for $10M",
+      "fr": "Character.AI, en faillite, s’apprête à vendre les données d’utilisateurs pour 10 M$",
+      "de": "Insolvente Character.AI will Nutzerdaten für 10 Mio. Dollar verkaufen",
+      "es": "Character.AI, en quiebra, venderá datos de usuarios por US$ 10 millones"
+     },
+     "s": {
+      "pt": "A empresa, que já valeu mais de US$ 1 bilhão, está em falência e leiloa dados de 21 milhões de contas americanas para um comprador anônimo por cerca de US$ 10 milhões. Por que importa: 42 procuradores-gerais estaduais dos EUA tentam barrar a venda, em um teste sobre o destino das informações pessoais quando uma startup de IA quebra.",
+      "it": "L’azienda, che è arrivata a valere oltre un miliardo di dollari, è in bancarotta e mette all’asta i dati di 21 milioni di account americani a un acquirente anonimo per circa 10 milioni di dollari. Perché conta: 42 procuratori generali statali degli USA cercano di bloccare la vendita, un banco di prova sul destino dei dati personali quando fallisce una startup di IA.",
+      "en": "The company, once valued at over $1 billion, is bankrupt and auctioning data from 21 million US accounts to an anonymous bidder for about $10 million. Why it matters: 42 US state attorneys general are trying to block the sale, a test of what happens to personal data when an AI startup collapses.",
+      "fr": "L’entreprise, qui a valu plus d’un milliard de dollars, est en faillite et met aux enchères les données de 21 millions de comptes américains auprès d’un acheteur anonyme, pour environ 10 millions de dollars. Pourquoi c’est important : 42 procureurs généraux d’États américains tentent de bloquer la vente, un test sur le sort des données personnelles quand une start-up d’IA s’effondre.",
+      "de": "Das einst über eine Milliarde Dollar wert gewesene Unternehmen ist insolvent und versteigert Daten von 21 Millionen US-Konten an einen anonymen Bieter für rund 10 Millionen Dollar. Warum es zählt: 42 Generalstaatsanwälte der US-Bundesstaaten wollen den Verkauf stoppen, ein Test dafür, was mit persönlichen Daten passiert, wenn ein KI-Startup scheitert.",
+      "es": "La empresa, que llegó a valer más de 1.000 millones de dólares, está en quiebra y subasta datos de 21 millones de cuentas estadounidenses a un comprador anónimo por unos 10 millones. Por qué importa: 42 fiscales generales estatales de EE. UU. intentan frenar la venta, una prueba de qué pasa con los datos personales cuando quiebra una startup de IA."
+     }
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/",
+     "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",
+     "src": "TechCrunch",
+     "t": {
+      "pt": "Meta põe à venda o Muse Charm, dispositivo de IA de US$ 299",
+      "it": "Meta mette in vendita Muse Charm, il dispositivo IA da 299 dollari",
+      "en": "Meta puts $299 Muse Charm AI device on sale",
+      "fr": "Meta lance la vente du Muse Charm, appareil IA à 299 $",
+      "de": "Meta bringt KI-Gerät Muse Charm für 299 Dollar in den Handel",
+      "es": "Meta pone a la venta el Muse Charm, un dispositivo de IA de US$ 299"
+     },
+     "s": {
+      "pt": "A Meta começou a vender o Muse Charm, dispositivo vestível com IA de US$ 299, que chega às lojas da própria empresa já na quinta-feira (3). Por que importa: a companhia aposta em hardware de IA de uso diário e de preço acessível para competir pela próxima plataforma depois do celular.",
+      "it": "Meta ha avviato la vendita di Muse Charm, un dispositivo indossabile con IA da 299 dollari, che arriva nei negozi dell’azienda già giovedì (3). Perché conta: l’azienda punta su hardware IA di uso quotidiano e a prezzo accessibile per competere per la prossima piattaforma dopo lo smartphone.",
+      "en": "Meta has started selling the Muse Charm, a $299 wearable AI device, which reaches Meta’s own stores as early as Thursday (3). Why it matters: the company is betting on everyday, affordable AI hardware to compete for the next platform after the smartphone.",
+      "fr": "Meta a lancé la vente du Muse Charm, un appareil portable à IA à 299 dollars, disponible dans les boutiques de la marque dès jeudi (3). Pourquoi c’est important : le groupe parie sur du matériel d’IA quotidien et abordable pour s’imposer sur la prochaine plateforme après le smartphone.",
+      "de": "Meta hat den Verkauf des Muse Charm gestartet, eines tragbaren KI-Geräts für 299 Dollar, das schon am Donnerstag (3.) in die eigenen Läden kommt. Warum es zählt: Der Konzern setzt auf alltägliche, erschwingliche KI-Hardware im Rennen um die nächste Plattform nach dem Smartphone.",
+      "es": "Meta comenzó a vender el Muse Charm, un dispositivo ponible con IA de US$ 299, que llega a sus propias tiendas ya el jueves (3). Por qué importa: la compañía apuesta por hardware de IA cotidiano y asequible para competir por la próxima plataforma tras el teléfono."
+     }
+    },
+    {
+     "url": "https://techcrunch.com/2026/12/01/spacex-is-planning-to-launch-19-billion-of-chips-into-space-every-year/",
+     "img": "https://images.unsplash.com/photo-1611532736597-de2d4265fba3?w=600&q=70",
+     "src": "TechCrunch",
+     "t": {
+      "pt": "SpaceX quer lançar US$ 19 bilhões em chips ao espaço por ano",
+      "it": "SpaceX vuole lanciare 19 miliardi di dollari di chip nello spazio ogni anno",
+      "en": "SpaceX plans to launch $19 billion of chips into space every year",
+      "fr": "SpaceX veut envoyer 19 milliards de dollars de puces dans l’espace chaque année",
+      "de": "SpaceX will jährlich Chips für 19 Mrd. Dollar ins All schicken",
+      "es": "SpaceX planea lanzar US$ 19.000 millones en chips al espacio cada año"
+     },
+     "s": {
+      "pt": "SpaceX e Nvidia apresentaram o Nvidia Kyber Galaxy, sistema de computação configurado para o espaço, e a Nvidia espera disponibilizá-lo a clientes em 2027. A SpaceX planeja enviar cerca de US$ 19 bilhões em chips por ano à órbita. Por que importa: a ideia de data centers orbitais tenta contornar os limites de energia e espaço da IA na Terra.",
+      "it": "SpaceX e Nvidia hanno presentato il Nvidia Kyber Galaxy, un sistema di calcolo configurato per lo spazio, e Nvidia prevede di renderlo disponibile ai clienti nel 2027. SpaceX punta a mandare in orbita circa 19 miliardi di dollari di chip l’anno. Perché conta: l’idea dei data center orbitali cerca di aggirare i limiti di energia e spazio dell’IA sulla Terra.",
+      "en": "SpaceX and Nvidia unveiled the Nvidia Kyber Galaxy, a space-configured computing system, and Nvidia expects it to be available to customers in 2027. SpaceX plans to send about $19 billion of chips into orbit each year. Why it matters: orbital data centers aim to sidestep the power and space limits facing AI on Earth.",
+      "fr": "SpaceX et Nvidia ont dévoilé le Nvidia Kyber Galaxy, un système informatique configuré pour l’espace, que Nvidia compte proposer à ses clients en 2027. SpaceX prévoit d’envoyer environ 19 milliards de dollars de puces en orbite chaque année. Pourquoi c’est important : les centres de données orbitaux visent à contourner les limites d’énergie et d’espace de l’IA sur Terre.",
+      "de": "SpaceX und Nvidia stellten das Nvidia Kyber Galaxy vor, ein für den Weltraum konfiguriertes Rechensystem, das Nvidia 2027 für Kunden bereitstellen will. SpaceX plant, jährlich Chips im Wert von rund 19 Milliarden Dollar in die Umlaufbahn zu bringen. Warum es zählt: Orbitale Rechenzentren sollen die Energie- und Platzgrenzen der KI auf der Erde umgehen.",
+      "es": "SpaceX y Nvidia presentaron el Nvidia Kyber Galaxy, un sistema de cómputo configurado para el espacio, que Nvidia espera ofrecer a clientes en 2027. SpaceX planea enviar a órbita unos US$ 19.000 millones en chips al año. Por qué importa: los centros de datos orbitales buscan sortear los límites de energía y espacio de la IA en la Tierra."
+     }
+    }
+   ]
+  },
+  {
+   "key": "imoveis",
+   "icon": "🏠",
+   "title": {
+    "pt": "Imóveis & Casa",
+    "it": "Immobili & Casa",
+    "en": "Real Estate & Home",
+    "fr": "Immobilier & Maison",
+    "de": "Immobilien & Zuhause",
+    "es": "Inmuebles & Casa"
+   },
+   "items": [
+    {
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/oito-cidades-maior-valorizacao-metro-quadrado/",
+     "img": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=70",
+     "src": "Forbes Brasil",
+     "t": {
+      "pt": "Preço do imóvel sobe 0,32% em novembro, mostra o FipeZAP",
+      "it": "Prezzi delle case +0,32% a novembre, rileva il FipeZAP",
+      "en": "Home prices rise 0.32% in November, FipeZAP shows",
+      "fr": "Les prix de l’immobilier gagnent 0,32 % en novembre, selon FipeZAP",
+      "de": "Immobilienpreise steigen im November um 0,32 %, zeigt FipeZAP",
+      "es": "El precio de los inmuebles sube 0,32% en noviembre, según FipeZAP"
+     },
+     "s": {
+      "pt": "O índice FipeZAP mostra alta de 0,32% nos preços residenciais em novembro, abaixo de outubro; em 12 meses o avanço é de 5,17% e o preço médio nacional chegou a R$ 10.100 por m². Aracaju, Recife e Brasília lideraram entre as capitais no mês, e nove capitais tiveram queda. Por que importa: o ritmo mais moderado indica um mercado ainda em alta, mas com diferenças grandes entre as cidades.",
+      "it": "L’indice FipeZAP segnala un rialzo dello 0,32% dei prezzi residenziali a novembre, inferiore a ottobre; su 12 mesi l’aumento è del 5,17% e il prezzo medio nazionale ha raggiunto R$ 10.100 al m². Aracaju, Recife e Brasília hanno guidato tra i capoluoghi nel mese e nove capitali hanno registrato un calo. Perché conta: il ritmo più moderato indica un mercato ancora in crescita, ma con grandi differenze tra le città.",
+      "en": "The FipeZAP index shows residential prices up 0.32% in November, below October; over 12 months the rise is 5.17% and the national average price reached R$10,100 per m². Aracaju, Recife and Brasília led among capitals for the month, while nine capitals fell. Why it matters: the more moderate pace points to a market still rising, but with big gaps between cities.",
+      "fr": "L’indice FipeZAP affiche une hausse de 0,32 % des prix résidentiels en novembre, inférieure à celle d’octobre ; sur 12 mois, elle est de 5,17 % et le prix moyen national atteint R$ 10 100 le m². Aracaju, Recife et Brasília mènent parmi les capitales sur le mois, tandis que neuf capitales reculent. Pourquoi c’est important : un rythme plus modéré signale un marché encore haussier, mais très contrasté selon les villes.",
+      "de": "Der FipeZAP-Index zeigt im November ein Plus von 0,32 % bei den Wohnpreisen, weniger als im Oktober; auf zwölf Monate sind es 5,17 %, der nationale Durchschnitt liegt bei R$ 10.100 je m². Aracaju, Recife und Brasília führten im Monat unter den Hauptstädten, neun Hauptstädte verzeichneten Rückgänge. Warum es zählt: Das mäßigere Tempo deutet auf einen weiter steigenden Markt mit großen Unterschieden zwischen den Städten hin.",
+      "es": "El índice FipeZAP muestra una subida del 0,32% en los precios residenciales en noviembre, inferior a la de octubre; en 12 meses el avance es del 5,17% y el precio medio nacional llegó a R$ 10.100 por m². Aracaju, Recife y Brasilia lideraron entre las capitales en el mes y nueve capitales cayeron. Por qué importa: el ritmo más moderado indica un mercado aún al alza, pero con grandes diferencias entre ciudades."
+     }
+    },
+    {
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/11/tendencias-mercado-imobiliario-2027-zillow/",
+     "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",
+     "src": "Forbes Brasil",
+     "t": {
+      "pt": "Compradores querem IA, espaços multifuncionais e área para gatos",
+      "it": "Gli acquirenti cercano IA, spazi multifunzionali e aree per i gatti",
+      "en": "Buyers want AI, multipurpose spaces and room for cats",
+      "fr": "Les acheteurs veulent de l’IA, des espaces polyvalents et un coin pour les chats",
+      "de": "Käufer wünschen KI, Mehrzweckräume und Platz für Katzen",
+      "es": "Los compradores buscan IA, espacios multifuncionales y zona para gatos"
+     },
+     "s": {
+      "pt": "O relatório de tendências 2027 da Zillow, citado pela Forbes Brasil, aponta que compradores de imóveis procuram ferramentas de IA na busca, espaços multifuncionais e áreas pensadas para gatos. Por que importa: mostra como hábitos pós-pandemia e tecnologia passam a influenciar o projeto, o anúncio e o valor de casas e apartamentos.",
+      "it": "Il rapporto sulle tendenze 2027 di Zillow, citato da Forbes Brasil, indica che chi compra casa cerca strumenti di IA nella ricerca, spazi multifunzionali e aree pensate per i gatti. Perché conta: mostra come abitudini post-pandemia e tecnologia influenzino progetto, annuncio e valore di case e appartamenti.",
+      "en": "Zillow’s 2027 trends report, cited by Forbes Brasil, says home buyers are looking for AI tools in their search, multipurpose spaces and areas designed for cats. Why it matters: it shows how post-pandemic habits and technology are shaping the design, listing and value of homes and apartments.",
+      "fr": "Le rapport 2027 de Zillow sur les tendances, cité par Forbes Brasil, indique que les acquéreurs recherchent des outils d’IA pour leur recherche, des espaces polyvalents et des zones pensées pour les chats. Pourquoi c’est important : cela montre comment les habitudes post-pandémie et la technologie influencent la conception, l’annonce et la valeur des logements.",
+      "de": "Zillows Trendbericht 2027, zitiert von Forbes Brasil, nennt als Käuferwünsche KI-Tools bei der Suche, Mehrzweckräume und katzengerechte Bereiche. Warum es zählt: Er zeigt, wie Gewohnheiten aus der Nach-Pandemie-Zeit und Technologie Planung, Inserat und Wert von Wohnungen und Häusern prägen.",
+      "es": "El informe de tendencias 2027 de Zillow, citado por Forbes Brasil, indica que los compradores buscan herramientas de IA en la búsqueda, espacios multifuncionales y zonas pensadas para gatos. Por qué importa: muestra cómo los hábitos pospandemia y la tecnología influyen en el diseño, el anuncio y el valor de casas y apartamentos."
+     }
+    }
+   ]
+  },
+  {
+   "key": "eventos",
+   "icon": "🎭",
+   "title": {
+    "pt": "Eventos & Cultura",
+    "it": "Eventi & Cultura",
+    "en": "Events & Culture",
+    "fr": "Événements & Culture",
+    "de": "Events & Kultur",
+    "es": "Eventos & Cultura"
+   },
+   "items": [
+    {
+     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/01/salvare-lumano-nel-mondo-dellia-i-nobel-per-la-pace-a-roma_9bcabbac-ee86-4e85-b01a-1c8fa3171b45.html",
+     "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Nobéis da Paz se reúnem em Roma para debater a IA, até sexta (4)",
+      "it": "Nobel per la Pace a Roma sull’IA: “Salvare l’umano”, fino a venerdì (4)",
+      "en": "Nobel Peace laureates meet in Rome on AI, through Friday (4)",
+      "fr": "Les Nobel de la paix réunis à Rome sur l’IA, jusqu’à vendredi (4)",
+      "de": "Friedensnobelpreisträger beraten in Rom über KI, bis Freitag (4.)",
+      "es": "Premios Nobel de la Paz se reúnen en Roma para debatir la IA, hasta el viernes (4)"
+     },
+     "s": {
+      "pt": "A partir desta quarta (2) e até sexta (4), Roma sedia o World Summit of Nobel Laureates for Peace, dedicado ao tema “Salvar o humano no mundo da inteligência artificial”. Por que importa: reúne vozes de peso para discutir ética, riscos e limites da IA, assunto que também domina o debate econômico e político.",
+      "it": "Da oggi (mercoledì 2) a venerdì (4) Roma ospita il World Summit of Nobel Laureates for Peace, dedicato al tema “Salvare l’umano nel mondo dell’IA”. Perché conta: riunisce voci autorevoli per discutere etica, rischi e limiti dell’intelligenza artificiale, tema che domina anche il dibattito economico e politico.",
+      "en": "From today (Wednesday, 2) through Friday (4), Rome hosts the World Summit of Nobel Laureates for Peace, themed “Saving the human in the world of AI”. Why it matters: it brings weighty voices together to discuss the ethics, risks and limits of AI, a topic that also dominates economic and political debate.",
+      "fr": "D’aujourd’hui (mercredi 2) à vendredi (4), Rome accueille le World Summit of Nobel Laureates for Peace, consacré au thème « Sauver l’humain dans le monde de l’IA ». Pourquoi c’est important : il réunit des voix de poids pour débattre d’éthique, de risques et de limites de l’intelligence artificielle, sujet qui domine aussi le débat économique et politique.",
+      "de": "Von heute (Mittwoch, 2.) bis Freitag (4.) ist Rom Gastgeber des World Summit of Nobel Laureates for Peace unter dem Motto „Den Menschen retten in der Welt der KI“. Warum es zählt: Das Treffen versammelt gewichtige Stimmen zu Ethik, Risiken und Grenzen der KI, einem Thema, das auch die wirtschaftliche und politische Debatte prägt.",
+      "es": "Desde hoy (miércoles 2) y hasta el viernes (4), Roma acoge la World Summit of Nobel Laureates for Peace, dedicada al lema “Salvar lo humano en el mundo de la IA”. Por qué importa: reúne voces de peso para debatir ética, riesgos y límites de la inteligencia artificial, un asunto que también domina el debate económico y político."
+     }
+    },
+    {
+     "url": "https://egobrazil.com.br/lets-pipa-evento-de-reveillon-reune-shows-experiencias-e-publico-de-diferentes-regioes-do-pais/",
+     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
+     "src": "EGOBrazil",
+     "t": {
+      "pt": "Let’s Pipa: Réveillon com Nattan e Menos é Mais, de 27/12 a 2/1",
+      "it": "Let’s Pipa: Capodanno con Nattan e Menos é Mais dal 27/12 al 2/1",
+      "en": "Let’s Pipa: New Year’s festival with Nattan, Dec 27–Jan 2",
+      "fr": "Let’s Pipa : Réveillon avec Nattan du 27/12 au 2/1",
+      "de": "Let’s Pipa: Silvesterfestival mit Nattan vom 27.12. bis 2.1.",
+      "es": "Let’s Pipa: Fin de Año con Nattan del 27/12 al 2/1"
+     },
+     "s": {
+      "pt": "A 10ª edição do Let’s Pipa vai de 27 de dezembro de 2026 a 2 de janeiro de 2027, em Pipa, Tibau do Sul (RN), com festas noturnas de 27 a 31 para até 4 mil pessoas. Estão confirmados Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro e Cat Dealers, além de beach club, passeio de barco e arena de bem-estar. Por que importa: a virada atrai público de vários estados ao litoral potiguar.",
+      "it": "La 10ª edizione del Let’s Pipa va dal 27 dicembre 2026 al 2 gennaio 2027 a Pipa, Tibau do Sul (RN), con feste notturne dal 27 al 31 per un massimo di 4.000 persone. Confermati Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro e Cat Dealers, oltre a beach club, gita in barca e area benessere. Perché conta: porta sul litorale potiguar pubblico da diversi Stati del Brasile.",
+      "en": "The 10th Let’s Pipa runs from December 27, 2026 to January 2, 2027 in Pipa, Tibau do Sul (RN), with night parties from the 27th to the 31st for up to 4,000 people. Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro and Cat Dealers are confirmed, plus a beach club, boat trips and a wellness arena. Why it matters: it draws crowds from several Brazilian states to the RN coast.",
+      "fr": "La 10e édition de Let’s Pipa se tient du 27 décembre 2026 au 2 janvier 2027 à Pipa, Tibau do Sul (RN), avec des soirées du 27 au 31 pour 4 000 personnes maximum. Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro et Cat Dealers sont confirmés, avec beach club, sortie en bateau et espace bien-être. Pourquoi c’est important : l’événement attire sur la côte un public de plusieurs États.",
+      "de": "Das 10. Let’s Pipa läuft vom 27. Dezember 2026 bis 2. Januar 2027 in Pipa, Tibau do Sul (RN), mit Partynächten vom 27. bis 31. für bis zu 4.000 Gäste. Bestätigt sind Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro und Cat Dealers, dazu Beachclub, Bootstour und Wellness-Arena. Warum es zählt: Es lockt Publikum aus mehreren Bundesstaaten an die Küste von RN.",
+      "es": "La 10.ª edición de Let’s Pipa va del 27 de diciembre de 2026 al 2 de enero de 2027 en Pipa, Tibau do Sul (RN), con fiestas nocturnas del 27 al 31 para hasta 4.000 personas. Están confirmados Nattan, Menos é Mais, Felipe Amorim, Zé Vaqueiro y Cat Dealers, además de beach club, paseo en barco y zona de bienestar. Por qué importa: atrae a la costa potiguar público de varios estados."
+     }
+    }
+   ]
+  }
+ ]
 };
