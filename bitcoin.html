@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111318">
+<meta name="color-scheme" content="light">
+<title>Especial Bitcoin · ALEX NEWS TODAY</title>
+<meta name="description" content="Especial Bitcoin: o tombo de 3/12/2026, as causas, a linha do tempo, as previsões para os próximos anos e o debate sobre a confiabilidade.">
+<meta property="og:title" content="Especial Bitcoin · ALEX NEWS TODAY">
+<meta property="og:description" content="O tombo de hoje, o debate e os próximos anos do Bitcoin.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?w=1200&q=75">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--btc:#f7931a;--ink:#0c0c0e;--text:#16171b;--muted:#6b7280;--line:#ececf0;--bg:#fafafb;--surface:#fff;--soft:#f4f4f7;--red:#d11a2a;--green:#0f8a5f;
+--fd:'Sora',system-ui,sans-serif;--ft:'Inter',-apple-system,system-ui,sans-serif;--r:16px;--r-lg:22px;--sh2:0 10px 30px rgba(20,20,40,.12)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--ft);background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+.bar{position:sticky;top:0;z-index:20;background:rgba(17,19,24,.9);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);color:#fff;padding-top:env(safe-area-inset-top)}
+.bar .row{display:flex;align-items:center;justify-content:space-between;height:54px;max-width:1000px;margin:0 auto;padding:0 16px;gap:10px}
+.bar a.home{text-decoration:none;font:800 15px var(--fd);letter-spacing:.02em;white-space:nowrap}
+.bar a.home b{color:#ff2e63}
+.langs{display:flex;gap:4px}
+.langs button{font:600 12px var(--ft);color:#fff;background:rgba(255,255,255,.1);border:0;border-radius:999px;padding:6px 10px;cursor:pointer}
+.langs button.on{background:var(--btc);color:#111}
+.hero{color:#fff;background:radial-gradient(circle at 80% 10%,rgba(247,147,26,.45),transparent 55%),linear-gradient(160deg,#111318 0%,#1b1d24 60%,#2a1a10 100%);padding:38px 0 30px}
+.kick{font:700 12px var(--ft);letter-spacing:.14em;color:var(--btc);text-transform:uppercase}
+h1{font:800 clamp(28px,5.4vw,48px)/1.1 var(--fd);margin:10px 0 12px;text-wrap:balance}
+.lead{font-size:clamp(15px,2.2vw,18px);color:rgba(255,255,255,.82);max-width:760px}
+.meta{margin-top:14px;font-size:12px;color:rgba(255,255,255,.55)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-top:24px}
+.stat{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:var(--r);padding:14px}
+.stat .v{font:800 22px var(--fd);font-variant-numeric:tabular-nums}
+.stat .v.dn{color:#ff6b6b}.stat .v.or{color:var(--btc)}
+.stat .l{font-size:12px;color:rgba(255,255,255,.65);margin-top:2px}
+section{padding:30px 0 6px}
+h2{font:800 clamp(20px,3.4vw,28px)/1.2 var(--fd);margin-bottom:6px;display:flex;align-items:center;gap:10px}
+h2::before{content:"";width:6px;height:24px;border-radius:3px;background:var(--btc);flex:none}
+.sub{color:var(--muted);font-size:14px;margin-bottom:16px}
+.chart{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-lg);overflow:hidden;height:420px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:16px}
+.card .n{font:800 13px var(--fd);color:var(--btc)}
+.card h3{font:700 16px/1.3 var(--fd);margin:4px 0 6px}
+.card p{font-size:14px;color:#33353c}
+.tl{position:relative;padding-left:22px;border-left:2px solid var(--line);margin-left:6px}
+.tl .it{position:relative;margin-bottom:16px}
+.tl .it::before{content:"";position:absolute;left:-29px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--btc);box-shadow:0 0 0 3px var(--bg)}
+.tl .it.hot::before{background:var(--red)}
+.tl .d{font:700 12px var(--ft);color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+.tl .t{font-size:15px}
+table{width:100%;border-collapse:collapse;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;font-size:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--soft);font-size:12px;text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+td.num{font-variant-numeric:tabular-nums;font-weight:700;white-space:nowrap}
+.tblw{overflow-x:auto}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.col{border-radius:var(--r);padding:16px;border:1px solid var(--line);background:var(--surface)}
+.col h3{font:800 16px var(--fd);margin-bottom:8px}
+.col.pro h3{color:var(--green)}.col.con h3{color:var(--red)}
+.col ul{padding-left:18px}.col li{margin-bottom:8px;font-size:14px}
+.verdict{margin-top:14px;background:#111318;color:#fff;border-radius:var(--r-lg);padding:20px}
+.verdict h3{font:800 18px var(--fd);color:var(--btc);margin-bottom:6px}
+.verdict p{color:rgba(255,255,255,.85);font-size:15px}
+.dune{margin-top:8px;border-radius:var(--r-lg);overflow:hidden;background:linear-gradient(140deg,#003b55,#0a1a22);color:#fff}
+.dune .in{padding:20px}
+.dune .k{font:700 11px var(--ft);letter-spacing:.14em;color:#7fd6ff;text-transform:uppercase}
+.dune h3{font:800 clamp(20px,3.4vw,26px) var(--fd);margin:6px 0}
+.dune p{color:rgba(255,255,255,.8);font-size:14px}
+.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;padding:0 20px 20px}
+.vids video,.vids iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:12px;background:#000;display:block}
+.vids .cap{font-size:12px;color:rgba(255,255,255,.7);margin-top:4px}
+.dune .cta{display:inline-block;margin-top:12px;background:#fff;color:#003b55;font:700 14px var(--ft);padding:10px 16px;border-radius:999px;text-decoration:none}
+.dune .links{font-size:13px;color:rgba(255,255,255,.75);margin-top:10px}
+.src li{margin-bottom:8px;font-size:14px}
+.src a{color:#0b5cad}
+.disc{font-size:12px;color:var(--muted);border-top:1px solid var(--line);margin-top:28px;padding:16px 0 40px}
+.back{display:inline-block;margin-top:14px;font:700 14px var(--ft);color:#cc0000;text-decoration:none}
+</style>
+</head>
+<body>
+<header class="bar"><div class="row">
+  <a class="home" href="./">ALEX <b>NEWS</b> TODAY</a>
+  <div class="langs" id="langs"><button data-l="pt">PT</button><button data-l="it">IT</button><button data-l="en">EN</button></div>
+</div></header>
+<div id="app"></div>
+
+<script>
+var C={
+pt:{kick:"₿ Especial Bitcoin · 3 de dezembro de 2026",
+h1:"Bitcoin despenca para o menor nível desde 2024: o que aconteceu e o que vem agora",
+lead:"Um alerta do governo dos EUA sobre segurança quântica espalhou pânico na madrugada e levou o Bitcoin para a faixa de US$ 51–52 mil. Entenda as causas, a linha do tempo de 2026, as previsões para os próximos anos e o debate: o Bitcoin é confiável?",
+meta:"Atualizado em 03/12/2026 · números de agências e sites especializados; valores variam conforme bolsa e horário.",
+st:[["~US$ 51–52 mil","mínima desta manhã"],["−10% a −13%","queda em 24 horas"],["US$ 1,4–2 bi","posições liquidadas (≈90% compradas)"],["−58%","abaixo do recorde de US$ 126 mil (out/2025)"],["13 / 100","índice Medo & Ganância: medo extremo"]],
+s0:"Gráfico ao vivo",s0b:"BTC/USD em tempo real (TradingView).",
+s1:"Por que caiu hoje",s1b:"Seis fatores se somaram entre a noite de 2/12 e a manhã de 3/12.",
+c1:[["O alerta quântico","Em 2/12, NSA, CISA e Casa Branca disseram que empresas de IA relataram em sigilo descobertas que afetam parte da criptografia em uso e pediram acelerar a migração “pós-quântica”. O próprio comunicado falou em nenhuma ameaça imediata e não citou o Bitcoin."],
+["O efeito megafone","Executivos de tecnologia amplificaram o alerta nas redes (o CEO da Cloudflare sugeriu considerar vulnerável tudo o que usa RSA ou curvas elípticas, base das assinaturas do Bitcoin). Elon Musk escreveu: “Ur btc is safe (for now)”."],
+["Carteiras ‘adormecidas’","Segundo a CoinDesk, quatro carteiras paradas desde ~2010 moveram 50 BTC cada uma, alimentando o boato de chaves antigas sendo quebradas. Não há prova disso."],
+["Juros em alta","O título de 10 anos dos EUA está acima de 5% e o mercado espera nova alta do Fed em 9/12 (fala-se até em 0,50 ponto). Dinheiro caro pesa sobre ativos de risco."],
+["Alavancagem e ETFs","Liquidações forçadas de apostas compradas aceleraram a queda. Os ETFs à vista nos EUA tiveram 10 pregões seguidos de saídas (≈US$ 4,2 bi até 1/12); novembro teve saída recorde de US$ 5,8 bi."],
+["O caso Strategy","A Strategy (ex-MicroStrategy) tem 852.500 BTC a um custo médio de ~US$ 75,4 mil: hoje fica ~30% no prejuízo no papel, o que preocupa o mercado sobre eventuais vendas forçadas."]],
+s1c:"Do outro lado: James Butterfill (CoinShares) chamou a venda de “histeria fora de lugar”; a QCP Group lembrou que não há evidência pública de que a criptografia do Bitcoin tenha sido quebrada.",
+s2:"Linha do tempo",s2b:"Do recorde ao tombo de hoje.",
+tl:[["Out 2025","Recorde histórico: cerca de US$ 126 mil."],["Fev 2026","Primeira grande queda, até perto de US$ 60 mil."],["10 abr 2026","Analistas da CryptoQuant projetam um ‘fundo’ entre US$ 55 e 60 mil no fim de 2026."],["29 abr 2026","O banco central tcheco compra US$ 1 milhão em BTC como teste; o presidente admite que “pode ir a zero”."],["18 jun 2026","Fed mantém juros em 3,50–3,75% na estreia de Kevin Warsh; inflação dos EUA em 4,2%."],["1 jul 2026","A regulação europeia MiCA entra plenamente em vigor."],["Ago–set 2026","Recuperação até cerca de US$ 87 mil."],["Nov 2026","Pior novembro em 8 anos (≈ −23%); em 20/11 o BTC perde US$ 59 mil."],["3 dez 2026","Alerta quântico + juros + liquidações: mínima de ~US$ 51–52 mil, a menor desde 2024.",1]],
+s3:"Os próximos anos",s3b:"Previsões publicadas antes da queda de novembro e dezembro: muitas já estão sendo revistas.",
+th:["Quem","Previsão","Quando"],
+fc:[["Standard Chartered","US$ 100 mil (era 150 mil)","fim de 2026"],["Bernstein","US$ 125 mil / 150 mil","fim 2026 / meados 2027"],["Citi","US$ 113 mil","12 meses (out/2026)"],["CoinShares","faixa de US$ 60–90 mil","até 2027, com juros em alta"],["CryptoQuant (analistas)","fundo em 55–60 mil, ~2 anos de acumulação, topo do ciclo","2º semestre de 2029"]],
+c3:[["Halving de 2028","Por volta de abril de 2028 a recompensa dos mineradores cai de 3,125 para 1,5625 BTC: a emissão nova cai à metade, para ~225 BTC por dia. Historicamente, os halvings antecederam ciclos de alta, mas isso não é garantia."],
+["Regulação","Europa: MiCA em vigor desde julho de 2026. EUA: lei das stablecoins (GENIUS) aprovada, a lei de estrutura de mercado (CLARITY) travada no Senado. Brasil: regras do Banco Central para prestadoras de criptoativos valendo desde fevereiro de 2026."],
+["A corrida pós-quântica","Propostas para tornar o Bitcoin resistente a computadores quânticos (BIP-360/361) existem, mas sem data de ativação. Estimativas citadas falam em computadores capazes de ameaçar só entre 2030 e 2035; ~7 milhões de BTC estão em endereços com chave pública exposta."]],
+s4:"O debate: o Bitcoin é confiável?",s4b:"Os argumentos dos dois lados, com nomes e fontes.",
+pro:"A favor",con:"Contra",
+pl:["Escassez programada: nunca haverá mais de 21 milhões de BTC.","Adoção institucional: ETFs à vista nos EUA e até um banco central (República Tcheca) testando uma pequena carteira.","Rede nunca invadida em 17 anos; segundo a QCP, não há evidência pública de quebra da criptografia.","Um estudo do banco central tcheco indica que uma fatia pequena pode melhorar o retorno de uma carteira diversificada."],
+cl:["Volatilidade extrema: −58% do topo em pouco mais de um ano. O presidente do banco central tcheco disse que pode ir “a zero”.","Risco quântico real a médio prazo, e a atualização da rede ainda não tem prazo.","Especulação e alavancagem: ~90% das liquidações desta semana eram apostas na alta.","Consumo de energia: entre ~138 e ~204 TWh por ano conforme a metodologia (cerca de 0,5% da eletricidade mundial).","O BIS (banco dos bancos centrais) questiona se redes abertas como o Bitcoin servem como infraestrutura financeira em grande escala."],
+vh:"Em resumo",vp:"Tecnicamente, o Bitcoin segue funcionando e não há prova de que sua criptografia tenha sido quebrada. Como investimento, porém, continua um ativo de risco muito alto: cai e sobe em dezenas de pontos percentuais por fatores externos (juros, boatos, alavancagem). O medo de hoje é sobre o futuro, não sobre um ataque comprovado. A pergunta-chave para os próximos anos é se a rede vai migrar a tempo para uma criptografia resistente a computadores quânticos.",
+dk:"Parceiro · São Miguel do Gostoso / RN",dh:"Dune Beach & Ville: as imagens mais recentes",dp:"Filme oficial, documentário e obras do condomínio pé na areia, direto do canal do Dune.",dc:"Conheça os lotes →",dv:["Filme oficial","Documentário","Obras · vista de drone","Passarela até a praia"],
+s5:"Fontes",disc:"Conteúdo jornalístico informativo. Não é recomendação de investimento. Valores aproximados, conforme as fontes citadas; podem divergir entre bolsas e horários.",back:"← Voltar para a edição de hoje"},
+
+it:{kick:"₿ Speciale Bitcoin · 3 dicembre 2026",
+h1:"Il Bitcoin crolla ai minimi dal 2024: cosa è successo e cosa succederà",
+lead:"Un allarme del governo USA sulla sicurezza quantistica ha scatenato il panico nella notte e ha spinto il Bitcoin nella fascia 51–52 mila dollari. Le cause, la cronologia del 2026, le previsioni per i prossimi anni e il dibattito: il Bitcoin è affidabile?",
+meta:"Aggiornato al 03/12/2026 · dati di agenzie e siti specializzati; i valori variano a seconda della borsa e dell'orario.",
+st:[["~51–52 mila $","minimo di stamattina"],["−10% / −13%","calo in 24 ore"],["1,4–2 mld $","posizioni liquidate (≈90% al rialzo)"],["−58%","sotto il record di 126 mila $ (ott 2025)"],["13 / 100","indice Paura & Avidità: paura estrema"]],
+s0:"Grafico in diretta",s0b:"BTC/USD in tempo reale (TradingView).",
+s1:"Perché è crollato oggi",s1b:"Sei fattori si sono sommati tra la sera del 2/12 e la mattina del 3/12.",
+c1:[["L'allarme quantistico","Il 2/12 NSA, CISA e Casa Bianca hanno detto che aziende di IA hanno segnalato in via riservata scoperte che toccano parte della crittografia in uso, chiedendo di accelerare il passaggio al “post-quantistico”. Lo stesso comunicato parla di nessuna minaccia immediata e non nomina il Bitcoin."],
+["L'effetto megafono","Dirigenti tech hanno amplificato l'allarme sui social (il CEO di Cloudflare ha suggerito di considerare vulnerabile tutto ciò che usa RSA o curve ellittiche, base delle firme del Bitcoin). Elon Musk ha scritto: “Ur btc is safe (for now)”."],
+["Portafogli ‘dormienti’","Secondo CoinDesk quattro portafogli fermi dal 2010 circa hanno spostato 50 BTC ciascuno, alimentando la voce di chiavi antiche violate. Non ci sono prove."],
+["Tassi in salita","Il decennale USA è sopra il 5% e il mercato si aspetta un nuovo rialzo della Fed il 9/12 (si parla perfino di mezzo punto). Il denaro caro pesa sugli asset di rischio."],
+["Leva ed ETF","Le liquidazioni forzate delle scommesse al rialzo hanno accelerato il calo. Gli ETF spot USA hanno avuto 10 sedute di fila di uscite (≈4,2 mld $ fino all'1/12); novembre ha segnato uscite record per 5,8 mld $."],
+["Il caso Strategy","Strategy (ex MicroStrategy) possiede 852.500 BTC a un costo medio di ~75,4 mila $: oggi è circa il 30% in perdita sulla carta, e il mercato teme vendite forzate."]],
+s1c:"Dall'altra parte: James Butterfill (CoinShares) ha parlato di “isteria fuori luogo”; QCP Group ricorda che non c'è alcuna prova pubblica che la crittografia del Bitcoin sia stata violata.",
+s2:"Cronologia",s2b:"Dal record al crollo di oggi.",
+tl:[["Ott 2025","Record storico: circa 126 mila $."],["Feb 2026","Primo grande calo, fin verso i 60 mila $."],["10 apr 2026","Gli analisti di CryptoQuant prevedono un ‘fondo’ tra 55 e 60 mila $ a fine 2026."],["29 apr 2026","La banca centrale ceca compra 1 milione $ di BTC come test; il governatore ammette che “può andare a zero”."],["18 giu 2026","La Fed lascia i tassi al 3,50–3,75% all'esordio di Kevin Warsh; inflazione USA al 4,2%."],["1 lug 2026","Il regolamento europeo MiCA entra pienamente in vigore."],["Ago–set 2026","Rimbalzo fino a circa 87 mila $."],["Nov 2026","Peggior novembre da 8 anni (≈ −23%); il 20/11 il BTC perde i 59 mila $."],["3 dic 2026","Allarme quantistico + tassi + liquidazioni: minimo di ~51–52 mila $, il più basso dal 2024.",1]],
+s3:"I prossimi anni",s3b:"Previsioni pubblicate prima del calo di novembre-dicembre: molte sono già in revisione.",
+th:["Chi","Previsione","Quando"],
+fc:[["Standard Chartered","100 mila $ (prima 150 mila)","fine 2026"],["Bernstein","125 mila / 150 mila $","fine 2026 / metà 2027"],["Citi","113 mila $","a 12 mesi (ott 2026)"],["CoinShares","fascia 60–90 mila $","fino al 2027, con tassi in salita"],["CryptoQuant (analisti)","fondo a 55–60 mila, ~2 anni di accumulo, picco del ciclo","2° semestre 2029"]],
+c3:[["Halving 2028","Intorno ad aprile 2028 la ricompensa dei miner scende da 3,125 a 1,5625 BTC: la nuova emissione si dimezza a ~225 BTC al giorno. In passato gli halving hanno preceduto cicli rialzisti, ma non è una garanzia."],
+["Regole","Europa: MiCA in vigore da luglio 2026. USA: approvata la legge sulle stablecoin (GENIUS), ferma al Senato quella sulla struttura del mercato (CLARITY). Brasile: regole della Banca Centrale per gli operatori cripto in vigore da febbraio 2026."],
+["La corsa post-quantistica","Esistono proposte per rendere il Bitcoin resistente ai computer quantistici (BIP-360/361), ma senza data di attivazione. Le stime citate collocano computer davvero pericolosi tra il 2030 e il 2035; ~7 milioni di BTC stanno in indirizzi con chiave pubblica esposta."]],
+s4:"Il dibattito: il Bitcoin è affidabile?",s4b:"Gli argomenti delle due parti, con nomi e fonti.",
+pro:"A favore",con:"Contro",
+pl:["Scarsità programmata: non ci saranno mai più di 21 milioni di BTC.","Adozione istituzionale: ETF spot negli USA e perfino una banca centrale (Repubblica Ceca) che prova un piccolo portafoglio.","Rete mai violata in 17 anni; secondo QCP non c'è prova pubblica di crittografia violata.","Uno studio della banca centrale ceca indica che una piccola quota può migliorare il rendimento di un portafoglio diversificato."],
+cl:["Volatilità estrema: −58% dal picco in poco più di un anno. Il governatore della banca centrale ceca ha detto che può andare “a zero”.","Rischio quantistico reale nel medio periodo, e l'aggiornamento della rete non ha ancora una data.","Speculazione e leva: ~90% delle liquidazioni di questa settimana erano scommesse al rialzo.","Consumo di energia: tra ~138 e ~204 TWh l'anno secondo il metodo (circa lo 0,5% dell'elettricità mondiale).","La BRI (la banca delle banche centrali) dubita che reti aperte come il Bitcoin possano fare da infrastruttura finanziaria su larga scala."],
+vh:"In sintesi",vp:"Tecnicamente il Bitcoin continua a funzionare e non c'è prova che la sua crittografia sia stata violata. Come investimento però resta un asset ad altissimo rischio: sale e scende di decine di punti per fattori esterni (tassi, voci, leva). La paura di oggi riguarda il futuro, non un attacco dimostrato. La domanda chiave dei prossimi anni è se la rete migrerà in tempo a una crittografia resistente ai computer quantistici.",
+dk:"Partner · São Miguel do Gostoso / RN",dh:"Dune Beach & Ville: le immagini più recenti",dp:"Film ufficiale, documentario e cantiere del condominio sulla spiaggia, direttamente dal canale del Dune.",dc:"Scopri i lotti →",dv:["Film ufficiale","Documentario","Cantiere · vista drone","Passerella fino alla spiaggia"],
+s5:"Fonti",disc:"Contenuto giornalistico informativo. Non è una raccomandazione di investimento. Valori approssimativi secondo le fonti citate; possono differire tra borse e orari.",back:"← Torna all'edizione di oggi"},
+
+en:{kick:"₿ Bitcoin Special · 3 December 2026",
+h1:"Bitcoin plunges to its lowest since 2024: what happened and what comes next",
+lead:"A US government warning on quantum security sparked overnight panic and pushed Bitcoin into the $51–52k range. The causes, the 2026 timeline, forecasts for the coming years and the debate: is Bitcoin reliable?",
+meta:"Updated 03/12/2026 · figures from news agencies and specialist outlets; values vary by exchange and time.",
+st:[["~$51–52k","this morning's low"],["−10% to −13%","24-hour drop"],["$1.4–2bn","positions liquidated (≈90% longs)"],["−58%","below the $126k record (Oct 2025)"],["13 / 100","Fear & Greed index: extreme fear"]],
+s0:"Live chart",s0b:"BTC/USD in real time (TradingView).",
+s1:"Why it fell today",s1b:"Six factors piled up between the evening of 2 Dec and the morning of 3 Dec.",
+c1:[["The quantum warning","On 2 Dec the NSA, CISA and the White House said AI companies had privately reported findings affecting some cryptography in use, urging a faster move to “post-quantum” systems. The statement itself saw no immediate threat and did not name Bitcoin."],
+["The megaphone effect","Tech executives amplified the warning online (Cloudflare's CEO suggested treating anything using RSA or elliptic curves, the basis of Bitcoin signatures, as exposed). Elon Musk wrote: “Ur btc is safe (for now)”."],
+["‘Dormant’ wallets","According to CoinDesk, four wallets idle since about 2010 moved 50 BTC each, feeding rumours of old keys being cracked. There is no evidence of that."],
+["Rising rates","The US 10-year yield is above 5% and markets expect another Fed hike on 9 Dec (even 50 bp is being discussed). Expensive money weighs on risk assets."],
+["Leverage and ETFs","Forced liquidations of long bets sped up the fall. US spot ETFs saw 10 straight sessions of outflows (≈$4.2bn to 1 Dec); November had record outflows of $5.8bn."],
+["The Strategy case","Strategy (formerly MicroStrategy) holds 852,500 BTC at an average cost of ~$75.4k: about 30% underwater on paper today, raising fears of forced selling."]],
+s1c:"On the other side: James Butterfill (CoinShares) called the sell-off “misplaced hysteria”; QCP Group noted there is no public evidence Bitcoin's cryptography has been broken.",
+s2:"Timeline",s2b:"From the record to today's plunge.",
+tl:[["Oct 2025","All-time high: about $126k."],["Feb 2026","First big drop, to near $60k."],["10 Apr 2026","CryptoQuant analysts project a ‘bottom’ of $55–60k by late 2026."],["29 Apr 2026","The Czech central bank buys $1m of BTC as a test; its governor admits it “could go to zero”."],["18 Jun 2026","Fed holds at 3.50–3.75% at Kevin Warsh's debut; US inflation at 4.2%."],["1 Jul 2026","The EU's MiCA regime is fully in force."],["Aug–Sep 2026","Rebound to about $87k."],["Nov 2026","Worst November in 8 years (≈ −23%); on 20 Nov BTC loses $59k."],["3 Dec 2026","Quantum warning + rates + liquidations: low of ~$51–52k, the lowest since 2024.",1]],
+s3:"The coming years",s3b:"Forecasts published before the November–December fall: many are already being revised.",
+th:["Who","Forecast","When"],
+fc:[["Standard Chartered","$100k (was $150k)","end of 2026"],["Bernstein","$125k / $150k","end 2026 / mid 2027"],["Citi","$113k","12 months (Oct 2026)"],["CoinShares","$60–90k range","through 2027, with rising rates"],["CryptoQuant (analysts)","bottom at $55–60k, ~2 years of accumulation, cycle top","H2 2029"]],
+c3:[["The 2028 halving","Around April 2028 the miners' reward drops from 3.125 to 1.5625 BTC, halving new issuance to ~225 BTC a day. Halvings have preceded bull cycles in the past, but that is no guarantee."],
+["Regulation","EU: MiCA in force since July 2026. US: stablecoin law (GENIUS) passed, market-structure bill (CLARITY) stalled in the Senate. Brazil: Central Bank rules for crypto providers in force since February 2026."],
+["The post-quantum race","Proposals to make Bitcoin quantum-resistant (BIP-360/361) exist but have no activation date. Cited estimates place truly dangerous computers between 2030 and 2035; ~7m BTC sit in addresses with exposed public keys."]],
+s4:"The debate: is Bitcoin reliable?",s4b:"Arguments on both sides, with names and sources.",
+pro:"For",con:"Against",
+pl:["Programmed scarcity: there will never be more than 21 million BTC.","Institutional adoption: US spot ETFs, and even a central bank (Czech Republic) testing a small portfolio.","Network never breached in 17 years; per QCP there is no public evidence of broken cryptography.","A Czech central bank study suggests a small allocation can improve a diversified portfolio's return."],
+cl:["Extreme volatility: −58% from the top in just over a year. The Czech central bank governor said it could go “to zero”.","Real medium-term quantum risk, and the network upgrade has no date yet.","Speculation and leverage: ~90% of this week's liquidations were long bets.","Energy use: ~138 to ~204 TWh a year depending on method (about 0.5% of world electricity).","The BIS (central banks' bank) questions whether open networks like Bitcoin can serve as large-scale financial infrastructure."],
+vh:"In short",vp:"Technically Bitcoin keeps working and there is no proof its cryptography has been broken. As an investment, though, it remains a very high-risk asset: it moves tens of percentage points on outside factors (rates, rumours, leverage). Today's fear is about the future, not a proven attack. The key question for the coming years is whether the network migrates to quantum-resistant cryptography in time.",
+dk:"Partner · São Miguel do Gostoso / RN",dh:"Dune Beach & Ville: the latest footage",dp:"Official film, documentary and construction of the beachfront community, straight from the Dune channel.",dc:"See the lots →",dv:["Official film","Documentary","Construction · drone view","Walkway to the beach"],
+s5:"Sources",disc:"Informative journalistic content. Not investment advice. Approximate values per the cited sources; they may differ between exchanges and times.",back:"← Back to today's edition"}
+};
+var SRC=[
+["CoinDesk · Live updates: Bitcoin below $53,000 on quantum fears (03/12/2026)","https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto"],
+["Bitcoin Magazine · Bitcoin price crashes to two-year low on quantum fears (03/12/2026)","https://bitcoinmagazine.com/markets/bitcoin-price-crashes-13-quantum-fears"],
+["Cryptoticker · Bitcoin crash: the reasons behind the fall to $52,000 (03/12/2026)","https://cryptoticker.io/en/bitcoin-crash-reasons-nsa-quantum-52000/"],
+["Reuters via Investing.com · Crypto prices sink as US tech companies sound quantum-security alarm (03/12/2026)","https://www.investing.com/news/stock-market-news/crypto-prices-sink-as-us-tech-companies-sound-quantumsecurity-alarm-5063609"],
+["CoinMarketCap · Crypto news today (02/12/2026)","https://coinmarketcap.com/academy/article/crypto-news-today-dec-2-2026"],
+["IstoÉ Dinheiro · Bitcoin hoje: queda em novembro (30/11/2026)","https://istoedinheiro.com.br/bitcoin-hoje-30-11-2026-queda-novembro"],
+["CoinDesk · Bitcoin plunges below $59,000 (20/11/2026)","https://www.coindesk.com/markets/2026/11/20/bitcoin-plunges-below-usd59-000-as-rush-to-cash-puts-new-bear-market-lows-back-in-play"],
+["Digital Today · Citi, Standard Chartered, Bernstein cut forecasts","https://www.digitaltoday.co.kr/en/view/119982/bitcoin-150000-target-fades-as-citi-standard-chartered-bernstein-cut-forecasts"],
+["Cointelegraph · CryptoQuant: $55k ‘iron bottom’ by December 2026 (10/04/2026)","https://cointelegraph.com/markets/bitcoin-analysis-sees-55k-btc-price-iron-bottom-by-december-2026"],
+["CoinDesk · Czech central bank governor: bitcoin can go higher or to zero (29/04/2026)","https://www.coindesk.com/markets/2026/04/29/price-of-bitcoin-could-go-higher-or-can-go-to-zero-says-czech-central-bank-governor"],
+["The Block · Europe's MiCA regime fully in force (01/07/2026)","https://www.theblock.co/news/regulation/2026-07-01-europes-mica-crypto-regime-is-fully-in-force-heres-who-wins-and-loses-406766"],
+["Cointelegraph · BIP-360 and post-quantum signatures","https://cointelegraph.com/news/bitcoin-quantum-resistant-bip-360-post-quantum-signatures-taproot"],
+["InfoMoney · Regras do Banco Central para criptomoedas no Brasil","https://www.infomoney.com.br/onde-investir/bc-define-regras-para-o-mercado-de-criptomoedas-no-brasil-veja-o-que-muda/"]
+];
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');}
+var L='pt';try{var sv=localStorage.getItem('ant_lang');if(sv)L=sv;}catch(e){}
+if(!C[L])L=(L==='fr'||L==='de'||L==='es')?'en':'pt';
+function render(){
+ var t=C[L];document.documentElement.lang=L==='pt'?'pt-BR':L;
+ document.querySelectorAll('#langs button').forEach(function(b){b.classList.toggle('on',b.dataset.l===L);});
+ var h='';
+ h+='<div class="hero"><div class="wrap"><div class="kick">'+t.kick+'</div><h1>'+t.h1+'</h1><p class="lead">'+t.lead+'</p><div class="meta">'+t.meta+'</div><div class="stats">'+
+  t.st.map(function(s,i){return '<div class="stat"><div class="v '+(i<3||i==3?'dn':'or')+'">'+s[0]+'</div><div class="l">'+s[1]+'</div></div>';}).join('')+'</div></div></div>';
+ h+='<main class="wrap">';
+ h+='<section><h2>'+t.s0+'</h2><p class="sub">'+t.s0b+'</p><div class="chart" id="tvc"></div></section>';
+ h+='<section><h2>'+t.s1+'</h2><p class="sub">'+t.s1b+'</p><div class="grid">'+t.c1.map(function(c,i){return '<div class="card"><div class="n">0'+(i+1)+'</div><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>';}).join('')+'</div><p class="sub" style="margin-top:14px">'+t.s1c+'</p></section>';
+ h+='<section><h2>'+t.s2+'</h2><p class="sub">'+t.s2b+'</p><div class="tl">'+t.tl.map(function(x){return '<div class="it'+(x[2]?' hot':'')+'"><div class="d">'+x[0]+'</div><div class="t">'+(x[2]?'<b>'+x[1]+'</b>':x[1])+'</div></div>';}).join('')+'</div></section>';
+ h+='<section><h2>'+t.s3+'</h2><p class="sub">'+t.s3b+'</p><div class="tblw"><table><thead><tr><th>'+t.th.join('</th><th>')+'</th></tr></thead><tbody>'+t.fc.map(function(r){return '<tr><td>'+r[0]+'</td><td class="num">'+r[1]+'</td><td>'+r[2]+'</td></tr>';}).join('')+'</tbody></table></div><div class="grid" style="margin-top:12px">'+t.c3.map(function(c){return '<div class="card"><h3>'+c[0]+'</h3><p>'+c[1]+'</p></div>';}).join('')+'</div></section>';
+ h+='<section><h2>'+t.s4+'</h2><p class="sub">'+t.s4b+'</p><div class="two"><div class="col pro"><h3>✓ '+t.pro+'</h3><ul>'+t.pl.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div><div class="col con"><h3>✕ '+t.con+'</h3><ul>'+t.cl.map(function(x){return '<li>'+x+'</li>';}).join('')+'</ul></div></div><div class="verdict"><h3>'+t.vh+'</h3><p>'+t.vp+'</p></div></section>';
+ h+='<section><div class="dune"><div class="in"><div class="k">'+t.dk+'</div><h3>'+t.dh+'</h3><p>'+t.dp+'</p><a class="cta" href="https://www.dunebeachville.com.br/" target="_blank" rel="noopener">'+t.dc+'</a><div class="links">▶ <a href="https://www.youtube.com/@DuneBeachVille" target="_blank" rel="noopener">YouTube Dune Beach &amp; Ville</a> · 📸 <a href="https://www.instagram.com/dunegostoso/" target="_blank" rel="noopener">@dunegostoso</a></div></div><div class="vids">'+
+  '<div><iframe src="https://www.youtube-nocookie.com/embed/aM_Y7ALI-U0?rel=0&modestbranding=1" title="Dune Beach & Ville" loading="lazy" allowfullscreen></iframe><div class="cap">'+t.dv[0]+'</div></div>'+
+  '<div><iframe src="https://www.youtube-nocookie.com/embed/rss7ronqYls?rel=0&modestbranding=1" title="Dune Beach & Ville" loading="lazy" allowfullscreen></iframe><div class="cap">'+t.dv[1]+'</div></div>'+
+  '<div><video src="https://www.dunebeachville.com.br/media/obra-top.mp4" muted loop playsinline autoplay preload="metadata"></video><div class="cap">'+t.dv[2]+'</div></div>'+
+  '<div><video src="https://www.dunebeachville.com.br/media/passarela-drone.mp4" muted loop playsinline autoplay preload="metadata"></video><div class="cap">'+t.dv[3]+'</div></div>'+
+  '</div></div></section>';
+ h+='<section><h2>'+t.s5+'</h2><ul class="src" style="padding-left:18px">'+SRC.map(function(s){return '<li><a href="'+s[1]+'" target="_blank" rel="noopener">'+esc(s[0])+'</a></li>';}).join('')+'</ul></section>';
+ h+='<div class="disc">'+t.disc+'<br><a class="back" href="./">'+t.back+'</a></div></main>';
+ document.getElementById('app').innerHTML=h;
+ chart();
+}
+function chart(){
+ var el=document.getElementById('tvc');if(!el)return;
+ var w=document.createElement('div');w.className='tradingview-widget-container';w.style.height='100%';
+ w.innerHTML='<div class="tradingview-widget-container__widget" style="height:100%"></div>';
+ var s=document.createElement('script');s.src='https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js';s.async=true;
+ s.innerHTML=JSON.stringify({autosize:true,symbol:'BITSTAMP:BTCUSD',interval:'60',timezone:'America/Fortaleza',theme:'light',style:'1',locale:(L==='pt'?'br':L),allow_symbol_change:true,hide_side_toolbar:true});
+ w.appendChild(s);el.appendChild(w);
+}
+document.getElementById('langs').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;L=b.dataset.l;try{localStorage.setItem('ant_lang',L);}catch(_){}render();});
+render();
+</script>
+</body>
+</html>
