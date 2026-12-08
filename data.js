@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "07/12/2026",
+ "date": "08/12/2026",
  "quote": {
-  "pt": "“Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.” — Sêneca",
-  "it": "“Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.” — Seneca",
-  "en": "“It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.” — Seneca",
-  "fr": "« Ce n’est pas parce que les choses sont difficiles que nous n’osons pas, c’est parce que nous n’osons pas qu’elles sont difficiles. » — Sénèque",
-  "de": "„Nicht weil es schwer ist, wagen wir es nicht, sondern weil wir es nicht wagen, ist es schwer.“ — Seneca",
-  "es": "“No es porque las cosas sean difíciles que no nos atrevemos; es porque no nos atrevemos que son difíciles.” — Séneca"
+  "pt": "“A sorte favorece a mente preparada.” — Louis Pasteur",
+  "it": "“La fortuna favorisce la mente preparata.” — Louis Pasteur",
+  "en": "“Chance favours the prepared mind.” — Louis Pasteur",
+  "fr": "« Le hasard ne favorise que les esprits préparés. » — Louis Pasteur",
+  "de": "„Der Zufall begünstigt nur den vorbereiteten Geist.“ — Louis Pasteur",
+  "es": "“La suerte favorece a la mente preparada.” — Louis Pasteur"
  },
  "hero": {
-  "url": "https://agorarn.com.br/economia/governo-pacote-fiscal-contas-publicas-2027/",
-  "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=1200&q=75",
-  "src": "Agora RN",
+  "url": "https://www.infomoney.com.br/economia/super-quarta-com-fed-subindo-juros-e-pib-em-queda-o-que-esperar-do-recado-do-copom/",
+  "img": "https://images.unsplash.com/photo-1526304640581-d334cdbbf45e?w=1200&q=75",
+  "src": "InfoMoney",
   "t": {
-   "pt": "Governo apresenta pacote fiscal: corte de até R$ 78 bi e R$ 22 bi a mais em receita",
-   "it": "Il governo presenta il pacchetto fiscale: tagli fino a 78 mld di real e 22 mld di entrate in più",
-   "en": "Government unveils fiscal package: up to R$78bn in cuts and R$22bn in extra revenue",
-   "fr": "Le gouvernement présente un paquet budgétaire : jusqu’à 78 Md R$ d’économies et 22 Md R$ de recettes",
-   "de": "Regierung legt Sparpaket vor: bis zu 78 Mrd. R$ Kürzungen und 22 Mrd. R$ Mehreinnahmen",
-   "es": "El Gobierno presenta un paquete fiscal: recortes de hasta R$ 78.000 millones y R$ 22.000 millones más de ingresos"
+   "pt": "Super Quarta: mercado espera Selic mantida em 13,75% e atenção ao recado do Copom",
+   "it": "Super mercoledì: il mercato attende il tasso Selic fermo al 13,75% e il messaggio del Copom",
+   "en": "Super Wednesday: market expects Selic held at 13.75%, all eyes on Copom’s message",
+   "fr": "Super mercredi : le marché attend un taux Selic maintenu à 13,75 % et le message du Copom",
+   "de": "Super-Mittwoch: Markt erwartet Selic bei 13,75 % und achtet auf die Botschaft des Copom",
+   "es": "Súper miércoles: el mercado espera la Selic en 13,75% y mira el mensaje del Copom"
   },
   "s": {
-   "pt": "As propostas, apresentadas nesta segunda (7), incluem corte de emendas parlamentares e aumento de impostos, com meta de reduzir gastos em até R$ 78 bilhões e arrecadar ao menos R$ 22 bilhões em 2027. Por que importa: é o sinal mais forte sobre as contas públicas antes do novo ano, e o mercado lê nele o rumo dos juros e do dólar.",
-   "it": "Le proposte, presentate lunedì (7), includono tagli agli emendamenti parlamentari e aumenti di imposte, con l’obiettivo di ridurre la spesa fino a 78 miliardi di real e incassare almeno 22 miliardi nel 2027. Perché conta: è il segnale più forte sui conti pubblici prima del nuovo anno, e il mercato vi legge la direzione di tassi e dollaro.",
-   "en": "The proposals, presented on Monday (7), include cuts to parliamentary earmarks and tax increases, aiming to trim spending by up to R$78 billion and raise at least R$22 billion in 2027. Why it matters: it is the clearest signal on public finances before the new year, and markets read it for the direction of rates and the dollar.",
-   "fr": "Les propositions, présentées lundi (7), prévoient la réduction des amendements parlementaires et des hausses d’impôts, pour réduire les dépenses de jusqu’à 78 milliards de reais et collecter au moins 22 milliards en 2027. Pourquoi c’est important : c’est le signal le plus fort sur les comptes publics avant la nouvelle année, et le marché y lit l’orientation des taux et du dollar.",
-   "de": "Die am Montag (7.) vorgestellten Vorschläge sehen Kürzungen bei parlamentarischen Haushaltszuweisungen und Steuererhöhungen vor – Ziel: bis zu 78 Mrd. Reais weniger Ausgaben und mindestens 22 Mrd. Mehreinnahmen 2027. Warum es zählt: Es ist das stärkste Signal zu den Staatsfinanzen vor dem neuen Jahr – der Markt liest daraus den Kurs von Zinsen und Dollar.",
-   "es": "Las propuestas, presentadas el lunes (7), incluyen recortes de enmiendas parlamentarias y subidas de impuestos, con el objetivo de reducir el gasto hasta R$ 78.000 millones y recaudar al menos R$ 22.000 millones en 2027. Por qué importa: es la señal más fuerte sobre las cuentas públicas antes del nuevo año, y el mercado lee en ella el rumbo de los tipos y del dólar."
+   "pt": "Há consenso de que o Banco Central manterá os juros nesta quarta (9), na última reunião de 2026. De um lado, o PIB caiu 0,4% no 3º trimestre e o dólar recuou; de outro, a inflação segue acima do teto da meta e os juros voltaram a subir nos EUA. Por que importa: o tom do comunicado vai indicar quando o crédito pode voltar a ficar mais barato.",
+   "it": "C’è consenso sul fatto che la Banca centrale lascerà i tassi invariati mercoledì (9), nell’ultima riunione del 2026. Da un lato il Pil è sceso dello 0,4% nel 3º trimestre e il dollaro è calato; dall’altro l’inflazione resta sopra il tetto dell’obiettivo e negli USA i tassi hanno ripreso a salire. Perché conta: il tono del comunicato dirà quando il credito potrà tornare più economico.",
+   "en": "There is consensus that the central bank will hold rates on Wednesday (9), at its last meeting of 2026. On one side, GDP fell 0.4% in Q3 and the dollar retreated; on the other, inflation is still above the target ceiling and US rates are rising again. Why it matters: the tone of the statement will signal when credit may get cheaper.",
+   "fr": "Le consensus est que la Banque centrale maintiendra ses taux mercredi (9), lors de sa dernière réunion de 2026. D’un côté, le PIB a reculé de 0,4 % au 3e trimestre et le dollar a baissé ; de l’autre, l’inflation reste au-dessus du plafond de la cible et les taux remontent aux États-Unis. Pourquoi c’est important : le ton du communiqué dira quand le crédit pourrait redevenir moins cher.",
+   "de": "Es herrscht Konsens, dass die Zentralbank am Mittwoch (9.) bei ihrer letzten Sitzung 2026 die Zinsen unverändert lässt. Einerseits sank das BIP im 3. Quartal um 0,4 % und der Dollar gab nach; andererseits liegt die Inflation über der Zielobergrenze und in den USA steigen die Zinsen wieder. Warum es zählt: Der Ton der Erklärung zeigt, wann Kredite billiger werden könnten.",
+   "es": "Hay consenso en que el Banco Central mantendrá los tipos el miércoles (9), en su última reunión de 2026. Por un lado, el PIB cayó 0,4% en el 3.er trimestre y el dólar retrocedió; por otro, la inflación sigue por encima del techo de la meta y en EE. UU. los tipos vuelven a subir. Por qué importa: el tono del comunicado indicará cuándo el crédito puede abaratarse."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-da-inflacao-para-518-em-2026",
-     "img": "https://images.unsplash.com/photo-1590283603385-17ffb3a7f29f?w=600&q=70",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
+     "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
      "src": "Agência Brasil",
      "t": {
-      "pt": "Focus: mercado eleva previsão de inflação de 2026 para 5,18%",
-      "it": "Focus: il mercato alza la stima d’inflazione 2026 al 5,18%",
-      "en": "Focus survey: market lifts 2026 inflation forecast to 5.18%",
-      "fr": "Focus : le marché relève sa prévision d’inflation 2026 à 5,18 %",
-      "de": "Focus-Umfrage: Markt hebt Inflationsprognose 2026 auf 5,18 %",
-      "es": "Focus: el mercado eleva la previsión de inflación de 2026 al 5,18 %"
+      "pt": "Dólar fecha a R$ 5,69 e Ibovespa cai 0,83% após o pacote fiscal",
+      "it": "Dollaro a 5,69 real e Ibovespa -0,83% dopo il pacchetto fiscale",
+      "en": "Dollar closes at R$5.69, Ibovespa drops 0.83% after fiscal package",
+      "fr": "Dollar à 5,69 R$ et Ibovespa en baisse de 0,83 % après le plan budgétaire",
+      "de": "Dollar bei 5,69 R$, Ibovespa −0,83 % nach dem Sparpaket",
+      "es": "El dólar cierra a R$ 5,69 y el Ibovespa cae 0,83% tras el paquete fiscal"
      },
      "s": {
-      "pt": "O Boletim Focus desta segunda (7) mostrou inflação esperada passando de 5,17% para 5,18%, com PIB mantido em 1,7% e Selic e câmbio estáveis. Por que importa: no fim do ano as projeções quase não mudam, mas a inflação acima da meta segue limitando cortes de juros.",
-      "it": "Il Boletim Focus di lunedì (7) indica un’inflazione attesa dal 5,17% al 5,18%, con PIL fermo all’1,7% e Selic e cambio stabili. Perché conta: a fine anno le stime cambiano poco, ma l’inflazione sopra l’obiettivo continua a frenare i tagli dei tassi.",
-      "en": "Monday’s (7) Focus bulletin showed expected inflation edging from 5.17% to 5.18%, with GDP held at 1.7% and the Selic and exchange rate unchanged. Why it matters: forecasts barely move at year-end, but above-target inflation keeps limiting rate cuts.",
-      "fr": "Le bulletin Focus de lundi (7) montre une inflation attendue passant de 5,17 % à 5,18 %, avec un PIB maintenu à 1,7 % et Selic et change stables. Pourquoi c’est important : en fin d’année les prévisions bougent peu, mais une inflation au-dessus de la cible freine toujours les baisses de taux.",
-      "de": "Das Focus-Bulletin vom Montag (7.) zeigt eine erwartete Inflation von 5,18 % statt 5,17 %; BIP bleibt bei 1,7 %, Selic und Wechselkurs unverändert. Warum es zählt: Zum Jahresende ändern sich Prognosen kaum, doch die Inflation über dem Ziel bremst weiter Zinssenkungen.",
-      "es": "El Boletín Focus del lunes (7) muestra una inflación esperada que pasa del 5,17 % al 5,18 %, con el PIB en 1,7 % y la Selic y el cambio estables. Por qué importa: a fin de año las previsiones casi no cambian, pero la inflación por encima de la meta sigue limitando los recortes de tipos."
+      "pt": "Na segunda (7), o dólar recuou 0,24%, para R$ 5,6941, e a bolsa caiu aos 168,8 mil pontos, puxada pelos grandes bancos. Por que importa: o mercado recebeu o pacote com cautela, e o aumento de tributos sobre o setor financeiro pesou nas ações.",
+      "it": "Lunedì (7) il dollaro è sceso dello 0,24% a 5,6941 real e la Borsa è calata a 168.800 punti, trascinata dalle grandi banche. Perché conta: il mercato ha accolto il pacchetto con cautela e l’aumento delle tasse sul settore finanziario ha pesato sui titoli.",
+      "en": "On Monday (7) the dollar slipped 0.24% to R$5.6941 and the stock index fell to 168,800 points, dragged down by big banks. Why it matters: markets greeted the package cautiously, and higher taxes on finance weighed on shares.",
+      "fr": "Lundi (7), le dollar a reculé de 0,24 % à 5,6941 R$ et la Bourse est tombée à 168 800 points, entraînée par les grandes banques. Pourquoi c’est important : le marché a accueilli le plan avec prudence et la hausse des taxes sur la finance a pesé.",
+      "de": "Am Montag (7.) fiel der Dollar um 0,24 % auf 5,6941 R$, der Börsenindex sank auf 168.800 Punkte, belastet von den Großbanken. Warum es zählt: Der Markt reagierte vorsichtig, höhere Abgaben für den Finanzsektor drückten die Kurse.",
+      "es": "El lunes (7) el dólar bajó 0,24%, a R$ 5,6941, y la bolsa cayó a 168.800 puntos, arrastrada por los grandes bancos. Por qué importa: el mercado recibió el paquete con cautela y la subida de impuestos al sector financiero pesó en las acciones."
      }
     },
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/plataforma-gigante-chega-ao-pre-sal-e-petrobras-quer-ampliar-producao",
-     "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-prepara-cobranca-de-iof-sobre-titulos-isentos-como-lci-e-lca",
+     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
      "src": "Agência Brasil",
      "t": {
-      "pt": "Plataforma gigante P-80 chega ao pré-sal e Petrobras mira mais produção",
-      "it": "La piattaforma gigante P-80 arriva al pre-sal: Petrobras punta a produrre di più",
-      "en": "Giant P-80 platform reaches the pre-salt as Petrobras eyes higher output",
-      "fr": "La plateforme géante P-80 arrive au pré-sel, Petrobras vise plus de production",
-      "de": "Riesenplattform P-80 erreicht das Pré-Sal – Petrobras will mehr fördern",
-      "es": "La plataforma gigante P-80 llega al presal y Petrobras apunta a producir más"
+      "pt": "Governo prepara IOF sobre LCI e LCA, hoje isentas",
+      "it": "Il governo prepara un’imposta su LCI e LCA, oggi esenti",
+      "en": "Government plans tax on tax-free LCI and LCA notes",
+      "fr": "Le gouvernement prépare une taxe sur les titres exonérés LCI et LCA",
+      "de": "Regierung plant Steuer auf bisher befreite LCI- und LCA-Papiere",
+      "es": "El Gobierno prepara un impuesto a las LCI y LCA, hoy exentas"
      },
      "s": {
-      "pt": "O navio-plataforma P-80 chegou no sábado (5) ao Campo de Búzios, o maior produtor do país, a 180 km do litoral do Rio. Pode produzir 225 mil barris de petróleo e comprimir 12 milhões de m³ de gás por dia. Por que importa: é a primeira de uma série de unidades gigantes que sustentam receita e exportações.",
-      "it": "La nave-piattaforma P-80 è arrivata sabato (5) al Campo di Búzios, il maggiore del Paese, a 180 km dalla costa di Rio. Può produrre 225 mila barili di petrolio e comprimere 12 milioni di m³ di gas al giorno. Perché conta: è la prima di una serie di unità giganti che sostengono entrate ed export.",
-      "en": "The P-80 FPSO arrived on Saturday (5) at the Búzios field, Brazil’s largest, 180 km off Rio. It can produce 225,000 barrels of oil and compress 12 million m³ of gas a day. Why it matters: it is the first of a series of giant units underpinning revenue and exports.",
-      "fr": "Le navire-plateforme P-80 est arrivé samedi (5) sur le champ de Búzios, le plus productif du pays, à 180 km des côtes de Rio. Il peut produire 225 000 barils de pétrole et comprimer 12 millions de m³ de gaz par jour. Pourquoi c’est important : c’est la première d’une série d’unités géantes qui soutiennent recettes et exportations.",
-      "de": "Das Plattformschiff P-80 erreichte am Samstag (5.) das Feld Búzios, das größte des Landes, 180 km vor Rio. Es kann täglich 225.000 Barrel Öl fördern und 12 Mio. m³ Gas verdichten. Warum es zählt: Es ist die erste einer Serie von Riesenanlagen, die Einnahmen und Exporte stützen.",
-      "es": "El buque-plataforma P-80 llegó el sábado (5) al campo de Búzios, el mayor productor del país, a 180 km de la costa de Río. Puede producir 225.000 barriles de petróleo y comprimir 12 millones de m³ de gas al día. Por qué importa: es la primera de una serie de unidades gigantes que sostienen ingresos y exportaciones."
+      "pt": "O pacote fiscal prevê um decreto para cobrar IOF em novas aplicações em títulos incentivados, em valor equivalente a 5% do Imposto de Renda; o que já foi comprado fica de fora. Por que importa: LCI e LCA são muito populares e financiam o crédito imobiliário e do agronegócio.",
+      "it": "Il pacchetto fiscale prevede un decreto che applica l’IOF (imposta sulle operazioni finanziarie) ai nuovi investimenti in titoli agevolati, per un valore equivalente al 5% dell’imposta sul reddito; i titoli già acquistati restano esclusi. Perché conta: LCI e LCA sono molto diffusi e finanziano il credito immobiliare e agricolo.",
+      "en": "The fiscal package foresees a decree applying the IOF financial-transactions tax to new investments in incentivised notes, equivalent to 5% income tax; existing holdings are spared. Why it matters: LCI and LCA are very popular and fund real-estate and farm credit.",
+      "fr": "Le plan budgétaire prévoit un décret appliquant la taxe IOF aux nouveaux placements dans ces titres, à hauteur de l’équivalent de 5 % d’impôt sur le revenu ; les titres déjà détenus sont épargnés. Pourquoi c’est important : LCI et LCA sont très populaires et financent le crédit immobilier et agricole.",
+      "de": "Das Sparpaket sieht ein Dekret vor, das auf neue Anlagen in diese Papiere die Finanztransaktionssteuer IOF erhebt, entsprechend 5 % Einkommensteuer; Bestände bleiben verschont. Warum es zählt: LCI und LCA sind sehr beliebt und finanzieren Immobilien- und Agrarkredite.",
+      "es": "El paquete fiscal prevé un decreto para cobrar el IOF a las nuevas inversiones en estos títulos, equivalente a un 5% de impuesto sobre la renta; lo ya comprado queda fuera. Por qué importa: las LCI y LCA son muy populares y financian el crédito inmobiliario y agrícola."
      }
     },
     {
-     "url": "https://www.infomoney.com.br/mercados/engie-alupar-e-cpfl-podem-ter-retornos-de-ate-22-com-leiloes-de-baterias/",
-     "img": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",
-     "src": "InfoMoney",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-330-milhoes-de-transacoes-em-um-dia",
+     "img": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=70",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Leilões de baterias podem render até 22% a Engie, Alupar e CPFL",
-      "it": "Aste per le batterie: rendimenti fino al 22% per Engie, Alupar e CPFL",
-      "en": "Battery auctions could yield up to 22% for Engie, Alupar and CPFL",
-      "fr": "Enchères de batteries : jusqu’à 22 % de rendement pour Engie, Alupar et CPFL",
-      "de": "Batterie-Auktionen: bis zu 22 % Rendite für Engie, Alupar und CPFL",
-      "es": "Subastas de baterías: retornos de hasta el 22 % para Engie, Alupar y CPFL"
+      "pt": "Pix bate recorde: 330,5 milhões de transações em um dia",
+      "it": "Record per il Pix: 330,5 milioni di operazioni in un giorno",
+      "en": "Pix sets record: 330.5 million transactions in a day",
+      "fr": "Record pour Pix : 330,5 millions de transactions en un jour",
+      "de": "Pix-Rekord: 330,5 Millionen Transaktionen an einem Tag",
+      "es": "Récord de Pix: 330,5 millones de operaciones en un día"
      },
      "s": {
-      "pt": "Projetos de armazenamento de energia de Engie, Alupar, CPFL e Comerc podem gerar retornos de até 22%, enquanto a WEG enfrenta concorrência de importados. Por que importa: as baterias viram o novo negócio do setor elétrico e mexem com as ações de energia na Bolsa.",
-      "it": "I progetti di accumulo di Engie, Alupar, CPFL e Comerc possono rendere fino al 22%, mentre WEG affronta la concorrenza dei prodotti importati. Perché conta: le batterie diventano il nuovo business dell’elettrico e muovono i titoli energetici in Borsa.",
-      "en": "Energy-storage projects from Engie, Alupar, CPFL and Comerc could deliver returns of up to 22%, while WEG faces competition from imports. Why it matters: batteries are becoming the power sector’s new business and are moving utility stocks.",
-      "fr": "Les projets de stockage d’Engie, Alupar, CPFL et Comerc pourraient rapporter jusqu’à 22 %, tandis que WEG affronte la concurrence des importations. Pourquoi c’est important : les batteries deviennent le nouveau métier du secteur électrique et font bouger les valeurs de l’énergie.",
-      "de": "Speicherprojekte von Engie, Alupar, CPFL und Comerc könnten bis zu 22 % Rendite bringen, während WEG mit Importen konkurriert. Warum es zählt: Batterien werden zum neuen Geschäft der Strombranche und bewegen Energieaktien an der Börse.",
-      "es": "Los proyectos de almacenamiento de Engie, Alupar, CPFL y Comerc podrían rendir hasta un 22 %, mientras WEG enfrenta la competencia de importados. Por qué importa: las baterías se convierten en el nuevo negocio del sector eléctrico y mueven las acciones de energía."
+      "pt": "Na sexta (4), o sistema do Banco Central movimentou R$ 188,2 bilhões, superando a marca de 6 de novembro (319,7 milhões de operações). Por que importa: o Pix já tem 188,4 milhões de usuários e se consolidou como a infraestrutura de pagamentos do país.",
+      "it": "Venerdì (4) il sistema di pagamenti istantanei della Banca centrale ha mosso 188,2 miliardi di real, superando il primato del 6 novembre (319,7 milioni di operazioni). Perché conta: il Pix ha ormai 188,4 milioni di utenti ed è l’infrastruttura dei pagamenti del Paese.",
+      "en": "On Friday (4) the central bank’s instant-payment system moved R$188.2 billion, beating the 6 November mark (319.7 million transactions). Why it matters: Pix now has 188.4 million users and is the backbone of Brazilian payments.",
+      "fr": "Vendredi (4), le système de paiement instantané de la Banque centrale a fait circuler 188,2 milliards de reais, dépassant le record du 6 novembre (319,7 millions d’opérations). Pourquoi c’est important : Pix compte 188,4 millions d’utilisateurs et structure les paiements du pays.",
+      "de": "Am Freitag (4.) bewegte das Sofortzahlungssystem der Zentralbank 188,2 Mrd. Reais und übertraf den Rekord vom 6. November (319,7 Mio. Transaktionen). Warum es zählt: Pix hat 188,4 Mio. Nutzer und ist das Rückgrat des Zahlungsverkehrs.",
+      "es": "El viernes (4) el sistema de pagos instantáneos del Banco Central movió R$ 188.200 millones y superó la marca del 6 de noviembre (319,7 millones de operaciones). Por qué importa: Pix ya tiene 188,4 millones de usuarios y es la base de los pagos del país."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://ibandrn.com.br/jean-dos-morros-vence-eleicao-em-sao-miguel-do-gostoso-com-diferenca-historica-de-votos/",
+     "url": "https://portaln10.com.br/cidades/festival-eita-camarao-gostoso-2026-programacao-358357/",
      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
-     "src": "IBandRN",
-     "t": {
-      "pt": "Jean dos Morros vence eleição suplementar em São Miguel do Gostoso",
-      "it": "Jean dos Morros vince l’elezione suppletiva a São Miguel do Gostoso",
-      "en": "Jean dos Morros wins the special election in São Miguel do Gostoso",
-      "fr": "Jean dos Morros remporte l’élection partielle à São Miguel do Gostoso",
-      "de": "Jean dos Morros gewinnt Nachwahl in São Miguel do Gostoso",
-      "es": "Jean dos Morros gana la elección suplementaria en São Miguel do Gostoso"
-     },
-     "s": {
-      "pt": "No domingo (6), Jean dos Morros (PSD) foi eleito prefeito com 5.875 votos e vantagem de 4.616 sobre Katiana de Lula (PT), diferença histórica num município de disputas acirradas. Por que importa: Gostoso ganha estabilidade política até 2028, num momento de crescimento do turismo.",
-      "it": "Domenica (6) Jean dos Morros (PSD) è stato eletto sindaco con 5.875 voti e un vantaggio di 4.616 su Katiana de Lula (PT), un distacco storico in un comune di sfide combattute. Perché conta: Gostoso ottiene stabilità politica fino al 2028, mentre il turismo cresce.",
-      "en": "On Sunday (6), Jean dos Morros (PSD) was elected mayor with 5,875 votes, a 4,616-vote lead over Katiana de Lula (PT) — a historic margin in a town known for tight races. Why it matters: Gostoso gains political stability through 2028 as tourism grows.",
-      "fr": "Dimanche (6), Jean dos Morros (PSD) a été élu maire avec 5 875 voix et 4 616 voix d’avance sur Katiana de Lula (PT), un écart historique dans une commune aux scrutins serrés. Pourquoi c’est important : Gostoso gagne en stabilité politique jusqu’en 2028, alors que le tourisme progresse.",
-      "de": "Am Sonntag (6.) wurde Jean dos Morros (PSD) mit 5.875 Stimmen und 4.616 Stimmen Vorsprung vor Katiana de Lula (PT) zum Bürgermeister gewählt – ein historischer Abstand in einer Gemeinde mit knappen Wahlen. Warum es zählt: Gostoso gewinnt politische Stabilität bis 2028, während der Tourismus wächst.",
-      "es": "El domingo (6), Jean dos Morros (PSD) fue elegido alcalde con 5.875 votos y 4.616 de ventaja sobre Katiana de Lula (PT), una diferencia histórica en un municipio de disputas reñidas. Por qué importa: Gostoso gana estabilidad política hasta 2028, en pleno crecimiento del turismo."
-     }
-    },
-    {
-     "url": "https://ibandrn.com.br/de-ivete-sangalo-a-natanzinho-lima-carnatal-celebra-35-anos-com-encerramento-unindo-publico-e-ritmos/",
-     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
-     "src": "IBandRN",
-     "t": {
-      "pt": "De Ivete a Natanzinho Lima: Carnatal fecha os 35 anos em festa",
-      "it": "Da Ivete a Natanzinho Lima: il Carnatal chiude in festa i suoi 35 anni",
-      "en": "From Ivete to Natanzinho Lima: Carnatal wraps up its 35th anniversary",
-      "fr": "D’Ivete à Natanzinho Lima : le Carnatal clôt ses 35 ans en fête",
-      "de": "Von Ivete bis Natanzinho Lima: Carnatal feiert 35 Jahre zum Abschluss",
-      "es": "De Ivete a Natanzinho Lima: el Carnatal cierra sus 35 años de fiesta"
-     },
-     "s": {
-      "pt": "O terceiro e último dia do Carnatal 2026, no domingo (6), encerrou na Arena das Dunas, em Natal, a programação dos 35 anos da micareta com homenagens e encontros musicais. Por que importa: a festa abre a alta temporada do RN e lota hotéis do litoral, de Natal a Gostoso.",
-      "it": "Il terzo e ultimo giorno del Carnatal 2026, domenica (6), ha chiuso all’Arena das Dunas di Natal il programma dei 35 anni della festa, con omaggi e incontri musicali. Perché conta: l’evento apre l’alta stagione del RN e riempie gli hotel della costa, da Natal a Gostoso.",
-      "en": "The third and final day of Carnatal 2026, on Sunday (6), closed the 35th-anniversary programme at Natal’s Arena das Dunas with tributes and musical meet-ups. Why it matters: the party kicks off RN’s high season and fills coastal hotels from Natal to Gostoso.",
-      "fr": "Le troisième et dernier jour du Carnatal 2026, dimanche (6), a clos à l’Arena das Dunas de Natal la programmation des 35 ans avec hommages et rencontres musicales. Pourquoi c’est important : la fête ouvre la haute saison du RN et remplit les hôtels du littoral, de Natal à Gostoso.",
-      "de": "Der dritte und letzte Tag des Carnatal 2026 am Sonntag (6.) beendete in der Arena das Dunas in Natal das Jubiläumsprogramm zum 35. mit Ehrungen und musikalischen Begegnungen. Warum es zählt: Das Fest eröffnet die Hochsaison in RN und füllt die Hotels der Küste, von Natal bis Gostoso.",
-      "es": "El tercer y último día del Carnatal 2026, el domingo (6), cerró en el Arena das Dunas de Natal la programación de los 35 años con homenajes y encuentros musicales. Por qué importa: la fiesta abre la temporada alta del RN y llena los hoteles del litoral, de Natal a Gostoso."
-     }
-    },
-    {
-     "url": "https://portaln10.com.br/cidades/samuel-rosa-show-natal-dezembro-2026-teatro-riachuelo-355120/",
-     "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
      "src": "Portal N10",
      "t": {
-      "pt": "Samuel Rosa faz show em Natal no domingo, 20 de dezembro",
-      "it": "Samuel Rosa in concerto a Natal domenica 20 dicembre",
-      "en": "Samuel Rosa plays Natal on Sunday, 20 December",
-      "fr": "Samuel Rosa en concert à Natal le dimanche 20 décembre",
-      "de": "Samuel Rosa spielt am Sonntag, 20. Dezember, in Natal",
-      "es": "Samuel Rosa actúa en Natal el domingo 20 de diciembre"
+      "pt": "Gostoso: Eita Camarão terá shows na sexta e no sábado (11 e 12)",
+      "it": "Gostoso: all’Eita Camarão concerti venerdì e sabato (11 e 12)",
+      "en": "Gostoso: Eita Camarão festival brings live shows on Dec 11 and 12",
+      "fr": "Gostoso : concerts les 11 et 12 au festival Eita Camarão",
+      "de": "Gostoso: Konzerte beim Eita-Camarão-Festival am 11. und 12.12.",
+      "es": "Gostoso: conciertos el 11 y 12 en el festival Eita Camarão"
      },
      "s": {
-      "pt": "O ex-vocalista do Skank se apresenta no Teatro Riachuelo, em Natal, no domingo 20 de dezembro de 2026, às 22h, pelo Projeto MPB84; ingressos a partir de R$ 150. Por que importa: é um dos grandes shows da agenda de verão do RN, boa desculpa para esticar a viagem até o litoral norte.",
-      "it": "L’ex voce degli Skank si esibisce al Teatro Riachuelo di Natal domenica 20 dicembre 2026 alle 22, per il Projeto MPB84; biglietti da 150 real. Perché conta: è uno dei grandi concerti dell’estate del RN, buona scusa per allungare il viaggio fino al litorale nord.",
-      "en": "The former Skank frontman plays Natal’s Teatro Riachuelo on Sunday 20 December 2026 at 10 pm, as part of Projeto MPB84; tickets from R$150. Why it matters: it is one of the big shows of RN’s summer calendar — a good reason to extend a trip up the north coast.",
-      "fr": "L’ex-chanteur de Skank se produit au Teatro Riachuelo de Natal le dimanche 20 décembre 2026 à 22 h, dans le cadre du Projeto MPB84 ; billets dès 150 R$. Pourquoi c’est important : c’est l’un des grands concerts de l’été du RN, une bonne raison de prolonger le voyage vers le littoral nord.",
-      "de": "Der Ex-Sänger von Skank tritt am Sonntag, 20. Dezember 2026, um 22 Uhr im Teatro Riachuelo in Natal auf (Projeto MPB84); Tickets ab 150 R$. Warum es zählt: Eines der großen Konzerte des Sommers in RN – ein guter Grund, die Reise an die Nordküste zu verlängern.",
-      "es": "El exvocalista de Skank actúa en el Teatro Riachuelo de Natal el domingo 20 de diciembre de 2026 a las 22 h, dentro del Projeto MPB84; entradas desde R$ 150. Por qué importa: es uno de los grandes conciertos del verano del RN, buena excusa para alargar el viaje al litoral norte."
+      "pt": "O festival gastronômico segue até 12 de dezembro em São Miguel do Gostoso e, na sexta e no sábado, tem shows a partir das 18h, com Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Por que importa: é o fim de semana perfeito para conhecer a cidade antes da alta temporada.",
+      "it": "Il festival gastronomico prosegue fino al 12 dicembre a São Miguel do Gostoso e venerdì e sabato offre concerti dalle 18 con Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo e DJ Galix. Perché conta: è il fine settimana ideale per scoprire la città prima dell’alta stagione.",
+      "en": "The food festival runs until 12 December in São Miguel do Gostoso, with shows from 6 pm on Friday and Saturday featuring Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo and DJ Galix. Why it matters: it is the ideal weekend to discover the town before high season.",
+      "fr": "Le festival gastronomique se poursuit jusqu’au 12 décembre à São Miguel do Gostoso, avec des concerts vendredi et samedi dès 18 h : Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo et DJ Galix. Pourquoi c’est important : le week-end idéal pour découvrir la ville avant la haute saison.",
+      "de": "Das Gastrofestival läuft bis 12. Dezember in São Miguel do Gostoso; Freitag und Samstag gibt es ab 18 Uhr Konzerte mit Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo und DJ Galix. Warum es zählt: das ideale Wochenende, um den Ort vor der Hochsaison zu entdecken.",
+      "es": "El festival gastronómico sigue hasta el 12 de diciembre en São Miguel do Gostoso, con conciertos el viernes y el sábado desde las 18 h: Dani Cruz, Sueldo Soares, Diogo das Virgens, Segunda do Vagabundo y DJ Galix. Por qué importa: el fin de semana ideal para conocer la ciudad antes de la temporada alta."
+     }
+    },
+    {
+     "url": "https://portaln10.com.br/cultura/elba-ramalho-concerto-natal-catedral-sesi-big-band-359290/",
+     "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
+     "src": "Portal N10",
+     "t": {
+      "pt": "Elba Ramalho canta na Catedral de Natal nesta quinta (10), de graça",
+      "it": "Elba Ramalho canta gratis nella Cattedrale di Natal giovedì (10)",
+      "en": "Elba Ramalho sings free at Natal Cathedral this Thursday (10)",
+      "fr": "Elba Ramalho en concert gratuit à la cathédrale de Natal jeudi (10)",
+      "de": "Elba Ramalho singt am Donnerstag (10.) gratis in der Kathedrale von Natal",
+      "es": "Elba Ramalho canta gratis en la Catedral de Natal este jueves (10)"
+     },
+     "s": {
+      "pt": "Às 19h, a cantora se apresenta com a Orquestra SESI Big Band em concerto natalino. Os ingressos para a parte interna esgotaram, mas um telão na área externa vai transmitir o show. Por que importa: é um dos grandes programas gratuitos deste fim de ano na capital potiguar.",
+      "it": "Alle 19 la cantante si esibisce con l’orchestra SESI Big Band in un concerto di Natale. I posti all’interno sono esauriti, ma un maxischermo all’esterno trasmetterà lo spettacolo. Perché conta: è uno dei grandi appuntamenti gratuiti di fine anno nella capitale del RN.",
+      "en": "At 7 pm the singer performs a Christmas concert with the SESI Big Band orchestra. Indoor tickets are gone, but a big screen outside will broadcast the show. Why it matters: it is one of the season’s top free events in the state capital.",
+      "fr": "À 19 h, la chanteuse donne un concert de Noël avec l’orchestre SESI Big Band. Les places à l’intérieur sont épuisées, mais un écran géant retransmettra le spectacle dehors. Pourquoi c’est important : l’un des grands rendez-vous gratuits de fin d’année dans la capitale du RN.",
+      "de": "Um 19 Uhr gibt die Sängerin mit der SESI Big Band ein Weihnachtskonzert. Die Plätze drinnen sind vergeben, draußen überträgt eine Großleinwand. Warum es zählt: eines der großen Gratis-Highlights zum Jahresende in der Hauptstadt des RN.",
+      "es": "A las 19 h la cantante ofrece un concierto navideño con la orquesta SESI Big Band. Las entradas para el interior se agotaron, pero una pantalla exterior emitirá el show. Por qué importa: es uno de los grandes planes gratuitos del fin de año en la capital potiguar."
+     }
+    },
+    {
+     "url": "https://agorarn.com.br/natal/decoracao-natalina-natal-28-pontos-regioes/",
+     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
+     "src": "Agora RN",
+     "t": {
+      "pt": "Natal ilumina 28 pontos e tem árvore de 110 metros em Mirassol",
+      "it": "Natal si illumina in 28 punti, con un albero di 110 metri a Mirassol",
+      "en": "Natal lights up 28 spots, with a 110-metre tree in Mirassol",
+      "fr": "Natal illumine 28 sites, avec un sapin de 110 mètres à Mirassol",
+      "de": "Natal erleuchtet 28 Orte – mit 110-Meter-Baum in Mirassol",
+      "es": "Natal ilumina 28 puntos, con un árbol de 110 metros en Mirassol"
+     },
+     "s": {
+      "pt": "A decoração natalina se espalha pelas quatro regiões da capital, com três grandes polos: Zona Norte, Mirassol e Ponta Negra, onde há túnel de luz e Casa do Papai Noel. Por que importa: é um atrativo a mais para quem passa por Natal a caminho das praias do litoral norte.",
+      "it": "Le luminarie si estendono alle quattro zone della capitale, con tre poli principali: Zona Norte, Mirassol e Ponta Negra, tra tunnel di luci e casa di Babbo Natale. Perché conta: un’attrazione in più per chi passa da Natal diretto alle spiagge del litorale nord.",
+      "en": "Christmas decorations span all four areas of the capital, with three main hubs: Zona Norte, Mirassol and Ponta Negra, featuring light tunnels and Santa’s house. Why it matters: one more reason to stop in Natal on the way to the northern beaches.",
+      "fr": "Les décorations couvrent les quatre zones de la capitale, avec trois pôles : Zona Norte, Mirassol et Ponta Negra, entre tunnels lumineux et maison du Père Noël. Pourquoi c’est important : un attrait de plus pour qui passe par Natal vers les plages du littoral nord.",
+      "de": "Die Weihnachtsdekoration erstreckt sich über alle vier Stadtgebiete mit drei Zentren: Zona Norte, Mirassol und Ponta Negra, samt Lichttunnel und Weihnachtsmannhaus. Warum es zählt: ein Grund mehr für einen Stopp in Natal auf dem Weg zu den Nordstränden.",
+      "es": "La decoración navideña se extiende por las cuatro zonas de la capital, con tres polos: Zona Norte, Mirassol y Ponta Negra, con túnel de luz y casa de Papá Noel. Por qué importa: un atractivo más para quien pasa por Natal rumbo a las playas del litoral norte."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://portalleodias.com/famosos/ex-bbb-sarah-andrade-anuncia-gravidez-do-1o-filho-agora-a-nossa-maior-viagem-comeca",
-     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
-     "src": "Portal Leo Dias",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/07/taylor-swift-incinta-foto-virali-sul-web-scatenano-i-fan_ffa16a70-8399-4912-8d92-3a820cfc48d4.html",
+     "img": "https://images.unsplash.com/photo-1470229722913-7c0e2dbbafd3?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Ex-BBB Sarah Andrade anuncia gravidez do primeiro filho",
-      "it": "L’ex BBB Sarah Andrade annuncia la prima gravidanza",
-      "en": "Ex-BBB Sarah Andrade announces her first pregnancy",
-      "fr": "L’ex-BBB Sarah Andrade annonce sa première grossesse",
-      "de": "Ex-BBB Sarah Andrade erwartet ihr erstes Kind",
-      "es": "La ex-BBB Sarah Andrade anuncia su primer embarazo"
+      "pt": "Taylor Swift grávida? Fotos viralizam, mas nada foi confirmado",
+      "it": "Taylor Swift incinta? Le foto diventano virali, ma nessuna conferma",
+      "en": "Is Taylor Swift pregnant? Photos go viral, nothing confirmed",
+      "fr": "Taylor Swift enceinte ? Les photos deviennent virales, rien n’est confirmé",
+      "de": "Taylor Swift schwanger? Fotos gehen viral, nichts bestätigt",
+      "es": "¿Taylor Swift embarazada? Las fotos se viralizan, sin confirmación"
      },
      "s": {
-      "pt": "“Agora a nossa maior viagem começa”, escreveu a influenciadora ao anunciar a gravidez nesta segunda (7). O bebê é fruto da relação com o empresário francês Bruce Gervais. Por que importa: é um dos anúncios mais comentados do dia entre os ex-participantes do reality.",
-      "it": "“Ora inizia il nostro viaggio più grande”, ha scritto l’influencer annunciando la gravidanza lunedì (7). Il bambino nasce dalla relazione con l’imprenditore francese Bruce Gervais. Perché conta: è uno degli annunci più commentati del giorno tra gli ex concorrenti del reality.",
-      "en": "“Now our greatest journey begins,” the influencer wrote as she announced the pregnancy on Monday (7). The baby is from her relationship with French businessman Bruce Gervais. Why it matters: it is one of the day’s most talked-about announcements among the reality show’s alumni.",
-      "fr": "« Maintenant notre plus grand voyage commence », a écrit l’influenceuse en annonçant sa grossesse lundi (7). Le bébé est le fruit de sa relation avec l’entrepreneur français Bruce Gervais. Pourquoi c’est important : c’est l’une des annonces les plus commentées du jour parmi les anciens du reality.",
-      "de": "„Jetzt beginnt unsere größte Reise“, schrieb die Influencerin am Montag (7.) zur Schwangerschaft. Vater ist der französische Unternehmer Bruce Gervais. Warum es zählt: Eine der meistdiskutierten Nachrichten des Tages unter den Ex-Teilnehmern der Show.",
-      "es": "“Ahora comienza nuestro mayor viaje”, escribió la influencer al anunciar el embarazo el lunes (7). El bebé es fruto de su relación con el empresario francés Bruce Gervais. Por qué importa: es uno de los anuncios más comentados del día entre los exparticipantes del reality."
+      "pt": "Imagens da cantora em um gala e em um jogo dos Kansas City Chiefs alimentaram especulações, e as apostas on-line sobre o tema passaram de US$ 2,1 milhões. Por que importa: são só rumores, e Swift já criticou a obsessão da mídia com o corpo das mulheres famosas.",
+      "it": "Le immagini della popstar a un gala e a una partita dei Kansas City Chiefs hanno alimentato le voci, e le scommesse online hanno superato 2,1 milioni di dollari. Perché conta: per ora sono solo speculazioni, e Swift ha più volte criticato l’ossessione mediatica per il corpo delle donne famose.",
+      "en": "Images of the star at a gala and at a Kansas City Chiefs game fuelled speculation, and online betting on it passed US$2.1 million. Why it matters: it is only rumour so far, and Swift has criticised media obsession with famous women’s bodies.",
+      "fr": "Des images de la star lors d’un gala et à un match des Kansas City Chiefs ont nourri les rumeurs, et les paris en ligne ont dépassé 2,1 millions de dollars. Pourquoi c’est important : ce ne sont que des spéculations, et Swift a déjà dénoncé l’obsession médiatique pour le corps des femmes célèbres.",
+      "de": "Bilder der Sängerin bei einer Gala und einem Spiel der Kansas City Chiefs befeuern Spekulationen; Online-Wetten dazu überstiegen 2,1 Mio. Dollar. Warum es zählt: Es sind bisher nur Gerüchte, und Swift hat die Medienfixierung auf Frauenkörper mehrfach kritisiert.",
+      "es": "Imágenes de la cantante en una gala y en un partido de los Kansas City Chiefs alimentaron las especulaciones, y las apuestas en línea superaron los 2,1 millones de dólares. Por qué importa: de momento son solo rumores, y Swift ya ha criticado la obsesión mediática con el cuerpo de las famosas."
      }
     },
     {
-     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/filhos-de-meghan-markle-e-principe-harry-surpreendem-com-mensagem-de-natal-e-detalhe-chama-a-atencao.ghtml",
-     "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=70",
-     "src": "Vogue",
+     "url": "https://portalleodias.com/famosos/pedro-scooby-se-manifesta-apos-rumores-de-reconciliacao-com-cintia-dicker",
+     "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=70",
+     "src": "Portal LeoDias",
      "t": {
-      "pt": "Archie e Lilibet gravam mensagem de Natal no rádio de Meghan",
-      "it": "Archie e Lilibet registrano gli auguri di Natale alla radio di Meghan",
-      "en": "Archie and Lilibet record a Christmas message on Meghan’s radio show",
-      "fr": "Archie et Lilibet enregistrent un message de Noël dans l’émission de Meghan",
-      "de": "Archie und Lilibet senden Weihnachtsgrüße in Meghans Radiosendung",
-      "es": "Archie y Lilibet graban un mensaje de Navidad en el programa de Meghan"
+      "pt": "Pedro Scooby nega volta com Cintia Dicker: “Estamos bem amigos”",
+      "it": "Pedro Scooby nega il ritorno con Cintia Dicker: “Siamo buoni amici”",
+      "en": "Pedro Scooby denies reunion with Cintia Dicker: “We’re good friends”",
+      "fr": "Pedro Scooby dément les retrouvailles avec Cintia Dicker : « Nous sommes bons amis »",
+      "de": "Pedro Scooby dementiert Comeback mit Cintia Dicker: „Wir sind gute Freunde“",
+      "es": "Pedro Scooby niega la reconciliación con Cintia Dicker: “Somos buenos amigos”"
      },
      "s": {
-      "pt": "Meghan Markle comanda uma edição especial de Natal do programa Perfect Playlist, da rádio britânica Magic FM, com áudio de Harry e dos filhos Archie (7) e Lilibet (5). O sotaque americano das crianças encantou os britânicos. Por que importa: é uma rara aparição pública dos pequenos Sussex.",
-      "it": "Meghan Markle conduce un’edizione speciale di Natale di Perfect Playlist sulla radio britannica Magic FM, con un audio di Harry e dei figli Archie (7) e Lilibet (5). L’accento americano dei bambini ha conquistato i britannici. Perché conta: è una rara apparizione pubblica dei piccoli Sussex.",
-      "en": "Meghan Markle hosts a Christmas special of Perfect Playlist on British radio Magic FM, featuring audio from Harry and their children Archie (7) and Lilibet (5). The kids’ American accents charmed Britons. Why it matters: it is a rare public appearance by the young Sussexes.",
-      "fr": "Meghan Markle anime une édition spéciale de Noël de Perfect Playlist sur la radio britannique Magic FM, avec un message audio de Harry et de leurs enfants Archie (7 ans) et Lilibet (5 ans). Leur accent américain a charmé les Britanniques. Pourquoi c’est important : une rare apparition publique des petits Sussex.",
-      "de": "Meghan Markle moderiert eine Weihnachtsausgabe von Perfect Playlist beim britischen Sender Magic FM – mit Grüßen von Harry und den Kindern Archie (7) und Lilibet (5). Der amerikanische Akzent der Kinder begeisterte die Briten. Warum es zählt: ein seltener öffentlicher Auftritt der kleinen Sussexes.",
-      "es": "Meghan Markle presenta un especial navideño de Perfect Playlist en la radio británica Magic FM, con un audio de Harry y de sus hijos Archie (7) y Lilibet (5). El acento estadounidense de los niños encantó a los británicos. Por qué importa: es una rara aparición pública de los pequeños Sussex."
+      "pt": "Os rumores cresceram depois que o surfista publicou uma declaração no aniversário da modelo, mas ele disse ao colunista Lucas Pasin que os dois não estão voltando. Por que importa: o ex-casal, separado desde meados do ano, está entre os nomes mais comentados das redes.",
+      "it": "Le voci erano cresciute dopo il messaggio di auguri del surfista per il compleanno della modella, ma lui ha detto al giornalista Lucas Pasin che non stanno tornando insieme. Perché conta: l’ex coppia, separata da metà anno, è tra le più commentate sui social.",
+      "en": "Rumours grew after the surfer posted a birthday tribute to the model, but he told columnist Lucas Pasin they are not getting back together. Why it matters: the pair, split since mid-year, are among the most talked-about names online.",
+      "fr": "Les rumeurs ont enflé après son message d’anniversaire au mannequin, mais le surfeur a assuré au chroniqueur Lucas Pasin qu’ils ne se remettent pas ensemble. Pourquoi c’est important : l’ex-couple, séparé depuis le milieu de l’année, est très commenté sur les réseaux.",
+      "de": "Die Gerüchte wuchsen nach seinem Geburtstagsgruß an das Model, doch der Surfer sagte dem Kolumnisten Lucas Pasin, sie kämen nicht wieder zusammen. Warum es zählt: Das seit Jahresmitte getrennte Paar ist in den Netzwerken ein großes Thema.",
+      "es": "Los rumores crecieron tras su mensaje de cumpleaños a la modelo, pero el surfista dijo al columnista Lucas Pasin que no están volviendo. Por qué importa: la expareja, separada desde mediados de año, es de las más comentadas en redes."
      }
     },
     {
-     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/larissa-gloor-anuncia-noivado-com-gil-coelho.ghtml",
-     "img": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=70",
-     "src": "Glamour",
+     "url": "https://www.ansa.it/sito/notizie/sport/2026/12/08/a-mariah-carey-linno-nazionale-usa-al-super-bowl_3fdf47ec-0084-4b3b-bc7d-3b53843918c4.html",
+     "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Larissa Gloor fica noiva de Gil Coelho em pedido na praia",
-      "it": "Larissa Gloor si fidanza con Gil Coelho: proposta in spiaggia",
-      "en": "Larissa Gloor gets engaged to Gil Coelho in a beach proposal",
-      "fr": "Larissa Gloor se fiance à Gil Coelho lors d’une demande à la plage",
-      "de": "Larissa Gloor verlobt sich mit Gil Coelho – Antrag am Strand",
-      "es": "Larissa Gloor se compromete con Gil Coelho en una pedida en la playa"
+      "pt": "Mariah Carey vai cantar o hino dos EUA no Super Bowl 2027",
+      "it": "Mariah Carey canterà l’inno USA al Super Bowl 2027",
+      "en": "Mariah Carey to sing the US anthem at the 2027 Super Bowl",
+      "fr": "Mariah Carey chantera l’hymne américain au Super Bowl 2027",
+      "de": "Mariah Carey singt die US-Hymne beim Super Bowl 2027",
+      "es": "Mariah Carey cantará el himno de EE. UU. en el Super Bowl 2027"
      },
      "s": {
-      "pt": "“Vou casar com o amor da minha vida”, publicou a atriz e influenciadora no domingo (6), com fotos do pedido feito à beira-mar. O casal teve a filha Serena em 22 de agosto. Por que importa: uma das histórias de amor mais seguidas das redes ganha agora um casamento à vista.",
-      "it": "“Sposerò l’amore della mia vita”, ha scritto l’attrice e influencer domenica (6), con le foto della proposta in riva al mare. La coppia ha avuto la figlia Serena il 22 agosto. Perché conta: una delle storie d’amore più seguite sui social ora ha un matrimonio all’orizzonte.",
-      "en": "“I’m going to marry the love of my life,” the actress and influencer posted on Sunday (6), with photos of the seaside proposal. The couple welcomed daughter Serena on 22 August. Why it matters: one of social media’s most-followed love stories now has a wedding in sight.",
-      "fr": "« Je vais épouser l’amour de ma vie », a publié l’actrice et influenceuse dimanche (6), avec les photos de la demande en bord de mer. Le couple a accueilli sa fille Serena le 22 août. Pourquoi c’est important : l’une des histoires d’amour les plus suivies des réseaux a désormais un mariage en vue.",
-      "de": "„Ich werde die Liebe meines Lebens heiraten“, schrieb die Schauspielerin und Influencerin am Sonntag (6.) mit Fotos des Antrags am Meer. Tochter Serena kam am 22. August zur Welt. Warum es zählt: Eine der meistverfolgten Liebesgeschichten im Netz steuert auf eine Hochzeit zu.",
-      "es": "“Me voy a casar con el amor de mi vida”, publicó la actriz e influencer el domingo (6), con fotos de la pedida junto al mar. La pareja tuvo a su hija Serena el 22 de agosto. Por qué importa: una de las historias de amor más seguidas en redes ya tiene boda a la vista."
+      "pt": "O jogo será em 14 de fevereiro de 2027, no SoFi Stadium, perto de Los Angeles, com Jay-Z no show do intervalo. O anúncio saiu horas depois de “All I Want for Christmas Is You” voltar ao topo da Billboard. Por que importa: é o maior palco da TV americana.",
+      "it": "La partita si giocherà il 14 febbraio 2027 al SoFi Stadium, vicino a Los Angeles, con Jay-Z nello show dell’intervallo. L’annuncio è arrivato poche ore dopo il ritorno di “All I Want for Christmas Is You” in testa a Billboard. Perché conta: è il palco più seguito della tv americana.",
+      "en": "The game is on 14 February 2027 at SoFi Stadium near Los Angeles, with Jay-Z headlining halftime. The news came hours after “All I Want for Christmas Is You” returned to No. 1 on Billboard. Why it matters: it is American TV’s biggest stage.",
+      "fr": "Le match aura lieu le 14 février 2027 au SoFi Stadium, près de Los Angeles, avec Jay-Z à la mi-temps. L’annonce est tombée quelques heures après le retour de « All I Want for Christmas Is You » en tête du Billboard. Pourquoi c’est important : c’est la plus grande scène de la télé américaine.",
+      "de": "Das Spiel steigt am 14. Februar 2027 im SoFi Stadium bei Los Angeles, mit Jay-Z in der Halbzeitshow. Die Ankündigung kam Stunden nach der Rückkehr von „All I Want for Christmas Is You“ an die Billboard-Spitze. Warum es zählt: die größte Bühne des US-Fernsehens.",
+      "es": "El partido será el 14 de febrero de 2027 en el SoFi Stadium, junto a Los Ángeles, con Jay-Z en el descanso. El anuncio llegó horas después de que “All I Want for Christmas Is You” volviera al número uno de Billboard. Por qué importa: es el mayor escaparate de la tele estadounidense."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/cultura/teatro/2026/12/07/la-scala-inaugura-con-verdi-e-lotello-inizia-lera-chung_d53a99ce-cbde-4cd4-889a-824ac2e67723.html",
-     "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
-     "src": "ANSA",
-     "t": {
-      "pt": "Itália: Scala abre a temporada com “Otello”, de Verdi, e começa a era Chung",
-      "it": "La Scala inaugura con l’“Otello” di Verdi: inizia l’era Chung",
-      "en": "Italy: La Scala opens its season with Verdi’s “Otello” as the Chung era begins",
-      "fr": "Italie : la Scala ouvre sa saison avec « Otello » de Verdi, début de l’ère Chung",
-      "de": "Italien: Die Scala eröffnet mit Verdis „Otello“ – die Ära Chung beginnt",
-      "es": "Italia: La Scala abre la temporada con “Otello” de Verdi y empieza la era Chung"
-     },
-     "s": {
-      "pt": "Na tradicional estreia de 7 de dezembro, dia de Santo Ambrósio, o teatro de Milão abriu a temporada com “Otello”, primeira inauguração do maestro Myung-Whun Chung como diretor musical; Liliana Segre foi recebida com aplausos. Por que importa: a “Prima” é o maior evento cultural e mundano do ano na Itália.",
-      "it": "Nella tradizionale Prima del 7 dicembre, giorno di Sant’Ambrogio, il teatro milanese ha aperto la stagione con l’“Otello”, prima inaugurazione del maestro Myung-Whun Chung da direttore musicale; un applauso ha accolto Liliana Segre. Perché conta: la Prima è il maggiore evento culturale e mondano dell’anno in Italia.",
-      "en": "At the traditional 7 December premiere, the feast of Saint Ambrose, the Milan house opened its season with “Otello”, the first opening night for Myung-Whun Chung as music director; Liliana Segre was welcomed with applause. Why it matters: the “Prima” is Italy’s biggest cultural and society event of the year.",
-      "fr": "Lors de la traditionnelle première du 7 décembre, jour de la Saint-Ambroise, le théâtre milanais a ouvert sa saison avec « Otello », première inauguration de Myung-Whun Chung comme directeur musical ; Liliana Segre a été accueillie par des applaudissements. Pourquoi c’est important : la « Prima » est le plus grand événement culturel et mondain de l’année en Italie.",
-      "de": "Bei der traditionellen Premiere am 7. Dezember, dem Tag des heiligen Ambrosius, eröffnete das Mailänder Haus die Saison mit „Otello“ – die erste Eröffnung von Myung-Whun Chung als Musikdirektor; Liliana Segre wurde mit Applaus empfangen. Warum es zählt: Die „Prima“ ist Italiens größtes Kultur- und Gesellschaftsereignis des Jahres.",
-      "es": "En el tradicional estreno del 7 de diciembre, día de San Ambrosio, el teatro de Milán abrió la temporada con “Otello”, primera inauguración de Myung-Whun Chung como director musical; Liliana Segre fue recibida con aplausos. Por qué importa: la “Prima” es el mayor acontecimiento cultural y social del año en Italia."
-     }
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/cremlino-non-sono-previsti-altri-negoziati-con-kiev-entro-la-fine_3d0eefe3-da87-4763-bceb-bc9ee8cbec43.html",
-     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
-     "src": "ANSA",
-     "t": {
-      "pt": "Kremlin: sem novas negociações com Kiev até o fim do ano",
-      "it": "Cremlino: nessun altro negoziato con Kiev entro fine anno",
-      "en": "Kremlin: no further talks with Kyiv before year-end",
-      "fr": "Kremlin : pas d’autres négociations avec Kiev d’ici la fin de l’année",
-      "de": "Kreml: Keine weiteren Verhandlungen mit Kiew bis Jahresende",
-      "es": "Kremlin: no habrá más negociaciones con Kiev antes de fin de año"
-     },
-     "s": {
-      "pt": "Moscou disse nesta segunda (7) que não há novas rodadas de negociação previstas com a Ucrânia em 2026. Em Londres, Zelensky afirmou que a Rússia “nunca esteve tão fraca no campo de batalha em anos”. Por que importa: a paz fica para 2027, com reflexos em energia, grãos e mercados.",
-      "it": "Mosca ha detto lunedì (7) che non sono previsti nuovi round negoziali con l’Ucraina nel 2026. A Londra Zelensky ha affermato che la Russia “non è mai stata così debole sul campo da anni”. Perché conta: la pace slitta al 2027, con riflessi su energia, grano e mercati.",
-      "en": "Moscow said on Monday (7) that no new rounds of talks with Ukraine are planned in 2026. In London, Zelensky said Russia has “never been so weak on the battlefield in years”. Why it matters: peace slips into 2027, with knock-on effects for energy, grain and markets.",
-      "fr": "Moscou a déclaré lundi (7) qu’aucun nouveau cycle de négociations avec l’Ukraine n’est prévu en 2026. À Londres, Zelensky a affirmé que la Russie « n’a jamais été aussi faible sur le terrain depuis des années ». Pourquoi c’est important : la paix est repoussée à 2027, avec des effets sur l’énergie, les céréales et les marchés.",
-      "de": "Moskau erklärte am Montag (7.), dass 2026 keine weiteren Verhandlungsrunden mit der Ukraine geplant seien. In London sagte Selenskyj, Russland sei „seit Jahren nicht so schwach auf dem Schlachtfeld“ gewesen. Warum es zählt: Frieden rückt ins Jahr 2027 – mit Folgen für Energie, Getreide und Märkte.",
-      "es": "Moscú dijo el lunes (7) que no hay nuevas rondas de negociación previstas con Ucrania en 2026. En Londres, Zelenski afirmó que Rusia “nunca ha estado tan débil en el campo de batalla en años”. Por qué importa: la paz se aplaza a 2027, con efectos en energía, granos y mercados."
-     }
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/07/lo-speaker-della-knesset-annuncera-oggi-il-nuovo-governo-israeliano-la-fiducia-entro_e5d53e8d-b7b4-4bef-8fd6-3c1a4044e4d0.html",
+     "url": "https://www.ansa.it/sito/notizie/mondo/nordamerica/2026/12/08/hegseth-prepara-stop-aiuti-ucraina-e-ritiro-truppe-da-europa-in-caso-di-shutdown_f49993f0-03ea-4a4e-95bc-0fb6ceb198f9.html",
      "img": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Israel terá novo governo de Eisenkot; voto de confiança nesta semana",
-      "it": "Israele, nasce il governo Eisenkot: la fiducia entro la settimana",
-      "en": "Israel set for new Eisenkot government; confidence vote this week",
-      "fr": "Israël : nouveau gouvernement Eisenkot, vote de confiance cette semaine",
-      "de": "Israel: Neue Regierung Eisenkot, Vertrauensvotum noch diese Woche",
-      "es": "Israel tendrá nuevo gobierno de Eisenkot; voto de confianza esta semana"
+      "pt": "WSJ: Pentágono prepara corte de ajuda à Ucrânia se houver shutdown",
+      "it": "Wsj: il Pentagono prepara lo stop agli aiuti a Kiev in caso di shutdown",
+      "en": "WSJ: Pentagon drafts halt to Ukraine aid in case of shutdown",
+      "fr": "WSJ : le Pentagone prépare l’arrêt de l’aide à l’Ukraine en cas de shutdown",
+      "de": "WSJ: Pentagon plant Stopp der Ukraine-Hilfe bei Shutdown",
+      "es": "WSJ: el Pentágono prepara cortar la ayuda a Ucrania si hay cierre"
      },
      "s": {
-      "pt": "O presidente do Knesset anuncia nesta segunda (7) o novo governo israeliano liderado por Gadi Eisenkot, com voto de confiança previsto até o fim da semana. Teerã disse que, para o Irã, “nada muda”. Por que importa: a troca de comando pode redefinir a guerra com o Irã e a diplomacia no Oriente Médio.",
-      "it": "Lo speaker della Knesset annuncia lunedì (7) il nuovo governo israeliano guidato da Gadi Eisenkot, con la fiducia attesa entro la settimana. Teheran: “Per noi non cambia nulla”. Perché conta: il cambio al vertice può ridisegnare la guerra con l’Iran e la diplomazia in Medio Oriente.",
-      "en": "The Knesset speaker announces on Monday (7) Israel’s new government led by Gadi Eisenkot, with a confidence vote expected by the end of the week. Tehran said “nothing changes” for Iran. Why it matters: the change at the top could reshape the war with Iran and Middle East diplomacy.",
-      "fr": "Le président de la Knesset annonce lundi (7) le nouveau gouvernement israélien dirigé par Gadi Eisenkot, avec un vote de confiance attendu d’ici la fin de la semaine. Téhéran : « Pour nous, rien ne change ». Pourquoi c’est important : ce changement peut redessiner la guerre avec l’Iran et la diplomatie au Moyen-Orient.",
-      "de": "Der Knesset-Sprecher verkündet am Montag (7.) die neue israelische Regierung unter Gadi Eisenkot; das Vertrauensvotum soll bis Ende der Woche folgen. Teheran: „Für uns ändert sich nichts.“ Warum es zählt: Der Führungswechsel kann den Krieg mit Iran und die Nahost-Diplomatie neu ordnen.",
-      "es": "El presidente de la Knéset anuncia el lunes (7) el nuevo gobierno israelí encabezado por Gadi Eisenkot, con voto de confianza previsto antes del fin de semana. Teherán: “Para nosotros nada cambia”. Por qué importa: el relevo puede redefinir la guerra con Irán y la diplomacia en Oriente Medio."
+      "pt": "Segundo um rascunho visto pelo Wall Street Journal, Pete Hegseth suspenderia o apoio a Kiev e retiraria tropas da Europa se o Congresso não aprovar o orçamento até sexta (11). Por que importa: a medida é vista como pressão sobre o Congresso, mas afetaria diretamente a segurança europeia.",
+      "it": "Secondo una bozza vista dal Wall Street Journal, Pete Hegseth sospenderebbe il sostegno a Kiev e ritirerebbe truppe dall’Europa se il Congresso non approverà il bilancio entro venerdì (11). Perché conta: la mossa serve a premere sul Congresso, ma toccherebbe direttamente la sicurezza europea.",
+      "en": "According to a draft seen by the Wall Street Journal, Pete Hegseth would halt support for Kyiv and pull troops from Europe if Congress fails to pass a budget by Friday (11). Why it matters: it is seen as pressure on Congress, but would hit European security directly.",
+      "fr": "Selon un projet consulté par le Wall Street Journal, Pete Hegseth suspendrait le soutien à Kiev et retirerait des troupes d’Europe faute d’accord budgétaire d’ici vendredi (11). Pourquoi c’est important : une pression sur le Congrès, mais qui toucherait directement la sécurité européenne.",
+      "de": "Laut einem dem Wall Street Journal vorliegenden Entwurf würde Pete Hegseth die Hilfe für Kiew stoppen und Truppen aus Europa abziehen, falls der Kongress bis Freitag (11.) keinen Haushalt beschließt. Warum es zählt: Druckmittel gegen den Kongress – mit direkten Folgen für Europas Sicherheit.",
+      "es": "Según un borrador visto por el Wall Street Journal, Pete Hegseth suspendería el apoyo a Kiev y retiraría tropas de Europa si el Congreso no aprueba el presupuesto antes del viernes (11). Por qué importa: es presión sobre el Congreso, pero afectaría directamente a la seguridad europea."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/07/stellantis-a-mirafiori-da-gennaio-un-solo-turno-e-330-interinali-non-confermati_1a4fc286-291b-4dff-8c86-a6d65f46bc9a.html",
+     "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Itália: Stellantis reduz Mirafiori a um turno e dispensa 330 jovens",
+      "it": "Stellantis, a Mirafiori un solo turno: 330 giovani interinali a casa",
+      "en": "Italy: Stellantis cuts Mirafiori to one shift, drops 330 young temps",
+      "fr": "Italie : Stellantis réduit Mirafiori à une équipe et écarte 330 jeunes",
+      "de": "Italien: Stellantis fährt Mirafiori auf eine Schicht, 330 Leiharbeiter gehen",
+      "es": "Italia: Stellantis deja Mirafiori en un turno y prescinde de 330 jóvenes"
+     },
+     "s": {
+      "pt": "A partir de janeiro, a fábrica de Turim que produz o Fiat 500 terá um só turno, e os contratos de 330 temporários com menos de 30 anos não serão renovados. A Moody’s rebaixou a perspectiva do grupo para negativa. Por que importa: é um alerta para a indústria automotiva europeia.",
+      "it": "Da gennaio lo stabilimento torinese della 500 lavorerà su un solo turno e i contratti di 330 interinali under 30 non saranno confermati. Moody’s ha abbassato l’outlook del gruppo a negativo. Perché conta: è un campanello d’allarme per tutta l’auto europea.",
+      "en": "From January the Turin plant that builds the Fiat 500 will run a single shift, and contracts for 330 temporary workers under 30 will not be renewed. Moody’s cut the group’s outlook to negative. Why it matters: a warning sign for Europe’s car industry.",
+      "fr": "Dès janvier, l’usine turinoise de la Fiat 500 passera à une seule équipe et les contrats de 330 intérimaires de moins de 30 ans ne seront pas reconduits. Moody’s a abaissé la perspective du groupe à négative. Pourquoi c’est important : une alerte pour l’auto européenne.",
+      "de": "Ab Januar läuft im Turiner Werk des Fiat 500 nur noch eine Schicht, die Verträge von 330 Leiharbeitern unter 30 enden. Moody’s senkte den Ausblick auf negativ. Warum es zählt: ein Warnsignal für Europas Autoindustrie.",
+      "es": "Desde enero, la planta de Turín que fabrica el Fiat 500 tendrá un solo turno y no se renovarán los contratos de 330 temporales menores de 30 años. Moody’s rebajó la perspectiva del grupo a negativa. Por qué importa: una alerta para el automóvil europeo."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/07/stonehenge-apre-alle-nozze-prime-cerimonie-tra-i-megaliti-nel-2027_dff132be-d700-4783-9f17-cf9f202b3b81.html",
+     "img": "https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Stonehenge passa a receber casamentos a partir de 2027",
+      "it": "Stonehenge apre alle nozze: le prime tra i megaliti nel 2027",
+      "en": "Stonehenge opens to weddings from 2027",
+      "fr": "Stonehenge ouvre aux mariages à partir de 2027",
+      "de": "Heiraten in Stonehenge: ab 2027 möglich",
+      "es": "Stonehenge se abre a las bodas a partir de 2027"
+     },
+     "s": {
+      "pt": "O monumento ganhou licença para cerimônias civis: serão só quatro datas em 2027, com até 30 convidados, por £ 12.945 mais impostos. Reservas abrem em janeiro. Por que importa: a renda ajuda a conservar mais de 400 monumentos históricos ingleses.",
+      "it": "Il sito ha ottenuto la licenza per le cerimonie civili: solo quattro date nel 2027, con al massimo 30 invitati, a 12.945 sterline più Iva. Prenotazioni da gennaio. Perché conta: i ricavi sostengono la tutela di oltre 400 monumenti storici inglesi.",
+      "en": "The site is now licensed for civil ceremonies: just four dates in 2027, up to 30 guests, at £12,945 plus VAT. Bookings open in January. Why it matters: the income helps protect more than 400 historic English sites.",
+      "fr": "Le site a obtenu l’autorisation d’accueillir des mariages civils : seulement quatre dates en 2027, 30 invités maximum, pour 12 945 £ hors taxes. Réservations dès janvier. Pourquoi c’est important : les recettes protègent plus de 400 monuments anglais.",
+      "de": "Die Stätte darf nun Ziviltrauungen ausrichten: nur vier Termine 2027, höchstens 30 Gäste, 12.945 Pfund plus Steuer. Buchungen ab Januar. Warum es zählt: Die Einnahmen schützen über 400 historische Stätten in England.",
+      "es": "El monumento obtuvo licencia para bodas civiles: solo cuatro fechas en 2027, hasta 30 invitados, por 12.945 libras más IVA. Reservas desde enero. Por qué importa: los ingresos ayudan a conservar más de 400 monumentos ingleses."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/estilista-exibe-fotos-ineditas-de-bruna-marquezine-no-desfile-da-chanel-em-roma-na-italia.ghtml",
-     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "Vogue",
-     "t": {
-      "pt": "Bruna Marquezine brilha no desfile Métiers d’Art da Chanel em Roma",
-      "it": "Bruna Marquezine brilla alla sfilata Métiers d’Art di Chanel a Roma",
-      "en": "Bruna Marquezine shines at Chanel’s Métiers d’Art show in Rome",
-      "fr": "Bruna Marquezine brille au défilé Métiers d’Art de Chanel à Rome",
-      "de": "Bruna Marquezine glänzt bei Chanels Métiers-d’Art-Schau in Rom",
-      "es": "Bruna Marquezine brilla en el desfile Métiers d’Art de Chanel en Roma"
-     },
-     "s": {
-      "pt": "A stylist Dani Michelle mostrou fotos inéditas da atriz no desfile de 2 de dezembro, em Roma: conjunto preto em trama vazada, transparência e bordados florais. Por que importa: a presença brasileira na fila A da Chanel reforça o peso do país no mercado de luxo.",
-      "it": "La stylist Dani Michelle ha mostrato foto inedite dell’attrice alla sfilata del 2 dicembre a Roma: completo nero traforato, trasparenze e ricami floreali. Perché conta: la presenza brasiliana in prima fila da Chanel conferma il peso del Paese nel lusso.",
-      "en": "Stylist Dani Michelle shared unseen photos of the actress at the 2 December show in Rome: a black openwork set, sheer layers and floral embroidery. Why it matters: a Brazilian in Chanel’s front row underlines the country’s weight in luxury.",
-      "fr": "La styliste Dani Michelle a dévoilé des photos inédites de l’actrice au défilé du 2 décembre à Rome : ensemble noir ajouré, transparences et broderies florales. Pourquoi c’est important : une Brésilienne au premier rang de Chanel confirme le poids du pays dans le luxe.",
-      "de": "Stylistin Dani Michelle zeigte unveröffentlichte Fotos der Schauspielerin von der Schau am 2. Dezember in Rom: schwarzes Lochmuster-Set, Transparenz und Blumenstickerei. Warum es zählt: Eine Brasilianerin in Chanels erster Reihe unterstreicht das Gewicht des Landes im Luxusmarkt.",
-      "es": "La estilista Dani Michelle mostró fotos inéditas de la actriz en el desfile del 2 de diciembre en Roma: conjunto negro calado, transparencias y bordados florales. Por qué importa: una brasileña en la primera fila de Chanel refuerza el peso del país en el lujo."
-     }
-    },
-    {
-     "url": "https://vogue.globo.com/moda/noticia/2026/12/da-dior-a-charli-xcx-a-sobreposicao-de-colares-esta-de-volta.ghtml",
-     "img": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=600&q=70",
-     "src": "Vogue",
-     "t": {
-      "pt": "Da Dior a Charli XCX: a sobreposição de colares está de volta",
-      "it": "Da Dior a Charli XCX: tornano le collane sovrapposte",
-      "en": "From Dior to Charli XCX: layered necklaces are back",
-      "fr": "De Dior à Charli XCX : les colliers superposés font leur retour",
-      "de": "Von Dior bis Charli XCX: Lagen-Ketten sind zurück",
-      "es": "De Dior a Charli XCX: vuelve la superposición de collares"
-     },
-     "s": {
-      "pt": "Passarelas e celebridades recuperam o hábito de usar vários colares juntos, misturando comprimentos e materiais. Por que importa: é o acessório mais fácil para atualizar o look das festas de fim de ano sem trocar o guarda-roupa.",
-      "it": "Passerelle e celebrità riscoprono l’abitudine di indossare più collane insieme, mescolando lunghezze e materiali. Perché conta: è l’accessorio più semplice per aggiornare il look delle feste senza rifare il guardaroba.",
-      "en": "Runways and celebrities are reviving the habit of wearing several necklaces at once, mixing lengths and materials. Why it matters: it is the easiest accessory to refresh a holiday look without overhauling the wardrobe.",
-      "fr": "Défilés et célébrités remettent au goût du jour les colliers portés ensemble, en mêlant longueurs et matières. Pourquoi c’est important : c’est l’accessoire le plus simple pour actualiser sa tenue des fêtes sans changer de garde-robe.",
-      "de": "Laufstege und Stars tragen wieder mehrere Ketten zugleich und mischen Längen und Materialien. Warum es zählt: Das einfachste Accessoire, um den Festtags-Look ohne neue Garderobe aufzufrischen.",
-      "es": "Pasarelas y celebridades recuperan la costumbre de llevar varios collares a la vez, mezclando largos y materiales. Por qué importa: es el accesorio más fácil para renovar el look de las fiestas sin cambiar de armario."
-     }
-    },
-    {
-     "url": "https://glamour.globo.com/beleza/noticia/2026/12/da-onca-ao-tigre-o-animal-print-e-a-estampa-da-vez-nas-unhas.ghtml",
+     "url": "https://glamour.globo.com/beleza/noticia/2026/12/da-maquiagem-as-unhas-dior-elege-o-dourado-como-o-tom-da-temporada.ghtml",
      "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
      "src": "Glamour",
      "t": {
-      "pt": "Da onça ao tigre: animal print é a estampa da vez nas unhas",
-      "it": "Dal leopardo alla tigre: l’animalier è la fantasia del momento sulle unghie",
-      "en": "From leopard to tiger: animal print is the nail trend of the moment",
-      "fr": "Du léopard au tigre : l’imprimé animal s’impose sur les ongles",
-      "de": "Vom Leoparden zum Tiger: Animal Print ist der Nageltrend der Stunde",
-      "es": "Del jaguar al tigre: el animal print es la tendencia en uñas"
+      "pt": "Dior elege o dourado como o tom das festas",
+      "it": "Dior sceglie l’oro come colore delle feste",
+      "en": "Dior makes gold the shade of the festive season",
+      "fr": "Dior sacre le doré pour les fêtes",
+      "de": "Dior macht Gold zur Festtagsfarbe",
+      "es": "Dior corona el dorado para las fiestas"
      },
      "s": {
-      "pt": "Com o maximalismo de volta depois do quiet luxury, as estampas animais chegam às unhas, de zebra ao padrão “Bambi”, adotadas por Dua Lipa, Hailey Bieber e Sabrina Sato. Por que importa: a tendência das passarelas de Dolce & Gabbana e Celine vira a manicure do verão.",
-      "it": "Con il ritorno del massimalismo dopo il quiet luxury, l’animalier arriva sulle unghie, dalla zebra al motivo “Bambi”, scelto da Dua Lipa, Hailey Bieber e Sabrina Sato. Perché conta: la tendenza delle passerelle di Dolce & Gabbana e Celine diventa la manicure dell’estate.",
-      "en": "With maximalism back after quiet luxury, animal prints reach nails — from zebra to the “Bambi” pattern — worn by Dua Lipa, Hailey Bieber and Sabrina Sato. Why it matters: the Dolce & Gabbana and Celine runway trend becomes summer’s manicure.",
-      "fr": "Avec le retour du maximalisme après le quiet luxury, l’imprimé animal gagne les ongles, du zèbre au motif « Bambi », adopté par Dua Lipa, Hailey Bieber et Sabrina Sato. Pourquoi c’est important : la tendance des défilés Dolce & Gabbana et Celine devient la manucure de l’été.",
-      "de": "Mit der Rückkehr des Maximalismus nach Quiet Luxury erobern Tiermuster die Nägel – von Zebra bis zum „Bambi“-Muster, getragen von Dua Lipa, Hailey Bieber und Sabrina Sato. Warum es zählt: Der Laufstegtrend von Dolce & Gabbana und Celine wird zur Sommer-Maniküre.",
-      "es": "Con el regreso del maximalismo tras el quiet luxury, el animal print llega a las uñas, de la cebra al patrón “Bambi”, adoptado por Dua Lipa, Hailey Bieber y Sabrina Sato. Por qué importa: la tendencia de las pasarelas de Dolce & Gabbana y Celine se convierte en la manicura del verano."
+      "pt": "No desfile pre-fall 2027, na biblioteca do Trinity College, em Dublin, o metalizado apareceu nos olhos, na testa e nas unhas das modelos. Por que importa: é uma inspiração pronta para a maquiagem de Natal e Réveillon.",
+      "it": "Nella sfilata pre-fall 2027 alla biblioteca del Trinity College di Dublino il metallizzato ha illuminato occhi, fronte e unghie delle modelle. Perché conta: un’ispirazione pronta per il trucco di Natale e Capodanno.",
+      "en": "At the pre-fall 2027 show in Trinity College’s library in Dublin, metallic gold lit up models’ eyes, foreheads and nails. Why it matters: ready-made inspiration for Christmas and New Year make-up.",
+      "fr": "Au défilé pre-fall 2027, dans la bibliothèque du Trinity College à Dublin, le métallisé a illuminé yeux, fronts et ongles. Pourquoi c’est important : une inspiration toute prête pour le maquillage des fêtes.",
+      "de": "Bei der Pre-Fall-Schau 2027 in der Bibliothek des Trinity College Dublin glänzte Gold auf Augen, Stirn und Nägeln. Warum es zählt: fertige Inspiration für Weihnachts- und Silvester-Make-up.",
+      "es": "En el desfile pre-fall 2027, en la biblioteca del Trinity College de Dublín, el metalizado brilló en ojos, frente y uñas. Por qué importa: inspiración lista para el maquillaje de Navidad y Fin de Año."
+     }
+    },
+    {
+     "url": "https://vogue.globo.com/lifestyle/noticia/2026/12/icone-de-miami-hotel-delano-reabre-apos-renovacao-com-pecas-de-dali-e-dois-novos-restaurantes.ghtml",
+     "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
+     "src": "Vogue",
+     "t": {
+      "pt": "Ícone de Miami, hotel Delano reabre após reforma de US$ 100 milhões",
+      "it": "Miami, riapre l’hotel Delano dopo lavori da 100 milioni di dollari",
+      "en": "Miami icon Delano reopens after a US$100 million makeover",
+      "fr": "À Miami, l’hôtel Delano rouvre après 100 millions de dollars de travaux",
+      "de": "Miamis Delano-Hotel nach 100-Mio.-Dollar-Umbau wiedereröffnet",
+      "es": "Miami: el hotel Delano reabre tras una reforma de 100 millones de dólares"
+     },
+     "s": {
+      "pt": "O cinco estrelas art déco de 1947 voltou com peças de Salvador Dalí e Antoni Gaudí e dois novos restaurantes, preservando a fachada branca. Por que importa: um clássico de Miami Beach volta ao roteiro de viagem de quem busca arte e hotelaria de luxo.",
+      "it": "Il cinque stelle art déco del 1947 torna con pezzi di Salvador Dalí e Antoni Gaudí e due nuovi ristoranti, conservando la facciata bianca. Perché conta: un classico di Miami Beach rientra negli itinerari di chi cerca arte e ospitalità di lusso.",
+      "en": "The 1947 art-deco five-star returns with pieces by Salvador Dalí and Antoni Gaudí and two new restaurants, keeping its white façade. Why it matters: a Miami Beach classic is back on the map for art and luxury travellers.",
+      "fr": "Le cinq étoiles art déco de 1947 revient avec des pièces de Dalí et de Gaudí et deux nouveaux restaurants, sa façade blanche préservée. Pourquoi c’est important : un classique de Miami Beach revient sur la carte du voyage de luxe.",
+      "de": "Das Art-déco-Fünfsternehaus von 1947 kehrt mit Werken von Dalí und Gaudí und zwei neuen Restaurants zurück, die weiße Fassade blieb. Warum es zählt: Ein Miami-Beach-Klassiker ist wieder ein Ziel für Kunst- und Luxusreisende.",
+      "es": "El cinco estrellas art déco de 1947 vuelve con piezas de Dalí y Gaudí y dos nuevos restaurantes, conservando su fachada blanca. Por qué importa: un clásico de Miami Beach regresa a la ruta del viaje de lujo."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/canale_viaggi/notizie/mare_monti/2026/12/06/aqua-splash-2027-il-colore-acquamarina-ispira-il-mondo-dei-viaggi_9cc96e48-0782-4be0-a600-e6c0db8f5b20.html",
+     "img": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Aqua Splash, a cor de 2027, inspira destinos de mar e lagoa",
+      "it": "Aqua Splash, il colore del 2027 ispira i viaggi",
+      "en": "Aqua Splash, the 2027 colour, inspires travel",
+      "fr": "Aqua Splash, la couleur 2027, inspire les voyages",
+      "de": "Aqua Splash, die Farbe 2027, inspiriert Reisen",
+      "es": "Aqua Splash, el color de 2027, inspira viajes"
+     },
+     "s": {
+      "pt": "O tom entre azul e verde escolhido pela Pantone vira roteiro: das lagoas da Polinésia à Grande Barreira de Corais e aos lagos alpinos. Por que importa: a cor do ano costuma influenciar viagens, moda e decoração.",
+      "it": "La tinta tra blu e verde scelta da Pantone diventa un itinerario: dalle lagune della Polinesia alla Grande Barriera Corallina e ai laghi alpini. Perché conta: il colore dell’anno influenza viaggi, moda e arredamento.",
+      "en": "Pantone’s blue-green pick becomes an itinerary: from Polynesian lagoons to the Great Barrier Reef and Alpine lakes. Why it matters: the colour of the year tends to shape travel, fashion and décor.",
+      "fr": "La teinte bleu-vert choisie par Pantone devient un itinéraire : lagons de Polynésie, Grande Barrière de corail et lacs alpins. Pourquoi c’est important : la couleur de l’année influence voyages, mode et déco.",
+      "de": "Der von Pantone gewählte Blaugrün-Ton wird zur Reiseroute: von Polynesiens Lagunen über das Great Barrier Reef bis zu Alpenseen. Warum es zählt: Die Farbe des Jahres prägt Reisen, Mode und Wohnen.",
+      "es": "El tono azul verdoso elegido por Pantone se vuelve itinerario: de las lagunas de Polinesia a la Gran Barrera de Coral y los lagos alpinos. Por qué importa: el color del año marca viajes, moda y decoración."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/o-the-new-york-times-compra-o-letterboxd-por-us-330-milhoes/",
-     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "Olhar Digital",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/08/scatta-la-sorveglianza-ue-sui-servizi-cloud-di-amazon-e-microsoft_cb4aac28-deaf-4544-bf04-b244902ca635.html",
+     "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "The New York Times compra o Letterboxd por US$ 330 milhões",
-      "it": "Il New York Times compra Letterboxd per 330 milioni di dollari",
-      "en": "The New York Times buys Letterboxd for US$330 million",
-      "fr": "Le New York Times rachète Letterboxd pour 330 millions de dollars",
-      "de": "New York Times kauft Letterboxd für 330 Mio. US-Dollar",
-      "es": "The New York Times compra Letterboxd por US$ 330 millones"
+      "pt": "UE enquadra nuvem da Amazon e da Microsoft na lei dos mercados digitais",
+      "it": "L’Ue mette sotto sorveglianza il cloud di Amazon e Microsoft",
+      "en": "EU puts Amazon and Microsoft cloud under Digital Markets Act",
+      "fr": "L’UE place le cloud d’Amazon et de Microsoft sous le DMA",
+      "de": "EU stellt Cloud von Amazon und Microsoft unter den Digital Markets Act",
+      "es": "La UE somete la nube de Amazon y Microsoft a la ley de mercados digitales"
      },
      "s": {
-      "pt": "A rede social de cinéfilos seguirá independente, gratuita e com assinaturas pagas, e os fundadores continuam no comando. Por que importa: o jornal amplia seu pacote digital além de notícias, games e culinária, apostando em comunidades engajadas.",
-      "it": "Il social dei cinefili resterà indipendente, gratuito e con abbonamenti a pagamento, e i fondatori restano alla guida. Perché conta: il giornale allarga il suo pacchetto digitale oltre news, giochi e cucina, puntando su comunità molto attive.",
-      "en": "The film-lovers’ social network will stay independent and free, with paid subscriptions, and its founders remain in charge. Why it matters: the paper widens its digital bundle beyond news, games and cooking, betting on engaged communities.",
-      "fr": "Le réseau social des cinéphiles restera indépendant, gratuit avec abonnements payants, et ses fondateurs restent aux commandes. Pourquoi c’est important : le journal élargit son offre numérique au-delà de l’info, des jeux et de la cuisine, en misant sur des communautés engagées.",
-      "de": "Das soziale Netzwerk für Filmfans bleibt unabhängig und kostenlos, mit Bezahl-Abos; die Gründer bleiben an der Spitze. Warum es zählt: Die Zeitung erweitert ihr Digitalpaket über News, Spiele und Kochen hinaus und setzt auf engagierte Communities.",
-      "es": "La red social de cinéfilos seguirá independiente, gratuita y con suscripciones de pago, y sus fundadores siguen al mando. Por qué importa: el diario amplía su paquete digital más allá de noticias, juegos y cocina, apostando por comunidades comprometidas."
+      "pt": "AWS e Azure são os primeiros serviços de computação em nuvem designados como “gatekeepers” e têm seis meses para se adaptar. Por que importa: a Europa quer um mercado de nuvem mais aberto, do qual dependem empresas de turismo, saúde, finanças e comércio.",
+      "it": "Aws e Azure sono i primi servizi cloud designati “gatekeeper” e hanno sei mesi per adeguarsi. Perché conta: l’Europa vuole un mercato del cloud più aperto, da cui dipendono imprese di turismo, sanità, finanza e commercio.",
+      "en": "AWS and Azure are the first cloud services named “gatekeepers” and have six months to comply. Why it matters: Europe wants an open cloud market that travel, health, finance and retail firms depend on.",
+      "fr": "AWS et Azure sont les premiers services cloud désignés « contrôleurs d’accès » et ont six mois pour se conformer. Pourquoi c’est important : l’Europe veut un marché du cloud ouvert, dont dépendent tourisme, santé, finance et commerce.",
+      "de": "AWS und Azure sind die ersten Clouddienste mit „Gatekeeper“-Status und haben sechs Monate zur Anpassung. Warum es zählt: Europa will einen offenen Cloudmarkt, von dem Tourismus, Gesundheit, Finanzen und Handel abhängen.",
+      "es": "AWS y Azure son los primeros servicios en la nube designados “guardianes de acceso” y tienen seis meses para adaptarse. Por qué importa: Europa quiere una nube abierta, de la que dependen turismo, sanidad, finanzas y comercio."
      }
     },
     {
-     "url": "https://www.infomoney.com.br/advisor/xp-microsoft-programa-formacao-assessores-ia/",
-     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
-     "src": "InfoMoney",
+     "url": "https://techcrunch.com/2026/12/07/bezos-blue-origin-raises-10b-from-a-whos-who-of-silicon-valley-and-wall-street/",
+     "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
+     "src": "TechCrunch",
      "t": {
-      "pt": "XP e Microsoft lançam programa para formar assessores com IA",
-      "it": "XP e Microsoft lanciano un programma per formare consulenti con l’IA",
-      "en": "XP and Microsoft launch AI-powered training for financial advisers",
-      "fr": "XP et Microsoft lancent une formation de conseillers avec l’IA",
-      "de": "XP und Microsoft starten KI-Ausbildungsprogramm für Berater",
-      "es": "XP y Microsoft lanzan un programa para formar asesores con IA"
+      "pt": "Blue Origin, de Bezos, capta mais de US$ 10 bilhões",
+      "it": "Blue Origin di Bezos raccoglie oltre 10 miliardi di dollari",
+      "en": "Bezos’ Blue Origin raises more than US$10 billion",
+      "fr": "Blue Origin, de Bezos, lève plus de 10 milliards de dollars",
+      "de": "Bezos’ Blue Origin sammelt über 10 Mrd. Dollar ein",
+      "es": "Blue Origin, de Bezos, capta más de 10.000 millones de dólares"
      },
      "s": {
-      "pt": "A iniciativa prevê formar 2 mil profissionais no primeiro ano, com capacitação técnica, simulações práticas, preparação para certificações e mentoria nos primeiros 12 meses. Por que importa: a IA entra na formação do mercado financeiro, onde falta mão de obra qualificada.",
-      "it": "L’iniziativa prevede di formare 2 mila professionisti nel primo anno, con preparazione tecnica, simulazioni pratiche, certificazioni e mentoring nei primi 12 mesi. Perché conta: l’IA entra nella formazione del mercato finanziario, dove manca personale qualificato.",
-      "en": "The initiative aims to train 2,000 professionals in its first year, with technical training, hands-on simulations, certification prep and mentoring over the first 12 months. Why it matters: AI is entering training in a financial market short of skilled staff.",
-      "fr": "L’initiative prévoit de former 2 000 professionnels la première année, avec formation technique, simulations, préparation aux certifications et mentorat pendant 12 mois. Pourquoi c’est important : l’IA entre dans la formation d’un marché financier en manque de main-d’œuvre qualifiée.",
-      "de": "Ziel sind 2.000 ausgebildete Fachkräfte im ersten Jahr – mit Technik-Training, Praxissimulationen, Zertifizierungsvorbereitung und Mentoring in den ersten 12 Monaten. Warum es zählt: KI hält Einzug in die Ausbildung eines Finanzmarkts, dem Fachkräfte fehlen.",
-      "es": "La iniciativa prevé formar a 2.000 profesionales el primer año, con capacitación técnica, simulaciones prácticas, preparación para certificaciones y mentoría durante 12 meses. Por qué importa: la IA llega a la formación de un mercado financiero con escasez de personal cualificado."
+      "pt": "Na primeira rodada com investidores externos, a empresa espacial foi avaliada em mais de US$ 140 bilhões; Amazon, Nvidia e OpenAI participaram. O dinheiro vai acelerar o foguete New Glenn. Por que importa: a corrida espacial privada ganha fôlego.",
+      "it": "Nel primo round con investitori esterni la società spaziale è stata valutata oltre 140 miliardi di dollari; tra i partecipanti Amazon, Nvidia e OpenAI. I fondi accelereranno il razzo New Glenn. Perché conta: la corsa spaziale privata si intensifica.",
+      "en": "In its first outside funding round the space company was valued above US$140 billion, with Amazon, Nvidia and OpenAI taking part. The cash will speed up the New Glenn rocket. Why it matters: the private space race heats up.",
+      "fr": "Pour sa première levée auprès d’investisseurs externes, la société spatiale est valorisée à plus de 140 milliards de dollars, avec Amazon, Nvidia et OpenAI. L’argent accélérera la fusée New Glenn. Pourquoi c’est important : la course spatiale privée s’intensifie.",
+      "de": "In der ersten externen Finanzierungsrunde wurde die Raumfahrtfirma mit über 140 Mrd. Dollar bewertet; Amazon, Nvidia und OpenAI sind dabei. Das Geld soll die Rakete New Glenn beschleunigen. Warum es zählt: Das private Raumfahrtrennen nimmt Fahrt auf.",
+      "es": "En su primera ronda con inversores externos, la compañía espacial fue valorada en más de 140.000 millones de dólares, con Amazon, Nvidia y OpenAI. El dinero acelerará el cohete New Glenn. Por qué importa: la carrera espacial privada se intensifica."
      }
     },
     {
-     "url": "https://olhardigital.com.br/2026/12/07/ciencia-e-espaco/revista-nature-inclui-brasileiro-em-lista-de-cientistas-para-acompanhar-em-2027/",
-     "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",
+     "url": "https://olhardigital.com.br/2026/12/07/internet-e-redes-sociais/reino-unido-vai-proibir-redes-sociais-para-menores-de-16-anos-em-2027/",
+     "img": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=70",
      "src": "Olhar Digital",
      "t": {
-      "pt": "Nature inclui brasileiro entre as pessoas para acompanhar em 2027",
-      "it": "Nature inserisce un brasiliano tra le persone da seguire nel 2027",
-      "en": "Nature names a Brazilian among the people to watch in 2027",
-      "fr": "Nature cite un Brésilien parmi les personnes à suivre en 2027",
-      "de": "Nature zählt einen Brasilianer zu den Köpfen für 2027",
-      "es": "Nature incluye a un brasileño entre las personas a seguir en 2027"
+      "pt": "Reino Unido vai proibir redes sociais para menores de 16 anos",
+      "it": "Regno Unito: social vietati sotto i 16 anni dal 2027",
+      "en": "UK to ban social media for under-16s in 2027",
+      "fr": "Le Royaume-Uni interdira les réseaux sociaux aux moins de 16 ans",
+      "de": "Großbritannien verbietet soziale Netzwerke für unter 16-Jährige",
+      "es": "Reino Unido prohibirá las redes sociales a menores de 16 años"
      },
      "s": {
-      "pt": "Antônio José Roque da Silva, diretor-geral do CNPEM, em Campinas, lidera o Projeto Orion, laboratório de biossegurança máxima ligado ao acelerador de partículas Sirius. Por que importa: coloca a ciência brasileira no mapa da pesquisa de ponta sobre patógenos.",
-      "it": "Antônio José Roque da Silva, direttore generale del CNPEM di Campinas, guida il Progetto Orion, laboratorio di massima biosicurezza collegato all’acceleratore di particelle Sirius. Perché conta: porta la scienza brasiliana sulla mappa della ricerca di punta sui patogeni.",
-      "en": "Antônio José Roque da Silva, director-general of CNPEM in Campinas, leads Project Orion, a maximum-biosafety lab linked to the Sirius particle accelerator. Why it matters: it puts Brazilian science on the map of cutting-edge pathogen research.",
-      "fr": "Antônio José Roque da Silva, directeur général du CNPEM à Campinas, dirige le projet Orion, laboratoire de biosécurité maximale relié à l’accélérateur de particules Sirius. Pourquoi c’est important : la science brésilienne entre dans la recherche de pointe sur les pathogènes.",
-      "de": "Antônio José Roque da Silva, Generaldirektor des CNPEM in Campinas, leitet Projekt Orion, ein Labor der höchsten Biosicherheitsstufe am Teilchenbeschleuniger Sirius. Warum es zählt: Brasiliens Wissenschaft rückt in die Spitzenforschung zu Krankheitserregern.",
-      "es": "Antônio José Roque da Silva, director general del CNPEM en Campinas, lidera el Proyecto Orion, laboratorio de bioseguridad máxima conectado al acelerador de partículas Sirius. Por qué importa: sitúa a la ciencia brasileña en la investigación de punta sobre patógenos."
+      "pt": "A partir de 26 de maio de 2027, plataformas como Instagram, Facebook, TikTok e YouTube terão de verificar a idade dos usuários. Por que importa: é uma das restrições mais amplas do mundo e pode inspirar outros países.",
+      "it": "Dal 26 maggio 2027 piattaforme come Instagram, Facebook, TikTok e YouTube dovranno verificare l’età degli utenti. Perché conta: è uno dei divieti più ampi al mondo e può fare scuola in altri Paesi.",
+      "en": "From 26 May 2027 platforms such as Instagram, Facebook, TikTok and YouTube must verify users’ ages. Why it matters: it is one of the world’s broadest restrictions and could be copied elsewhere.",
+      "fr": "À partir du 26 mai 2027, Instagram, Facebook, TikTok ou YouTube devront vérifier l’âge des utilisateurs. Pourquoi c’est important : l’une des restrictions les plus larges au monde, susceptible d’inspirer d’autres pays.",
+      "de": "Ab 26. Mai 2027 müssen Plattformen wie Instagram, Facebook, TikTok und YouTube das Alter prüfen. Warum es zählt: eine der weitreichendsten Regeln weltweit, die Schule machen könnte.",
+      "es": "Desde el 26 de mayo de 2027, Instagram, Facebook, TikTok o YouTube deberán verificar la edad. Por qué importa: es una de las restricciones más amplias del mundo y puede inspirar a otros países."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/dell-anno-inaugura-flagship-de-r-45-milhoes-com-arquitetura-internacional-em-sao-paulo/",
-     "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",
-     "src": "Forbes Brasil",
-     "t": {
-      "pt": "Dell Anno inaugura flagship de R$ 45 milhões em São Paulo",
-      "it": "Dell Anno inaugura un flagship da 45 milioni di real a San Paolo",
-      "en": "Dell Anno opens a R$45 million flagship in São Paulo",
-      "fr": "Dell Anno inaugure un flagship de 45 millions de reais à São Paulo",
-      "de": "Dell Anno eröffnet 45-Mio.-R$-Flagship in São Paulo",
-      "es": "Dell Anno inaugura un flagship de R$ 45 millones en São Paulo"
-     },
-     "s": {
-      "pt": "A loja na Alameda Gabriel Monteiro da Silva tem projeto do espanhol Fran Silvestre e paisagismo de Alex Hanazaki. Por que importa: o investimento mostra a força do mercado de alto padrão, em que móveis planejados e arquitetura assinada valorizam o imóvel.",
-      "it": "Il negozio in Alameda Gabriel Monteiro da Silva è firmato dallo spagnolo Fran Silvestre, con paesaggismo di Alex Hanazaki. Perché conta: l’investimento mostra la forza del mercato di alta gamma, dove arredo su misura e architettura d’autore valorizzano l’immobile.",
-      "en": "The store on Alameda Gabriel Monteiro da Silva was designed by Spain’s Fran Silvestre, with landscaping by Alex Hanazaki. Why it matters: the investment shows the strength of the high-end market, where bespoke joinery and signature architecture add value to homes.",
-      "fr": "La boutique de l’Alameda Gabriel Monteiro da Silva est signée par l’Espagnol Fran Silvestre, avec un paysagisme d’Alex Hanazaki. Pourquoi c’est important : l’investissement montre la vigueur du haut de gamme, où mobilier sur mesure et architecture signée valorisent le bien.",
-      "de": "Das Geschäft an der Alameda Gabriel Monteiro da Silva stammt vom Spanier Fran Silvestre, die Landschaftsgestaltung von Alex Hanazaki. Warum es zählt: Die Investition zeigt die Stärke des Luxussegments, in dem Maßmöbel und Architektur den Immobilienwert steigern.",
-      "es": "La tienda en la Alameda Gabriel Monteiro da Silva lleva la firma del español Fran Silvestre, con paisajismo de Alex Hanazaki. Por qué importa: la inversión muestra la fuerza del mercado de alto nivel, donde muebles a medida y arquitectura de autor revalorizan el inmueble."
-     }
-    },
-    {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/imoveis-portugal-comprometimento-renda/",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/acoes-setor-imobiliario-2026-jhsf/",
      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
      "src": "Forbes Brasil",
      "t": {
-      "pt": "Portugal: em algumas cidades, moradia consome até 96% da renda",
-      "it": "Portogallo: in alcune città la casa assorbe fino al 96% del reddito",
-      "en": "Portugal: in some cities housing eats up to 96% of income",
-      "fr": "Portugal : dans certaines villes, le logement absorbe jusqu’à 96 % du revenu",
-      "de": "Portugal: In manchen Städten kostet Wohnen bis zu 96 % des Einkommens",
-      "es": "Portugal: en algunas ciudades la vivienda consume hasta el 96 % de la renta"
+      "pt": "Só três ações imobiliárias sobem na bolsa em 2026",
+      "it": "Solo tre titoli immobiliari in rialzo in Borsa nel 2026",
+      "en": "Only three Brazilian property stocks are up in 2026",
+      "fr": "Seules trois valeurs immobilières en hausse en 2026",
+      "de": "Nur drei Immobilienaktien 2026 im Plus",
+      "es": "Solo tres acciones inmobiliarias suben en 2026"
      },
      "s": {
-      "pt": "Segundo dados do Idealista, o aluguel compromete até 92% da renda familiar em Faro, e a compra chega a 96% no Funchal. Por que importa: a crise de acessibilidade na Europa empurra compradores e investidores para destinos de praia com melhor relação preço-qualidade, como o Nordeste brasileiro.",
-      "it": "Secondo i dati di Idealista, l’affitto assorbe fino al 92% del reddito familiare a Faro e l’acquisto arriva al 96% a Funchal. Perché conta: la crisi di accessibilità in Europa spinge acquirenti e investitori verso mete di mare con miglior rapporto qualità-prezzo, come il Nordest brasiliano.",
-      "en": "According to Idealista data, rent takes up to 92% of household income in Faro, and buying reaches 96% in Funchal. Why it matters: Europe’s affordability crisis is pushing buyers and investors toward better-value beach destinations, such as Brazil’s Northeast.",
-      "fr": "Selon les données d’Idealista, le loyer absorbe jusqu’à 92 % du revenu familial à Faro et l’achat atteint 96 % à Funchal. Pourquoi c’est important : la crise du logement en Europe pousse acheteurs et investisseurs vers des destinations balnéaires au meilleur rapport qualité-prix, comme le Nordeste brésilien.",
-      "de": "Laut Idealista verschlingt die Miete in Faro bis zu 92 % des Haushaltseinkommens, der Kauf in Funchal bis zu 96 %. Warum es zählt: Europas Wohnkrise lenkt Käufer und Investoren zu preiswerteren Strandzielen wie dem brasilianischen Nordosten.",
-      "es": "Según datos de Idealista, el alquiler consume hasta el 92 % de la renta familiar en Faro y la compra llega al 96 % en Funchal. Por qué importa: la crisis de accesibilidad en Europa empuja a compradores e inversores hacia destinos de playa con mejor relación calidad-precio, como el Nordeste brasileño."
+      "pt": "JHSF (37,4%), focada no alto padrão, Adolpho Lindenberg (83%) e Rossi (6,5%) têm retorno positivo, enquanto 21 empresas do setor acumulam perdas, segundo a Elos Ayta. Por que importa: juros altos e crédito caro estão pesando sobre as incorporadoras.",
+      "it": "JHSF (37,4%), focalizzata sull’alta gamma, Adolpho Lindenberg (83%) e Rossi (6,5%) hanno un rendimento positivo, mentre 21 società del settore sono in perdita, secondo Elos Ayta. Perché conta: tassi alti e credito caro pesano sui costruttori.",
+      "en": "High-end specialist JHSF (37.4%), Adolpho Lindenberg (83%) and Rossi (6.5%) show positive returns, while 21 sector firms are down, per Elos Ayta. Why it matters: high rates and costly credit are weighing on developers.",
+      "fr": "JHSF (37,4 %), spécialiste du haut de gamme, Adolpho Lindenberg (83 %) et Rossi (6,5 %) affichent un rendement positif, quand 21 sociétés perdent, selon Elos Ayta. Pourquoi c’est important : taux élevés et crédit cher pèsent sur les promoteurs.",
+      "de": "JHSF (37,4 %) aus dem Luxussegment, Adolpho Lindenberg (83 %) und Rossi (6,5 %) liegen im Plus, 21 Branchenwerte im Minus, so Elos Ayta. Warum es zählt: Hohe Zinsen und teure Kredite belasten die Bauträger.",
+      "es": "JHSF (37,4%), centrada en el alto standing, Adolpho Lindenberg (83%) y Rossi (6,5%) tienen retorno positivo, mientras 21 empresas pierden, según Elos Ayta. Por qué importa: los tipos altos y el crédito caro pesan sobre las promotoras."
+     }
+    },
+    {
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/deficit-moradias-idosos-eua/",
+     "img": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=70",
+     "src": "Forbes Brasil",
+     "t": {
+      "pt": "EUA: falta moradia para idosos e investidores de olho",
+      "it": "Usa: mancano case per anziani, gli investitori si muovono",
+      "en": "US senior housing shortage draws investors",
+      "fr": "États-Unis : le logement senior manque et attire les investisseurs",
+      "de": "USA: Seniorenwohnungen fehlen, Investoren greifen zu",
+      "es": "EE. UU.: falta vivienda para mayores y atrae inversores"
+     },
+     "s": {
+      "pt": "A ocupação chegou a 90,4% no início do ano, enquanto as novas obras estão no menor nível em décadas; seriam necessárias mais de 560 mil unidades até o fim da década. Por que importa: o envelhecimento da população abre um mercado em forte expansão.",
+      "it": "L’occupazione è arrivata al 90,4% a inizio anno, mentre i nuovi cantieri sono ai minimi da decenni; servirebbero oltre 560 mila unità entro fine decennio. Perché conta: l’invecchiamento della popolazione apre un mercato in forte espansione.",
+      "en": "Occupancy hit 90.4% early this year while new construction is at a multi-decade low; more than 560,000 units would be needed by decade’s end. Why it matters: ageing populations are opening a fast-growing market.",
+      "fr": "Le taux d’occupation a atteint 90,4 % en début d’année, alors que les mises en chantier sont au plus bas depuis des décennies ; il faudrait plus de 560 000 unités d’ici 2030. Pourquoi c’est important : le vieillissement ouvre un marché en plein essor.",
+      "de": "Die Belegung erreichte Anfang des Jahres 90,4 %, der Neubau ist auf einem Jahrzehntetief; bis Ende des Jahrzehnts wären über 560.000 Einheiten nötig. Warum es zählt: Die Alterung schafft einen stark wachsenden Markt.",
+      "es": "La ocupación llegó al 90,4% a inicios de año, mientras las obras nuevas están en mínimos de décadas; harían falta más de 560.000 unidades antes de que acabe la década. Por qué importa: el envejecimiento abre un mercado en expansión."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/07/con-nove-candidature-lodissea-e-in-testa-ai-golden-globe_0c680a7c-a609-4abb-a65b-9d940e31a309.html",
-     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "ANSA",
+     "url": "https://vogue.globo.com/atualidades/noticia/2026/12/jaqueta-iconica-de-michael-jackson-usada-em-thriller-e-arrematada-por-r-756-milhoes-em-leilao.ghtml",
+     "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
+     "src": "Vogue",
      "t": {
-      "pt": "Globo de Ouro 2027: “A Odisseia” lidera com nove indicações",
-      "it": "Golden Globe 2027: “L’Odissea” in testa con nove candidature",
-      "en": "Golden Globes 2027: “The Odyssey” leads with nine nominations",
-      "fr": "Golden Globes 2027 : « L’Odyssée » en tête avec neuf nominations",
-      "de": "Golden Globes 2027: „Die Odyssee“ führt mit neun Nominierungen",
-      "es": "Globos de Oro 2027: “La Odisea” lidera con nueve nominaciones"
+      "pt": "Jaqueta de “Thriller” é arrematada por US$ 13,3 milhões",
+      "it": "La giacca di “Thriller” battuta all’asta per 13,3 milioni di dollari",
+      "en": "“Thriller” jacket sells for US$13.33 million",
+      "fr": "La veste de « Thriller » adjugée 13,3 millions de dollars",
+      "de": "„Thriller“-Jacke für 13,3 Mio. Dollar versteigert",
+      "es": "La chaqueta de “Thriller” se subasta por 13,3 millones de dólares"
      },
      "s": {
-      "pt": "O épico de Christopher Nolan encabeça as indicações anunciadas nesta segunda (7), seguido por “The Invite” e “La Bola Negra”; a premiação será em 10 de janeiro. Por que importa: o Globo de Ouro é o primeiro grande termômetro da corrida ao Oscar.",
-      "it": "L’epopea di Christopher Nolan guida le candidature annunciate lunedì (7), seguita da “The Invite” e “La Bola Negra”; la cerimonia sarà il 10 gennaio. Perché conta: i Golden Globe sono il primo grande termometro della corsa agli Oscar.",
-      "en": "Christopher Nolan’s epic tops the nominations announced on Monday (7), followed by “The Invite” and “La Bola Negra”; the ceremony is on 10 January. Why it matters: the Golden Globes are the first big barometer of the Oscar race.",
-      "fr": "L’épopée de Christopher Nolan domine les nominations annoncées lundi (7), devant « The Invite » et « La Bola Negra » ; la cérémonie aura lieu le 10 janvier. Pourquoi c’est important : les Golden Globes sont le premier grand baromètre de la course aux Oscars.",
-      "de": "Christopher Nolans Epos führt die am Montag (7.) verkündeten Nominierungen an, vor „The Invite“ und „La Bola Negra“; die Verleihung ist am 10. Januar. Warum es zählt: Die Golden Globes sind das erste große Barometer im Oscar-Rennen.",
-      "es": "La epopeya de Christopher Nolan encabeza las nominaciones anunciadas el lunes (7), seguida de “The Invite” y “La Bola Negra”; la ceremonia será el 10 de enero. Por qué importa: los Globos de Oro son el primer gran termómetro de la carrera al Óscar."
+      "pt": "A peça de couro vermelha e preta de Michael Jackson, autografada, foi vendida na segunda (7) em Abu Dhabi por cerca de R$ 75,6 milhões. Em 2011, havia saído por US$ 1,8 milhão. Por que importa: a memorabília pop virou ativo de alto valor.",
+      "it": "Il giubbotto di pelle rosso e nero autografato di Michael Jackson è stato venduto lunedì (7) ad Abu Dhabi. Nel 2011 era passato di mano per 1,8 milioni di dollari. Perché conta: i cimeli pop sono diventati un investimento di grande valore.",
+      "en": "Michael Jackson’s signed red-and-black leather jacket sold on Monday (7) in Abu Dhabi. In 2011 it had fetched US$1.8 million. Why it matters: pop memorabilia has become a high-value asset.",
+      "fr": "Le blouson en cuir rouge et noir dédicacé de Michael Jackson a été vendu lundi (7) à Abu Dhabi. En 2011, il était parti à 1,8 million de dollars. Pourquoi c’est important : les souvenirs pop sont devenus des actifs de grande valeur.",
+      "de": "Michael Jacksons signierte rot-schwarze Lederjacke wurde am Montag (7.) in Abu Dhabi versteigert. 2011 hatte sie 1,8 Mio. Dollar erzielt. Warum es zählt: Pop-Memorabilien sind zu hochwertigen Anlagen geworden.",
+      "es": "La chaqueta de cuero roja y negra firmada de Michael Jackson se vendió el lunes (7) en Abu Dabi. En 2011 se pagaron 1,8 millones de dólares. Por qué importa: los recuerdos del pop son ya un activo de alto valor."
      }
     },
     {
-     "url": "https://vogue.globo.com/cultura/noticia/2026/12/art-basel-miami-beach-2026-encerra-edicao-com-vendas-milionarias-de-picasso-miro-e-lygia-clark.ghtml",
-     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
-     "src": "Vogue",
+     "url": "https://www.ansa.it/sito/notizie/cultura/serietv/2026/12/07/sotto-lalbero-torna-harry-potter-la-serie-che-riaccende-la-magia_b4493c9c-b3fe-4e36-8977-c886a762744d.html",
+     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Art Basel Miami Beach fecha com vendas milionárias de Picasso e Miró",
-      "it": "Art Basel Miami Beach chiude con vendite milionarie di Picasso e Miró",
-      "en": "Art Basel Miami Beach closes with multimillion sales of Picasso and Miró",
-      "fr": "Art Basel Miami Beach se termine sur des ventes millionnaires de Picasso et Miró",
-      "de": "Art Basel Miami Beach endet mit Millionenverkäufen von Picasso und Miró",
-      "es": "Art Basel Miami Beach cierra con ventas millonarias de Picasso y Miró"
+      "pt": "Série de Harry Potter estreia no dia 25 na HBO Max",
+      "it": "La serie di Harry Potter debutta il 25 dicembre su HBO Max",
+      "en": "Harry Potter series premieres on 25 December on HBO Max",
+      "fr": "La série Harry Potter arrive le 25 décembre sur HBO Max",
+      "de": "Harry-Potter-Serie startet am 25. Dezember bei HBO Max",
+      "es": "La serie de Harry Potter se estrena el 25 en HBO Max"
      },
      "s": {
-      "pt": "A feira reuniu 272 galerias de mais de 40 países e 76 mil visitantes em cinco dias; um Picasso saiu por US$ 12 milhões e um Miró por US$ 6 milhões, com destaque também para Lygia Clark. Por que importa: o mercado de arte mostra fôlego, e o Brasil foi o terceiro maior grupo de galerias.",
-      "it": "La fiera ha riunito 272 gallerie di oltre 40 Paesi e 76 mila visitatori in cinque giorni; un Picasso è stato venduto a 12 milioni di dollari e un Miró a 6 milioni, con spazio anche per Lygia Clark. Perché conta: il mercato dell’arte tiene, e il Brasile era il terzo gruppo di gallerie.",
-      "en": "The fair gathered 272 galleries from over 40 countries and 76,000 visitors over five days; a Picasso sold for US$12 million and a Miró for US$6 million, with Lygia Clark also in demand. Why it matters: the art market shows resilience, and Brazil was the third-largest gallery contingent.",
-      "fr": "La foire a réuni 272 galeries de plus de 40 pays et 76 000 visiteurs en cinq jours ; un Picasso est parti à 12 millions de dollars et un Miró à 6 millions, Lygia Clark étant aussi recherchée. Pourquoi c’est important : le marché de l’art résiste, et le Brésil formait le troisième groupe de galeries.",
-      "de": "Die Messe versammelte 272 Galerien aus über 40 Ländern und 76.000 Besucher in fünf Tagen; ein Picasso ging für 12 Mio. US-Dollar weg, ein Miró für 6 Mio., auch Lygia Clark war gefragt. Warum es zählt: Der Kunstmarkt zeigt Ausdauer, und Brasilien stellte die drittgrößte Galeriengruppe.",
-      "es": "La feria reunió 272 galerías de más de 40 países y 76.000 visitantes en cinco días; un Picasso se vendió por US$ 12 millones y un Miró por US$ 6 millones, con Lygia Clark también muy demandada. Por qué importa: el mercado del arte muestra fuerza, y Brasil fue el tercer grupo de galerías."
+      "pt": "A primeira temporada chega no Natal com dois episódios e elenco novo, com Dominic McLaughlin no papel principal. O projeto prevê oito temporadas em dez anos. Por que importa: é uma das estreias mais aguardadas do streaming.",
+      "it": "La prima stagione arriva a Natale con due episodi e un cast tutto nuovo guidato da Dominic McLaughlin. Il progetto prevede otto stagioni in dieci anni. Perché conta: è uno dei debutti più attesi dello streaming.",
+      "en": "The first season arrives at Christmas with two episodes and a new cast led by Dominic McLaughlin. The project spans eight seasons over ten years. Why it matters: it is one of streaming’s most anticipated launches.",
+      "fr": "La première saison arrive à Noël avec deux épisodes et une nouvelle distribution menée par Dominic McLaughlin. Le projet prévoit huit saisons en dix ans. Pourquoi c’est important : l’un des lancements les plus attendus du streaming.",
+      "de": "Die erste Staffel kommt an Weihnachten mit zwei Folgen und neuer Besetzung um Dominic McLaughlin. Geplant sind acht Staffeln in zehn Jahren. Warum es zählt: einer der meisterwarteten Streaming-Starts.",
+      "es": "La primera temporada llega en Navidad con dos episodios y un reparto nuevo encabezado por Dominic McLaughlin. El proyecto prevé ocho temporadas en diez años. Por qué importa: es uno de los estrenos más esperados del streaming."
      }
     }
    ]
