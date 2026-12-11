@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "10/12/2026",
+ "date": "11/12/2026",
  "quote": {
-  "pt": "“A maneira de começar é parar de falar e começar a fazer.” — Walt Disney",
-  "it": "“Il modo per iniziare è smettere di parlare e iniziare a fare.” — Walt Disney",
-  "en": "“The way to get started is to quit talking and begin doing.” — Walt Disney",
-  "fr": "« La meilleure façon de commencer, c’est d’arrêter de parler et de se mettre à agir. » — Walt Disney",
-  "de": "„Der Weg, etwas zu beginnen, ist aufzuhören zu reden und anzufangen zu handeln.“ — Walt Disney",
-  "es": "“La manera de empezar es dejar de hablar y empezar a hacer.” — Walt Disney"
+  "pt": "“O sucesso é a soma de pequenos esforços repetidos dia após dia.” — Robert Collier",
+  "it": "“Il successo è la somma di piccoli sforzi ripetuti giorno dopo giorno.” — Robert Collier",
+  "en": "“Success is the sum of small efforts, repeated day in and day out.” — Robert Collier",
+  "fr": "« Le succès est la somme de petits efforts répétés jour après jour. » — Robert Collier",
+  "de": "„Erfolg ist die Summe kleiner Anstrengungen, die Tag für Tag wiederholt werden.“ — Robert Collier",
+  "es": "“El éxito es la suma de pequeños esfuerzos repetidos día tras día.” — Robert Collier"
  },
  "hero": {
-  "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/",
+  "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
   "img": "https://images.unsplash.com/photo-1611974789855?w=1200&q=75",
-  "src": "StockAnalysis",
+  "src": "Suno Notícias",
   "t": {
-   "pt": "Fed sobe os juros para 4%–4,25% e prevê mais duas altas em 2027",
-   "it": "La Fed alza i tassi al 4%–4,25% e prevede altri due rialzi nel 2027",
-   "en": "Fed raises rates to 4%–4.25% and projects two more hikes in 2027",
-   "fr": "La Fed relève ses taux à 4 %–4,25 % et prévoit deux hausses de plus en 2027",
-   "de": "Fed erhöht Zinsen auf 4–4,25 % und stellt 2027 zwei weitere Erhöhungen in Aussicht",
-   "es": "La Fed sube los tipos al 4%–4,25% y prevé dos alzas más en 2027"
+   "pt": "Copom mantém a Selic em 13,75% e encerra 2026 sem novo corte",
+   "it": "Il Copom mantiene la Selic al 13,75% e chiude il 2026 senza nuovi tagli",
+   "en": "Copom holds Selic at 13.75% and ends 2026 with no new cut",
+   "fr": "Le Copom maintient la Selic à 13,75 % et clôt 2026 sans nouvelle baisse",
+   "de": "Copom hält Selic bei 13,75 % und beendet 2026 ohne neue Senkung",
+   "es": "El Copom mantiene la Selic en 13,75% y cierra 2026 sin nuevo recorte"
   },
   "s": {
-   "pt": "O banco central dos EUA elevou a taxa em 0,25 ponto, para a faixa de 4% a 4,25%, na segunda alta de 2026, e o gráfico de projeções indica mais duas altas em 2027. Por que importa: juros americanos mais altos pressionam o dólar e os mercados emergentes, e reduzem o espaço para cortes no Brasil.",
-   "it": "La banca centrale Usa ha alzato i tassi di 0,25 punti, nella fascia 4%–4,25%, secondo rialzo del 2026, e le proiezioni indicano altri due rialzi nel 2027. Perché conta: tassi Usa più alti spingono il dollaro, pesano sui mercati emergenti e riducono lo spazio per tagli in Brasile.",
-   "en": "The US central bank raised rates by 0.25 points to a 4%–4.25% range, its second hike of 2026, and its projections point to two more in 2027. Why it matters: higher US rates lift the dollar, weigh on emerging markets and narrow room for rate cuts in Brazil.",
-   "fr": "La banque centrale américaine a relevé ses taux de 0,25 point, à 4 %–4,25 %, deuxième hausse de 2026, et ses projections annoncent deux hausses de plus en 2027. Pourquoi c’est important : des taux américains plus élevés soutiennent le dollar, pèsent sur les émergents et réduisent la marge de baisse au Brésil.",
-   "de": "Die US-Notenbank hob den Leitzins um 0,25 Punkte auf 4–4,25 % an, die zweite Erhöhung 2026; die Projektionen deuten auf zwei weitere 2027 hin. Warum es zählt: Höhere US-Zinsen stützen den Dollar, belasten Schwellenländer und verengen den Spielraum für Zinssenkungen in Brasilien.",
-   "es": "El banco central de EE. UU. subió los tipos 0,25 puntos, al rango 4%–4,25%, segunda alza de 2026, y sus proyecciones apuntan a dos más en 2027. Por qué importa: tipos estadounidenses más altos fortalecen el dólar, presionan a los emergentes y reducen el margen para recortes en Brasil."
+   "pt": "O Comitê de Política Monetária decidiu por unanimidade manter a taxa na última reunião do ano, pela segunda vez seguida, e não indicou quando os cortes voltam; o próximo encontro é em 26 e 27 de janeiro. Por que importa: crédito caro por mais tempo pesa sobre consumo, imóveis e investimentos.",
+   "it": "Il Comitato di politica monetaria ha deciso all'unanimità di mantenere il tasso nell'ultima riunione dell'anno, per la seconda volta di fila, senza indicare quando torneranno i tagli; il prossimo incontro è il 26-27 gennaio. Perché conta: credito caro più a lungo pesa su consumi, immobili e investimenti.",
+   "en": "The Monetary Policy Committee unanimously held the rate at its last meeting of the year, for a second straight time, without signalling when cuts resume; the next meeting is 26–27 January. Why it matters: costlier credit for longer weighs on spending, property and investment.",
+   "fr": "Le Comité de politique monétaire a décidé à l'unanimité de maintenir le taux à sa dernière réunion de l'année, pour la deuxième fois consécutive, sans indiquer le retour des baisses ; la prochaine réunion aura lieu les 26 et 27 janvier. Pourquoi c'est important : un crédit cher plus longtemps pèse sur la consommation, l'immobilier et l'investissement.",
+   "de": "Der Geldpolitische Ausschuss hielt den Satz bei seiner letzten Sitzung des Jahres einstimmig, zum zweiten Mal in Folge, und ließ offen, wann Senkungen zurückkehren; die nächste Sitzung ist am 26./27. Januar. Warum es zählt: Länger teurer Kredit belastet Konsum, Immobilien und Investitionen.",
+   "es": "El Comité de Política Monetaria decidió por unanimidad mantener la tasa en su última reunión del año, por segunda vez consecutiva, sin señalar cuándo vuelven los recortes; la próxima reunión es el 26 y 27 de enero. Por qué importa: crédito caro por más tiempo pesa sobre consumo, inmuebles e inversión."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.infomoney.com.br/mercados/ibovespa-hoje-bolsa-de-valores-ao-vivo-09122026/",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-070-e-fecha-abaixo-de-r-570-em-dia-de-copom",
      "img": "https://images.unsplash.com/photo-1611974789855?w=600&q=70",
-     "src": "InfoMoney",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Ibovespa tem a primeira alta de dezembro e dólar cai para perto de R$ 5,68",
-      "it": "Ibovespa, primo rialzo di dicembre; il dollaro scende vicino a 5,68 reais",
-      "en": "Ibovespa posts first December gain as dollar falls to around R$5.68",
-      "fr": "L’Ibovespa signe sa première hausse de décembre, le dollar recule vers 5,68 R$",
-      "de": "Ibovespa mit erstem Plus im Dezember, Dollar fällt auf rund 5,68 R$",
-      "es": "El Ibovespa registra su primera alza de diciembre y el dólar cae a cerca de R$ 5,68"
+      "pt": "Dólar cai 0,70% e fecha abaixo de R$ 5,70 em dia de Copom",
+      "it": "Il dollaro scende dello 0,70% e chiude sotto R$ 5,70 nel giorno del Copom",
+      "en": "Dollar falls 0.70% and closes below R$ 5.70 on Copom day",
+      "fr": "Le dollar recule de 0,70 % et clôture sous R$ 5,70 le jour du Copom",
+      "de": "Dollar fällt um 0,70 % und schließt am Copom-Tag unter R$ 5,70",
+      "es": "El dólar cae 0,70% y cierra por debajo de R$ 5,70 en el día del Copom"
      },
      "s": {
-      "pt": "Na quarta (9), a bolsa fechou perto de 168 mil pontos, após o Fed, e o dólar recuou cerca de 0,7%, abaixo de R$ 5,70, antes da decisão do Copom. Por que importa: interrompe a sequência de quedas, mas o cenário fiscal e os juros seguem no centro das atenções.",
-      "it": "Mercoledì (9) la Borsa ha chiuso vicino a 168 mila punti dopo la Fed e il dollaro è sceso di circa 0,7%, sotto 5,70 reais, prima della decisione del Copom. Perché conta: si interrompe la serie di ribassi, ma conti pubblici e tassi restano al centro dell’attenzione.",
-      "en": "On Wednesday (9) the stock index closed near 168,000 points after the Fed, and the dollar fell about 0.7% to below R$5.70 ahead of the Copom decision. Why it matters: it ends a losing streak, but fiscal worries and interest rates remain the focus.",
-      "fr": "Mercredi (9), la Bourse a clôturé près de 168 000 points après la Fed et le dollar a reculé d’environ 0,7 %, sous 5,70 R$, avant la décision du Copom. Pourquoi c’est important : la série de baisses s’interrompt, mais budget et taux restent au centre de l’attention.",
-      "de": "Am Mittwoch (9.) schloss die Börse nach der Fed nahe 168.000 Punkten, der Dollar fiel um rund 0,7 % unter 5,70 R$, vor dem Copom-Entscheid. Warum es zählt: Die Verlustserie endet, doch Haushalt und Zinsen bleiben im Fokus.",
-      "es": "El miércoles (9) la bolsa cerró cerca de 168 mil puntos tras la Fed y el dólar cayó cerca de 0,7%, por debajo de R$ 5,70, antes de la decisión del Copom. Por qué importa: corta la racha de caídas, pero lo fiscal y los tipos siguen en el centro."
+      "pt": "A moeda americana recuou 0,70% e terminou o pregão abaixo de R$ 5,70, em sessão marcada pela expectativa da decisão de juros do Banco Central. Por que importa: um dólar mais fraco alivia a inflação de importados e dá fôlego ao Copom.",
+      "it": "La valuta Usa ha ceduto lo 0,70% chiudendo sotto R$ 5,70, in una seduta dominata dall'attesa per la decisione sui tassi della Banca centrale. Perché conta: un dollaro più debole allenta l'inflazione dei beni importati e dà respiro al Copom.",
+      "en": "The US currency slipped 0.70% to end the session below R$ 5.70, with markets focused on the central bank's rate decision. Why it matters: a weaker dollar eases imported inflation and gives the Copom some breathing room.",
+      "fr": "Le billet vert a reculé de 0,70 % et a terminé sous R$ 5,70, dans une séance dominée par l'attente de la décision de taux de la Banque centrale. Pourquoi c'est important : un dollar plus faible allège l'inflation importée et donne de l'air au Copom.",
+      "de": "Der US-Dollar gab um 0,70 % nach und schloss unter R$ 5,70, während die Märkte auf die Zinsentscheidung der Zentralbank blickten. Warum es zählt: Ein schwächerer Dollar dämpft die Importinflation und verschafft dem Copom Luft.",
+      "es": "La divisa estadounidense retrocedió 0,70% y cerró por debajo de R$ 5,70, en una sesión pendiente de la decisión de tipos del Banco Central. Por qué importa: un dólar más débil alivia la inflación importada y da margen al Copom."
      }
     },
     {
-     "url": "https://www.suno.com.br/noticias/copom-mantem-selic-dezembro-2026/",
-     "img": "https://images.unsplash.com/photo-1558981403?w=600&q=70",
-     "src": "Suno",
+     "url": "https://www.douradosnews.com.br/noticias/economia/2026/12/10/dolar-sobe-e-fecha-a-r-578-com-temor-do-pacote-fiscal-ibovespa-cai.html",
+     "img": "https://images.unsplash.com/photo-1486299267070?w=600&q=70",
+     "src": "Dourados News",
      "t": {
-      "pt": "Copom mantém a Selic em 13,75% e encerra 2026",
-      "it": "Il Copom mantiene la Selic al 13,75% e chiude il 2026",
-      "en": "Copom holds Selic at 13.75% to close out 2026",
-      "fr": "Le Copom maintient la Selic à 13,75 % et clôt 2026",
-      "de": "Copom belässt die Selic bei 13,75 % und beschließt 2026",
-      "es": "El Copom mantiene la Selic en 13,75% y cierra 2026"
+      "pt": "Dólar sobe e Ibovespa cai com temor do pacote fiscal",
+      "it": "Il dollaro sale e l'Ibovespa scende per il timore del pacchetto fiscale",
+      "en": "Dollar rises and Ibovespa falls on fears over the fiscal package",
+      "fr": "Le dollar monte et l'Ibovespa recule face aux craintes sur le paquet budgétaire",
+      "de": "Dollar steigt und Ibovespa fällt aus Sorge vor dem Haushaltspaket",
+      "es": "El dólar sube y el Ibovespa cae por temor al paquete fiscal"
      },
      "s": {
-      "pt": "O Banco Central manteve a taxa básica em 13,75% ao ano, de forma unânime e dentro do esperado, na segunda pausa seguida depois de cinco cortes de 0,25 ponto. Por que importa: fecha o ano sem novo alívio no crédito, horas depois de o Fed subir os juros.",
-      "it": "La banca centrale ha mantenuto il tasso base al 13,75% annuo, all’unanimità e come previsto, seconda pausa di fila dopo cinque tagli da 0,25 punti. Perché conta: chiude l’anno senza altro sollievo sul credito, poche ore dopo il rialzo della Fed.",
-      "en": "The central bank kept the benchmark rate at 13.75% a year, unanimously and as expected, its second straight pause after five 0.25-point cuts. Why it matters: the year ends with no further credit relief, hours after the Fed raised rates.",
-      "fr": "La banque centrale a maintenu son taux directeur à 13,75 % par an, à l’unanimité et comme attendu, deuxième pause d’affilée après cinq baisses de 0,25 point. Pourquoi c’est important : l’année s’achève sans nouveau répit pour le crédit, quelques heures après la hausse de la Fed.",
-      "de": "Die Zentralbank beließ den Leitzins einstimmig und wie erwartet bei 13,75 % pro Jahr, die zweite Pause in Folge nach fünf Senkungen um 0,25 Punkte. Warum es zählt: Das Jahr endet ohne weitere Kreditentlastung, Stunden nach der Fed-Erhöhung.",
-      "es": "El banco central mantuvo la tasa básica en 13,75% anual, por unanimidad y como se esperaba, segunda pausa seguida tras cinco recortes de 0,25 punto. Por qué importa: el año cierra sin más alivio al crédito, horas después de que la Fed subiera los tipos."
+      "pt": "Na sessão de 10/12, o mercado reagiu mal às incertezas sobre o novo pacote fiscal: dólar em alta e bolsa em queda forte. Por que importa: a confiança nas contas públicas pesa sobre câmbio, juros futuros e custo do crédito.",
+      "it": "Nella seduta del 10/12 il mercato ha reagito male alle incertezze sul nuovo pacchetto fiscale: dollaro in rialzo e Borsa in forte calo. Perché conta: la fiducia nei conti pubblici incide su cambio, tassi futuri e costo del credito.",
+      "en": "In the 10 December session, markets reacted badly to uncertainty over the new fiscal package: dollar up, stocks sharply lower. Why it matters: confidence in public finances weighs on the exchange rate, future rates and borrowing costs.",
+      "fr": "Lors de la séance du 10/12, le marché a mal réagi aux incertitudes sur le nouveau paquet budgétaire : dollar en hausse, Bourse en net recul. Pourquoi c'est important : la confiance dans les comptes publics pèse sur le change, les taux et le coût du crédit.",
+      "de": "In der Sitzung vom 10.12. reagierte der Markt schlecht auf die Unsicherheit um das neue Haushaltspaket: Dollar höher, Börse deutlich schwächer. Warum es zählt: Das Vertrauen in die Staatsfinanzen belastet Wechselkurs, Zinsen und Kreditkosten.",
+      "es": "En la sesión del 10/12 el mercado reaccionó mal a la incertidumbre sobre el nuevo paquete fiscal: dólar al alza y bolsa en fuerte caída. Por qué importa: la confianza en las cuentas públicas pesa sobre el tipo de cambio, los tipos futuros y el coste del crédito."
      }
     },
     {
-     "url": "https://www.spacemoney.com.br/economia/copom-mantem-selic-1375-dezembro-2026",
-     "img": "https://images.unsplash.com/photo-1504711434969?w=600&q=70",
-     "src": "SpaceMoney",
+     "url": "https://jornaldebarueri.com.br/cotidiano/copom-mantem-selic-13-75-dezembro-2026-o-que-muda",
+     "img": "https://images.unsplash.com/photo-1561542320?w=600&q=70",
+     "src": "Jornal de Barueri",
      "t": {
-      "pt": "Copom eleva a projeção de inflação de 2028 para 3,6%",
-      "it": "Il Copom alza la previsione d’inflazione 2028 al 3,6%",
-      "en": "Copom raises its 2028 inflation forecast to 3.6%",
-      "fr": "Le Copom relève sa prévision d’inflation 2028 à 3,6 %",
-      "de": "Copom hebt Inflationsprognose für 2028 auf 3,6 % an",
-      "es": "El Copom eleva su proyección de inflación para 2028 a 3,6%"
+      "pt": "Selic em 13,75%: o que a decisão do Copom muda em 2027",
+      "it": "Selic al 13,75%: cosa cambia nel 2027 con la decisione del Copom",
+      "en": "Selic at 13.75%: what the Copom decision means for 2027",
+      "fr": "Selic à 13,75 % : ce que la décision du Copom change en 2027",
+      "de": "Selic bei 13,75 %: was die Copom-Entscheidung für 2027 bedeutet",
+      "es": "Selic en 13,75%: qué cambia en 2027 con la decisión del Copom"
      },
      "s": {
-      "pt": "Junto com a manutenção da Selic, o comitê subiu a projeção de inflação para 2028 para 3,6%, enquanto o boletim Focus indica 5,2% para 2026. Por que importa: a inflação ainda acima da meta e o Fed mais duro reduzem a chance de cortes de juros no início de 2027.",
-      "it": "Insieme al mantenimento della Selic, il comitato ha alzato la previsione d’inflazione 2028 al 3,6%, mentre il bollettino Focus indica 5,2% per il 2026. Perché conta: inflazione sopra l’obiettivo e Fed più dura riducono le chance di tagli all’inizio del 2027.",
-      "en": "Alongside the Selic hold, the committee raised its 2028 inflation projection to 3.6%, while the Focus survey points to 5.2% for 2026. Why it matters: inflation above target and a tougher Fed cut the odds of rate cuts in early 2027.",
-      "fr": "Avec le maintien de la Selic, le comité a relevé sa projection d’inflation 2028 à 3,6 %, tandis que l’enquête Focus indique 5,2 % pour 2026. Pourquoi c’est important : une inflation au-dessus de la cible et une Fed plus ferme réduisent les chances de baisse début 2027.",
-      "de": "Zusammen mit der Selic-Beibehaltung hob der Ausschuss die Inflationsprognose für 2028 auf 3,6 % an; die Focus-Umfrage sieht 5,2 % für 2026. Warum es zählt: Inflation über dem Ziel und eine härtere Fed senken die Chancen auf Zinssenkungen Anfang 2027.",
-      "es": "Junto con el mantenimiento de la Selic, el comité subió la proyección de inflación de 2028 a 3,6%, mientras el boletín Focus indica 5,2% para 2026. Por qué importa: inflación sobre la meta y una Fed más dura reducen las opciones de recortes a inicios de 2027."
+      "pt": "Com a taxa mantida, o crédito segue caro para famílias e empresas e o debate se volta para quando os cortes retornam. Por que importa: a Selic define financiamento, investimentos e o rendimento da renda fixa em 2027.",
+      "it": "Con il tasso invariato, il credito resta caro per famiglie e imprese e il dibattito si sposta su quando torneranno i tagli. Perché conta: la Selic determina mutui, investimenti e rendimento del reddito fisso nel 2027.",
+      "en": "With the rate unchanged, credit stays expensive for households and companies and the debate turns to when cuts resume. Why it matters: the Selic drives loans, investment and fixed-income returns in 2027.",
+      "fr": "Le taux étant maintenu, le crédit reste cher pour les ménages et les entreprises et le débat porte sur la reprise des baisses. Pourquoi c'est important : la Selic détermine prêts, investissements et rendement du taux fixe en 2027.",
+      "de": "Bei unverändertem Satz bleibt Kredit für Haushalte und Firmen teuer, die Debatte dreht sich um den Zeitpunkt neuer Senkungen. Warum es zählt: Die Selic bestimmt Kredite, Investitionen und Festzinsrenditen 2027.",
+      "es": "Con la tasa sin cambios, el crédito sigue caro para familias y empresas y el debate se centra en cuándo volverán los recortes. Por qué importa: la Selic define financiamiento, inversión y rendimiento de la renta fija en 2027."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://ncnews.com.br/2026/12/07/eleicoes-suplementares-resultados-cidades/",
+     "url": "https://agorarn.com.br/politica/jean-dos-morros-eleito-prefeito-sao-miguel-do-gostoso/",
      "img": "https://images.unsplash.com/photo-1507525428034?w=600&q=70",
-     "src": "NC News",
-     "t": {
-      "pt": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso, diz NC News",
-      "it": "Jean dos Morros eletto sindaco di São Miguel do Gostoso, riferisce NC News",
-      "en": "Jean dos Morros elected mayor of São Miguel do Gostoso, NC News reports",
-      "fr": "Jean dos Morros élu maire de São Miguel do Gostoso, selon NC News",
-      "de": "Jean dos Morros zum Bürgermeister von São Miguel do Gostoso gewählt, so NC News",
-      "es": "Jean dos Morros es elegido alcalde de São Miguel do Gostoso, según NC News"
-     },
-     "s": {
-      "pt": "Na eleição suplementar de domingo (6), Jean dos Morros (PSD), que já era prefeito interino, venceu com 82,35% dos votos, segundo o NC News; o mandato vai até 31/12/2028. Por que importa: encerra a interinidade aberta pela cassação do prefeito eleito em 2024. Números de uma única fonte.",
-      "it": "Nelle elezioni suppletive di domenica (6), Jean dos Morros (PSD), già sindaco ad interim, ha vinto con l’82,35% dei voti, secondo NC News; il mandato dura fino al 31/12/2028. Perché conta: chiude l’interim aperto dalla destituzione del sindaco eletto nel 2024. Dati da una sola fonte.",
-      "en": "In Sunday’s (6) special election, Jean dos Morros (PSD), already acting mayor, won with 82.35% of the vote, according to NC News; the term runs to 12/31/2028. Why it matters: it ends the interim period opened when the mayor elected in 2024 was removed from office. Figures from a single source.",
-      "fr": "Lors de l’élection partielle de dimanche (6), Jean dos Morros (PSD), déjà maire par intérim, l’a emporté avec 82,35 % des voix, selon NC News ; le mandat court jusqu’au 31/12/2028. Pourquoi c’est important : fin de l’intérim ouvert par la destitution du maire élu en 2024. Chiffres d’une seule source.",
-      "de": "Bei der Nachwahl am Sonntag (6.) gewann Jean dos Morros (PSD), bereits Interimsbürgermeister, laut NC News mit 82,35 % der Stimmen; die Amtszeit läuft bis 31.12.2028. Warum es zählt: Das Interim nach der Amtsenthebung des 2024 gewählten Bürgermeisters endet. Zahlen aus nur einer Quelle.",
-      "es": "En la elección suplementaria del domingo (6), Jean dos Morros (PSD), ya alcalde interino, ganó con 82,35% de los votos, según NC News; el mandato llega hasta el 31/12/2028. Por qué importa: termina la interinidad abierta por la destitución del alcalde electo en 2024. Cifras de una sola fuente."
-     }
-    },
-    {
-     "url": "https://agorarn.com.br/?p=2415172",
-     "img": "https://images.unsplash.com/photo-1512389142860?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Brilha Natal 2026 tem show gratuito de Diogo Nogueira em 11 de dezembro",
-      "it": "Brilha Natal 2026: concerto gratuito di Diogo Nogueira l’11 dicembre",
-      "en": "Brilha Natal 2026 features a free Diogo Nogueira show on December 11",
-      "fr": "Brilha Natal 2026 : concert gratuit de Diogo Nogueira le 11 décembre",
-      "de": "Brilha Natal 2026: kostenloses Konzert von Diogo Nogueira am 11. Dezember",
-      "es": "Brilha Natal 2026 tendrá show gratuito de Diogo Nogueira el 11 de diciembre"
+      "pt": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso",
+      "it": "Jean dos Morros eletto sindaco di São Miguel do Gostoso",
+      "en": "Jean dos Morros elected mayor of São Miguel do Gostoso",
+      "fr": "Jean dos Morros élu maire de São Miguel do Gostoso",
+      "de": "Jean dos Morros zum Bürgermeister von São Miguel do Gostoso gewählt",
+      "es": "Jean dos Morros, elegido alcalde de São Miguel do Gostoso"
      },
      "s": {
-      "pt": "O cantor se apresenta de graça na sexta (11), na Praça Cívica (Praça Pedro Velho), em Natal, como principal atração musical do Brilha Natal, que ocupa a cidade de 1º a 31 de dezembro. Por que importa: reforça o calendário turístico de fim de ano no RN. Confirme o horário com a organização.",
-      "it": "Il cantante si esibisce gratis venerdì (11) in Praça Cívica (Praça Pedro Velho), a Natal, come principale attrazione musicale del Brilha Natal, in programma in città dal 1º al 31 dicembre. Perché conta: rafforza il calendario turistico di fine anno nel RN. Verificare l’orario con gli organizzatori.",
-      "en": "The singer performs for free on Friday (11) at Praça Cívica (Praça Pedro Velho) in Natal, headlining Brilha Natal, which runs across the city from December 1 to 31. Why it matters: it boosts RN’s year-end tourism calendar. Check the time with the organizers.",
-      "fr": "Le chanteur se produit gratuitement vendredi (11) sur la Praça Cívica (Praça Pedro Velho), à Natal, tête d’affiche du Brilha Natal, qui anime la ville du 1er au 31 décembre. Pourquoi c’est important : cela renforce le calendrier touristique de fin d’année du RN. Vérifiez l’horaire auprès des organisateurs.",
-      "de": "Der Sänger tritt am Freitag (11.) kostenlos auf der Praça Cívica (Praça Pedro Velho) in Natal auf, als Hauptattraktion des Brilha Natal, das vom 1. bis 31. Dezember läuft. Warum es zählt: Es stärkt den Tourismuskalender des RN zum Jahresende. Uhrzeit beim Veranstalter prüfen.",
-      "es": "El cantante actúa gratis el viernes (11) en la Praça Cívica (Praça Pedro Velho), en Natal, como principal atractivo musical del Brilha Natal, del 1 al 31 de diciembre. Por qué importa: refuerza el calendario turístico de fin de año del RN. Confirma el horario con la organización."
+      "pt": "Na eleição suplementar de 6 de dezembro, Jean dos Morros (PSD) venceu com cerca de 82% dos votos válidos e fica à frente do município até dezembro de 2028. Por que importa: a votação encerra a incerteza política em Gostoso após a cassação da chapa eleita em 2024.",
+      "it": "Nelle elezioni suppletive del 6 dicembre Jean dos Morros (PSD) ha vinto con circa l'82% dei voti validi e guiderà il comune fino a dicembre 2028. Perché conta: il voto chiude l'incertezza politica a Gostoso dopo la revoca della lista eletta nel 2024.",
+      "en": "In the 6 December special election, Jean dos Morros (PSD) won about 82% of valid votes and will lead the municipality until December 2028. Why it matters: the vote ends political uncertainty in Gostoso after the 2024 ticket was removed from office.",
+      "fr": "Lors de l'élection partielle du 6 décembre, Jean dos Morros (PSD) l'a emporté avec environ 82 % des voix et dirigera la commune jusqu'en décembre 2028. Pourquoi c'est important : le scrutin met fin à l'incertitude politique à Gostoso après la destitution du binôme élu en 2024.",
+      "de": "Bei der Nachwahl am 6. Dezember gewann Jean dos Morros (PSD) mit rund 82 % der gültigen Stimmen und führt die Gemeinde bis Dezember 2028. Warum es zählt: Die Wahl beendet die politische Unsicherheit in Gostoso nach der Amtsenthebung des 2024 gewählten Duos.",
+      "es": "En la elección suplementaria del 6 de diciembre, Jean dos Morros (PSD) ganó con cerca del 82% de los votos válidos y gobernará el municipio hasta diciembre de 2028. Por qué importa: el voto cierra la incertidumbre política en Gostoso tras la destitución de la fórmula elegida en 2024."
      }
     },
     {
-     "url": "https://www.prefeituradenatal.org/brilha-natal-2026-e-anunciado-pelo-sistema-fecomercio-rn/",
-     "img": "https://images.unsplash.com/photo-1436491865332?w=600&q=70",
-     "src": "Prefeitura de Natal",
+     "url": "https://pontanegranews.com.br/2026/12/07/jean-dos-morros-eleito-prefeito-sao-miguel-do-gostoso/",
+     "img": "https://images.unsplash.com/photo-1512389142860?w=600&q=70",
+     "src": "Ponta Negra News",
      "t": {
-      "pt": "Festival Gastronômico e Cultural ocupa a Praça Pedro Velho de 11 a 13 de dezembro",
-      "it": "Festival gastronomico e culturale in Praça Pedro Velho dall’11 al 13 dicembre",
-      "en": "Food and culture festival takes over Praça Pedro Velho, December 11–13",
-      "fr": "Festival gastronomique et culturel sur la Praça Pedro Velho du 11 au 13 décembre",
-      "de": "Gastronomie- und Kulturfestival auf der Praça Pedro Velho vom 11. bis 13. Dezember",
-      "es": "Festival gastronómico y cultural en la Praça Pedro Velho del 11 al 13 de diciembre"
+      "pt": "Gostoso foi às urnas: 76,78% de comparecimento na eleição suplementar",
+      "it": "Gostoso al voto: affluenza del 76,78% alle suppletive",
+      "en": "Gostoso goes to the polls: 76.78% turnout in the special election",
+      "fr": "Gostoso aux urnes : 76,78 % de participation à l'élection partielle",
+      "de": "Gostoso wählt: 76,78 % Wahlbeteiligung bei der Nachwahl",
+      "es": "Gostoso fue a las urnas: 76,78% de participación en la elección suplementaria"
      },
      "s": {
-      "pt": "Dentro do Brilha Natal 2026, o espaço recebe shows, oficinas de gastronomia e atividades culturais por três dias, com palco do Sesc, oficinas do Senac e a feira Garajal. Por que importa: opção gratuita de lazer em Natal para quem visita o RN no início das festas.",
-      "it": "Nell’ambito del Brilha Natal 2026, lo spazio ospita per tre giorni concerti, laboratori di gastronomia e attività culturali, con palco Sesc, workshop Senac e la fiera Garajal. Perché conta: opzione di svago gratuita a Natal per chi visita il RN all’inizio delle feste.",
-      "en": "As part of Brilha Natal 2026, the square hosts three days of shows, cooking workshops and cultural activities, with a Sesc stage, Senac workshops and the Garajal fair. Why it matters: a free leisure option in Natal for visitors to RN as the holidays begin.",
-      "fr": "Dans le cadre du Brilha Natal 2026, la place accueille trois jours de concerts, d’ateliers de cuisine et d’activités culturelles, avec scène du Sesc, ateliers du Senac et foire Garajal. Pourquoi c’est important : une sortie gratuite à Natal pour les visiteurs du RN au début des fêtes.",
-      "de": "Im Rahmen des Brilha Natal 2026 gibt es auf dem Platz drei Tage lang Konzerte, Kochworkshops und Kulturprogramm, mit Sesc-Bühne, Senac-Workshops und der Garajal-Messe. Warum es zählt: ein kostenloses Freizeitangebot in Natal für Besucher des RN zu Beginn der Festtage.",
-      "es": "Dentro del Brilha Natal 2026, la plaza acoge tres días de shows, talleres de gastronomía y actividades culturales, con escenario del Sesc, talleres del Senac y la feria Garajal. Por qué importa: una opción gratuita de ocio en Natal para quien visita el RN al inicio de las fiestas."
+      "pt": "Dos 9.622 eleitores aptos, 7.388 compareceram. A diplomação dos eleitos está prevista até 29 de dezembro. Por que importa: a alta participação mostra uma cidade engajada no momento em que o turismo entra na temporada de verão.",
+      "it": "Su 9.622 elettori, 7.388 hanno votato. L'insediamento ufficiale degli eletti è previsto entro il 29 dicembre. Perché conta: l'alta partecipazione mostra una città coinvolta proprio mentre il turismo entra nella stagione estiva.",
+      "en": "Of 9,622 eligible voters, 7,388 turned out. The certification of the winners is due by 29 December. Why it matters: strong turnout shows an engaged town just as tourism enters the summer season.",
+      "fr": "Sur 9 622 électeurs inscrits, 7 388 se sont déplacés. La proclamation officielle des élus est prévue avant le 29 décembre. Pourquoi c'est important : cette forte participation montre une ville mobilisée alors que le tourisme entre en haute saison.",
+      "de": "Von 9.622 Wahlberechtigten gaben 7.388 ihre Stimme ab. Die Beurkundung der Gewählten ist bis zum 29. Dezember vorgesehen. Warum es zählt: Die hohe Beteiligung zeigt eine engagierte Stadt, kurz vor Beginn der Sommersaison im Tourismus.",
+      "es": "De 9.622 electores aptos, votaron 7.388. La diplomación de los electos está prevista hasta el 29 de diciembre. Por qué importa: la alta participación muestra una ciudad comprometida justo cuando el turismo entra en temporada de verano."
+     }
+    },
+    {
+     "url": "https://billboard.com.br/carnatal-2026-line-up-35-anos/",
+     "img": "https://images.unsplash.com/photo-1493225457124?w=600&q=70",
+     "src": "Billboard Brasil",
+     "t": {
+      "pt": "Carnatal faz 35 anos com Ivete Sangalo, Anitta e mais",
+      "it": "Il Carnatal compie 35 anni con Ivete Sangalo, Anitta e altri",
+      "en": "Carnatal turns 35 with Ivete Sangalo, Anitta and more",
+      "fr": "Le Carnatal fête ses 35 ans avec Ivete Sangalo, Anitta et d'autres",
+      "de": "Carnatal wird 35 mit Ivete Sangalo, Anitta und mehr",
+      "es": "El Carnatal cumple 35 años con Ivete Sangalo, Anitta y más"
+     },
+     "s": {
+      "pt": "O festival fora de época de Natal (RN) reuniu 18 atrações de 4 a 6 de dezembro na Arena das Dunas. Por que importa: o Carnatal é um dos maiores motores de turismo do estado e abre a temporada de verão potiguar.",
+      "it": "Il festival fuori stagione di Natal (RN) ha riunito 18 attrazioni dal 4 al 6 dicembre alla Arena das Dunas. Perché conta: il Carnatal è uno dei maggiori motori turistici dello stato e apre l'estate potiguar.",
+      "en": "Natal's off-season carnival (RN) brought together 18 acts from 4 to 6 December at Arena das Dunas. Why it matters: Carnatal is one of the state's biggest tourism drivers and opens the Rio Grande do Norte summer season.",
+      "fr": "Le carnaval hors saison de Natal (RN) a réuni 18 attractions du 4 au 6 décembre à l'Arena das Dunas. Pourquoi c'est important : le Carnatal est l'un des grands moteurs touristiques de l'État et ouvre la saison estivale du Rio Grande do Norte.",
+      "de": "Der Karneval außerhalb der Saison in Natal (RN) versammelte vom 4. bis 6. Dezember 18 Acts in der Arena das Dunas. Warum es zählt: Der Carnatal ist einer der größten Tourismusmotoren des Bundesstaats und eröffnet die Sommersaison in Rio Grande do Norte.",
+      "es": "El carnaval fuera de época de Natal (RN) reunió 18 atracciones del 4 al 6 de diciembre en la Arena das Dunas. Por qué importa: el Carnatal es uno de los mayores motores turísticos del estado y abre la temporada de verano potiguar."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.billboard.com/music/latin/bad-bunny-time-icon-of-the-year-2026-1236398804/",
-     "img": "https://images.unsplash.com/photo-1493225457124?w=600&q=70",
-     "src": "Billboard",
-     "t": {
-      "pt": "Bad Bunny é eleito o Ícone do Ano de 2026 pela revista TIME",
-      "it": "Bad Bunny è l’Icona dell’anno 2026 per TIME",
-      "en": "Bad Bunny named TIME’s 2026 Icon of the Year",
-      "fr": "Bad Bunny élu Icône de l’année 2026 par TIME",
-      "de": "Bad Bunny von TIME zur Ikone des Jahres 2026 gekürt",
-      "es": "Bad Bunny es elegido Ícono del Año 2026 por TIME"
-     },
-     "s": {
-      "pt": "A revista destacou o show no intervalo do Super Bowl, a turnê recorde e os Grammys do cantor porto-riquenho, que também foi o artista mais ouvido do Spotify no mundo. Por que importa: consagra um ano em que o espanhol dominou o pop global, mesmo sob críticas de Donald Trump.",
-      "it": "La rivista ha citato lo show all’intervallo del Super Bowl, il tour record e i Grammy del cantante portoricano, anche artista più ascoltato su Spotify nel mondo. Perché conta: consacra un anno in cui lo spagnolo ha dominato il pop globale, nonostante le critiche di Donald Trump.",
-      "en": "The magazine cited the Puerto Rican star’s Super Bowl halftime show, record tour and Grammy wins; he was also Spotify’s most-streamed artist worldwide. Why it matters: it crowns a year in which Spanish-language music dominated global pop, despite criticism from Donald Trump.",
-      "fr": "Le magazine a salué le show de la mi-temps du Super Bowl, la tournée record et les Grammy du chanteur portoricain, aussi artiste le plus écouté sur Spotify dans le monde. Pourquoi c’est important : cela consacre une année où l’espagnol a dominé la pop mondiale, malgré les critiques de Donald Trump.",
-      "de": "Das Magazin würdigte die Super-Bowl-Halbzeitshow, die Rekordtour und die Grammys des puerto-ricanischen Stars, zugleich meistgestreamter Künstler auf Spotify weltweit. Warum es zählt: Es krönt ein Jahr, in dem spanischsprachige Musik den globalen Pop prägte, trotz Kritik von Donald Trump.",
-      "es": "La revista destacó el show del descanso del Super Bowl, la gira récord y los Grammy del cantante puertorriqueño, además artista más escuchado de Spotify en el mundo. Por qué importa: corona un año en que el español dominó el pop global, pese a las críticas de Donald Trump."
-     }
-    },
-    {
-     "url": "https://www.band.com.br/nacional/brasil/leo-dias-ja-recebeu-video-de-famosos-em-cenas-intimas-mas-nao-publicou",
+     "url": "https://www.terra.com.br/diversao/tv/roberto-carlos-aos-85-anos-sobre-aposentadoria-apos-susto-com-calhambeque-enquanto-eu-estiver-cantando-e-em-pe-no-palco-eu-nao-pretendo-sair,55fbf9e9e5c902cb01eeec5da56f4b74b42h61k7.html",
      "img": "https://images.unsplash.com/photo-1516589178581?w=600&q=70",
-     "src": "Band",
+     "src": "Terra / Purepeople",
      "t": {
-      "pt": "Leo Dias diz já ter recebido vídeos íntimos de famosos e não ter publicado",
-      "it": "Leo Dias dice di aver ricevuto video intimi di vip senza pubblicarli",
-      "en": "Leo Dias says he received intimate videos of celebrities but never published them",
-      "fr": "Leo Dias dit avoir reçu des vidéos intimes de célébrités sans les publier",
-      "de": "Leo Dias sagt, er habe intime Promi-Videos erhalten, aber nie veröffentlicht",
-      "es": "Leo Dias dice haber recibido videos íntimos de famosos sin publicarlos"
+      "pt": "Aos 85 anos, Roberto Carlos descarta aposentadoria após susto com calhambeque",
+      "it": "A 85 anni Roberto Carlos esclude il ritiro dopo lo spavento con il calhambeque",
+      "en": "At 85, Roberto Carlos rules out retirement after vintage-car scare",
+      "fr": "À 85 ans, Roberto Carlos écarte la retraite après une frayeur au volant",
+      "de": "Mit 85 schließt Roberto Carlos Ruhestand nach Oldtimer-Schreck aus",
+      "es": "A los 85 años, Roberto Carlos descarta jubilarse tras un susto con su calhambeque"
      },
      "s": {
-      "pt": "No programa Dossiê Celebridades, exibido na Band em 2/12, o colunista afirmou que recebeu os vídeos e decidiu não divulgar. Por que importa: a fala reabre o debate sobre os limites éticos do jornalismo de celebridades. Matéria de 2/12, ainda em circulação.",
-      "it": "Nel programma Dossiê Celebridades, andato in onda su Band il 2/12, il giornalista ha detto di aver ricevuto i video e di aver scelto di non diffonderli. Perché conta: riapre il dibattito sui limiti etici del giornalismo di gossip. Articolo del 2/12, ancora in circolazione.",
-      "en": "On the show Dossiê Celebridades, aired on Band on Dec 2, the columnist said he received the videos and chose not to release them. Why it matters: it reopens the debate on the ethical limits of celebrity journalism. Dec 2 piece, still circulating.",
-      "fr": "Dans l’émission Dossiê Celebridades, diffusée sur Band le 2/12, le chroniqueur a dit avoir reçu les vidéos et choisi de ne pas les diffuser. Pourquoi c’est important : cela relance le débat sur les limites éthiques du journalisme people. Article du 2/12, toujours repris.",
-      "de": "In der Sendung Dossiê Celebridades auf Band (2.12.) sagte der Kolumnist, er habe die Videos erhalten und bewusst nicht veröffentlicht. Warum es zählt: Es belebt die Debatte über die ethischen Grenzen des Promi-Journalismus. Beitrag vom 2.12., noch im Umlauf.",
-      "es": "En el programa Dossiê Celebridades, emitido en Band el 2/12, el columnista afirmó que recibió los videos y decidió no divulgarlos. Por qué importa: reabre el debate sobre los límites éticos del periodismo de celebridades. Nota del 2/12, aún en circulación."
+      "pt": "Depois de perder o controle do carro antigo ao chegar ao Porto de Santos, sem se ferir, o Rei disse que segue no palco enquanto puder cantar em pé. Por que importa: a turnê do cruzeiro e as apresentações de fim de ano mantêm o artista no centro da agenda.",
+      "it": "Dopo aver perso il controllo dell'auto d'epoca arrivando al porto di Santos, senza ferirsi, il Re ha detto che resterà sul palco finché potrà cantare in piedi. Perché conta: crociera a tema e show di fine anno lo tengono al centro dell'agenda.",
+      "en": "After losing control of his vintage car arriving at the Port of Santos, unhurt, the 'King' said he will stay on stage as long as he can sing on his feet. Why it matters: his themed cruise and year-end shows keep him at the centre of the calendar.",
+      "fr": "Après avoir perdu le contrôle de sa voiture ancienne en arrivant au port de Santos, sans blessure, le « Roi » a dit rester sur scène tant qu'il pourra chanter debout. Pourquoi c'est important : croisière thématique et spectacles de fin d'année le maintiennent au cœur de l'agenda.",
+      "de": "Nachdem er bei der Ankunft im Hafen von Santos die Kontrolle über seinen Oldtimer verlor, aber unverletzt blieb, sagte der „König“, er bleibe auf der Bühne, solange er stehend singen kann. Warum es zählt: Themenkreuzfahrt und Jahresend-Shows halten ihn im Mittelpunkt.",
+      "es": "Tras perder el control de su coche antiguo al llegar al puerto de Santos, sin heridas, el «Rey» dijo que seguirá en el escenario mientras pueda cantar de pie. Por qué importa: el crucero temático y los shows de fin de año lo mantienen en el centro de la agenda."
      }
     },
     {
-     "url": "https://www.band.com.br/nacional/brasil/leo-dias-ja-quase-apanhou-do-cantor-naldo-partiu-pra-cima-de-mim-202612030026",
-     "img": "https://images.unsplash.com/photo-1486299267070?w=600&q=70",
-     "src": "Band",
+     "url": "https://www.estrelando.com.br/nota/2026/12/01/belo-e-gaby-amarantos-se-juntam-a-tadeu-schmidt-e-kenya-sade-no-pr%C3%AAmio-multishow-2026-339234",
+     "img": "https://images.unsplash.com/photo-1574629810360?w=600&q=70",
+     "src": "Estrelando",
      "t": {
-      "pt": "Leo Dias conta que quase apanhou do cantor Naldo",
-      "it": "Leo Dias racconta di essere quasi stato picchiato dal cantante Naldo",
-      "en": "Leo Dias recalls nearly being beaten up by singer Naldo",
-      "fr": "Leo Dias raconte avoir failli se faire frapper par le chanteur Naldo",
-      "de": "Leo Dias erzählt, vom Sänger Naldo fast verprügelt worden zu sein",
-      "es": "Leo Dias cuenta que casi lo golpea el cantante Naldo"
+      "pt": "Belo e Gaby Amarantos entregam troféus no Prêmio Multishow 2026",
+      "it": "Belo e Gaby Amarantos consegnano i premi al Prêmio Multishow 2026",
+      "en": "Belo and Gaby Amarantos hand out trophies at Prêmio Multishow 2026",
+      "fr": "Belo et Gaby Amarantos remettent les trophées du Prêmio Multishow 2026",
+      "de": "Belo und Gaby Amarantos überreichen Trophäen beim Prêmio Multishow 2026",
+      "es": "Belo y Gaby Amarantos entregan trofeos en el Prêmio Multishow 2026"
      },
      "s": {
-      "pt": "Em trecho do Dossiê Celebridades divulgado pela Band (3/12), o jornalista diz que o cantor “partiu pra cima” dele. Por que importa: mostra os bastidores tensos entre colunistas e artistas na cobertura de fofocas. Leve, mas com a ressalva de que é o relato de um dos envolvidos.",
-      "it": "In un estratto di Dossiê Celebridades diffuso da Band (3/12), il giornalista dice che il cantante “gli è andato addosso”. Perché conta: mostra i retroscena tesi tra cronisti e artisti nel gossip. Leggero, ma è il racconto di uno dei coinvolti.",
-      "en": "In a Dossiê Celebridades clip released by Band (Dec 3), the journalist says the singer “came at him”. Why it matters: it shows the tense backstage between columnists and artists in gossip coverage. Light fare, but it is one party’s account.",
-      "fr": "Dans un extrait de Dossiê Celebridades publié par Band (3/12), le journaliste dit que le chanteur lui est « tombé dessus ». Pourquoi c’est important : cela montre les coulisses tendues entre chroniqueurs et artistes. Léger, mais c’est le récit d’une seule partie.",
-      "de": "In einem von Band veröffentlichten Ausschnitt von Dossiê Celebridades (3.12.) sagt der Journalist, der Sänger sei auf ihn losgegangen. Warum es zählt: Es zeigt die angespannten Kulissen zwischen Kolumnisten und Künstlern. Leichte Kost, aber die Darstellung nur einer Seite.",
-      "es": "En un fragmento de Dossiê Celebridades difundido por Band (3/12), el periodista dice que el cantante “se le fue encima”. Por qué importa: muestra los tensos bastidores entre columnistas y artistas. Ligero, pero es el relato de una sola parte."
+      "pt": "A premiação foi marcada para 9 de dezembro na Farmasi Arena, no Rio, com Tadeu Schmidt e Kenya Sade na apresentação. Por que importa: o Multishow é a principal vitrine anual da música brasileira na TV.",
+      "it": "La cerimonia era in programma il 9 dicembre alla Farmasi Arena di Rio, con Tadeu Schmidt e Kenya Sade alla conduzione. Perché conta: il Multishow è la principale vetrina annuale della musica brasiliana in TV.",
+      "en": "The ceremony was set for 9 December at Rio's Farmasi Arena, hosted by Tadeu Schmidt and Kenya Sade. Why it matters: the Multishow awards are the main annual TV showcase for Brazilian music.",
+      "fr": "La cérémonie était prévue le 9 décembre à la Farmasi Arena de Rio, présentée par Tadeu Schmidt et Kenya Sade. Pourquoi c'est important : le Multishow est la grande vitrine annuelle de la musique brésilienne à la télé.",
+      "de": "Die Gala war für den 9. Dezember in der Farmasi Arena in Rio angesetzt, moderiert von Tadeu Schmidt und Kenya Sade. Warum es zählt: Der Multishow ist die wichtigste jährliche TV-Bühne der brasilianischen Musik.",
+      "es": "La gala estaba prevista para el 9 de diciembre en la Farmasi Arena de Río, con Tadeu Schmidt y Kenya Sade como presentadores. Por qué importa: el Multishow es la principal vitrina anual de la música brasileña en TV."
+     }
+    },
+    {
+     "url": "https://www.ojogo.pt/internacional/artigo/supremo-tribunal-confirma-absolvicao-de-dani-alves-no-caso-de-agressao-sexual/18157010",
+     "img": "https://images.unsplash.com/photo-1486299267070?w=600&q=70",
+     "src": "O Jogo",
+     "t": {
+      "pt": "Supremo espanhol confirma a absolvição de Dani Alves",
+      "it": "La Corte suprema spagnola conferma l'assoluzione di Dani Alves",
+      "en": "Spain's Supreme Court upholds Dani Alves' acquittal",
+      "fr": "La Cour suprême espagnole confirme l'acquittement de Dani Alves",
+      "de": "Spaniens Oberstes Gericht bestätigt Freispruch von Dani Alves",
+      "es": "El Supremo español confirma la absolución de Dani Alves"
+     },
+     "s": {
+      "pt": "O tribunal rejeitou os recursos da denunciante e do Ministério Público e manteve a absolvição decidida na Catalunha, encerrando a via penal ordinária. Por que importa: fecha um dos casos mais acompanhados do futebol brasileiro.",
+      "it": "Il tribunale ha respinto i ricorsi della denunciante e della Procura e ha confermato l'assoluzione decisa in Catalogna, chiudendo la via penale ordinaria. Perché conta: chiude uno dei casi più seguiti del calcio brasiliano.",
+      "en": "The court rejected appeals from the complainant and prosecutors and kept the acquittal ruled in Catalonia, ending the ordinary criminal route. Why it matters: it closes one of Brazilian football's most followed cases.",
+      "fr": "Le tribunal a rejeté les recours de la plaignante et du parquet et maintenu l'acquittement prononcé en Catalogne, clôturant la voie pénale ordinaire. Pourquoi c'est important : cela clôt l'un des dossiers les plus suivis du football brésilien.",
+      "de": "Das Gericht wies die Berufungen der Klägerin und der Staatsanwaltschaft ab und bestätigte den Freispruch aus Katalonien, womit der ordentliche Strafweg endet. Warum es zählt: Es beendet einen der meistverfolgten Fälle des brasilianischen Fußballs.",
+      "es": "El tribunal rechazó los recursos de la denunciante y de la Fiscalía y mantuvo la absolución dictada en Cataluña, cerrando la vía penal ordinaria. Por qué importa: cierra uno de los casos más seguidos del fútbol brasileño."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/09/siglato-al-pe-il-nuovo-patto-di-coalizione-tra-ppe-socialisti-e-liberali_5d7d731d-9ba5-4802-8a5f-261c01bbca82.html",
-     "img": "https://images.unsplash.com/photo-1561542320?w=600&q=70",
-     "src": "ANSA",
-     "t": {
-      "pt": "Eurocâmara: PPE, socialistas e liberais assinam pacto e blindam Metsola",
-      "it": "Eurocamera, firmato il patto tra Ppe, Socialisti e Liberali: blindata Metsola",
-      "en": "European Parliament: EPP, Socialists and Liberals sign pact, securing Metsola’s re-election",
-      "fr": "Parlement européen : PPE, socialistes et libéraux signent un pacte qui verrouille Metsola",
-      "de": "Europaparlament: EVP, Sozialisten und Liberale besiegeln Pakt und sichern Metsola ab",
-      "es": "Eurocámara: PPE, socialistas y liberales firman un pacto que blinda a Metsola"
-     },
-     "s": {
-      "pt": "Os três grupos centristas assinaram o novo pacto de coalizão, que na prática garante a reeleição de Roberta Metsola à presidência, com voto previsto em janeiro. Por que importa: define a maioria que governará o Parlamento Europeu até 2029, sem veto explícito a alianças pontuais.",
-      "it": "I tre gruppi centristi hanno firmato il nuovo patto di coalizione, che di fatto garantisce la rielezione di Roberta Metsola alla presidenza, con voto previsto a gennaio. Perché conta: definisce la maggioranza che guiderà l’Eurocamera fino al 2029, senza un divieto esplicito di alleanze sui singoli dossier.",
-      "en": "The three centrist groups signed the new coalition pact, which in practice secures Roberta Metsola’s re-election as president, with a vote expected in January. Why it matters: it sets the majority that will steer the European Parliament to 2029, with no explicit ban on ad hoc alliances.",
-      "fr": "Les trois groupes centristes ont signé le nouveau pacte de coalition, qui garantit de fait la réélection de Roberta Metsola à la présidence, avec un vote prévu en janvier. Pourquoi c’est important : il fixe la majorité qui dirigera le Parlement européen jusqu’en 2029, sans interdiction explicite d’alliances ponctuelles.",
-      "de": "Die drei Mitte-Fraktionen unterzeichneten den neuen Koalitionspakt, der Roberta Metsolas Wiederwahl zur Präsidentin faktisch sichert; die Abstimmung ist für Januar geplant. Warum es zählt: Er legt die Mehrheit fest, die das Europaparlament bis 2029 lenkt, ohne ausdrückliches Verbot punktueller Bündnisse.",
-      "es": "Los tres grupos centristas firmaron el nuevo pacto de coalición, que en la práctica garantiza la reelección de Roberta Metsola en la presidencia, con votación prevista en enero. Por qué importa: fija la mayoría que dirigirá el Parlamento Europeo hasta 2029, sin veto explícito a alianzas puntuales."
-     }
-    },
-    {
-     "url": "https://ansa.it/sito/notizie/topnews/2026/12/09/asd-difesa-ancora-frammentata-cosi-non-basta-per-target-2030_609d85d0-e5a0-4de7-a1fa-c2a57d11d36e.html",
-     "img": "https://images.unsplash.com/photo-1446776858070?w=600&q=70",
-     "src": "ANSA",
-     "t": {
-      "pt": "Indústria europeia de defesa: “ainda fragmentada, não basta para a meta de 2030”",
-      "it": "Difesa Ue, l’industria avverte: “ancora frammentata, non basta per il target 2030”",
-      "en": "Europe’s defence industry warns: “still fragmented, not enough for the 2030 target”",
-      "fr": "Défense européenne : l’industrie alerte, « encore fragmentée, insuffisant pour 2030 »",
-      "de": "Europas Rüstungsindustrie warnt: „noch fragmentiert, reicht nicht für das Ziel 2030“",
-      "es": "Defensa europea: la industria advierte, “aún fragmentada, no basta para la meta de 2030”"
-     },
-     "s": {
-      "pt": "O chefe da associação europeia da indústria aeroespacial e de defesa disse à ANSA que a Europa está atrasada no objetivo de prontidão militar para 2030. Por que importa: a fragmentação entre países encarece e atrasa o rearmamento do continente.",
-      "it": "Il vertice dell’associazione europea dell’industria aerospaziale e della difesa ha detto all’ANSA che l’Europa è in ritardo sull’obiettivo di prontezza militare al 2030. Perché conta: la frammentazione tra Paesi rende più caro e più lento il riarmo del continente.",
-      "en": "The head of Europe’s aerospace and defence industry association told ANSA that Europe is behind on its 2030 military-readiness goal. Why it matters: fragmentation among countries makes the continent’s rearmament slower and costlier.",
-      "fr": "Le président de l’association européenne des industries aérospatiale et de défense a déclaré à l’ANSA que l’Europe est en retard sur l’objectif de préparation militaire de 2030. Pourquoi c’est important : la fragmentation entre pays rend le réarmement plus lent et plus coûteux.",
-      "de": "Der Chef des europäischen Luft-, Raumfahrt- und Verteidigungsverbands sagte der ANSA, Europa liege beim Ziel der militärischen Einsatzbereitschaft 2030 zurück. Warum es zählt: Die Zersplitterung zwischen den Staaten macht die Aufrüstung langsamer und teurer.",
-      "es": "El presidente de la asociación europea de industria aeroespacial y de defensa dijo a ANSA que Europa va retrasada en el objetivo de preparación militar de 2030. Por qué importa: la fragmentación entre países encarece y retrasa el rearme del continente."
-     }
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/09/sedicenne-morto-accoltellato-a-milano_3e3f35f0-6a81-4840-a70c-7f3474570e2f.html",
+     "url": "https://tg24.sky.it/politica/2026/12/10/meloni-camera-oggi-diretta",
      "img": "https://images.unsplash.com/photo-1529107386315?w=600&q=70",
-     "src": "ANSA",
+     "src": "Sky TG24",
      "t": {
-      "pt": "Milão: adolescente de 16 anos morre esfaqueado; era italiano sem antecedentes",
-      "it": "Milano, sedicenne morto accoltellato: è un italiano incensurato",
-      "en": "Milan: 16-year-old dies after stabbing; he was Italian with no criminal record",
-      "fr": "Milan : un jeune de 16 ans meurt poignardé ; il était italien, sans casier",
-      "de": "Mailand: 16-Jähriger nach Messerangriff gestorben, Italiener ohne Vorstrafen",
-      "es": "Milán: muere un joven de 16 años apuñalado; era italiano sin antecedentes"
+      "pt": "Meloni alla Camera: bilancio Ue «non ricevibile» e nuovo intervento sulle bollette",
+      "it": "Meloni na Câmara: orçamento da UE «inaceitável» e novo pacote para as contas de luz",
+      "en": "Meloni to Parliament: EU budget 'not acceptable', new energy-bill measure coming",
+      "fr": "Meloni au Parlement : budget de l'UE « irrecevable » et nouvelle mesure sur les factures d'énergie",
+      "de": "Meloni im Parlament: EU-Haushalt „nicht annehmbar“, neue Maßnahme bei Energiekosten",
+      "es": "Meloni en el Parlamento: presupuesto de la UE «inaceptable» y nueva medida sobre las facturas de energía"
      },
      "s": {
-      "pt": "O adolescente morreu no hospital durante a noite; segundo a ANSA, os investigadores ainda não têm testemunhas. Por que importa: reacende o debate sobre violência juvenil e armas brancas nas grandes cidades italianas. Investigação em andamento.",
-      "it": "Il ragazzo è morto in ospedale durante la notte; secondo l’ANSA gli investigatori non hanno ancora testimoni. Perché conta: riaccende il dibattito sulla violenza giovanile e sulle armi bianche nelle grandi città italiane. Indagini in corso.",
-      "en": "The teenager died in hospital overnight; according to ANSA, investigators still have no witnesses. Why it matters: it revives the debate over youth violence and knives in Italy’s big cities. Investigation ongoing.",
-      "fr": "L’adolescent est mort à l’hôpital dans la nuit ; selon l’ANSA, les enquêteurs n’ont pas encore de témoins. Pourquoi c’est important : cela relance le débat sur la violence des jeunes et les armes blanches dans les grandes villes italiennes. Enquête en cours.",
-      "de": "Der Jugendliche starb nachts im Krankenhaus; laut ANSA haben die Ermittler noch keine Zeugen. Warum es zählt: Es belebt die Debatte über Jugendgewalt und Messer in Italiens Großstädten. Ermittlungen laufen.",
-      "es": "El adolescente murió en el hospital durante la noche; según ANSA, los investigadores aún no tienen testigos. Por qué importa: reaviva el debate sobre la violencia juvenil y las armas blancas en las grandes ciudades italianas. Investigación en curso."
+      "pt": "Prima del Consiglio europeo del 17-18 dicembre la premier ha riferito alle Camere: la proposta di bilancio Ue per ora non è accettabile e un nuovo intervento da 2,5 miliardi sulle bollette arriverà nelle prossime settimane. Perché conta: pesa sui conti delle famiglie e sul negoziato europeo.",
+      "it": "Antes do Conselho Europeu de 17-18 de dezembro, a premiê falou ao Parlamento: a proposta de orçamento da UE não é aceitável por ora e um novo pacote de 2,5 bilhões de euros para as contas de energia sai nas próximas semanas. Por que importa: afeta o bolso das famílias e a negociação europeia.",
+      "en": "Ahead of the 17–18 December European Council, the prime minister briefed Parliament: the EU budget proposal is unacceptable for now and a new €2.5bn energy-bill measure is due in the coming weeks. Why it matters: it affects household budgets and the EU negotiation.",
+      "fr": "Avant le Conseil européen des 17-18 décembre, la Première ministre a informé le Parlement : la proposition de budget de l'UE est pour l'instant inacceptable et une nouvelle mesure de 2,5 milliards d'euros sur les factures d'énergie arrive dans les prochaines semaines. Pourquoi c'est important : cela touche le budget des ménages et la négociation européenne.",
+      "de": "Vor dem Europäischen Rat am 17./18. Dezember unterrichtete die Ministerpräsidentin das Parlament: Der EU-Haushaltsvorschlag sei derzeit nicht annehmbar, in den kommenden Wochen folge eine neue Maßnahme über 2,5 Mrd. Euro bei den Energiekosten. Warum es zählt: Es betrifft die Haushaltskassen und die EU-Verhandlung.",
+      "es": "Antes del Consejo Europeo del 17-18 de diciembre, la primera ministra informó al Parlamento: la propuesta de presupuesto de la UE no es aceptable por ahora y en las próximas semanas llegará una nueva medida de 2.500 millones de euros sobre las facturas de energía. Por qué importa: afecta a los bolsillos de las familias y a la negociación europea."
+     }
+    },
+    {
+     "url": "https://www.fanpage.it/live/giorgia-meloni-diretta-10-dicembre-comunicazioni-consiglio-europeo/",
+     "img": "https://images.unsplash.com/photo-1561542320?w=600&q=70",
+     "src": "Fanpage",
+     "t": {
+      "pt": "Meloni: aiuti all'Ucraina anche nel 2027, ma non come voce fissa del bilancio Ue",
+      "it": "Meloni: ajuda à Ucrânia também em 2027, mas sem item fixo no orçamento da UE",
+      "en": "Meloni: aid to Ukraine continues in 2027, but not as a fixed EU budget line",
+      "fr": "Meloni : l'aide à l'Ukraine se poursuivra en 2027, mais sans ligne fixe au budget de l'UE",
+      "de": "Meloni: Hilfe für die Ukraine auch 2027, aber nicht als fester EU-Haushaltsposten",
+      "es": "Meloni: ayuda a Ucrania también en 2027, pero no como partida fija del presupuesto de la UE"
+     },
+     "s": {
+      "pt": "Nelle comunicazioni alla vigilia del vertice Ue, Meloni ha detto che il sostegno a Kiev proseguirà nel 2027 senza diventare una voce fissa del bilancio comunitario. Perché conta: orienta la posizione italiana nel negoziato sul prossimo bilancio pluriennale.",
+      "it": "Nas comunicações na véspera da cúpula da UE, Meloni disse que o apoio a Kiev continuará em 2027 sem virar item fixo do orçamento comunitário. Por que importa: orienta a posição italiana na negociação do próximo orçamento plurianual.",
+      "en": "In remarks ahead of the EU summit, Meloni said support for Kyiv will continue in 2027 without becoming a fixed line in the EU budget. Why it matters: it shapes Italy's stance in talks on the next multi-year budget.",
+      "fr": "Dans ses communications avant le sommet de l'UE, Meloni a dit que le soutien à Kiev se poursuivra en 2027 sans devenir une ligne fixe du budget européen. Pourquoi c'est important : cela oriente la position italienne dans la négociation du prochain budget pluriannuel.",
+      "de": "In ihrer Erklärung vor dem EU-Gipfel sagte Meloni, die Unterstützung für Kiew gehe 2027 weiter, ohne zum festen Posten im EU-Haushalt zu werden. Warum es zählt: Es prägt Italiens Haltung in den Verhandlungen über den nächsten mehrjährigen Haushalt.",
+      "es": "En sus comunicaciones previas a la cumbre de la UE, Meloni dijo que el apoyo a Kiev continuará en 2027 sin convertirse en partida fija del presupuesto comunitario. Por qué importa: orienta la posición italiana en la negociación del próximo presupuesto plurianual."
+     }
+    },
+    {
+     "url": "https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says",
+     "img": "https://images.unsplash.com/photo-1504711434969?w=600&q=70",
+     "src": "France 24",
+     "t": {
+      "pt": "RSF: 35 jornalistas mortos em 2026, o menor número em 20 anos",
+      "it": "RSF: 35 giornalisti uccisi nel 2026, il dato più basso in 20 anni",
+      "en": "RSF: 35 journalists killed in 2026, the lowest toll in 20 years",
+      "fr": "RSF : 35 journalistes tués en 2026, le plus bas bilan en 20 ans",
+      "de": "RSF: 35 Journalisten 2026 getötet, niedrigste Zahl seit 20 Jahren",
+      "es": "RSF: 35 periodistas asesinados en 2026, la cifra más baja en 20 años"
+     },
+     "s": {
+      "pt": "A Repórteres Sem Fronteiras contou 35 mortes ligadas ao trabalho até 1º de dezembro, mas alerta que a queda é enganosa: 474 jornalistas seguem presos e a violência em protestos cresce. Por que importa: a repressão mudou de forma, não de intensidade.",
+      "it": "Reporter senza frontiere ha contato 35 morti legate al lavoro al 1° dicembre, ma avverte che il calo è ingannevole: 474 giornalisti restano in carcere e la violenza nelle proteste cresce. Perché conta: la repressione ha cambiato forma, non intensità.",
+      "en": "Reporters Without Borders counted 35 work-related deaths to 1 December, but warns the drop is deceptive: 474 journalists remain detained and protest violence is rising. Why it matters: repression has changed form, not intensity.",
+      "fr": "Reporters sans frontières a recensé 35 morts liées au travail au 1er décembre, mais avertit que la baisse est trompeuse : 474 journalistes restent détenus et les violences lors des manifestations augmentent. Pourquoi c'est important : la répression a changé de forme, pas d'intensité.",
+      "de": "Reporter ohne Grenzen zählte bis 1. Dezember 35 berufsbedingte Tote, warnt aber vor einem trügerischen Rückgang: 474 Journalisten sind weiter inhaftiert, die Gewalt bei Protesten nimmt zu. Warum es zählt: Die Repression hat die Form gewechselt, nicht die Intensität.",
+      "es": "Reporteros Sin Fronteras contó 35 muertes ligadas al trabajo hasta el 1 de diciembre, pero advierte que la caída es engañosa: 474 periodistas siguen detenidos y la violencia en protestas crece. Por qué importa: la represión cambió de forma, no de intensidad."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.vogue.pt/a-nova-era-da-beleza-no-universo-do-luxo",
+     "url": "https://www.vogue.pt/guia-de-presentes-de-natal-perfumes",
+     "img": "https://images.unsplash.com/photo-1558981403?w=600&q=70",
+     "src": "Vogue Portugal",
+     "t": {
+      "pt": "Guia de presentes de Natal 2026: os perfumes para oferecer",
+      "it": "Guida ai regali di Natale 2026: i profumi da regalare",
+      "en": "Christmas 2026 gift guide: the perfumes to give",
+      "fr": "Guide cadeaux de Noël 2026 : les parfums à offrir",
+      "de": "Weihnachts-Geschenkguide 2026: die Parfums zum Verschenken",
+      "es": "Guía de regalos de Navidad 2026: los perfumes para regalar"
+     },
+     "s": {
+      "pt": "A Vogue Portugal reuniu as fragrâncias para presentear neste Natal, numa das seleções mais procuradas da temporada. Por que importa: perfume continua sendo o presente de beleza mais seguro e a categoria que mais movimenta o varejo de dezembro.",
+      "it": "Vogue Portugal ha riunito le fragranze da regalare questo Natale, una delle selezioni più cercate della stagione. Perché conta: il profumo resta il regalo beauty più sicuro e la categoria che più muove il retail di dicembre.",
+      "en": "Vogue Portugal has gathered fragrances to give this Christmas, one of the season's most sought-after selections. Why it matters: perfume remains the safest beauty gift and a key driver of December retail.",
+      "fr": "Vogue Portugal a réuni les parfums à offrir pour Noël, l'une des sélections les plus recherchées de la saison. Pourquoi c'est important : le parfum reste le cadeau beauté le plus sûr et un moteur du commerce de décembre.",
+      "de": "Vogue Portugal hat die Düfte zum Verschenken an Weihnachten zusammengestellt, eine der gefragtesten Auswahlen der Saison. Warum es zählt: Parfum bleibt das sicherste Beauty-Geschenk und ein Treiber des Dezember-Handels.",
+      "es": "Vogue Portugal reunió las fragancias para regalar esta Navidad, una de las selecciones más buscadas de la temporada. Por qué importa: el perfume sigue siendo el regalo de belleza más seguro y un motor del comercio de diciembre."
+     }
+    },
+    {
+     "url": "https://www.vogue.pt/natal-em-modo-premium-christmas-box-2026",
      "img": "https://images.unsplash.com/photo-1441986300917?w=600&q=70",
      "src": "Vogue Portugal",
      "t": {
-      "pt": "A nova era da beleza no universo do luxo, a partir da Prada Beauty",
-      "it": "La nuova era della bellezza nel lusso, a partire da Prada Beauty",
-      "en": "The new era of beauty in luxury, starting with Prada Beauty",
-      "fr": "La nouvelle ère de la beauté dans le luxe, avec Prada Beauty",
-      "de": "Die neue Beauty-Ära im Luxus, ausgehend von Prada Beauty",
-      "es": "La nueva era de la belleza en el lujo, a partir de Prada Beauty"
+      "pt": "Natal em modo premium: chegou a Christmas Box da Vogue Portugal",
+      "it": "Natale in modalità premium: arriva la Christmas Box di Vogue Portugal",
+      "en": "Premium Christmas: Vogue Portugal's Christmas Box has arrived",
+      "fr": "Noël en mode premium : la Christmas Box de Vogue Portugal est arrivée",
+      "de": "Weihnachten premium: Die Christmas Box von Vogue Portugal ist da",
+      "es": "Navidad en modo premium: llega la Christmas Box de Vogue Portugal"
      },
      "s": {
-      "pt": "A Vogue Portugal analisa, em conversa com o responsável de beleza da marca, como as grifes de moda investem em maquiagem e skincare. Por que importa: a beleza vira a porta de entrada mais acessível ao universo do luxo.",
-      "it": "Vogue Portugal analizza, con il responsabile beauty del marchio, come le maison di moda puntino su make-up e skincare. Perché conta: la bellezza diventa la porta d’ingresso più accessibile al mondo del lusso.",
-      "en": "Vogue Portugal looks, in an interview with the brand’s beauty head, at how fashion houses are betting on makeup and skincare. Why it matters: beauty becomes the most accessible gateway into luxury.",
-      "fr": "Vogue Portugal analyse, avec le responsable beauté de la marque, comment les maisons de mode misent sur le maquillage et les soins. Pourquoi c’est important : la beauté devient la porte d’entrée la plus accessible du luxe.",
-      "de": "Vogue Portugal beleuchtet im Gespräch mit dem Beauty-Chef der Marke, wie Modehäuser auf Make-up und Hautpflege setzen. Warum es zählt: Beauty wird zum zugänglichsten Einstieg ins Luxussegment.",
-      "es": "Vogue Portugal analiza, con el responsable de belleza de la marca, cómo las casas de moda apuestan por maquillaje y skincare. Por qué importa: la belleza se vuelve la puerta de entrada más accesible al lujo."
+      "pt": "A caixa reúne 35 produtos de beleza, moda e lifestyle avaliados em 2.227 euros por um preço exclusivo de 370 euros. Por que importa: o formato de caixa-presente vira aposta das revistas para monetizar a temporada.",
+      "it": "La box riunisce 35 prodotti di bellezza, moda e lifestyle per un valore di 2.227 euro a un prezzo esclusivo di 370 euro. Perché conta: il formato della gift box diventa una scommessa delle riviste per monetizzare la stagione.",
+      "en": "The box bundles 35 beauty, fashion and lifestyle products valued at €2,227 for an exclusive €370. Why it matters: gift boxes are becoming magazines' bet to monetise the season.",
+      "fr": "Le coffret réunit 35 produits beauté, mode et lifestyle d'une valeur de 2 227 euros pour un prix exclusif de 370 euros. Pourquoi c'est important : le coffret cadeau devient le pari des magazines pour monétiser la saison.",
+      "de": "Die Box bündelt 35 Beauty-, Mode- und Lifestyle-Produkte im Wert von 2.227 Euro zum Exklusivpreis von 370 Euro. Warum es zählt: Geschenkboxen werden zur Wette der Magazine, die Saison zu monetarisieren.",
+      "es": "La caja reúne 35 productos de belleza, moda y lifestyle valorados en 2.227 euros por un precio exclusivo de 370 euros. Por qué importa: la caja regalo se convierte en la apuesta de las revistas para monetizar la temporada."
      }
     },
     {
-     "url": "https://buro247.my/beauty/buro-loves/beauty-buzz-december-2026.html",
-     "img": "https://images.unsplash.com/photo-1522335789203?w=600&q=70",
-     "src": "Buro 24/7",
-     "t": {
-      "pt": "Beauty Buzz de dezembro: as novidades festivas do mundo da beleza",
-      "it": "Beauty Buzz di dicembre: le novità festive del mondo beauty",
-      "en": "Beauty Buzz: all the festive headlines from December 2026",
-      "fr": "Beauty Buzz de décembre : les nouveautés festives de la beauté",
-      "de": "Beauty Buzz Dezember: die festlichen Neuheiten der Beauty-Welt",
-      "es": "Beauty Buzz de diciembre: las novedades festivas del mundo de la belleza"
-     },
-     "s": {
-      "pt": "O resumo da Buro 24/7 reúne lançamentos de fim de ano, entre eles um pop-up natalino da Lancôme em Kuala Lumpur. Por que importa: mostra a corrida das marcas por experiências de presente e consumo sazonal.",
-      "it": "Il riepilogo di Buro 24/7 raccoglie i lanci di fine anno, tra cui un pop-up natalizio di Lancôme a Kuala Lumpur. Perché conta: mostra la corsa dei marchi a esperienze regalo e consumi stagionali.",
-      "en": "Buro 24/7’s roundup collects year-end launches, including a Lancôme holiday pop-up in Kuala Lumpur. Why it matters: it shows brands racing for gifting experiences and seasonal spending.",
-      "fr": "Le récapitulatif de Buro 24/7 réunit les lancements de fin d’année, dont un pop-up de Noël de Lancôme à Kuala Lumpur. Pourquoi c’est important : les marques se disputent les expériences cadeaux et la consommation saisonnière.",
-      "de": "Die Übersicht von Buro 24/7 sammelt Jahresend-Launches, darunter ein Weihnachts-Pop-up von Lancôme in Kuala Lumpur. Warum es zählt: Marken wetteifern um Geschenk-Erlebnisse und saisonale Umsätze.",
-      "es": "El resumen de Buro 24/7 reúne lanzamientos de fin de año, entre ellos un pop-up navideño de Lancôme en Kuala Lumpur. Por qué importa: muestra la carrera de las marcas por experiencias de regalo y consumo de temporada."
-     }
-    },
-    {
-     "url": "https://www.adsoftheworld.com/campaigns/never-the-same-always-myself-featuring-zendaya",
+     "url": "https://www.melhoresdestinos.com.br/reveillon-ano-novo.html",
      "img": "https://images.unsplash.com/photo-1483985988355?w=600&q=70",
-     "src": "Ads of the World",
+     "src": "Melhores Destinos",
      "t": {
-      "pt": "Zendaya estrela campanha de Prada Paradoxe dirigida por Barry Jenkins",
-      "it": "Zendaya protagonista della campagna Prada Paradoxe diretta da Barry Jenkins",
-      "en": "Zendaya fronts Prada Paradoxe campaign directed by Barry Jenkins",
-      "fr": "Zendaya en tête d’affiche de la campagne Prada Paradoxe signée Barry Jenkins",
-      "de": "Zendaya im Prada-Paradoxe-Spot von Regisseur Barry Jenkins",
-      "es": "Zendaya protagoniza la campaña de Prada Paradoxe dirigida por Barry Jenkins"
+      "pt": "Réveillon 2027: os destinos mais buscados e quanto custa",
+      "it": "Capodanno 2027: le destinazioni più cercate e quanto costa",
+      "en": "New Year's Eve 2027: the most searched destinations and what they cost",
+      "fr": "Réveillon 2027 : les destinations les plus recherchées et leur coût",
+      "de": "Silvester 2027: die gefragtesten Reiseziele und ihre Kosten",
+      "es": "Nochevieja 2027: los destinos más buscados y cuánto cuestan"
      },
      "s": {
-      "pt": "Intitulada “Never The Same, Always Myself”, a campanha de agosto marcou Zendaya como embaixadora global da fragrância, com direção do vencedor do Oscar. Por que importa: celebridade e cinema de autor seguem no centro do marketing de perfumes de luxo.",
-      "it": "Intitolata “Never The Same, Always Myself”, la campagna di agosto ha lanciato Zendaya come ambasciatrice globale della fragranza, con la regia di un premio Oscar. Perché conta: celebrità e cinema d’autore restano al centro del marketing dei profumi di lusso.",
-      "en": "Titled “Never The Same, Always Myself”, the August campaign made Zendaya the fragrance’s global ambassador, directed by an Oscar winner. Why it matters: celebrity and auteur cinema remain central to luxury perfume marketing.",
-      "fr": "Intitulée « Never The Same, Always Myself », la campagne d’août a fait de Zendaya l’ambassadrice mondiale du parfum, réalisée par un lauréat d’un Oscar. Pourquoi c’est important : célébrité et cinéma d’auteur restent au cœur du marketing du parfum de luxe.",
-      "de": "Die Kampagne „Never The Same, Always Myself“ vom August machte Zendaya zur globalen Botschafterin des Dufts, inszeniert von einem Oscar-Preisträger. Warum es zählt: Stars und Autorenkino bleiben zentral im Luxusparfüm-Marketing.",
-      "es": "Titulada “Never The Same, Always Myself”, la campaña de agosto convirtió a Zendaya en embajadora global de la fragancia, dirigida por un ganador del Óscar. Por qué importa: celebridad y cine de autor siguen en el centro del marketing de perfumes de lujo."
+      "pt": "Guia com praias, cidades e opções tranquilas para virar o ano no Brasil, de Copacabana a roteiros fora do agito. Por que importa: reservar cedo é a principal forma de fugir dos preços que disparam na semana da virada.",
+      "it": "Guida con spiagge, città e opzioni tranquille per il Capodanno in Brasile, da Copacabana a itinerari lontani dalla folla. Perché conta: prenotare presto è il modo principale per evitare i prezzi che salgono nella settimana di Capodanno.",
+      "en": "A guide to beaches, cities and quieter options for New Year in Brazil, from Copacabana to off-the-radar trips. Why it matters: booking early is the main way to dodge prices that spike in New Year's week.",
+      "fr": "Un guide de plages, villes et options tranquilles pour le Nouvel An au Brésil, de Copacabana aux escapades hors des foules. Pourquoi c'est important : réserver tôt est le meilleur moyen d'éviter les prix qui flambent la semaine du réveillon.",
+      "de": "Ein Guide zu Stränden, Städten und ruhigeren Optionen für Silvester in Brasilien, von Copacabana bis abseits des Trubels. Warum es zählt: Frühes Buchen ist der beste Weg, den Preissprüngen der Silvesterwoche zu entgehen.",
+      "es": "Una guía con playas, ciudades y opciones tranquilas para recibir el año en Brasil, de Copacabana a rutas fuera del bullicio. Por qué importa: reservar pronto es la mejor forma de evitar los precios que se disparan en la semana de fin de año."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://forbes.com.br/forbes-tech/2026/12/nvidia-openai-e-microsoft-formarao-consorcio-para-tornar-agentes-de-ia-interoperaveis/",
+     "url": "https://exame.com/inteligencia-artificial/youtube-vai-desmonetizar-musicas-geradas-por-ia-afirma-variety/",
      "img": "https://images.unsplash.com/photo-1677442136019?w=600&q=70",
-     "src": "Forbes Brasil",
+     "src": "Exame",
      "t": {
-      "pt": "Nvidia, OpenAI e Microsoft criam consórcio para agentes de IA conversarem entre si",
-      "it": "Nvidia, OpenAI e Microsoft creano un consorzio per far dialogare gli agenti IA",
-      "en": "Nvidia, OpenAI and Microsoft form consortium to make AI agents interoperable",
-      "fr": "Nvidia, OpenAI et Microsoft créent un consortium pour l’interopérabilité des agents IA",
-      "de": "Nvidia, OpenAI und Microsoft gründen Konsortium für interoperable KI-Agenten",
-      "es": "Nvidia, OpenAI y Microsoft crean un consorcio para que los agentes de IA sean interoperables"
+      "pt": "YouTube vai desmonetizar músicas geradas por IA, afirma Variety",
+      "it": "YouTube smonetizzerà i brani generati dall'IA, secondo Variety",
+      "en": "YouTube to demonetise AI-generated music, Variety reports",
+      "fr": "YouTube va démonétiser les musiques générées par l'IA, selon Variety",
+      "de": "YouTube will KI-generierte Musik demonetarisieren, berichtet Variety",
+      "es": "YouTube desmonetizará la música generada por IA, según Variety"
      },
      "s": {
-      "pt": "Com a Notion, as empresas lançaram em 7/12 a iniciativa Interoperable Context, por carta aberta, para que plugins, instruções e conhecimento de agentes funcionem entre plataformas. Por que importa: pode reduzir o aprisionamento em um único fornecedor, mas ainda sem prazos nem testes de conformidade.",
-      "it": "Con Notion, le aziende hanno lanciato il 7/12 l’iniziativa Interoperable Context, con lettera aperta, perché plugin, istruzioni e conoscenza degli agenti funzionino tra piattaforme. Perché conta: può ridurre il lock-in su un solo fornitore, ma mancano ancora tempi e test di conformità.",
-      "en": "Together with Notion, the companies launched the Interoperable Context initiative on Dec 7 via open letter, so agents’ plugins, instructions and knowledge work across platforms. Why it matters: it could reduce single-vendor lock-in, but there are still no timelines or conformance tests.",
-      "fr": "Avec Notion, les entreprises ont lancé le 7/12 l’initiative Interoperable Context par lettre ouverte, afin que plugins, instructions et connaissances des agents fonctionnent entre plateformes. Pourquoi c’est important : cela pourrait réduire la dépendance à un fournisseur, mais sans calendrier ni tests de conformité.",
-      "de": "Gemeinsam mit Notion starteten die Firmen am 7.12. per offenem Brief die Initiative Interoperable Context, damit Plugins, Anweisungen und Wissen von Agenten plattformübergreifend funktionieren. Warum es zählt: Es könnte die Abhängigkeit von einem Anbieter verringern, doch Zeitplan und Konformitätstests fehlen.",
-      "es": "Junto con Notion, las empresas lanzaron el 7/12 la iniciativa Interoperable Context mediante carta abierta, para que plugins, instrucciones y conocimiento de los agentes funcionen entre plataformas. Por qué importa: podría reducir la dependencia de un solo proveedor, aunque aún sin plazos ni pruebas de conformidad."
+      "pt": "Segundo a Variety, citada pela Exame, a plataforma planeja cortar a receita de faixas totalmente criadas por IA, restando só a publicidade como fonte. Por que importa: define quem lucra com música sintética e protege artistas humanos.",
+      "it": "Secondo Variety, citata da Exame, la piattaforma vuole tagliare i ricavi dei brani interamente creati dall'IA, lasciando solo la pubblicità come fonte. Perché conta: stabilisce chi guadagna con la musica sintetica e tutela gli artisti umani.",
+      "en": "According to Variety, cited by Exame, the platform plans to cut revenue for fully AI-made tracks, leaving advertising as the only source. Why it matters: it decides who profits from synthetic music and protects human artists.",
+      "fr": "Selon Variety, citée par Exame, la plateforme prévoit de couper les revenus des titres entièrement créés par l'IA, la publicité restant la seule source. Pourquoi c'est important : cela décide qui profite de la musique synthétique et protège les artistes humains.",
+      "de": "Laut Variety, zitiert von Exame, plant die Plattform, Einnahmen für vollständig KI-erzeugte Titel zu streichen; nur Werbung bliebe als Quelle. Warum es zählt: Es entscheidet, wer an synthetischer Musik verdient, und schützt menschliche Künstler.",
+      "es": "Según Variety, citada por Exame, la plataforma planea eliminar los ingresos de pistas totalmente creadas por IA, dejando solo la publicidad. Por qué importa: define quién gana con música sintética y protege a los artistas humanos."
      }
     },
     {
-     "url": "https://portugal.representation.ec.europa.eu/atualidade-e-eventos/atualidade/comissao-europeia-comeca-aplicar-regras-do-regulamento-da-inteligencia-artificial-e-os-novos-2026-07-31_pt",
-     "img": "https://images.unsplash.com/photo-1516589178581?w=600&q=70",
-     "src": "Comissão Europeia",
+     "url": "https://www.euronews.com/2026/12/09/uk-launches-investigation-into-metas-ai-dominance-on-whatsapp",
+     "img": "https://images.unsplash.com/photo-1612036782180?w=600&q=70",
+     "src": "Euronews",
      "t": {
-      "pt": "UE: regras de transparência da lei de IA valem desde 2 de agosto de 2026",
-      "it": "Ue: le regole di trasparenza dell’AI Act valgono dal 2 agosto 2026",
-      "en": "EU: AI Act transparency rules have applied since August 2, 2026",
-      "fr": "UE : les règles de transparence de l’AI Act s’appliquent depuis le 2 août 2026",
-      "de": "EU: Transparenzregeln des AI Act gelten seit dem 2. August 2026",
-      "es": "UE: las reglas de transparencia de la ley de IA rigen desde el 2 de agosto de 2026"
+      "pt": "Reino Unido investiga o domínio da IA da Meta no WhatsApp",
+      "it": "Il Regno Unito indaga sul dominio dell'IA di Meta su WhatsApp",
+      "en": "UK launches investigation into Meta's AI dominance on WhatsApp",
+      "fr": "Le Royaume-Uni enquête sur la domination de l'IA de Meta sur WhatsApp",
+      "de": "Großbritannien untersucht Metas KI-Dominanz auf WhatsApp",
+      "es": "Reino Unido investiga el dominio de la IA de Meta en WhatsApp"
      },
      "s": {
-      "pt": "Chatbots devem avisar que são IA, e deepfakes e conteúdos sintéticos precisam ser identificados como tal, segundo o artigo 50. Por que importa: empresas e criadores que usam IA no Brasil e no exterior precisam rotular o conteúdo. Norma em vigor desde agosto, ainda no centro do debate.",
-      "it": "I chatbot devono dichiarare di essere IA, e deepfake e contenuti sintetici vanno identificati come tali, secondo l’articolo 50. Perché conta: aziende e creator che usano l’IA, anche in Brasile, devono etichettare i contenuti. Norma in vigore da agosto, ancora al centro del dibattito.",
-      "en": "Chatbots must disclose they are AI, and deepfakes and synthetic content must be labelled as such, under Article 50. Why it matters: companies and creators using AI, including in Brazil, need to label content. In force since August and still at the centre of debate.",
-      "fr": "Les chatbots doivent indiquer qu’ils sont des IA, et deepfakes et contenus synthétiques doivent être identifiés comme tels, selon l’article 50. Pourquoi c’est important : entreprises et créateurs utilisant l’IA, y compris au Brésil, doivent étiqueter leurs contenus. En vigueur depuis août, toujours au cœur du débat.",
-      "de": "Chatbots müssen sich als KI zu erkennen geben, Deepfakes und synthetische Inhalte müssen laut Artikel 50 gekennzeichnet werden. Warum es zählt: Unternehmen und Creator, die KI nutzen, auch in Brasilien, müssen Inhalte kennzeichnen. Seit August in Kraft, weiter im Zentrum der Debatte.",
-      "es": "Los chatbots deben avisar que son IA, y los deepfakes y contenidos sintéticos deben identificarse como tales, según el artículo 50. Por qué importa: empresas y creadores que usan IA, también en Brasil, deben etiquetar sus contenidos. En vigor desde agosto y aún en el centro del debate."
+      "pt": "A autoridade de concorrência britânica apura se a Meta bloqueou assistentes de IA rivais no WhatsApp; a empresa nega e diz que os usuários têm acesso a várias ferramentas. Por que importa: decide se grandes plataformas podem fechar o acesso a agentes concorrentes.",
+      "it": "L'autorità britannica della concorrenza verifica se Meta abbia bloccato assistenti IA rivali su WhatsApp; l'azienda nega e dice che gli utenti hanno accesso a vari strumenti. Perché conta: decide se le grandi piattaforme possano chiudere l'accesso ad agenti concorrenti.",
+      "en": "The UK competition authority is probing whether Meta blocked rival AI assistants on WhatsApp; the company denies it and says users have access to many tools. Why it matters: it will decide whether big platforms can shut out competing agents.",
+      "fr": "L'autorité britannique de la concurrence cherche à savoir si Meta a bloqué des assistants IA rivaux sur WhatsApp ; l'entreprise dément et affirme que les utilisateurs ont accès à de nombreux outils. Pourquoi c'est important : cela décidera si les grandes plateformes peuvent exclure des agents concurrents.",
+      "de": "Die britische Wettbewerbsbehörde prüft, ob Meta konkurrierende KI-Assistenten auf WhatsApp blockiert hat; das Unternehmen bestreitet dies und verweist auf viele verfügbare Tools. Warum es zählt: Es entscheidet, ob große Plattformen konkurrierende Agenten aussperren dürfen.",
+      "es": "La autoridad de competencia británica investiga si Meta bloqueó asistentes de IA rivales en WhatsApp; la empresa lo niega y dice que los usuarios acceden a muchas herramientas. Por qué importa: decidirá si las grandes plataformas pueden cerrar el acceso a agentes competidores."
      }
     },
     {
-     "url": "https://unite.ai/pt/google-expands-gemini-agent-globally-ahead-of-openai-model-preview",
-     "img": "https://images.unsplash.com/photo-1446776811953?w=600&q=70",
-     "src": "Unite.AI",
+     "url": "https://fortune.com/2026/12/09/microsoft-brad-smith-ai-safety-regulation-nuclear-power-private-companies/",
+     "img": "https://images.unsplash.com/photo-1677442136019?w=600&q=70",
+     "src": "Fortune",
      "t": {
-      "pt": "Google expande globalmente o agente Gemini, diz Unite.AI citando Axios",
-      "it": "Google estende a livello globale l’agente Gemini, secondo Unite.AI che cita Axios",
-      "en": "Google expands Gemini agent globally, Unite.AI reports citing Axios",
-      "fr": "Google étend l’agent Gemini à l’échelle mondiale, selon Unite.AI citant Axios",
-      "de": "Google weitet Gemini-Agent weltweit aus, berichtet Unite.AI unter Berufung auf Axios",
-      "es": "Google expande globalmente el agente Gemini, según Unite.AI citando a Axios"
+      "pt": "Presidente da Microsoft quer limites legais para a IA mais perigosa",
+      "it": "Il presidente di Microsoft chiede limiti legali per l'IA più pericolosa",
+      "en": "Microsoft president calls for legal limits on the most dangerous AI",
+      "fr": "Le président de Microsoft réclame des limites légales pour l'IA la plus dangereuse",
+      "de": "Microsoft-Präsident fordert gesetzliche Grenzen für gefährlichste KI",
+      "es": "El presidente de Microsoft pide límites legales para la IA más peligrosa"
      },
      "s": {
-      "pt": "O agente empresarial da Google estaria sendo lançado no mundo todo, enquanto modelos da OpenAI devem entrar em prévia na semana seguinte. Por que importa: acirra a disputa por agentes de IA no mercado corporativo. Informação de fonte única, a confirmar.",
-      "it": "L’agente aziendale di Google sarebbe in lancio mondiale, mentre i modelli di OpenAI dovrebbero entrare in anteprima la settimana seguente. Perché conta: inasprisce la sfida sugli agenti IA nel mercato corporate. Informazione da fonte unica, da confermare.",
-      "en": "Google’s enterprise agent is reportedly rolling out worldwide, while OpenAI models are due to enter preview the following week. Why it matters: it sharpens the race for AI agents in the corporate market. Single-source report, to be confirmed.",
-      "fr": "L’agent d’entreprise de Google serait déployé dans le monde entier, tandis que des modèles d’OpenAI doivent entrer en préversion la semaine suivante. Pourquoi c’est important : la course aux agents IA s’intensifie en entreprise. Information d’une seule source, à confirmer.",
-      "de": "Googles Unternehmensagent soll weltweit ausgerollt werden, während OpenAI-Modelle in der Folgewoche in die Vorschau gehen sollen. Warum es zählt: Das Rennen um KI-Agenten im Firmenmarkt verschärft sich. Einzelquelle, noch zu bestätigen.",
-      "es": "El agente empresarial de Google se estaría lanzando en todo el mundo, mientras modelos de OpenAI entrarían en versión preliminar la semana siguiente. Por qué importa: intensifica la carrera por los agentes de IA en el mercado corporativo. Información de una sola fuente, por confirmar."
+      "pt": "Brad Smith propôs testes obrigatórios dos modelos mais avançados, proibição de IA feita para quebrar criptografia e regras para agentes; a proposta é defesa de posição, não lei. Por que importa: uma big tech pede regulação mais dura que a de seus rivais.",
+      "it": "Brad Smith ha proposto test obbligatori sui modelli più avanzati, divieto di IA progettata per violare la crittografia e regole per gli agenti; è una proposta, non una legge. Perché conta: una big tech chiede una regolazione più dura di quella dei rivali.",
+      "en": "Brad Smith proposed mandatory testing of the most advanced models, a ban on AI built to break encryption and rules for agents; it is advocacy, not law. Why it matters: a big tech firm is asking for tougher regulation than its rivals.",
+      "fr": "Brad Smith a proposé des tests obligatoires des modèles les plus avancés, l'interdiction des IA conçues pour casser le chiffrement et des règles pour les agents ; c'est un plaidoyer, pas une loi. Pourquoi c'est important : une big tech réclame une régulation plus dure que ses rivales.",
+      "de": "Brad Smith schlug verpflichtende Tests der fortgeschrittensten Modelle, ein Verbot von KI zum Knacken von Verschlüsselung und Regeln für Agenten vor; es ist ein Appell, kein Gesetz. Warum es zählt: Ein Big-Tech-Konzern fordert strengere Regeln als seine Rivalen.",
+      "es": "Brad Smith propuso pruebas obligatorias de los modelos más avanzados, prohibir la IA creada para romper el cifrado y reglas para los agentes; es una propuesta, no una ley. Por qué importa: una gran tecnológica pide una regulación más dura que la de sus rivales."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.folhavitoria.com.br/economia/mercado-imobiliario/do-conforto-a-experiencia-as-tendencias-que-redefinem-a-arquitetura-de-luxo-em-2026/",
+     "url": "https://portas.com.br/noticias/exclusivo-momento-e-de-moderacao-da-valorizacao-de-imoveis-residenciais-mas-ha-mercados-aquecidos-diz-fipezap/",
      "img": "https://images.unsplash.com/photo-1600596542815?w=600&q=70",
-     "src": "Folha Vitória",
+     "src": "Portas",
      "t": {
-      "pt": "Do conforto à experiência: o que redefine a arquitetura de luxo em 2026",
-      "it": "Dal comfort all’esperienza: cosa ridefinisce l’architettura di lusso nel 2026",
-      "en": "From comfort to experience: what is redefining luxury architecture in 2026",
-      "fr": "Du confort à l’expérience : ce qui redéfinit l’architecture de luxe en 2026",
-      "de": "Vom Komfort zum Erlebnis: Was Luxusarchitektur 2026 neu definiert",
-      "es": "Del confort a la experiencia: lo que redefine la arquitectura de lujo en 2026"
+      "pt": "FipeZap: valorização de imóveis moderada, mas há mercados aquecidos",
+      "it": "FipeZap: rivalutazione degli immobili moderata, ma ci sono mercati caldi",
+      "en": "FipeZap: home price gains moderate, but some markets stay hot",
+      "fr": "FipeZap : hausse des prix de l'immobilier modérée, mais certains marchés restent chauds",
+      "de": "FipeZap: Immobilienpreise legen moderat zu, einige Märkte bleiben heiß",
+      "es": "FipeZap: la valorización de inmuebles se modera, pero hay mercados calientes"
      },
      "s": {
-      "pt": "A reportagem destaca o quiet luxury, a arquitetura biofílica com texturas naturais e a tecnologia que funciona sem aparecer na estética. Por que importa: o comprador de alto padrão passa a valorizar bem-estar e discrição mais do que ostentação. Análise de mercado, não dado oficial.",
-      "it": "L’articolo evidenzia il quiet luxury, l’architettura biofilica con texture naturali e la tecnologia che funziona senza vedersi. Perché conta: l’acquirente di fascia alta valorizza benessere e discrezione più dell’ostentazione. Analisi di mercato, non dato ufficiale.",
-      "en": "The report highlights quiet luxury, biophilic architecture with natural textures and technology that works without showing in the design. Why it matters: high-end buyers now value wellbeing and discretion over ostentation. Market analysis, not official data.",
-      "fr": "Le reportage met en avant le quiet luxury, l’architecture biophilique aux textures naturelles et une technologie qui fonctionne sans se voir. Pourquoi c’est important : l’acheteur haut de gamme privilégie bien-être et discrétion plutôt qu’ostentation. Analyse de marché, pas donnée officielle.",
-      "de": "Der Bericht hebt Quiet Luxury, biophile Architektur mit natürlichen Texturen und unsichtbar funktionierende Technik hervor. Warum es zählt: Käufer im Premiumsegment schätzen Wohlbefinden und Zurückhaltung mehr als Protz. Marktanalyse, keine offiziellen Daten.",
-      "es": "El reportaje destaca el quiet luxury, la arquitectura biofílica con texturas naturales y la tecnología que funciona sin notarse en la estética. Por qué importa: el comprador de alto nivel valora bienestar y discreción más que ostentación. Análisis de mercado, no dato oficial."
+      "pt": "O índice indica desaceleração dos preços residenciais, com juros altos pesando no financiamento, mas capitais específicas seguem em alta. Por que importa: ajuda compradores e investidores a escolher onde o preço ainda sobe.",
+      "it": "L'indice segnala un rallentamento dei prezzi residenziali, con tassi alti che pesano sui mutui, ma alcune capitali restano in crescita. Perché conta: aiuta acquirenti e investitori a scegliere dove i prezzi salgono ancora.",
+      "en": "The index shows residential prices cooling, with high rates weighing on mortgages, though some capitals keep rising. Why it matters: it helps buyers and investors pick where prices are still climbing.",
+      "fr": "L'indice montre un ralentissement des prix résidentiels, les taux élevés pesant sur les prêts, mais certaines capitales continuent de monter. Pourquoi c'est important : cela aide acheteurs et investisseurs à choisir où les prix montent encore.",
+      "de": "Der Index zeigt eine Abkühlung der Wohnpreise, hohe Zinsen belasten die Finanzierung, doch einzelne Hauptstädte steigen weiter. Warum es zählt: Käufern und Investoren hilft es zu erkennen, wo die Preise noch steigen.",
+      "es": "El índice muestra una desaceleración de los precios residenciales, con tipos altos que pesan en la financiación, aunque algunas capitales siguen subiendo. Por qué importa: ayuda a compradores e inversores a elegir dónde los precios aún suben."
      }
     },
     {
-     "url": "https://www.idealista.pt/news/decoracao/espacos/2026/02/16/73914-a-grande-tendencia-de-cores-para-2026-segundo-uma-interiorista",
-     "img": "https://images.unsplash.com/photo-1586528116311?w=600&q=70",
-     "src": "idealista/news",
+     "url": "https://visao.pt/opiniao/ponto-de-vista/2025-12-10-as-tendencias-do-mercado-imobiliario-de-luxo-em-2026/",
+     "img": "https://images.unsplash.com/photo-1512389142860?w=600&q=70",
+     "src": "Visão",
      "t": {
-      "pt": "A grande tendência de cores para a casa em 2026, segundo uma interiorista",
-      "it": "La grande tendenza di colori per la casa nel 2026, secondo un’interior designer",
-      "en": "The big colour trend for the home in 2026, according to an interior designer",
-      "fr": "La grande tendance couleurs pour la maison en 2026, selon une décoratrice",
-      "de": "Der große Farbtrend für das Zuhause 2026, laut einer Innenarchitektin",
-      "es": "La gran tendencia de colores para el hogar en 2026, según una interiorista"
+      "pt": "Tendências do imobiliário de luxo: sustentabilidade, IA e discrição",
+      "it": "Tendenze del lusso immobiliare: sostenibilità, IA e discrezione",
+      "en": "Luxury property trends: sustainability, AI and discretion",
+      "fr": "Tendances de l'immobilier de luxe : durabilité, IA et discrétion",
+      "de": "Trends im Luxusimmobilienmarkt: Nachhaltigkeit, KI und Diskretion",
+      "es": "Tendencias del inmobiliario de lujo: sostenibilidad, IA y discreción"
      },
      "s": {
-      "pt": "Para fechar o ano, vale revisitar a paleta de 2026: verdes terrosos e oliva como novos neutros, ao lado de brancos suaves e tons quentes. Por que importa: ajuda a planejar reformas e decoração de casas de praia e de temporada. Artigo de fevereiro de 2026.",
-      "it": "Per chiudere l’anno, vale la pena rivedere la palette 2026: verdi terrosi e oliva come nuovi neutri, accanto a bianchi morbidi e toni caldi. Perché conta: aiuta a pianificare ristrutturazioni e arredi di case al mare e per vacanze. Articolo di febbraio 2026.",
-      "en": "To close the year, it is worth revisiting the 2026 palette: earthy and olive greens as new neutrals, alongside soft whites and warm tones. Why it matters: it helps plan renovations and décor for beach and holiday homes. Article from February 2026.",
-      "fr": "Pour clore l’année, la palette 2026 mérite un retour : verts terreux et olive comme nouveaux neutres, avec blancs doux et tons chauds. Pourquoi c’est important : cela aide à planifier rénovations et décoration de maisons de plage et de vacances. Article de février 2026.",
-      "de": "Zum Jahresende lohnt ein Blick auf die Palette 2026: erdige und olivfarbene Grüntöne als neue Neutralfarben, dazu sanfte Weißtöne und warme Nuancen. Warum es zählt: Es hilft bei Renovierung und Einrichtung von Strand- und Ferienhäusern. Artikel vom Februar 2026.",
-      "es": "Para cerrar el año, conviene repasar la paleta de 2026: verdes terrosos y oliva como nuevos neutros, junto a blancos suaves y tonos cálidos. Por qué importa: ayuda a planear reformas y decoración de casas de playa y de temporada. Artículo de febrero de 2026."
+      "pt": "Artigo de opinião aponta que casas sem critérios ambientais e energéticos perdem relevância para compradores de alto perfil, enquanto a automação com IA ganha espaço. Por que importa: eficiência e tecnologia passam a pesar no valor de revenda.",
+      "it": "Un articolo di opinione sostiene che le case senza criteri ambientali ed energetici perdono rilevanza per gli acquirenti di alto profilo, mentre l'automazione con IA guadagna spazio. Perché conta: efficienza e tecnologia pesano sempre più sul valore di rivendita.",
+      "en": "An opinion piece argues that homes lacking environmental and energy credentials lose appeal for high-end buyers, while AI-driven automation gains ground. Why it matters: efficiency and tech increasingly weigh on resale value.",
+      "fr": "Une tribune estime que les maisons sans critères environnementaux et énergétiques perdent de l'attrait pour les acheteurs haut de gamme, tandis que l'automatisation par IA progresse. Pourquoi c'est important : efficacité et technologie pèsent de plus en plus sur la valeur de revente.",
+      "de": "Ein Meinungsbeitrag argumentiert, Häuser ohne Umwelt- und Energiestandards verlören für gehobene Käufer an Reiz, während KI-Automatisierung an Boden gewinnt. Warum es zählt: Effizienz und Technik beeinflussen den Wiederverkaufswert zunehmend.",
+      "es": "Un artículo de opinión sostiene que las casas sin criterios ambientales y energéticos pierden relevancia para compradores de alto nivel, mientras gana terreno la automatización con IA. Por qué importa: la eficiencia y la tecnología pesan cada vez más en el valor de reventa."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://visit.natal.br/agenda",
-     "img": "https://images.unsplash.com/photo-1574629810360?w=600&q=70",
-     "src": "Visite Natal",
+     "url": "https://www.terra.com.br/diversao/musica/meu-sonora/ed-sheeran-e-mais-veja-agenda-com-festivais-e-apresentacoes-no-brasil-em-dezembro-de-2026,d2dd15790cd0fbfe322be78e66a100c20q1hz7im.html",
+     "img": "https://images.unsplash.com/photo-1493225457124?w=600&q=70",
+     "src": "Terra",
      "t": {
-      "pt": "Troféu Brasil Cadete e Júnior acontece em Natal de 9 a 13 de dezembro",
-      "it": "Il Troféu Brasil Cadete e Júnior si svolge a Natal dal 9 al 13 dicembre",
-      "en": "Troféu Brasil Cadete and Júnior takes place in Natal, December 9–13",
-      "fr": "Le Troféu Brasil Cadete et Júnior se tient à Natal du 9 au 13 décembre",
-      "de": "Troféu Brasil Cadete und Júnior findet vom 9. bis 13. Dezember in Natal statt",
-      "es": "El Troféu Brasil Cadete y Júnior se celebra en Natal del 9 al 13 de diciembre"
+      "pt": "Ed Sheeran, Primavera Sound e Xuxa: a agenda de shows de dezembro no Brasil",
+      "it": "Ed Sheeran, Primavera Sound e Xuxa: i concerti di dicembre in Brasile",
+      "en": "Ed Sheeran, Primavera Sound and Xuxa: December's concert calendar in Brazil",
+      "fr": "Ed Sheeran, Primavera Sound et Xuxa : l'agenda des concerts de décembre au Brésil",
+      "de": "Ed Sheeran, Primavera Sound und Xuxa: der Konzertkalender im Dezember in Brasilien",
+      "es": "Ed Sheeran, Primavera Sound y Xuxa: la agenda de conciertos de diciembre en Brasil"
      },
      "s": {
-      "pt": "A competição de base ocupa o Ginásio Nélio Dias, na capital potiguar, segundo a agenda oficial de turismo de Natal. Por que importa: movimenta a rede hoteleira e a cidade fora da alta temporada de praia. Confirme a programação com a organização.",
-      "it": "La competizione giovanile si svolge al Ginásio Nélio Dias, nella capitale potiguara, secondo l’agenda turistica ufficiale di Natal. Perché conta: porta movimento a hotel e città fuori dall’alta stagione balneare. Verificare il programma con gli organizzatori.",
-      "en": "The youth competition is held at Ginásio Nélio Dias in the Potiguar capital, according to Natal’s official tourism calendar. Why it matters: it brings business to hotels and the city outside peak beach season. Check the schedule with the organizers.",
-      "fr": "La compétition de jeunes a lieu au Ginásio Nélio Dias, dans la capitale du RN, selon l’agenda touristique officiel de Natal. Pourquoi c’est important : elle fait travailler hôtels et ville hors haute saison balnéaire. Vérifiez le programme auprès des organisateurs.",
-      "de": "Der Nachwuchswettbewerb findet laut dem offiziellen Tourismuskalender von Natal im Ginásio Nélio Dias in der Hauptstadt des RN statt. Warum es zählt: Er belebt Hotels und Stadt außerhalb der Badesaison. Programm beim Veranstalter prüfen.",
-      "es": "La competición de base se disputa en el Ginásio Nélio Dias, en la capital potiguar, según la agenda turística oficial de Natal. Por qué importa: dinamiza hoteles y ciudad fuera de la temporada alta de playa. Confirma la programación con la organización."
+      "pt": "Dezembro traz Seal em Porto Alegre, Ed Sheeran e Primavera Sound em São Paulo e Xuxa no Maracanã, além de festivais em Belém, Florianópolis e Salvador. Por que importa: o calendário reforça o turismo de eventos no fim do ano.",
+      "it": "Dicembre porta Seal a Porto Alegre, Ed Sheeran e Primavera Sound a San Paolo e Xuxa al Maracanã, oltre a festival a Belém, Florianópolis e Salvador. Perché conta: il calendario rafforza il turismo di eventi a fine anno.",
+      "en": "December brings Seal in Porto Alegre, Ed Sheeran and Primavera Sound in São Paulo and Xuxa at the Maracanã, plus festivals in Belém, Florianópolis and Salvador. Why it matters: the line-up boosts year-end event tourism.",
+      "fr": "Décembre apporte Seal à Porto Alegre, Ed Sheeran et Primavera Sound à São Paulo et Xuxa au Maracanã, ainsi que des festivals à Belém, Florianópolis et Salvador. Pourquoi c'est important : ce calendrier dynamise le tourisme événementiel de fin d'année.",
+      "de": "Der Dezember bringt Seal nach Porto Alegre, Ed Sheeran und Primavera Sound nach São Paulo, Xuxa ins Maracanã sowie Festivals in Belém, Florianópolis und Salvador. Warum es zählt: Der Kalender stärkt den Eventtourismus zum Jahresende.",
+      "es": "Diciembre trae a Seal a Porto Alegre, a Ed Sheeran y Primavera Sound a São Paulo y a Xuxa al Maracanã, además de festivales en Belém, Florianópolis y Salvador. Por qué importa: el calendario impulsa el turismo de eventos de fin de año."
      }
     },
     {
-     "url": "https://www.olimpiadatododia.com.br/agenda-esportiva-9-de-dezembro-2026",
-     "img": "https://images.unsplash.com/photo-1612036782180?w=600&q=70",
-     "src": "Olimpíada Todo Dia",
+     "url": "https://juliagavillan.substack.com/p/agenda-cultural-10-a-1712",
+     "img": "https://images.unsplash.com/photo-1574629810360?w=600&q=70",
+     "src": "Agenda Cultural",
      "t": {
-      "pt": "Osasco e Sesi Bauru jogam o Mundial de Clubes de vôlei feminino",
-      "it": "Osasco e Sesi Bauru in campo al Mondiale per club di pallavolo femminile",
-      "en": "Osasco and Sesi Bauru play in the women’s volleyball Club World Championship",
-      "fr": "Osasco et Sesi Bauru au Mondial des clubs de volley féminin",
-      "de": "Osasco und Sesi Bauru bei der Klub-WM im Frauen-Volleyball",
-      "es": "Osasco y Sesi Bauru juegan el Mundial de Clubes de voleibol femenino"
+      "pt": "Cinemateca encerra 2026 com retrospectiva de Carlos Reichenbach (11 a 20/12)",
+      "it": "La Cinemateca chiude il 2026 con la retrospettiva di Carlos Reichenbach (11-20/12)",
+      "en": "Cinemateca closes 2026 with a Carlos Reichenbach retrospective (11–20 Dec)",
+      "fr": "La Cinemateca clôt 2026 avec une rétrospective Carlos Reichenbach (11-20/12)",
+      "de": "Cinemateca beschließt 2026 mit Carlos-Reichenbach-Retrospektive (11.–20.12.)",
+      "es": "La Cinemateca cierra 2026 con una retrospectiva de Carlos Reichenbach (11-20/12)"
      },
      "s": {
-      "pt": "Na agenda esportiva de quarta (9), os dois times brasileiros disputaram a segunda rodada do torneio, e a seleção feminina de handebol enfrentou a Nicarágua no Sul-Centro-Americano. Por que importa: mostra o Brasil competindo em várias frentes no fim de 2026.",
-      "it": "Nell’agenda sportiva di mercoledì (9), le due squadre brasiliane hanno giocato il secondo turno del torneo, e la nazionale femminile di pallamano ha affrontato il Nicaragua al Sud-Centroamericano. Perché conta: mostra il Brasile in gara su più fronti a fine 2026.",
-      "en": "On Wednesday’s (9) sports schedule, the two Brazilian teams played the tournament’s second round, and the women’s handball team faced Nicaragua at the South and Central American championship. Why it matters: it shows Brazil competing on several fronts at the end of 2026.",
-      "fr": "À l’agenda sportive de mercredi (9), les deux équipes brésiliennes ont disputé le deuxième tour du tournoi, et la sélection féminine de handball a affronté le Nicaragua au Championnat sud et centraméricain. Pourquoi c’est important : le Brésil est engagé sur plusieurs fronts fin 2026.",
-      "de": "Im Sportprogramm vom Mittwoch (9.) bestritten die beiden brasilianischen Teams die zweite Turnierrunde, und die Handball-Frauen traten bei der Süd- und Mittelamerikameisterschaft gegen Nicaragua an. Warum es zählt: Brasilien ist Ende 2026 an mehreren Fronten aktiv.",
-      "es": "En la agenda deportiva del miércoles (9), los dos equipos brasileños jugaron la segunda ronda del torneo, y la selección femenina de balonmano enfrentó a Nicaragua en el Sur-Centroamericano. Por qué importa: muestra a Brasil compitiendo en varios frentes a fines de 2026."
+      "pt": "A Cinemateca Brasileira fecha a programação do ano com uma retrospectiva do cineasta paulista; o Phenomena Festival também tem sessões gratuitas de 8 a 16 de dezembro. Por que importa: cinema de repertório e de graça para quem fica na cidade.",
+      "it": "La Cinemateca Brasileira chiude la programmazione dell'anno con una retrospettiva del regista paulista; il Phenomena Festival ha anche proiezioni gratuite dall'8 al 16 dicembre. Perché conta: cinema di repertorio e gratuito per chi resta in città.",
+      "en": "The Cinemateca Brasileira ends its year with a retrospective of the São Paulo filmmaker; the Phenomena Festival also offers free screenings from 8 to 16 December. Why it matters: repertory cinema, free of charge, for those staying in town.",
+      "fr": "La Cinemateca Brasileira clôt sa programmation annuelle avec une rétrospective du cinéaste paulista ; le Phenomena Festival propose aussi des séances gratuites du 8 au 16 décembre. Pourquoi c'est important : du cinéma de répertoire gratuit pour ceux qui restent en ville.",
+      "de": "Die Cinemateca Brasileira beschließt ihr Jahresprogramm mit einer Retrospektive des Regisseurs aus São Paulo; das Phenomena Festival zeigt außerdem vom 8. bis 16. Dezember kostenlose Vorführungen. Warum es zählt: Kostenloses Repertoirekino für alle, die in der Stadt bleiben.",
+      "es": "La Cinemateca Brasileira cierra su programación del año con una retrospectiva del cineasta paulista; el Phenomena Festival ofrece además sesiones gratuitas del 8 al 16 de diciembre. Por qué importa: cine de repertorio y gratis para quienes se quedan en la ciudad."
      }
     }
    ]
