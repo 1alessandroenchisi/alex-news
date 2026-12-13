@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "12/12/2026",
+ "date": "13/12/2026",
  "quote": {
-  "pt": "“Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.” — Sêneca",
-  "it": "“Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.” — Seneca",
-  "en": "“It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.” — Seneca",
-  "fr": "« Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, c'est parce que nous n'osons pas qu'elles sont difficiles. » — Sénèque",
-  "de": "„Nicht weil die Dinge schwierig sind, wagen wir sie nicht, sondern weil wir sie nicht wagen, sind sie schwierig.“ — Seneca",
-  "es": "“No es porque las cosas sean difíciles que no nos atrevemos; es porque no nos atrevemos que son difíciles.” — Séneca"
+  "pt": "“Nenhum vento é favorável para quem não sabe a que porto quer chegar.” — Sêneca",
+  "it": "“Nessun vento è favorevole per il marinaio che non sa a quale porto vuole approdare.” — Seneca",
+  "en": "“If one does not know to which port one is sailing, no wind is favorable.” — Seneca",
+  "fr": "« Il n'est pas de vent favorable pour celui qui ne sait pas dans quel port il veut arriver. » — Sénèque",
+  "de": "„Wer den Hafen nicht kennt, in den er segeln will, für den ist kein Wind der richtige.“ — Seneca",
+  "es": "“Ningún viento es favorable para quien no sabe a qué puerto se dirige.” — Séneca"
  },
  "hero": {
-  "url": "https://rr.pt/noticia/mundo/2026/12/11/guerra-na-ucrania-putin-e-trump-propoem-treguas-na-passagem-de-ano-e-no-natal-ortodoxo/497181/",
-  "img": "https://images.unsplash.com/photo-1529107386315?w=1200&q=75",
-  "src": "Renascença",
+  "url": "https://www.infomoney.com.br/mundo/lula-embarca-para-o-g20-e-deve-defender-multilateralismo-comercio-e-acao-climatica/",
+  "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200&q=75",
+  "src": "InfoMoney",
   "t": {
-   "pt": "Trump anuncia duas tréguas na Ucrânia, no Ano Novo e no Natal ortodoxo",
-   "it": "Trump annuncia due tregue in Ucraina, a Capodanno e al Natale ortodosso",
-   "en": "Trump announces two Ukraine truces, for New Year and Orthodox Christmas",
-   "fr": "Trump annonce deux trêves en Ukraine, au Nouvel An et au Noël orthodoxe",
-   "de": "Trump kündigt zwei Waffenruhen für die Ukraine an: Neujahr und orthodoxe Weihnacht",
-   "es": "Trump anuncia dos treguas en Ucrania, en Año Nuevo y en la Navidad ortodoxa"
+   "pt": "Lula embarca hoje para o G20 em Miami, sem reunião marcada com Trump",
+   "it": "Lula parte oggi per il G20 di Miami, senza un faccia a faccia con Trump",
+   "en": "Lula flies to the G20 in Miami today, with no meeting set with Trump",
+   "fr": "Lula part aujourd'hui au G20 de Miami, sans rendez-vous prévu avec Trump",
+   "de": "Lula fliegt heute zum G20 nach Miami, ohne geplantes Treffen mit Trump",
+   "es": "Lula viaja hoy al G20 de Miami, sin reunión prevista con Trump"
   },
   "s": {
-   "pt": "Segundo Trump, Putin aceitou pausas na passagem de ano e no Natal ortodoxo, além de uma troca de 3.404 prisioneiros; as datas anunciadas por Washington e Moscou divergem em parte e Kiev ainda não havia respondido. Por que importa: é o gesto mais concreto para as festas, mas os ataques continuaram.",
-   "it": "Secondo Trump, Putin ha accettato pause a Capodanno e al Natale ortodosso, oltre a uno scambio di 3.404 prigionieri; le date indicate da Washington e Mosca divergono in parte e Kiev non aveva ancora risposto. Perché conta: è il gesto più concreto per le feste, ma gli attacchi sono continuati.",
-   "en": "According to Trump, Putin agreed to pauses over New Year and Orthodox Christmas, plus a swap of 3,404 prisoners; the dates given by Washington and Moscow partly differ and Kyiv had not yet replied. Why it matters: it is the most concrete holiday gesture, but attacks have continued.",
-   "fr": "Selon Trump, Poutine a accepté des pauses au Nouvel An et au Noël orthodoxe, ainsi qu'un échange de 3 404 prisonniers ; les dates annoncées par Washington et Moscou diffèrent en partie et Kiev n'avait pas encore répondu. Pourquoi c'est important : c'est le geste le plus concret pour les fêtes, mais les attaques continuent.",
-   "de": "Laut Trump hat Putin Kampfpausen zu Neujahr und zum orthodoxen Weihnachtsfest sowie einen Austausch von 3.404 Gefangenen akzeptiert; die Daten aus Washington und Moskau weichen teils ab, Kiew hatte noch nicht geantwortet. Warum es zählt: die konkreteste Geste zu den Feiertagen, doch die Angriffe gingen weiter.",
-   "es": "Según Trump, Putin aceptó pausas en Año Nuevo y en la Navidad ortodoxa, además de un canje de 3.404 prisioneros; las fechas dadas por Washington y Moscú difieren en parte y Kiev aún no había respondido. Por qué importa: es el gesto más concreto para las fiestas, pero los ataques continuaron."
+   "pt": "A cúpula é segunda e terça (14 e 15/12) no resort de Trump em Doral; Lula deve defender multilateralismo, comércio e clima e contestar a exclusão da África do Sul. Por que importa: é a primeira cúpula com os dois desde a reeleição do brasileiro.",
+   "it": "Il vertice è lunedì e martedì (14 e 15/12) nel resort di Trump a Doral; Lula difenderà multilateralismo, commercio e clima e contesterà l'esclusione del Sudafrica. Perché conta: è il primo vertice con entrambi dalla rielezione del brasiliano.",
+   "en": "The summit runs Monday and Tuesday (14–15 December) at Trump's Doral resort; Lula is set to defend multilateralism, trade and climate action and to challenge South Africa's exclusion. Why it matters: it is their first summit together since Lula's re-election.",
+   "fr": "Le sommet a lieu lundi et mardi (14 et 15/12) dans le resort de Trump à Doral ; Lula doit défendre le multilatéralisme, le commerce et le climat et contester l'exclusion de l'Afrique du Sud. Pourquoi c'est important : premier sommet réunissant les deux depuis sa réélection.",
+   "de": "Der Gipfel findet Montag und Dienstag (14./15.12.) in Trumps Resort in Doral statt; Lula will Multilateralismus, Handel und Klimaschutz verteidigen und den Ausschluss Südafrikas anfechten. Warum es zählt: erster gemeinsamer Gipfel seit Lulas Wiederwahl.",
+   "es": "La cumbre es lunes y martes (14 y 15/12) en el resort de Trump en Doral; Lula defenderá el multilateralismo, el comercio y el clima y cuestionará la exclusión de Sudáfrica. Por qué importa: es la primera cumbre con ambos desde su reelección."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://oreporter.com/economia/dolar-cai-054-fecha-57503-ibovespa-recua-024-11-dezembro-2026",
-     "img": "https://images.unsplash.com/photo-1611974789855?w=600&q=70",
-     "src": "O Repórter",
-     "t": {
-      "pt": "Dólar cai para R$ 5,75 e Ibovespa recua 0,24%",
-      "it": "Il dollaro scende a R$ 5,75 e l'Ibovespa cede lo 0,24%",
-      "en": "Dollar slips to R$ 5.75 and Ibovespa falls 0.24%",
-      "fr": "Le dollar recule à R$ 5,75 et l'Ibovespa cède 0,24 %",
-      "de": "Dollar sinkt auf R$ 5,75, Ibovespa verliert 0,24 %",
-      "es": "El dólar baja a R$ 5,75 y el Ibovespa cede 0,24%"
-     },
-     "s": {
-      "pt": "Na sexta-feira, a queda do petróleo pesou sobre a Petrobras e a bolsa fechou perto de 165 mil pontos, com perda de 3% na semana. Por que importa: mesmo com o alívio do dia, o dólar ainda terminou a semana em alta.",
-      "it": "Venerdì il calo del petrolio ha pesato su Petrobras e la Borsa ha chiuso vicino a 165 mila punti, con un -3% nella settimana. Perché conta: nonostante il sollievo di giornata, il dollaro ha chiuso la settimana in rialzo.",
-      "en": "On Friday falling oil weighed on Petrobras and the index closed near 165,000 points, down 3% on the week. Why it matters: despite the day's relief, the dollar still ended the week higher.",
-      "fr": "Vendredi, la baisse du pétrole a pesé sur Petrobras et la Bourse a clôturé près de 165 000 points, en recul de 3 % sur la semaine. Pourquoi c'est important : malgré le répit du jour, le dollar finit la semaine en hausse.",
-      "de": "Am Freitag belastete der fallende Ölpreis Petrobras; der Index schloss nahe 165.000 Punkten, 3 % im Wochenminus. Warum es zählt: Trotz Entspannung am Tag beendete der Dollar die Woche höher.",
-      "es": "El viernes la caída del petróleo pesó sobre Petrobras y la bolsa cerró cerca de 165.000 puntos, con un -3% semanal. Por qué importa: pese al alivio del día, el dólar terminó la semana al alza."
-     }
-    },
-    {
-     "url": "https://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49020-com-alta-em-alimentacao-e-bebidas-inflacao-acelera-para-0-36-em-novembro",
-     "img": "https://images.unsplash.com/photo-1561542320?w=600&q=70",
-     "src": "Agência IBGE",
-     "t": {
-      "pt": "Inflação acelera para 0,36% em novembro e chega a 4,82% em 12 meses",
-      "it": "L'inflazione accelera allo 0,36% a novembre: 4,82% in 12 mesi",
-      "en": "Inflation speeds up to 0.36% in November, 4.82% over 12 months",
-      "fr": "L'inflation accélère à 0,36 % en novembre, 4,82 % sur 12 mois",
-      "de": "Inflation zieht im November auf 0,36 % an, 4,82 % in 12 Monaten",
-      "es": "La inflación se acelera al 0,36% en noviembre: 4,82% en 12 meses"
-     },
-     "s": {
-      "pt": "Alimentação e bebidas puxaram o IPCA, com alta de 1,70% no mês. Por que importa: o índice em 12 meses está acima do teto da meta, de 4,50%, o que reduz o espaço para cortar juros.",
-      "it": "Alimentari e bevande hanno trainato l'indice, con +1,70% nel mese. Perché conta: il dato su 12 mesi supera il tetto dell'obiettivo, 4,50%, e riduce lo spazio per tagliare i tassi.",
-      "en": "Food and drink drove the index, up 1.70% in the month. Why it matters: the 12-month rate is above the 4.50% target ceiling, leaving less room to cut interest rates.",
-      "fr": "L'alimentation et les boissons ont tiré l'indice, à +1,70 % sur le mois. Pourquoi c'est important : sur 12 mois, il dépasse le plafond de l'objectif de 4,50 %, ce qui limite la baisse des taux.",
-      "de": "Lebensmittel und Getränke trieben den Index mit +1,70 % im Monat. Warum es zählt: Die Jahresrate liegt über der Zielobergrenze von 4,50 % und lässt weniger Raum für Zinssenkungen.",
-      "es": "Alimentos y bebidas impulsaron el índice, con un 1,70% en el mes. Por qué importa: la tasa a 12 meses supera el techo de la meta, 4,50%, y reduce el margen para bajar tipos."
-     }
-    },
-    {
-     "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/camara-aprova-projeto-de-pacote-fiscal-do-governo",
-     "img": "https://images.unsplash.com/photo-1486299267070?w=600&q=70",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
      "src": "Agência Brasil",
      "t": {
-      "pt": "Câmara aprova projeto do pacote fiscal, que segue para o Senado",
-      "it": "La Camera approva la legge del pacchetto fiscale, ora al Senato",
-      "en": "Lower house passes fiscal package bill, now heading to the Senate",
-      "fr": "La Chambre adopte le projet budgétaire, qui part au Sénat",
-      "de": "Abgeordnetenhaus billigt Steuerpaket, nun ist der Senat am Zug",
-      "es": "La Cámara aprueba el paquete fiscal, que pasa al Senado"
+      "pt": "Ajuste fiscal vira emenda: o que muda nas contas públicas",
+      "it": "Il risanamento dei conti entra in Costituzione: cosa cambia",
+      "en": "Fiscal adjustment becomes law of the land: what changes",
+      "fr": "L'ajustement budgétaire entre dans la Constitution : ce qui change",
+      "de": "Sparpaket wird Verfassungsrecht: Was sich ändert",
+      "es": "El ajuste fiscal entra en la Constitución: qué cambia"
      },
      "s": {
-      "pt": "Por 361 votos a 122, os deputados aprovaram o texto que taxa plataformas digitais e eleva a contribuição dos bancos, com arrecadação prevista de cerca de R$ 18 bilhões. Por que importa: é a primeira peça do ajuste que o mercado cobra.",
-      "it": "Con 361 voti contro 122 i deputati hanno approvato il testo che tassa le piattaforme digitali e alza il contributo delle banche, con circa R$ 18 miliardi di gettito atteso. Perché conta: è il primo tassello dell'aggiustamento chiesto dal mercato.",
-      "en": "By 361 votes to 122, deputies passed the bill taxing digital platforms and raising banks' contribution, expected to bring in about R$ 18 billion. Why it matters: it is the first piece of the adjustment markets are demanding.",
-      "fr": "Par 361 voix contre 122, les députés ont adopté le texte qui taxe les plateformes numériques et relève la contribution des banques, pour environ R$ 18 milliards attendus. Pourquoi c'est important : c'est la première pièce de l'ajustement réclamé par les marchés.",
-      "de": "Mit 361 zu 122 Stimmen wurde das Gesetz angenommen, das digitale Plattformen besteuert und die Bankenabgabe erhöht; rund R$ 18 Milliarden werden erwartet. Warum es zählt: der erste Baustein der vom Markt geforderten Konsolidierung.",
-      "es": "Por 361 votos a 122, los diputados aprobaron el texto que grava las plataformas digitales y sube la contribución de los bancos, con unos R$ 18.000 millones previstos. Por qué importa: es la primera pieza del ajuste que exige el mercado."
+      "pt": "O Congresso promulgou na sexta a Emenda 143, que contém despesas quando a dívida sobe; o pacote aprovado soma impacto estimado de R$ 70 bilhões em 2027, abaixo dos R$ 100 bilhões do plano original. Por que importa: pesa na confiança, nos juros e no câmbio.",
+      "it": "Venerdì il Congresso ha promulgato l'emendamento 143, che frena le spese quando il debito sale; il pacchetto approvato vale circa R$ 70 miliardi nel 2027, meno dei 100 del piano iniziale. Perché conta: pesa su fiducia, tassi e cambio.",
+      "en": "On Friday Congress enacted Amendment 143, which curbs spending when debt rises; the approved package is worth about R$ 70 billion in 2027, below the R$ 100 billion first proposed. Why it matters: it weighs on confidence, rates and the real.",
+      "fr": "Vendredi, le Congrès a promulgué l'amendement 143, qui freine les dépenses quand la dette monte ; le paquet voté pèse environ R$ 70 milliards en 2027, contre 100 prévus. Pourquoi c'est important : il joue sur la confiance, les taux et le real.",
+      "de": "Am Freitag verkündete der Kongress die Verfassungsänderung 143, die Ausgaben bei steigender Schuld bremst; das Paket bringt 2027 rund R$ 70 Milliarden statt geplanter 100. Warum es zählt: Es wirkt auf Vertrauen, Zinsen und Wechselkurs.",
+      "es": "El viernes el Congreso promulgó la Enmienda 143, que frena el gasto cuando sube la deuda; el paquete aprobado suma unos R$ 70.000 millones en 2027, menos que los 100.000 iniciales. Por qué importa: influye en la confianza, los tipos y el cambio."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-portaria-estende-compensacao-de-folgas-mais-categorias",
+     "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
+     "src": "Agência Brasil",
+     "t": {
+      "pt": "Fim da escala 6x1: portaria ajusta regras da 5x2",
+      "it": "Addio al 6x1: un decreto ritocca le regole del 5x2",
+      "en": "End of the six-day week: new rules for the 5x2 schedule",
+      "fr": "Fin de la semaine de six jours : les règles du 5x2 précisées",
+      "de": "Ende der Sechstagewoche: neue Regeln für das 5x2-Modell",
+      "es": "Fin de la semana de seis días: ajustan las reglas del 5x2"
+     },
+     "s": {
+      "pt": "A poucos dias da mudança, o Ministério do Trabalho garantiu que quem ganha por hora, dia ou tarefa não perde renda mensal e ampliou a compensação de folgas por acordo coletivo. Por que importa: afeta escalas e custos de comércio e serviços.",
+      "it": "A pochi giorni dal cambio, il ministero del Lavoro garantisce che chi è pagato a ore, a giornata o a cottimo non perde reddito mensile e amplia il recupero dei riposi con accordi collettivi. Perché conta: tocca turni e costi di negozi e servizi.",
+      "en": "Days before the change, the Labour Ministry ruled that hourly, daily and piece-rate workers keep their monthly pay, and widened time-off arrangements via collective deals. Why it matters: it affects rotas and costs in retail and services.",
+      "fr": "À quelques jours du changement, le ministère du Travail garantit le revenu mensuel des salariés payés à l'heure, au jour ou à la tâche et élargit les compensations par accord collectif. Pourquoi c'est important : plannings et coûts sont touchés.",
+      "de": "Kurz vor der Umstellung stellt das Arbeitsministerium klar: Wer nach Stunden, Tagen oder Stück bezahlt wird, verliert kein Monatseinkommen; Ausgleich per Tarifvertrag wird erweitert. Warum es zählt: betrifft Dienstpläne und Kosten.",
+      "es": "A pocos días del cambio, el Ministerio de Trabajo garantiza que quien cobra por hora, día o tarea no pierde ingreso mensual y amplía la compensación de descansos por convenio. Por qué importa: afecta turnos y costes del comercio y servicios."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/aneel-aprova-tarifa-por-horario-para-unidades-com-alto-consumo",
+     "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
+     "src": "Agência Brasil",
+     "t": {
+      "pt": "Aneel aprova tarifa de luz por horário para grandes consumos",
+      "it": "Elettricità: ok alla tariffa oraria per i grandi consumi",
+      "en": "Brazil approves time-of-use power tariff for heavy users",
+      "fr": "Électricité : un tarif horaire pour les gros consommateurs",
+      "de": "Stromtarif nach Uhrzeit für Großverbraucher beschlossen",
+      "es": "Luz: aprueban tarifa por horario para grandes consumos"
+     },
+     "s": {
+      "pt": "A Tarifa Hora Certa valerá a partir de 2028 para quem, na baixa tensão, consome 500 kWh por mês ou mais, como bares e mercados; fins de semana ficam fora do pico. Por que importa: deslocar o consumo poderá reduzir a conta.",
+      "it": "La «Tarifa Hora Certa» varrà dal 2028 per chi, in bassa tensione, consuma almeno 500 kWh al mese, come bar e negozi; nel fine settimana niente ore di punta. Perché conta: spostare i consumi potrà ridurre la bolletta.",
+      "en": "From 2028 it applies to low-voltage users of 500 kWh a month or more, such as bars and markets; weekends are off-peak. Why it matters: shifting consumption could cut the bill.",
+      "fr": "Dès 2028, il visera les abonnés basse tension consommant au moins 500 kWh par mois, comme bars et commerces ; le week-end reste hors pointe. Pourquoi c'est important : décaler sa consommation pourra réduire la facture.",
+      "de": "Ab 2028 gilt er für Niederspannungskunden ab 500 kWh im Monat, etwa Bars und Märkte; Wochenenden zählen als Nebenzeit. Warum es zählt: Wer den Verbrauch verschiebt, kann sparen.",
+      "es": "Desde 2028 se aplicará a quienes consumen 500 kWh al mes o más en baja tensión, como bares y tiendas; el fin de semana queda fuera de punta. Por qué importa: mover el consumo podrá abaratar el recibo."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://diariodorn.com.br/sao-miguel-do-gostoso-recebe-estreia-do-circuito-gastronomico-sabores-potiguares-nesta-sexta-feira-4/",
-     "img": "https://images.unsplash.com/photo-1507525428034?w=600&q=70",
-     "src": "Diário do RN",
+     "url": "https://reveillonamygostoso.com.br/",
+     "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
+     "src": "Amy Gostoso",
      "t": {
-      "pt": "Hoje: Festival Eita Camarão Gostoso encerra com música ao vivo",
-      "it": "Oggi: il Festival Eita Camarão Gostoso chiude con musica dal vivo",
-      "en": "Today: the Eita Camarão Gostoso festival closes with live music",
-      "fr": "Aujourd'hui : le festival Eita Camarão Gostoso se termine en musique",
-      "de": "Heute: Festival Eita Camarão Gostoso endet mit Livemusik",
-      "es": "Hoy: el festival Eita Camarão Gostoso cierra con música en vivo"
+      "pt": "Réveillon pé na areia em Gostoso na noite de 31/12",
+      "it": "Gostoso: Capodanno a piedi nudi sulla sabbia il 31/12",
+      "en": "Gostoso: a feet-in-the-sand New Year's Eve on 31 December",
+      "fr": "Gostoso : un réveillon les pieds dans le sable le 31/12",
+      "de": "Gostoso: Silvester barfuß am Strand am 31.12.",
+      "es": "Gostoso: fin de año con los pies en la arena el 31/12"
      },
      "s": {
-      "pt": "Neste sábado, 12/12, em São Miguel do Gostoso: DJ Galix (18h e 20h), Sueldo Soares (18h30) e Dani Cruz (20h30). Por que importa: a gastronomia do camarão abre a alta temporada da cidade.",
-      "it": "Sabato 12/12 a São Miguel do Gostoso: DJ Galix (18h e 20h), Sueldo Soares (18h30) e Dani Cruz (20h30). Perché conta: la cucina del gambero apre l'alta stagione della città.",
-      "en": "Saturday 12 December in São Miguel do Gostoso: DJ Galix (6pm and 8pm), Sueldo Soares (6.30pm) and Dani Cruz (8.30pm). Why it matters: the shrimp food festival kicks off the town's high season.",
-      "fr": "Samedi 12/12 à São Miguel do Gostoso : DJ Galix (18 h et 20 h), Sueldo Soares (18 h 30) et Dani Cruz (20 h 30). Pourquoi c'est important : la fête de la crevette ouvre la haute saison.",
-      "de": "Samstag, 12.12., in São Miguel do Gostoso: DJ Galix (18 und 20 Uhr), Sueldo Soares (18:30) und Dani Cruz (20:30). Warum es zählt: Das Garnelenfest eröffnet die Hochsaison der Stadt.",
-      "es": "Sábado 12/12 en São Miguel do Gostoso: DJ Galix (18h y 20h), Sueldo Soares (18h30) y Dani Cruz (20h30). Por qué importa: la gastronomía del camarón abre la temporada alta."
+      "pt": "O Amy São Miguel do Gostoso terá festa de frente para o mar, house com o DJ Leandro Rallo e convidados, open food de frutos do mar e open bar. Por que importa: é mais uma opção para a virada, quando a cidade lota.",
+      "it": "La festa «Amy São Miguel do Gostoso» è fronte mare, con musica house del DJ Leandro Rallo e ospiti, buffet di pesce e open bar. Perché conta: è un'opzione in più per la notte di Capodanno, quando la città si riempie.",
+      "en": "Amy São Miguel do Gostoso is a beachfront party with house music by DJ Leandro Rallo and guests, a seafood open buffet and an open bar. Why it matters: one more option for the night the town fills up.",
+      "fr": "La fête Amy São Miguel do Gostoso se tient face à la mer, avec de la house du DJ Leandro Rallo et ses invités, fruits de mer et open bar. Pourquoi c'est important : une option de plus pour la nuit où la ville est comble.",
+      "de": "Die Party Amy São Miguel do Gostoso findet direkt am Meer statt, mit House von DJ Leandro Rallo und Gästen, Meeresfrüchtebuffet und Open Bar. Warum es zählt: eine weitere Option für die volle Silvesternacht.",
+      "es": "La fiesta Amy São Miguel do Gostoso es frente al mar, con house del DJ Leandro Rallo e invitados, bufé de mariscos y barra libre. Por qué importa: otra opción para la noche en que el pueblo se llena."
      }
     },
     {
-     "url": "https://voyagevoyage.com.br/reveillon-sao-miguel-do-gostoso/",
-     "img": "https://images.unsplash.com/photo-1493225457124?w=600&q=70",
-     "src": "Voyage Voyage",
+     "url": "https://egobrazil.com.br/lets-pipa-evento-de-reveillon-reune-shows-experiencias-e-publico-de-diferentes-regioes-do-pais/",
+     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
+     "src": "EGOBrazil",
      "t": {
-      "pt": "Réveillon do Gostoso terá Thiaguinho, Jorge & Mateus e Dennis DJ",
-      "it": "Il Capodanno di Gostoso con Thiaguinho, Jorge & Mateus e Dennis DJ",
-      "en": "Gostoso's New Year: Thiaguinho, Jorge & Mateus and Dennis DJ",
-      "fr": "Réveillon de Gostoso : Thiaguinho, Jorge & Mateus et Dennis DJ",
-      "de": "Silvester in Gostoso mit Thiaguinho, Jorge & Mateus und Dennis DJ",
-      "es": "Fin de año en Gostoso con Thiaguinho, Jorge & Mateus y Dennis DJ"
+      "pt": "Let's Pipa terá Nattan e Menos é Mais na virada",
+      "it": "Let's Pipa: Nattan e Menos é Mais per la fine dell'anno",
+      "en": "Let's Pipa lines up Nattan and Menos é Mais for New Year",
+      "fr": "Let's Pipa : Nattan et Menos é Mais au programme du réveillon",
+      "de": "Let's Pipa mit Nattan und Menos é Mais zum Jahreswechsel",
+      "es": "Let's Pipa suma a Nattan y Menos é Mais para fin de año"
      },
      "s": {
-      "pt": "A 8ª edição vai de 26/12/2026 a 01/01/2027, em São Miguel do Gostoso, com festas à tarde no Pénareia Beach Club e noites open bar. Por que importa: a semana da virada lota a cidade, e vale reservar cedo.",
-      "it": "L'8ª edizione va dal 26/12/2026 al 1/1/2027 a São Miguel do Gostoso, con feste pomeridiane al Pénareia Beach Club e serate open bar. Perché conta: la settimana di Capodanno riempie la città, conviene prenotare presto.",
-      "en": "The 8th edition runs 26 December 2026 to 1 January 2027 in São Miguel do Gostoso, with afternoon parties at Pénareia Beach Club and open-bar nights. Why it matters: New Year week fills the town, so book early.",
-      "fr": "La 8e édition se tient du 26/12/2026 au 01/01/2027 à São Miguel do Gostoso, avec des après-midi au Pénareia Beach Club et des nuits open bar. Pourquoi c'est important : la ville est pleine cette semaine-là, réservez tôt.",
-      "de": "Die 8. Ausgabe läuft vom 26.12.2026 bis 1.1.2027 in São Miguel do Gostoso, mit Nachmittagen im Pénareia Beach Club und Open-Bar-Nächten. Warum es zählt: Die Silvesterwoche füllt den Ort, früh buchen lohnt sich.",
-      "es": "La 8ª edición va del 26/12/2026 al 1/1/2027 en São Miguel do Gostoso, con fiestas de tarde en el Pénareia Beach Club y noches con barra libre. Por qué importa: la semana de fin de año llena la ciudad, conviene reservar pronto."
+      "pt": "A 10ª edição vai de 27/12 a 2/1 na Praia da Pipa (RN), com noites de 27 a 31 e também Zé Vaqueiro, Felipe Amorim e Cat Dealers, além de passeios de barco. Por que importa: reforça o RN como destino de réveillon.",
+      "it": "La 10ª edizione va dal 27/12 al 2/1 a Praia da Pipa (RN), con serate dal 27 al 31 e anche Zé Vaqueiro, Felipe Amorim e Cat Dealers, oltre a gite in barca. Perché conta: rafforza il RN come meta di Capodanno.",
+      "en": "The 10th edition runs 27 December to 2 January at Praia da Pipa, with nights from the 27th to the 31st, Zé Vaqueiro, Felipe Amorim and Cat Dealers too, plus boat trips. Why it matters: it boosts the state as a New Year destination.",
+      "fr": "La 10e édition se tient du 27/12 au 02/01 à Praia da Pipa, avec des soirées du 27 au 31, aussi Zé Vaqueiro, Felipe Amorim et Cat Dealers, et des sorties en bateau. Pourquoi c'est important : l'État s'affirme comme destination de fin d'année.",
+      "de": "Die 10. Ausgabe läuft vom 27.12. bis 2.1. in Praia da Pipa, mit Nächten vom 27. bis 31., auch Zé Vaqueiro, Felipe Amorim und Cat Dealers sowie Bootstouren. Warum es zählt: Der Bundesstaat punktet als Silvesterziel.",
+      "es": "La 10ª edición va del 27/12 al 2/1 en Praia da Pipa, con noches del 27 al 31, también Zé Vaqueiro, Felipe Amorim y Cat Dealers, y paseos en barco. Por qué importa: refuerza al estado como destino de fin de año."
      }
     },
     {
-     "url": "https://natal.rn.gov.br/news/post2/46237",
-     "img": "https://images.unsplash.com/photo-1512389142860?w=600&q=70",
-     "src": "Prefeitura do Natal",
+     "url": "https://portaln10.com.br/cidades/mossoro-ganha-cenario-natalino-com-neve-fabrica-de-doces-e-tuneis-de-120-metros-358351/",
+     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
+     "src": "Portal N10",
      "t": {
-      "pt": "Natal em Natal: árvore digital de 110 m ilumina Mirassol até janeiro",
-      "it": "Natale a Natal: l'albero digitale di 110 m illumina Mirassol fino a gennaio",
-      "en": "Christmas in Natal: a 110 m digital tree lights Mirassol until January",
-      "fr": "Noël à Natal : un sapin numérique de 110 m illumine Mirassol jusqu'en janvier",
-      "de": "Weihnachten in Natal: 110 m hoher digitaler Baum leuchtet bis Januar",
-      "es": "Navidad en Natal: un árbol digital de 110 m ilumina Mirassol hasta enero"
+      "pt": "Estação Natal de Mossoró tem até “neve”, de graça",
+      "it": "A Mossoró il villaggio di Natale con la «neve», gratis",
+      "en": "Mossoró's free Christmas village even has “snow”",
+      "fr": "À Mossoró, un village de Noël gratuit avec de la « neige »",
+      "de": "Mossoró: kostenloses Weihnachtsdorf sogar mit „Schnee“",
+      "es": "Mossoró: villa navideña gratuita con «nieve» incluida"
      },
      "s": {
-      "pt": "O polo, aceso em 2 de dezembro na capital potiguar, tem túnel de luz, Casa do Papai Noel, feira e shows de artistas do RN até 10/01/2027. Por que importa: é um passeio gratuito para quem chega ao estado nas férias.",
-      "it": "Il polo, acceso il 2 dicembre nella capitale del RN, ha un tunnel di luci, la casa di Babbo Natale, mercatino e concerti di artisti locali fino al 10/1/2027. Perché conta: è una tappa gratuita per chi arriva in vacanza.",
-      "en": "Switched on 2 December in the state capital, the site has a light tunnel, Santa's house, a craft fair and local artists' shows until 10 January 2027. Why it matters: a free outing for holiday visitors to the state.",
-      "fr": "Inauguré le 2 décembre dans la capitale de l'État, le site propose tunnel lumineux, maison du Père Noël, marché et concerts d'artistes locaux jusqu'au 10/01/2027. Pourquoi c'est important : une sortie gratuite pour les vacanciers.",
-      "de": "Seit dem 2. Dezember bietet die Anlage in der Hauptstadt Lichtertunnel, Weihnachtsmannhaus, Markt und Konzerte regionaler Künstler bis 10.1.2027. Warum es zählt: ein kostenloser Ausflug für Urlauber.",
-      "es": "Encendido el 2 de diciembre en la capital del estado, el recinto tiene túnel de luz, casa de Papá Noel, feria y conciertos de artistas locales hasta el 10/1/2027. Por qué importa: un plan gratuito para los turistas."
+      "pt": "Na Estação das Artes, há Casa de Neve em formato de iglu, túneis de 120 m, árvore de 40 m e apresentações de quinta a domingo, até 6/1/2027. Por que importa: é um programa de fim de ano gratuito no interior do RN.",
+      "it": "Alla Estação das Artes ci sono una casa della neve a forma di igloo, tunnel di 120 m, un albero di 40 m e spettacoli da giovedì a domenica, fino al 6/1/2027. Perché conta: una festa gratuita nell'interno del RN.",
+      "en": "At the Estação das Artes there is an igloo-shaped snow house, 120 m light tunnels, a 40 m tree and shows Thursday to Sunday, until 6 January 2027. Why it matters: a free holiday outing in the state's interior.",
+      "fr": "À l'Estação das Artes : maison de neige en igloo, tunnels lumineux de 120 m, sapin de 40 m et spectacles du jeudi au dimanche, jusqu'au 06/01/2027. Pourquoi c'est important : une sortie gratuite dans l'intérieur de l'État.",
+      "de": "In der Estação das Artes: Schneehaus in Iglu-Form, 120-m-Lichtertunnel, 40-m-Baum und Auftritte Donnerstag bis Sonntag, bis 6.1.2027. Warum es zählt: ein Gratisausflug im Landesinneren.",
+      "es": "En la Estação das Artes hay casa de nieve en forma de iglú, túneles de 120 m, árbol de 40 m y actuaciones de jueves a domingo, hasta el 6/1/2027. Por qué importa: un plan gratuito en el interior del estado."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://billboard.com.br/premio-multishow-2026-vencedores-fotos/",
-     "img": "https://images.unsplash.com/photo-1574629810360?w=600&q=70",
-     "src": "Billboard Brasil",
+     "url": "https://portalleodias.com/famosos/gracyanne-rayane-e-novela-da-globo-belo-rompe-o-silencio-apos-exclusivas-do-portal-leodias",
+     "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=70",
+     "src": "Portal LeoDias",
      "t": {
-      "pt": "Anitta domina o Prêmio Multishow 2026 com cinco troféus",
-      "it": "Anitta domina il Prêmio Multishow 2026 con cinque trofei",
-      "en": "Anitta sweeps Prêmio Multishow 2026 with five trophies",
-      "fr": "Anitta domine le Prêmio Multishow 2026 avec cinq trophées",
-      "de": "Anitta räumt beim Prêmio Multishow 2026 fünf Preise ab",
-      "es": "Anitta arrasa en el Prêmio Multishow 2026 con cinco premios"
+      "pt": "Belo explica saída da próxima novela das sete",
+      "it": "Belo spiega perché lascia la prossima telenovela della Globo",
+      "en": "Belo explains why he quit Globo's next soap",
+      "fr": "Belo explique son départ de la prochaine télénovela de Globo",
+      "de": "Belo erklärt Ausstieg aus der neuen Globo-Telenovela",
+      "es": "Belo explica por qué deja la próxima telenovela de Globo"
      },
      "s": {
-      "pt": "Na cerimônia de 9 de dezembro, no Rio, a cantora levou Artista, Álbum e Show do Ano, entre outros. Por que importa: confirma Anitta como o nome mais forte da música brasileira em 2026.",
-      "it": "Alla cerimonia del 9 dicembre a Rio la cantante ha vinto, tra gli altri, Artista, Album e Show dell'anno. Perché conta: conferma Anitta come il nome più forte della musica brasiliana nel 2026.",
-      "en": "At the 9 December ceremony in Rio she won Artist, Album and Show of the Year, among others. Why it matters: it confirms Anitta as Brazilian music's biggest name of 2026.",
-      "fr": "Lors de la cérémonie du 9 décembre à Rio, elle a remporté Artiste, Album et Spectacle de l'année, entre autres. Pourquoi c'est important : Anitta s'impose comme le plus grand nom de la musique brésilienne en 2026.",
-      "de": "Bei der Gala am 9. Dezember in Rio gewann sie unter anderem Künstlerin, Album und Show des Jahres. Warum es zählt: Anitta ist 2026 der stärkste Name der brasilianischen Musik.",
-      "es": "En la gala del 9 de diciembre en Río ganó, entre otros, Artista, Álbum y Show del Año. Por qué importa: confirma a Anitta como el nombre más fuerte de la música brasileña en 2026."
+      "pt": "O cantor disse ao UOL que não conseguiria conciliar as gravações de “Elas Que Lutem” com a agenda de shows do fim de ano e do Carnaval, mas quer seguir atuando. Por que importa: o caso vem em meio à exposição de sua vida pessoal.",
+      "it": "Il cantante ha detto a UOL che non riusciva a conciliare le riprese di «Elas Que Lutem» con i concerti di fine anno e Carnevale, ma vuole continuare a recitare. Perché conta: arriva mentre la sua vita privata è sotto i riflettori.",
+      "en": "The singer told UOL he could not fit filming “Elas Que Lutem” around his year-end and Carnival tour dates, but wants to keep acting. Why it matters: it comes as his private life is in the spotlight.",
+      "fr": "Le chanteur a dit à UOL ne pas pouvoir concilier le tournage d'« Elas Que Lutem » avec ses concerts de fin d'année et de Carnaval, mais veut continuer à jouer. Pourquoi c'est important : sa vie privée est très exposée.",
+      "de": "Der Sänger sagte UOL, er könne den Dreh von „Elas Que Lutem“ nicht mit Konzerten zum Jahresende und Karneval vereinbaren, wolle aber weiter schauspielern. Warum es zählt: Sein Privatleben steht gerade im Fokus.",
+      "es": "El cantante dijo a UOL que no podía compaginar el rodaje de «Elas Que Lutem» con sus conciertos de fin de año y Carnaval, pero quiere seguir actuando. Por qué importa: su vida privada está en el foco."
      }
     },
     {
-     "url": "https://au.variety.com/2026/music/global/justin-timberlake-documentary-trailer-britney-spears-janet-jackson-42847/",
-     "img": "https://images.unsplash.com/photo-1516589178581?w=600&q=70",
-     "src": "Variety",
+     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/de-vermelho-amal-clooney-vai-a-concerto-de-natal-no-vaticano-com-george.ghtml",
+     "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
+     "src": "Vogue Brasil",
      "t": {
-      "pt": "Justin Timberlake revisita Britney e Janet Jackson em série na Apple TV",
-      "it": "Justin Timberlake torna su Britney e Janet Jackson nella serie Apple TV",
-      "en": "Justin Timberlake revisits Britney and Janet Jackson in Apple TV series",
-      "fr": "Justin Timberlake revient sur Britney et Janet Jackson sur Apple TV",
-      "de": "Justin Timberlake blickt in Apple-TV-Serie auf Britney und Janet Jackson",
-      "es": "Justin Timberlake revisita a Britney y Janet Jackson en Apple TV"
+      "pt": "Amal Clooney vai de vermelho ao concerto de Natal no Vaticano",
+      "it": "Amal Clooney in rosso al concerto di Natale in Vaticano",
+      "en": "Amal Clooney wears red to the Vatican Christmas concert",
+      "fr": "Amal Clooney en rouge au concert de Noël du Vatican",
+      "de": "Amal Clooney in Rot beim Weihnachtskonzert im Vatikan",
+      "es": "Amal Clooney, de rojo en el concierto de Navidad del Vaticano"
      },
      "s": {
-      "pt": "Os dois primeiros episódios do documentário estrearam em 11 de dezembro; os demais saem nos dias 18 e 23. Por que importa: reabre duas das polêmicas mais comentadas do pop dos anos 2000.",
-      "it": "I primi due episodi del documentario sono usciti l'11 dicembre, gli altri il 18 e il 23. Perché conta: riapre due delle polemiche più discusse del pop anni Duemila.",
-      "en": "The first two episodes of the documentary premiered on 11 December, with the rest on the 18th and 23rd. Why it matters: it reopens two of the most talked-about pop controversies of the 2000s.",
-      "fr": "Les deux premiers épisodes sont sortis le 11 décembre, les suivants les 18 et 23. Pourquoi c'est important : la série rouvre deux des polémiques pop les plus commentées des années 2000.",
-      "de": "Die ersten zwei Folgen der Doku starteten am 11. Dezember, die weiteren folgen am 18. und 23. Warum es zählt: Sie rollt zwei der größten Pop-Skandale der 2000er neu auf.",
-      "es": "Los dos primeros episodios se estrenaron el 11 de diciembre; los demás llegan el 18 y el 23. Por qué importa: reabre dos de las polémicas más comentadas del pop de los 2000."
+      "pt": "Ao lado de George Clooney, a advogada assistiu ao concerto no sábado, um dia depois de o casal se encontrar com o papa Leão XIV. Por que importa: o look virou um dos destaques da temporada de festas.",
+      "it": "Con George Clooney, l'avvocata ha assistito al concerto sabato, il giorno dopo l'incontro della coppia con papa Leone XIV. Perché conta: il look è tra i più notati delle feste.",
+      "en": "With George Clooney, the lawyer attended on Saturday, a day after the couple met Pope Leo XIV. Why it matters: the outfit is one of the season's most noticed looks.",
+      "fr": "Avec George Clooney, l'avocate a assisté au concert samedi, au lendemain de leur rencontre avec le pape Léon XIV. Pourquoi c'est important : sa tenue est l'une des plus remarquées des fêtes.",
+      "de": "Mit George Clooney besuchte die Anwältin am Samstag das Konzert, einen Tag nach dem Treffen mit Papst Leo XIV. Warum es zählt: Der Auftritt zählt zu den Hinguckern der Festtage.",
+      "es": "Con George Clooney, la abogada asistió el sábado, un día después de que la pareja viera al papa León XIV. Por qué importa: el look es de los más comentados de las fiestas."
      }
     },
     {
-     "url": "https://www.cp24.com/news/entertainment/2026/12/08/pink-files-for-divorce-from-carey-hart-after-nearly-21-years-of-marriage/",
-     "img": "https://images.unsplash.com/photo-1504711434969?w=600&q=70",
-     "src": "CP24",
+     "url": "https://www.infomoney.com.br/business/global/jaqueta-de-michael-jackson-usada-em-thriller-e-leiloada-por-us-133-milhoes/",
+     "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Pink pede divórcio de Carey Hart após quase 21 anos",
-      "it": "Pink chiede il divorzio da Carey Hart dopo quasi 21 anni",
-      "en": "Pink files for divorce from Carey Hart after nearly 21 years",
-      "fr": "Pink demande le divorce de Carey Hart après près de 21 ans",
-      "de": "Pink reicht nach fast 21 Jahren Scheidung von Carey Hart ein",
-      "es": "Pink pide el divorcio de Carey Hart tras casi 21 años"
+      "pt": "Jaqueta de “Thriller” é leiloada por US$ 13,3 milhões",
+      "it": "La giacca di «Thriller» venduta all'asta per 13,3 milioni di dollari",
+      "en": "“Thriller” jacket sells at auction for US$13.3 million",
+      "fr": "La veste de « Thriller » adjugée 13,3 millions de dollars",
+      "de": "„Thriller“-Jacke für 13,3 Millionen Dollar versteigert",
+      "es": "La chaqueta de «Thriller», subastada por 13,3 millones de dólares"
      },
      "s": {
-      "pt": "A cantora confirmou o fim do casamento e disse que a decisão não foi repentina nem dramática; o pedido foi feito em Nova York, em 8 de dezembro. Por que importa: era um dos casais mais duradouros do pop.",
-      "it": "La cantante ha confermato la fine del matrimonio, spiegando che la scelta non è stata improvvisa né drammatica; la richiesta è stata depositata a New York l'8 dicembre. Perché conta: era una delle coppie più longeve del pop.",
-      "en": "The singer confirmed the split, saying it was neither sudden nor dramatic; she filed in New York on 8 December. Why it matters: they were one of pop's longest-lasting couples.",
-      "fr": "La chanteuse a confirmé la rupture, ni soudaine ni dramatique selon elle ; la demande a été déposée à New York le 8 décembre. Pourquoi c'est important : c'était l'un des couples les plus durables de la pop.",
-      "de": "Die Sängerin bestätigte das Ehe-Aus, das weder plötzlich noch dramatisch sei; der Antrag wurde am 8. Dezember in New York eingereicht. Warum es zählt: Es war eines der beständigsten Paare des Pop.",
-      "es": "La cantante confirmó la ruptura y dijo que no fue repentina ni dramática; presentó la demanda en Nueva York el 8 de diciembre. Por qué importa: era una de las parejas más duraderas del pop."
+      "pt": "A peça vermelha e preta usada por Michael Jackson virou o figurino de videoclipe mais caro já leiloado, sete vezes o recorde anterior. Por que importa: mostra a força da memória pop no mercado de colecionáveis.",
+      "it": "La giacca rossa e nera di Michael Jackson è il capo da videoclip più caro mai battuto all'asta, sette volte il record precedente. Perché conta: mostra il peso della memoria pop nel collezionismo.",
+      "en": "Michael Jackson's red and black jacket is now the priciest music-video garment ever auctioned, seven times the previous record. Why it matters: pop nostalgia is big money for collectors.",
+      "fr": "La veste rouge et noire de Michael Jackson devient le vêtement de clip le plus cher jamais vendu, sept fois le record précédent. Pourquoi c'est important : la nostalgie pop pèse lourd chez les collectionneurs.",
+      "de": "Michael Jacksons rot-schwarze Jacke ist das teuerste je versteigerte Musikvideo-Kleidungsstück, siebenmal so viel wie der alte Rekord. Warum es zählt: Pop-Nostalgie ist ein starker Sammlermarkt.",
+      "es": "La chaqueta roja y negra de Michael Jackson es ya la prenda de videoclip más cara subastada, siete veces el récord anterior. Por qué importa: la nostalgia pop mueve mucho dinero entre coleccionistas."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://tg24.sky.it/mondo/2026/12/12/esplosioni-belgrado-news",
-     "img": "https://images.unsplash.com/photo-1504711434969?w=600&q=70",
-     "src": "Sky TG24",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/trump-zelensky-deve-trovare-un-accordo-putin-piu-propenso_c031af73-2160-4ceb-909e-f0ca65e295f7.html",
+     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Explosões em fábrica perto de Belgrado deixam centenas de feridos",
-      "it": "Esplosioni in una fabbrica vicino a Belgrado: centinaia di feriti",
-      "en": "Blasts at a factory near Belgrade injure hundreds",
-      "fr": "Explosions dans une usine près de Belgrade : des centaines de blessés",
-      "de": "Explosionen in Fabrik bei Belgrad: Hunderte Verletzte",
-      "es": "Explosiones en una fábrica cerca de Belgrado dejan cientos de heridos"
+      "pt": "Trump cobra acordo de Zelensky e diz que Putin está mais disposto",
+      "it": "Trump: «Zelensky trovi un accordo, Putin è più propenso»",
+      "en": "Trump says Zelensky must make a deal and Putin is more willing",
+      "fr": "Trump presse Zelensky de conclure, et juge Poutine plus disposé",
+      "de": "Trump drängt Selenskyj zum Deal und sieht Putin eher bereit",
+      "es": "Trump exige a Zelenski un acuerdo y ve a Putin más dispuesto"
      },
      "s": {
-      "pt": "A explosão atingiu de madrugada a fábrica de explosivos Prva Iskra, em Baric, danificando casas e levando à retirada de moradores; o balanço ainda está em atualização. Por que importa: põe em xeque a segurança da indústria militar sérvia.",
-      "it": "L'esplosione ha colpito nella notte la fabbrica di esplosivi Prva Iskra, a Baric, danneggiando case e costringendo all'evacuazione; il bilancio è in aggiornamento. Perché conta: apre interrogativi sulla sicurezza dell'industria militare serba.",
-      "en": "An overnight blast hit the Prva Iskra explosives plant in Baric, damaging homes and forcing evacuations; the toll is still being updated. Why it matters: it raises questions about safety in Serbia's defence industry.",
-      "fr": "Une explosion a frappé dans la nuit l'usine d'explosifs Prva Iskra, à Baric, endommageant des maisons et imposant des évacuations ; le bilan évolue. Pourquoi c'est important : la sécurité de l'industrie militaire serbe est en question.",
-      "de": "Nachts erschütterte eine Explosion das Sprengstoffwerk Prva Iskra in Baric, beschädigte Häuser und erzwang Evakuierungen; die Bilanz wird noch aktualisiert. Warum es zählt: Die Sicherheit der serbischen Rüstungsindustrie steht infrage.",
-      "es": "Una explosión sacudió de madrugada la fábrica de explosivos Prva Iskra, en Baric, dañó viviendas y obligó a evacuar; el balance sigue actualizándose. Por qué importa: cuestiona la seguridad de la industria militar serbia."
+      "pt": "Após telefonema com o líder ucraniano, o presidente americano afirmou que Putin participará do G20 por videoconferência. Por que importa: a guerra deve dominar os bastidores da cúpula de Miami.",
+      "it": "Dopo la telefonata con il leader ucraino, il presidente Usa ha detto che Putin parteciperà al G20 in collegamento video. Perché conta: la guerra dominerà i retroscena del vertice di Miami.",
+      "en": "After a phone call with Ukraine's leader, the US president said Putin will join the G20 by video link. Why it matters: the war is set to dominate the Miami summit behind the scenes.",
+      "fr": "Après un appel avec le dirigeant ukrainien, le président américain a indiqué que Poutine participerait au G20 en visioconférence. Pourquoi c'est important : la guerre pèsera sur les coulisses du sommet.",
+      "de": "Nach dem Telefonat mit dem ukrainischen Präsidenten sagte Trump, Putin werde per Video am G20 teilnehmen. Warum es zählt: Der Krieg dürfte die Kulissen des Gipfels prägen.",
+      "es": "Tras hablar con el líder ucraniano, el presidente de EE. UU. dijo que Putin participará en el G20 por videoconferencia. Por qué importa: la guerra marcará los pasillos de la cumbre."
      }
     },
     {
-     "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
-     "img": "https://images.unsplash.com/photo-1529107386315?w=600&q=70",
-     "src": "Al Jazeera",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/12/al-g20-bilaterale-per-ricucire-trump-vedra-meloni_96e9a842-5eca-40c8-ba25-a1c0ed29165d.html",
+     "img": "https://images.unsplash.com/photo-1561542320-9a18cd340469?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Israel tem novo premiê: Eisenkot substitui Netanyahu",
-      "it": "Israele ha un nuovo premier: Eisenkot al posto di Netanyahu",
-      "en": "Israel has a new prime minister: Eisenkot replaces Netanyahu",
-      "fr": "Israël a un nouveau Premier ministre : Eisenkot remplace Netanyahu",
-      "de": "Israel hat neuen Regierungschef: Eisenkot löst Netanjahu ab",
-      "es": "Israel tiene nuevo primer ministro: Eisenkot releva a Netanyahu"
+      "pt": "Trump diz que terá reunião com Meloni no G20",
+      "it": "Trump: «Al G20 vedrò Meloni in un bilaterale»",
+      "en": "Trump says he will hold talks with Meloni at the G20",
+      "fr": "Trump annonce un tête-à-tête avec Meloni au G20",
+      "de": "Trump kündigt Gespräch mit Meloni beim G20 an",
+      "es": "Trump anuncia una bilateral con Meloni en el G20"
      },
      "s": {
-      "pt": "O Knesset aprovou o governo por 58 a 50 em 10 de dezembro; Netanyahu, agora na oposição, promete derrubá-lo. Por que importa: a mudança pode redefinir a política israelense e a relação com os aliados.",
-      "it": "La Knesset ha approvato il governo con 58 sì e 50 no il 10 dicembre; Netanyahu, ora all'opposizione, promette di farlo cadere. Perché conta: il cambio può ridefinire la politica israeliana e i rapporti con gli alleati.",
-      "en": "The Knesset backed the government 58–50 on 10 December; Netanyahu, now in opposition, vows to bring it down. Why it matters: the change could reshape Israeli politics and relations with allies.",
-      "fr": "La Knesset a investi le gouvernement par 58 voix contre 50 le 10 décembre ; Netanyahu, désormais dans l'opposition, promet de le renverser. Pourquoi c'est important : ce tournant peut redéfinir la politique israélienne et les alliances.",
-      "de": "Die Knesset bestätigte die Regierung am 10. Dezember mit 58 zu 50 Stimmen; Netanjahu will sie aus der Opposition stürzen. Warum es zählt: Der Wechsel kann Israels Politik und Bündnisse neu ordnen.",
-      "es": "La Knéset aprobó el Gobierno por 58 a 50 el 10 de diciembre; Netanyahu, ahora en la oposición, promete derribarlo. Por qué importa: el cambio puede redefinir la política israelí y sus alianzas."
+      "pt": "O encontro serviria para recompor a relação; fontes diplomáticas dizem que ainda não está fixado no protocolo, mas a possibilidade está aberta. Por que importa: testa o peso da Itália junto a Washington.",
+      "it": "L'incontro servirebbe a ricucire i rapporti; fonti diplomatiche dicono che a livello protocollare non è ancora fissato, ma la possibilità è aperta. Perché conta: misura il peso dell'Italia a Washington.",
+      "en": "The meeting would aim to mend ties; diplomatic sources say it is not yet on the protocol schedule, but the door is open. Why it matters: it tests Italy's weight in Washington.",
+      "fr": "La rencontre viserait à renouer ; des sources diplomatiques disent qu'elle n'est pas encore inscrite au protocole, mais reste possible. Pourquoi c'est important : elle mesure le poids de l'Italie à Washington.",
+      "de": "Das Treffen soll die Beziehung kitten; laut Diplomaten ist es protokollarisch noch nicht fixiert, aber möglich. Warum es zählt: Es zeigt, welches Gewicht Italien in Washington hat.",
+      "es": "La reunión serviría para recomponer la relación; fuentes diplomáticas dicen que aún no está en el protocolo, pero es posible. Por qué importa: mide el peso de Italia en Washington."
      }
     },
     {
-     "url": "https://www.ilmessaggero.it/politica/manovra_meloni_condono_superbollo-9945767.html",
-     "img": "https://images.unsplash.com/photo-1561542320?w=600&q=70",
-     "src": "Il Messaggero",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/13/i-pompieri-ancora-al-lavoro-a-baric-la-serbia-entra-nei-tre-giorni-di-lutto_cab11a53-97fe-4424-bf04-2b291378daa7.html",
+     "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Itália: Meloni apressa aliados para fechar o orçamento",
-      "it": "Manovra, Meloni sprona gli alleati a chiudere in fretta",
-      "en": "Italy: Meloni urges allies to wrap up the budget",
-      "fr": "Italie : Meloni presse ses alliés de boucler le budget",
-      "de": "Italien: Meloni drängt Koalition zum Haushaltsabschluss",
-      "es": "Italia: Meloni apremia a sus socios para cerrar el presupuesto"
+      "pt": "Sérvia inicia três dias de luto após explosão em fábrica",
+      "it": "La Serbia in lutto per tre giorni dopo l'esplosione di Baric",
+      "en": "Serbia begins three days of mourning after factory blast",
+      "fr": "La Serbie en deuil trois jours après l'explosion de l'usine",
+      "de": "Serbien: drei Tage Trauer nach der Fabrikexplosion",
+      "es": "Serbia inicia tres días de luto tras la explosión"
      },
      "s": {
-      "pt": "A premiê quer evitar o orçamento provisório: o texto precisa passar nas duas Casas até 31 de dezembro, e há acordo para aliviar em 2027 a sobretaxa sobre carros potentes. Por que importa: define impostos e gastos do próximo ano.",
-      "it": "La premier vuole evitare l'esercizio provvisorio: la legge va approvata dalle due Camere entro il 31 dicembre, e c'è l'intesa per alleggerire il superbollo nel 2027. Perché conta: definisce tasse e spese del prossimo anno.",
-      "en": "The premier wants to avoid provisional budgeting: both chambers must pass the bill by 31 December, and there is a deal to ease the surtax on powerful cars in 2027. Why it matters: it sets next year's taxes and spending.",
-      "fr": "La Première ministre veut éviter un budget provisoire : le texte doit passer les deux chambres avant le 31 décembre, avec un accord pour alléger en 2027 la surtaxe sur les grosses cylindrées. Pourquoi c'est important : il fixe impôts et dépenses.",
-      "de": "Die Regierungschefin will eine vorläufige Haushaltsführung vermeiden: Beide Kammern müssen bis 31. Dezember zustimmen; die Zusatzsteuer auf starke Autos soll 2027 sinken. Warum es zählt: Es geht um Steuern und Ausgaben 2027.",
-      "es": "La primera ministra quiere evitar un presupuesto provisional: las dos cámaras deben aprobarlo antes del 31 de diciembre, y hay acuerdo para aliviar en 2027 el recargo a los coches potentes. Por qué importa: fija impuestos y gasto."
+      "pt": "Os bombeiros seguem trabalhando em Baric; o balanço provisório divulgado no sábado era de 7 mortos e 1.300 feridos, e o presidente interino convocou o Conselho de Segurança. Por que importa: cresce a cobrança sobre a segurança industrial.",
+      "it": "I pompieri sono ancora al lavoro a Baric; il bilancio provvisorio di sabato era di 7 morti e 1.300 feriti, e il presidente ad interim ha convocato il Consiglio di sicurezza. Perché conta: crescono le domande sulla sicurezza industriale.",
+      "en": "Firefighters are still working in Baric; Saturday's provisional toll was 7 dead and 1,300 injured, and the acting president has convened the Security Council. Why it matters: pressure mounts over industrial safety.",
+      "fr": "Les pompiers travaillent toujours à Baric ; le bilan provisoire de samedi était de 7 morts et 1 300 blessés, et le président par intérim réunit le Conseil de sécurité. Pourquoi c'est important : la sécurité industrielle est en cause.",
+      "de": "Die Feuerwehr ist in Baric weiter im Einsatz; die vorläufige Bilanz vom Samstag: 7 Tote, 1.300 Verletzte. Der Interimspräsident beruft den Sicherheitsrat ein. Warum es zählt: Die Industriesicherheit steht in der Kritik.",
+      "es": "Los bomberos siguen en Baric; el balance provisional del sábado era de 7 muertos y 1.300 heridos, y el presidente interino convoca el Consejo de Seguridad. Por qué importa: crece la presión sobre la seguridad industrial."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.terra.com.br/vida-e-estilo/autocuidado/moda/pantone-anuncia-aqua-splash-como-cor-do-ano-2027-veja-como-usar,578b8f5bc605d2485c07d2aa4df96a39sd1xsv7y.html",
-     "img": "https://images.unsplash.com/photo-1558981403?w=600&q=70",
-     "src": "Terra",
+     "url": "https://vogue.globo.com/moda/noticia/2026/12/zendaya-brilha-em-sessao-de-fotos-de-duna-com-look-de-arquivo-de-gareth-pugh.ghtml",
+     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
+     "src": "Vogue Brasil",
      "t": {
-      "pt": "Aqua Splash é a cor do ano 2027: como usar na moda",
-      "it": "Aqua Splash è il colore del 2027: come indossarlo",
-      "en": "Aqua Splash is the 2027 colour of the year: how to wear it",
-      "fr": "Aqua Splash, couleur de l'année 2027 : comment la porter",
-      "de": "Aqua Splash ist Farbe des Jahres 2027: So trägt man sie",
-      "es": "Aqua Splash, color del año 2027: cómo llevarlo"
+      "pt": "Zendaya resgata look de arquivo para divulgar “Duna: Parte Três”",
+      "it": "Zendaya ripesca un look d'archivio per «Dune: Parte Tre»",
+      "en": "Zendaya pulls an archive look to promote “Dune: Part Three”",
+      "fr": "Zendaya ressort une pièce d'archive pour « Dune 3 »",
+      "de": "Zendaya trägt Archivlook für „Dune: Part Three“",
+      "es": "Zendaya rescata un look de archivo para «Dune: Parte Tres»"
      },
      "s": {
-      "pt": "A Pantone escolheu um azul-esverdeado que evoca fluidez e liberdade, já presente nas passarelas de verão. Por que importa: o tom deve aparecer em coleções, beleza e decoração ao longo de 2027.",
-      "it": "Pantone ha scelto un verde-azzurro che evoca fluidità e libertà, già visto sulle passerelle estive. Perché conta: la tinta comparirà in collezioni, bellezza e arredamento per tutto il 2027.",
-      "en": "Pantone picked a blue-green that evokes fluidity and freedom, already seen on summer runways. Why it matters: expect it across collections, beauty and décor in 2027.",
-      "fr": "Pantone a choisi un bleu-vert évoquant fluidité et liberté, déjà vu sur les défilés d'été. Pourquoi c'est important : la teinte devrait envahir collections, beauté et déco en 2027.",
-      "de": "Pantone wählte ein Blaugrün, das für Leichtigkeit und Freiheit steht und schon auf den Sommerlaufstegen zu sehen war. Warum es zählt: Der Ton dürfte 2027 Mode, Beauty und Wohnen prägen.",
-      "es": "Pantone eligió un azul verdoso que evoca fluidez y libertad, ya visto en las pasarelas de verano. Por qué importa: estará en colecciones, belleza y decoración durante 2027."
+      "pt": "No photocall em Londres, ela usou um Gareth Pugh do verão 2012 com sapatos Louboutin, escolha do stylist Law Roach. Por que importa: a moda de arquivo segue como a estratégia mais comentada dos tapetes vermelhos.",
+      "it": "Al photocall di Londra ha indossato un Gareth Pugh dell'estate 2012 con scarpe Louboutin, scelta dallo stylist Law Roach. Perché conta: l'archivio resta la carta più commentata sui red carpet.",
+      "en": "At the London photocall she wore Gareth Pugh from summer 2012 with Louboutin shoes, styled by Law Roach. Why it matters: archive fashion remains the most talked-about red-carpet move.",
+      "fr": "Au photocall de Londres, elle portait un Gareth Pugh de l'été 2012 et des Louboutin, choisis par le styliste Law Roach. Pourquoi c'est important : l'archive reste l'arme la plus commentée des tapis rouges.",
+      "de": "Beim Fototermin in London trug sie Gareth Pugh aus dem Sommer 2012 mit Louboutins, gestylt von Law Roach. Warum es zählt: Archivmode bleibt der meistdiskutierte Red-Carpet-Trick.",
+      "es": "En el photocall de Londres lució un Gareth Pugh del verano 2012 con Louboutin, elección del estilista Law Roach. Por qué importa: la moda de archivo sigue siendo lo más comentado."
      }
     },
     {
-     "url": "https://correiodoestado.com.br/correio-b/2026/12/05/voce-sabe-quais-sao-os-destinos-mais-buscados-para-as-ferias-escolares-do-verao-20262027.html",
-     "img": "https://images.unsplash.com/photo-1483985988355?w=600&q=70",
-     "src": "Correio do Estado",
+     "url": "https://vogue.globo.com/lifestyle/miss-v/noticia/2026/12/por-dentro-da-festa-de-reinauguracao-do-edificio-piscina-no-copacabana-palace.ghtml",
+     "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
+     "src": "Vogue Brasil",
      "t": {
-      "pt": "Férias de verão: praias lideram as buscas dos brasileiros",
-      "it": "Vacanze estive: i brasiliani cercano soprattutto il mare",
-      "en": "Summer holidays: beaches top Brazilians' searches",
-      "fr": "Vacances d'été : les plages en tête des recherches au Brésil",
-      "de": "Sommerferien: Strände führen die Suchanfragen in Brasilien an",
-      "es": "Vacaciones de verano: las playas lideran las búsquedas en Brasil"
+      "pt": "Copacabana Palace reabre o Edifício Piscina com festa",
+      "it": "Il Copacabana Palace riapre l'edificio della piscina con una festa",
+      "en": "Copacabana Palace reopens its Pool Building with a party",
+      "fr": "Le Copacabana Palace rouvre son bâtiment de la piscine",
+      "de": "Copacabana Palace eröffnet das Poolgebäude neu",
+      "es": "El Copacabana Palace reabre su edificio de la piscina"
      },
      "s": {
-      "pt": "Entre 20/12 e 31/01, os destinos nacionais mais buscados para hospedagem na Booking.com são Rio, Ubatuba, Florianópolis, Cabo Frio e João Pessoa. Por que importa: o litoral concentra a demanda, e antecipar a reserva ajuda no preço.",
-      "it": "Tra il 20/12 e il 31/1, le mete brasiliane più cercate per alloggio su Booking.com sono Rio, Ubatuba, Florianópolis, Cabo Frio e João Pessoa. Perché conta: la domanda si concentra sulla costa, prenotare prima aiuta.",
-      "en": "For 20 December to 31 January, the most searched Brazilian stays on Booking.com are Rio, Ubatuba, Florianópolis, Cabo Frio and João Pessoa. Why it matters: demand is on the coast, so booking early helps.",
-      "fr": "Du 20/12 au 31/01, les séjours les plus recherchés au Brésil sur Booking.com sont Rio, Ubatuba, Florianópolis, Cabo Frio et João Pessoa. Pourquoi c'est important : la demande se concentre sur le littoral, réservez tôt.",
-      "de": "Für den 20.12. bis 31.1. suchen Brasilianer auf Booking.com vor allem Rio, Ubatuba, Florianópolis, Cabo Frio und João Pessoa. Warum es zählt: Die Nachfrage ballt sich an der Küste, früh buchen hilft.",
-      "es": "Del 20/12 al 31/1, los destinos brasileños más buscados en Booking.com son Río, Ubatuba, Florianópolis, Cabo Frio y João Pessoa. Por qué importa: la demanda se concentra en la costa, conviene reservar pronto."
+      "pt": "A festa Viva Copa, em 9 de dezembro, no Rio, reuniu nomes como Helena Christensen e Jerry Hall e marcou um novo capítulo do hotel. Por que importa: reforça o Rio no mapa da hotelaria de luxo neste verão.",
+      "it": "La festa «Viva Copa», il 9 dicembre a Rio, ha riunito nomi come Helena Christensen e Jerry Hall e segna un nuovo capitolo per l'hotel. Perché conta: rilancia Rio nell'ospitalità di lusso per l'estate.",
+      "en": "The Viva Copa party on 9 December drew names such as Helena Christensen and Jerry Hall and opened a new chapter for the hotel. Why it matters: it keeps Rio on the luxury travel map this summer.",
+      "fr": "La soirée Viva Copa, le 9 décembre, a réuni notamment Helena Christensen et Jerry Hall et ouvre un nouveau chapitre pour l'hôtel. Pourquoi c'est important : Rio confirme son rang dans l'hôtellerie de luxe.",
+      "de": "Die Party „Viva Copa“ am 9. Dezember zog Gäste wie Helena Christensen und Jerry Hall an und eröffnet ein neues Kapitel. Warum es zählt: Rio bleibt ein Ziel für Luxusreisen.",
+      "es": "La fiesta Viva Copa, el 9 de diciembre, reunió a Helena Christensen y Jerry Hall, entre otros, y abre una nueva etapa del hotel. Por qué importa: mantiene a Río en el mapa del lujo."
      }
     },
     {
-     "url": "https://www.bs9.com.br/brasil/2026/12/08/dezembro-laranja-alerta-para-feridas-que-nao-cicatrizam-e-pintas-que-mudam.html",
-     "img": "https://images.unsplash.com/photo-1441986300917?w=600&q=70",
-     "src": "BS9",
+     "url": "https://elle.com.br/beleza/menopausa-muda-o-cabelo",
+     "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
+     "src": "ELLE Brasil",
      "t": {
-      "pt": "Dezembro Laranja: cuide dos sinais antes do verão",
-      "it": "Dicembre Arancione: controllare la pelle prima dell'estate",
-      "en": "Orange December: check your skin before summer",
-      "fr": "Décembre orange : surveillez votre peau avant l'été",
-      "de": "Oranger Dezember: Haut vor dem Sommer checken",
-      "es": "Diciembre Naranja: cuida tu piel antes del verano"
+      "pt": "Menopausa muda o cabelo: entenda e cuide",
+      "it": "La menopausa cambia i capelli: capire e prendersene cura",
+      "en": "Menopause changes your hair: what to know",
+      "fr": "La ménopause change les cheveux : comprendre et agir",
+      "de": "Wechseljahre verändern das Haar: Was hilft",
+      "es": "La menopausia cambia el pelo: cómo entenderlo"
      },
      "s": {
-      "pt": "A campanha contra o câncer de pele pede atenção a feridas que não cicatrizam e a pintas que mudam de tamanho, forma ou cor. Por que importa: com o verão chegando, protetor solar e diagnóstico precoce fazem a diferença.",
-      "it": "La campagna contro il tumore della pelle invita a controllare ferite che non guariscono e nei che cambiano dimensione, forma o colore. Perché conta: con l'estate in arrivo, protezione solare e diagnosi precoce fanno la differenza.",
-      "en": "The skin cancer campaign urges people to watch for wounds that will not heal and moles that change size, shape or colour. Why it matters: with summer coming, sunscreen and early diagnosis make the difference.",
-      "fr": "La campagne contre le cancer de la peau appelle à surveiller les plaies qui ne cicatrisent pas et les grains de beauté qui changent. Pourquoi c'est important : à l'approche de l'été, écran solaire et dépistage précoce font la différence.",
-      "de": "Die Hautkrebskampagne rät, auf Wunden zu achten, die nicht heilen, und auf Muttermale, die Größe, Form oder Farbe ändern. Warum es zählt: Vor dem Sommer zählen Sonnenschutz und Früherkennung.",
-      "es": "La campaña contra el cáncer de piel pide vigilar heridas que no cicatrizan y lunares que cambian de tamaño, forma o color. Por qué importa: con el verano cerca, el protector solar y el diagnóstico precoz marcan la diferencia."
+      "pt": "Com a queda do estrogênio, os fios podem afinar, cair mais e perder volume, às vezes antes do fim da menstruação; dermatologistas indicam tratamentos. Por que importa: identificar cedo a causa ajuda a preservar a densidade.",
+      "it": "Con il calo degli estrogeni i capelli possono assottigliarsi, cadere e perdere volume, anche prima della fine del ciclo; i dermatologi indicano i trattamenti. Perché conta: capire presto la causa aiuta a salvare la densità.",
+      "en": "As oestrogen falls, hair can thin, shed and lose volume, sometimes before periods stop; dermatologists outline treatments. Why it matters: spotting the cause early helps keep density.",
+      "fr": "Avec la baisse des œstrogènes, les cheveux s'affinent et perdent du volume, parfois avant la fin des règles ; les dermatologues détaillent les soins. Pourquoi c'est important : agir tôt aide à garder la densité.",
+      "de": "Sinkt das Östrogen, wird das Haar dünner und verliert Volumen, oft schon vor der letzten Periode; Dermatologen nennen Behandlungen. Warum es zählt: Früh handeln hilft, die Dichte zu bewahren.",
+      "es": "Al bajar el estrógeno, el pelo puede afinarse y perder volumen, a veces antes del fin de la regla; los dermatólogos explican tratamientos. Por qué importa: detectar la causa a tiempo ayuda."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
-     "img": "https://images.unsplash.com/photo-1677442136019?w=600&q=70",
-     "src": "9to5Mac",
+     "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
+     "src": "TechCrunch",
      "t": {
-      "pt": "OpenAI lança o GPT-6.3 Astra após críticas à versão anterior",
-      "it": "OpenAI lancia GPT-6.3 Astra dopo le critiche alla versione precedente",
-      "en": "OpenAI launches GPT-6.3 Astra after backlash to the previous model",
-      "fr": "OpenAI lance GPT-6.3 Astra après les critiques sur la version précédente",
-      "de": "OpenAI bringt GPT-6.3 Astra nach Kritik am Vorgänger",
-      "es": "OpenAI lanza GPT-6.3 Astra tras las críticas a la versión anterior"
+      "pt": "OpenAI teria perdido metas de receita em novembro",
+      "it": "OpenAI avrebbe mancato gli obiettivi di ricavi a novembre",
+      "en": "OpenAI reportedly missed revenue targets in November",
+      "fr": "OpenAI aurait raté ses objectifs de revenus en novembre",
+      "de": "OpenAI verfehlte angeblich Umsatzziele im November",
+      "es": "OpenAI habría incumplido sus metas de ingresos en noviembre"
      },
      "s": {
-      "pt": "O novo modelo chega ao ChatGPT e ao Codex nos planos pagos, com foco em programação, design e tarefas longas. Por que importa: a disputa entre os laboratórios de IA agora se mede em semanas.",
-      "it": "Il nuovo modello arriva in ChatGPT e Codex per i piani a pagamento, puntando su codice, design e compiti lunghi. Perché conta: la gara tra i laboratori di IA ormai si misura in settimane.",
-      "en": "The new model reaches ChatGPT and Codex on paid plans, focused on coding, design and long-running tasks. Why it matters: the race between AI labs is now measured in weeks.",
-      "fr": "Le nouveau modèle arrive dans ChatGPT et Codex pour les offres payantes, axé sur le code, le design et les tâches longues. Pourquoi c'est important : la course entre labos d'IA se compte désormais en semaines.",
-      "de": "Das neue Modell kommt für zahlende Nutzer in ChatGPT und Codex, mit Fokus auf Code, Design und lange Aufgaben. Warum es zählt: Das Rennen der KI-Labore misst sich inzwischen in Wochen.",
-      "es": "El nuevo modelo llega a ChatGPT y Codex en los planes de pago, centrado en programación, diseño y tareas largas. Por qué importa: la carrera entre laboratorios de IA ya se mide en semanas."
+      "pt": "Segundo o Wall Street Journal, as vendas corporativas ficaram 42% abaixo da meta e o crescimento desacelerou. Por que importa: é um teste para as contas e as avaliações bilionárias do setor de IA.",
+      "it": "Secondo il Wall Street Journal, le vendite alle imprese sono state del 42% sotto l'obiettivo e la crescita ha rallentato. Perché conta: è un test per i conti e le valutazioni miliardarie dell'IA.",
+      "en": "According to the Wall Street Journal, enterprise sales fell 42% short of target and growth has slowed. Why it matters: it tests the economics behind AI's huge valuations.",
+      "fr": "Selon le Wall Street Journal, les ventes aux entreprises sont restées 42 % sous l'objectif et la croissance ralentit. Pourquoi c'est important : un test pour les valorisations géantes de l'IA.",
+      "de": "Laut Wall Street Journal lagen die Firmenkundenumsätze 42 % unter Plan, das Wachstum bremst. Warum es zählt: ein Test für die Milliardenbewertungen der KI-Branche.",
+      "es": "Según el Wall Street Journal, las ventas a empresas quedaron un 42% bajo la meta y el crecimiento se frena. Por qué importa: pone a prueba las enormes valoraciones de la IA."
      }
     },
     {
-     "url": "https://dataconomy.com/2026/12/11/google-launches-gemini-transcription-models-for-live-and/",
-     "img": "https://images.unsplash.com/photo-1612036782180?w=600&q=70",
-     "src": "Dataconomy",
+     "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+     "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",
+     "src": "TechCrunch",
      "t": {
-      "pt": "Google lança novos modelos de transcrição, ao vivo e gravada",
-      "it": "Google lancia nuovi modelli di trascrizione, dal vivo e registrata",
-      "en": "Google launches new transcription models for live and recorded audio",
-      "fr": "Google lance de nouveaux modèles de transcription, en direct et différé",
-      "de": "Google stellt neue Transkriptionsmodelle für live und Aufnahmen vor",
-      "es": "Google lanza nuevos modelos de transcripción, en vivo y grabada"
+      "pt": "Ex-funcionários de OpenAI e Anthropic pedem freios por lei",
+      "it": "Ex di OpenAI e Anthropic chiedono freni per legge sull'IA",
+      "en": "Ex-OpenAI and Anthropic staff push lawmakers to rein in AI",
+      "fr": "D'anciens d'OpenAI et d'Anthropic réclament une loi sur l'IA",
+      "de": "Ex-Mitarbeiter von OpenAI und Anthropic fordern KI-Gesetze",
+      "es": "Exempleados de OpenAI y Anthropic piden frenar la IA por ley"
      },
      "s": {
-      "pt": "O Gemini Transcribe 1 processa gravações de até oito horas e a versão Live é voltada a chamadas e agentes de voz; as legendas automáticas do YouTube também se beneficiam. Por que importa: legendar e transcrever fica melhor e mais acessível.",
-      "it": "Gemini Transcribe 1 gestisce registrazioni fino a otto ore, la versione Live è pensata per telefonate e assistenti vocali; ne beneficiano anche i sottotitoli di YouTube. Perché conta: trascrivere diventa più preciso e accessibile.",
-      "en": "Gemini Transcribe 1 handles recordings up to eight hours, the Live version targets calls and voice agents, and YouTube auto-captions benefit too. Why it matters: captioning and transcription get better and cheaper.",
-      "fr": "Gemini Transcribe 1 traite jusqu'à huit heures d'audio, la version Live vise les appels et agents vocaux, et les sous-titres YouTube en profitent. Pourquoi c'est important : sous-titrer devient plus précis et abordable.",
-      "de": "Gemini Transcribe 1 verarbeitet bis zu acht Stunden Audio, die Live-Version zielt auf Anrufe und Sprachagenten, auch YouTube-Untertitel profitieren. Warum es zählt: Transkription wird besser und günstiger.",
-      "es": "Gemini Transcribe 1 procesa grabaciones de hasta ocho horas, la versión Live apunta a llamadas y agentes de voz, y mejoran los subtítulos de YouTube. Por qué importa: transcribir es más preciso y asequible."
+      "pt": "Dois ex-integrantes das áreas de segurança entraram na ONG Encode, que apoia um projeto na Califórnia para poder forçar uma desaceleração da IA de ponta. Por que importa: o debate sai dos laboratórios e chega ao Legislativo.",
+      "it": "Due ex della sicurezza sono entrati nell'associazione Encode, che sostiene una legge californiana per poter imporre un rallentamento dell'IA di frontiera. Perché conta: il dibattito passa dai laboratori ai parlamenti.",
+      "en": "Two former safety staff have joined the nonprofit Encode, which backs a California bill allowing the state to force a slowdown of frontier AI. Why it matters: the debate is moving from labs to lawmakers.",
+      "fr": "Deux anciens des équipes de sûreté ont rejoint l'ONG Encode, qui soutient un texte californien permettant d'imposer un ralentissement. Pourquoi c'est important : le débat passe des labos aux élus.",
+      "de": "Zwei frühere Sicherheitsleute sind zur Organisation Encode gewechselt, die in Kalifornien ein Gesetz stützt, das eine Bremse für Spitzen-KI erzwingen könnte. Warum es zählt: Die Debatte erreicht die Politik.",
+      "es": "Dos exempleados de seguridad se unieron a la ONG Encode, que respalda un proyecto en California para poder imponer una desaceleración. Por qué importa: el debate pasa de los laboratorios a los legisladores."
      }
     },
     {
-     "url": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
-     "img": "https://images.unsplash.com/photo-1677442136019?w=600&q=70",
-     "src": "9to5Mac",
+     "url": "https://olhardigital.com.br/2026/12/12/ciencia-e-espaco/chuva-de-meteoros-geminideas-atinge-pico-neste-domingo-veja-como-observar/",
+     "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
+     "src": "Olhar Digital",
      "t": {
-      "pt": "Tela inteligente da Apple passa a aceitar ChatGPT, Claude e Gemini",
-      "it": "Lo smart display di Apple apre a ChatGPT, Claude e Gemini",
-      "en": "Apple's smart display opens up to ChatGPT, Claude and Gemini",
-      "fr": "L'écran connecté d'Apple s'ouvre à ChatGPT, Claude et Gemini",
-      "de": "Apples Smart-Display öffnet sich für ChatGPT, Claude und Gemini",
-      "es": "La pantalla inteligente de Apple admite ChatGPT, Claude y Gemini"
+      "pt": "Hoje à noite: chuva de meteoros Geminídeas no céu",
+      "it": "Stanotte lo spettacolo delle Geminidi",
+      "en": "Tonight: the Geminid meteor shower",
+      "fr": "Ce soir : la pluie de météores des Géminides",
+      "de": "Heute Nacht: der Meteorschauer der Geminiden",
+      "es": "Esta noche: la lluvia de meteoros Gemínidas"
      },
      "s": {
-      "pt": "A atualização HomeView 27.3 leva assistentes de terceiros ao aparelho doméstico; é preciso abrir o app, pois não há comando de voz para chamá-los. Por que importa: a Apple cede espaço a rivais dentro de casa.",
-      "it": "L'aggiornamento HomeView 27.3 porta gli assistenti di terzi sul dispositivo domestico; bisogna aprire l'app, non c'è una parola di attivazione. Perché conta: Apple concede spazio ai rivali dentro casa.",
-      "en": "The HomeView 27.3 update brings third-party assistants to the home device; you open the app, as there is no wake word. Why it matters: Apple is letting rivals into the living room.",
-      "fr": "La mise à jour HomeView 27.3 amène des assistants tiers sur l'appareil ; il faut ouvrir l'application, sans mot d'activation. Pourquoi c'est important : Apple laisse entrer ses rivaux à la maison.",
-      "de": "Das Update HomeView 27.3 bringt Assistenten anderer Anbieter aufs Gerät; man öffnet die App, ein Weckwort gibt es nicht. Warum es zählt: Apple lässt Rivalen ins Wohnzimmer.",
-      "es": "La actualización HomeView 27.3 lleva asistentes de terceros al dispositivo; hay que abrir la app, no hay palabra de activación. Por qué importa: Apple deja entrar a sus rivales en casa."
+      "pt": "A melhor observação é da noite de domingo (13) à madrugada de segunda (14), com pouca luz da Lua; segundo o Observatório Nacional, é a melhor chance até 2028. Por que importa: em praias escuras, como as do litoral potiguar, o céu aparece mais.",
+      "it": "Il momento migliore va da domenica sera (13) all'alba di lunedì (14), con poca luce lunare; per l'Osservatorio nazionale brasiliano è l'occasione migliore fino al 2028. Perché conta: sulle spiagge buie si vede di più.",
+      "en": "Best viewing is from Sunday night (13th) into Monday (14th), with little moonlight; Brazil's National Observatory calls it the best chance until 2028. Why it matters: dark beaches reveal far more of the show.",
+      "fr": "Le meilleur créneau va de dimanche soir (13) à lundi à l'aube (14), avec peu de Lune ; selon l'Observatoire national brésilien, c'est la meilleure occasion jusqu'en 2028. Pourquoi c'est important : loin des lumières, on voit mieux.",
+      "de": "Am besten von Sonntagabend (13.) bis Montagfrüh (14.), bei wenig Mondlicht; laut Brasiliens Nationalobservatorium die beste Chance bis 2028. Warum es zählt: An dunklen Stränden sieht man viel mehr.",
+      "es": "Lo mejor es desde la noche del domingo (13) a la madrugada del lunes (14), con poca luna; según el Observatorio Nacional de Brasil, la mejor ocasión hasta 2028. Por qué importa: en playas oscuras se ve mucho más."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://portas.com.br/noticias/vendas-de-imoveis-de-medio-e-alto-padrao-caem-124-no-terceiro-trimestre/",
-     "img": "https://images.unsplash.com/photo-1600596542815?w=600&q=70",
-     "src": "Portas",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/maserati-ilha-propria-dubai/",
+     "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",
+     "src": "Forbes Brasil",
      "t": {
-      "pt": "Médio e alto padrão: vendas caem 12,4% no 3º trimestre",
-      "it": "Fascia medio-alta: vendite giù del 12,4% nel 3º trimestre",
-      "en": "Mid and high-end home sales fall 12.4% in the third quarter",
-      "fr": "Moyen et haut de gamme : ventes en baisse de 12,4 % au 3e trimestre",
-      "de": "Mittleres und gehobenes Segment: Verkäufe im 3. Quartal −12,4 %",
-      "es": "Gama media y alta: las ventas caen un 12,4% en el 3er trimestre"
+      "pt": "Maserati terá ilha com casas de luxo em Dubai",
+      "it": "A Dubai un'isola di case di lusso firmata Maserati",
+      "en": "Maserati to brand a luxury residential island in Dubai",
+      "fr": "Maserati signe une île résidentielle de luxe à Dubaï",
+      "de": "Maserati bekommt Luxus-Wohninsel in Dubai",
+      "es": "Maserati tendrá una isla de casas de lujo en Dubái"
      },
      "s": {
-      "pt": "Juros altos e custos de obra pesaram sobre imóveis novos de médio, alto padrão e luxo no país, e os lançamentos caíram 22,3%. Por que importa: com menos oferta nova e compradores seletivos, projeto e localização pesam mais.",
-      "it": "Tassi alti e costi di costruzione hanno pesato sulle case nuove di fascia media, alta e lusso in Brasile, con lanci in calo del 22,3%. Perché conta: con meno offerta e compratori selettivi, contano di più progetto e posizione.",
-      "en": "High rates and building costs weighed on new mid, high-end and luxury homes in Brazil, with launches down 22.3%. Why it matters: with less new supply and pickier buyers, design and location count for more.",
-      "fr": "Taux élevés et coûts de construction ont pesé sur le neuf moyen, haut de gamme et luxe au Brésil, avec des lancements en baisse de 22,3 %. Pourquoi c'est important : projet et emplacement comptent davantage.",
-      "de": "Hohe Zinsen und Baukosten belasteten neue Wohnungen des mittleren, gehobenen und Luxussegments; Neustarts sanken um 22,3 %. Warum es zählt: Projekt und Lage zählen nun mehr.",
-      "es": "Tipos altos y costes de obra pesaron sobre la vivienda nueva media, alta y de lujo en Brasil, con lanzamientos un 22,3% abajo. Por qué importa: el proyecto y la ubicación pesan más."
+      "pt": "Com quase 8,9 hectares no arquipélago The World, o projeto prevê 840 residências e nove vilas, com entregas a partir de 2030. Por que importa: marcas de luxo disputam cada vez mais o mercado de moradia à beira-mar.",
+      "it": "Quasi 8,9 ettari nell'arcipelago The World, con 840 residenze e nove ville, consegne dal 2030. Perché conta: i marchi del lusso puntano sempre di più sulle case affacciate sul mare.",
+      "en": "Spanning nearly 8.9 hectares in The World Islands, the project plans 840 residences and nine villas, delivered from 2030. Why it matters: luxury brands are piling into waterfront living.",
+      "fr": "Sur près de 8,9 hectares dans l'archipel The World, le projet prévoit 840 logements et neuf villas, livrés dès 2030. Pourquoi c'est important : les marques de luxe misent sur la vie au bord de l'eau.",
+      "de": "Auf knapp 8,9 Hektar im Archipel The World entstehen 840 Wohnungen und neun Villen, Übergabe ab 2030. Warum es zählt: Luxusmarken drängen ins Wohnen am Wasser.",
+      "es": "En casi 8,9 hectáreas del archipiélago The World habrá 840 viviendas y nueve villas, con entregas desde 2030. Por qué importa: las marcas de lujo apuestan por vivir junto al mar."
      }
     },
     {
-     "url": "https://revistaconstrua.com.br/imoveis/credito-imobiliario-da-poupanca-cresce-111-em-outubro-abecip",
-     "img": "https://images.unsplash.com/photo-1600596542815?w=600&q=70",
-     "src": "Revista Construa",
+     "url": "https://www.infomoney.com.br/onde-investir/fiis-desconto-maior-que-pandemia-onde-investir-2027/",
+     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Crédito imobiliário com recursos da poupança sobe 11,1% em outubro",
-      "it": "Mutui finanziati dal risparmio: +11,1% a ottobre",
-      "en": "Savings-funded mortgage lending up 11.1% in October",
-      "fr": "Crédit immobilier sur l'épargne : +11,1 % en octobre",
-      "de": "Aus Spareinlagen finanzierte Immobilienkredite im Oktober +11,1 %",
-      "es": "El crédito hipotecario con ahorro sube un 11,1% en octubre"
+      "pt": "Fundos imobiliários têm desconto maior que na pandemia",
+      "it": "Fondi immobiliari brasiliani più scontati che in pandemia",
+      "en": "Brazil's property funds trade cheaper than in the pandemic",
+      "fr": "Les fonds immobiliers brésiliens plus décotés qu'en pandémie",
+      "de": "Brasiliens Immobilienfonds billiger als in der Pandemie",
+      "es": "Los fondos inmobiliarios cotizan más baratos que en pandemia"
      },
      "s": {
-      "pt": "Segundo a Abecip, foram R$ 15,14 bilhões no mês e R$ 161,3 bilhões de janeiro a outubro, para 456,3 mil imóveis. Por que importa: o financiamento segue forte mesmo com juros elevados.",
-      "it": "Secondo Abecip, R$ 15,14 miliardi nel mese e R$ 161,3 miliardi da gennaio a ottobre, per 456,3 mila immobili. Perché conta: il credito resta solido nonostante i tassi alti.",
-      "en": "According to Abecip, R$ 15.14 billion in the month and R$ 161.3 billion from January to October, for 456,300 homes. Why it matters: lending stays strong despite high rates.",
-      "fr": "Selon l'Abecip, R$ 15,14 milliards sur le mois et R$ 161,3 milliards de janvier à octobre, pour 456 300 biens. Pourquoi c'est important : le crédit reste solide malgré les taux élevés.",
-      "de": "Laut Abecip waren es R$ 15,14 Milliarden im Monat und R$ 161,3 Milliarden von Januar bis Oktober für 456.300 Objekte. Warum es zählt: Die Finanzierung bleibt trotz hoher Zinsen stark.",
-      "es": "Según Abecip, R$ 15.140 millones en el mes y R$ 161.300 millones de enero a octubre, para 456.300 viviendas. Por qué importa: el crédito aguanta pese a los tipos altos."
+      "pt": "Gestores dizem que a vacância cai e a procura por espaços cresce, mas as cotas seguem abaixo do valor patrimonial, com a Selic em 13,75%. Por que importa: os juros ainda separam o bom momento dos imóveis do preço na bolsa.",
+      "it": "Secondo i gestori gli spazi sfitti calano e la domanda cresce, ma le quote restano sotto il valore patrimoniale, con la Selic al 13,75%. Perché conta: i tassi separano ancora immobili e prezzi di Borsa.",
+      "en": "Managers say vacancy is falling and demand rising, yet shares still trade below book value with the Selic rate at 13.75%. Why it matters: interest rates still split property fundamentals from market prices.",
+      "fr": "Selon les gérants, la vacance recule et la demande monte, mais les parts restent sous leur valeur comptable, avec un taux directeur à 13,75 %. Pourquoi c'est important : les taux pèsent toujours sur les cours.",
+      "de": "Laut Managern sinkt der Leerstand und die Nachfrage steigt, doch die Anteile notieren unter Buchwert bei 13,75 % Leitzins. Warum es zählt: Die Zinsen trennen noch Immobilien und Börsenpreise.",
+      "es": "Según los gestores, la vacancia baja y la demanda sube, pero las cuotas siguen bajo su valor patrimonial, con la Selic al 13,75%. Por qué importa: los tipos aún separan inmuebles y precios en bolsa."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.itatiaia.com.br/esportes/futebol/futebol-internacional/copa-intercontinental/palmeiras-x-mamelodi-sundowns-data-horario-e-onde-assistir/",
-     "img": "https://images.unsplash.com/photo-1574629810360?w=600&q=70",
-     "src": "Itatiaia",
+     "url": "https://www.ansa.it/sito/notizie/cultura/musica/2026/12/12/ghali-lauro-salmo-annalisa-berte-tra-i-big-di-sanremo.-tornano-i-jalisse_95acc344-dcb0-449c-855a-9414631282f3.html",
+     "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Hoje: Palmeiras x Mamelodi Sundowns vale vaga na final contra o PSG",
-      "it": "Oggi: Palmeiras-Mamelodi Sundowns, in palio la finale col PSG",
-      "en": "Today: Palmeiras v Mamelodi Sundowns for a final against PSG",
-      "fr": "Aujourd'hui : Palmeiras-Mamelodi Sundowns pour une finale face au PSG",
-      "de": "Heute: Palmeiras gegen Mamelodi Sundowns um das Finale gegen PSG",
-      "es": "Hoy: Palmeiras-Mamelodi Sundowns por la final ante el PSG"
+      "pt": "Itália anuncia artistas do Festival de Sanremo",
+      "it": "Sanremo, ecco i Big: ci sono Ghali, Lauro, Salmo e Annalisa",
+      "en": "Sanremo festival names its headline artists",
+      "fr": "Sanremo dévoile les artistes de son festival",
+      "de": "Sanremo stellt seine Festival-Stars vor",
+      "es": "El Festival de Sanremo anuncia a sus artistas"
      },
      "s": {
-      "pt": "O jogo da Copa Intercontinental é neste sábado, 12/12, às 14h de Brasília, em Doha; a decisão será no dia 16, no Catar. Por que importa: o Palmeiras está a um passo de disputar o título mundial.",
-      "it": "La gara della Coppa Intercontinentale è sabato 12/12 a Doha, alle 14 di Brasília; la finale è il 16 in Qatar. Perché conta: il Palmeiras è a un passo dalla sfida mondiale.",
-      "en": "The Intercontinental Cup tie is on Saturday 12 December in Doha, 2pm Brasília time; the final is on the 16th in Qatar. Why it matters: Palmeiras are one step from playing for the world title.",
-      "fr": "Le match de Coupe intercontinentale a lieu samedi 12/12 à Doha, à 14 h de Brasília ; la finale le 16 au Qatar. Pourquoi c'est important : Palmeiras est à un pas du titre mondial.",
-      "de": "Das Interkontinental-Pokalspiel steigt Samstag, 12.12., in Doha (14 Uhr Brasília); das Finale ist am 16. in Katar. Warum es zählt: Palmeiras ist einen Schritt vom Weltpokalfinale entfernt.",
-      "es": "El partido de la Copa Intercontinental es este sábado 12/12 en Doha, a las 14h de Brasilia; la final, el 16 en Catar. Por qué importa: el Palmeiras está a un paso del título mundial."
+      "pt": "Ghali, Achille Lauro, Salmo, Annalisa e Loredana Bertè estão entre os principais nomes, e os Jalisse voltam; Primogenito e Santamarea sobem dos novatos. Por que importa: é o maior festival da música italiana.",
+      "it": "Tra i Big ci sono Ghali, Achille Lauro, Salmo, Annalisa e Loredana Bertè; tornano i Jalisse, e Primogenito e Santamarea salgono dai giovani. Perché conta: è la vetrina più importante della musica italiana.",
+      "en": "Ghali, Achille Lauro, Salmo, Annalisa and Loredana Bertè are among the main acts, the Jalisse return, and newcomers Primogenito and Santamarea move up. Why it matters: it is Italy's biggest music showcase.",
+      "fr": "Ghali, Achille Lauro, Salmo, Annalisa et Loredana Bertè figurent parmi les têtes d'affiche, les Jalisse reviennent et deux jeunes les rejoignent. Pourquoi c'est important : c'est la grande vitrine de la musique italienne.",
+      "de": "Ghali, Achille Lauro, Salmo, Annalisa und Loredana Bertè gehören zu den Stars, die Jalisse kehren zurück, zwei Nachwuchsacts steigen auf. Warum es zählt: Italiens größtes Musikfestival.",
+      "es": "Ghali, Achille Lauro, Salmo, Annalisa y Loredana Bertè están entre los grandes, vuelven los Jalisse y suben dos jóvenes. Por qué importa: es el mayor escaparate de la música italiana."
      }
     },
     {
-     "url": "https://www.gazetadopovo.com.br/mundo/rei-da-suecia-entrega-nobel-a-sete-laureados-em-cerimonia-de-125-anos-banquete-tera-codorna-e-caranguejo/",
-     "img": "https://images.unsplash.com/photo-1493225457124?w=600&q=70",
-     "src": "Gazeta do Povo",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/nana-silva-vence-duelo-contra-lenda-venus-williams-em-jogo-de-exibicao",
+     "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Nobel celebra 125 anos com cerimônia em Estocolmo",
-      "it": "I Nobel compiono 125 anni: cerimonia a Stoccolma",
-      "en": "Nobel Prizes mark 125 years with Stockholm ceremony",
-      "fr": "Les Nobel fêtent leurs 125 ans à Stockholm",
-      "de": "125 Jahre Nobelpreise: Zeremonie in Stockholm",
-      "es": "Los Nobel cumplen 125 años con ceremonia en Estocolmo"
+      "pt": "Naná Silva, de 16 anos, vence Venus Williams em exibição",
+      "it": "Naná Silva, 16 anni, batte Venus Williams in esibizione",
+      "en": "Brazil's Naná Silva, 16, beats Venus Williams in exhibition",
+      "fr": "Naná Silva, 16 ans, bat Venus Williams en exhibition",
+      "de": "Die 16-jährige Naná Silva schlägt Venus Williams im Schaumatch",
+      "es": "Naná Silva, de 16 años, vence a Venus Williams en exhibición"
      },
      "s": {
-      "pt": "O rei Carlos 16 Gustavo entregou os prêmios em 10 de dezembro, enquanto Oslo concedeu o Nobel da Paz à jurista sul-africana Navi Pillay. Por que importa: é o principal reconhecimento mundial à ciência, à literatura e à paz.",
-      "it": "Re Carlo XVI Gustavo ha consegnato i premi il 10 dicembre, mentre a Oslo il Nobel per la Pace è andato alla giurista sudafricana Navi Pillay. Perché conta: è il massimo riconoscimento per scienza, letteratura e pace.",
-      "en": "King Carl XVI Gustaf handed out the prizes on 10 December, while in Oslo the Peace Prize went to South African jurist Navi Pillay. Why it matters: it is the world's top honour for science, literature and peace.",
-      "fr": "Le roi Charles XVI Gustave a remis les prix le 10 décembre, tandis qu'à Oslo le Nobel de la paix revenait à la juriste sud-africaine Navi Pillay. Pourquoi c'est important : la plus haute distinction pour la science, les lettres et la paix.",
-      "de": "König Carl XVI. Gustaf überreichte die Preise am 10. Dezember; in Oslo ging der Friedensnobelpreis an die südafrikanische Juristin Navi Pillay. Warum es zählt: die höchste Ehrung für Wissenschaft, Literatur und Frieden.",
-      "es": "El rey Carlos XVI Gustavo entregó los premios el 10 de diciembre y en Oslo el Nobel de la Paz fue para la jurista sudafricana Navi Pillay. Por qué importa: es el máximo reconocimiento en ciencia, letras y paz."
+      "pt": "A jovem brasileira superou a lenda americana, de 46 anos, na tarde de sábado (12). Por que importa: é vitrine e experiência para uma das promessas do tênis do país.",
+      "it": "La giovane brasiliana ha superato la leggenda americana, 46 anni, sabato pomeriggio (12). Perché conta: è una vetrina per una delle promesse del tennis brasiliano.",
+      "en": "The young Brazilian beat the 46-year-old American great on Saturday afternoon (12th). Why it matters: it is a showcase for one of the country's tennis prospects.",
+      "fr": "La jeune Brésilienne a battu la légende américaine de 46 ans samedi après-midi (12). Pourquoi c'est important : une vitrine pour un espoir du tennis brésilien.",
+      "de": "Die junge Brasilianerin besiegte die 46-jährige US-Legende am Samstagnachmittag (12.). Warum es zählt: eine Bühne für eines der größten Talente des Landes.",
+      "es": "La joven brasileña superó a la leyenda estadounidense, de 46 años, el sábado por la tarde (12). Por qué importa: es un escaparate para una promesa del tenis brasileño."
      }
     }
    ]
