@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "16/12/2026",
+ "date": "17/12/2026",
  "quote": {
-  "pt": "“Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.” — Sêneca",
-  "it": "“Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.” — Seneca",
-  "en": "“It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.” — Seneca",
-  "fr": "« Ce n’est pas parce que les choses sont difficiles que nous n’osons pas ; c’est parce que nous n’osons pas qu’elles sont difficiles. » — Sénèque",
-  "de": "„Nicht weil die Dinge schwierig sind, wagen wir sie nicht; weil wir sie nicht wagen, sind sie schwierig.“ — Seneca",
-  "es": "“No es porque las cosas sean difíciles que no nos atrevemos; es porque no nos atrevemos que son difíciles.” — Séneca"
+  "pt": "“A felicidade da sua vida depende da qualidade dos seus pensamentos.” — Marco Aurélio",
+  "it": "“La felicità della tua vita dipende dalla qualità dei tuoi pensieri.” — Marco Aurelio",
+  "en": "“The happiness of your life depends upon the quality of your thoughts.” — Marcus Aurelius",
+  "fr": "« Le bonheur de ta vie dépend de la qualité de tes pensées. » — Marc Aurèle",
+  "de": "„Das Glück deines Lebens hängt von der Beschaffenheit deiner Gedanken ab.“ — Mark Aurel",
+  "es": "“La felicidad de tu vida depende de la calidad de tus pensamientos.” — Marco Aurelio"
  },
  "hero": {
-  "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war",
+  "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/17/zelensky-trump-ormai-sta-con-mosca.-e-lue-gli-fa-scudo_05dd2a7e-05f9-42bf-95af-869a7acda19a.html",
   "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200&q=75",
-  "src": "Al Jazeera",
+  "src": "ANSA",
   "t": {
-   "pt": "Rússia e Ucrânia começam a maior troca de prisioneiros da guerra",
-   "it": "Russia e Ucraina avviano il più grande scambio di prigionieri della guerra",
-   "en": "Russia and Ukraine begin the largest prisoner swap of the war",
-   "fr": "La Russie et l’Ukraine lancent le plus grand échange de prisonniers de la guerre",
-   "de": "Russland und Ukraine beginnen den größten Gefangenenaustausch des Krieges",
-   "es": "Rusia y Ucrania inician el mayor canje de prisioneros de la guerra"
+   "pt": "Zelensky acusa Trump de tomar o lado da Rússia, e a UE fecha com Kiev",
+   "it": "Zelensky: Trump sta con Mosca. E l’UE fa scudo a Kiev",
+   "en": "Zelensky accuses Trump of siding with Russia as the EU backs Kyiv",
+   "fr": "Zelensky accuse Trump de prendre le parti de Moscou, l’UE soutient Kiev",
+   "de": "Selenskyj: Trump steht auf Russlands Seite – die EU stellt sich hinter Kiew",
+   "es": "Zelensky acusa a Trump de ponerse del lado de Rusia y la UE respalda a Kiev"
   },
   "s": {
-   "pt": "Na primeira etapa, 500 prisioneiros de cada lado voltaram para casa; o acordo, mediado pelos EUA, prevê 3.404 pessoas no total. Por que importa: é um raro avanço concreto, embora a paz continue travada.",
-   "it": "Nella prima fase 500 prigionieri per parte sono tornati a casa; l’accordo, mediato dagli USA, prevede 3.404 persone in totale. Perché conta: è un raro passo concreto, anche se la pace resta bloccata.",
-   "en": "In the first stage, 500 prisoners from each side went home; the US-mediated deal covers 3,404 people in total. Why it matters: it is a rare concrete step, although peace remains stalled.",
-   "fr": "Lors de la première phase, 500 prisonniers de chaque camp sont rentrés ; l’accord, négocié sous médiation américaine, porte sur 3 404 personnes au total. Enjeu : une rare avancée concrète, alors que la paix reste bloquée.",
-   "de": "In der ersten Phase kehrten je 500 Gefangene heim; das von den USA vermittelte Abkommen umfasst insgesamt 3.404 Menschen. Warum es zählt: ein seltener konkreter Schritt, während der Frieden weiter stockt.",
-   "es": "En la primera fase volvieron a casa 500 prisioneros de cada bando; el acuerdo, mediado por EE. UU., abarca 3.404 personas en total. Por qué importa: es un raro avance concreto, aunque la paz sigue estancada."
+   "pt": "Depois do G20 em Miami, o presidente ucraniano foi a Bruxelas e criticou a mediação americana; os 27 aprovaram por unanimidade o apoio a Kiev. Importa porque expõe o racha entre EUA e Europa sobre como encerrar a guerra.",
+   "it": "Dopo il G20 di Miami il presidente ucraino è a Bruxelles e critica la mediazione americana; i 27 approvano all’unanimità il sostegno a Kiev. Conta perché mette a nudo la frattura tra USA ed Europa su come chiudere la guerra.",
+   "en": "After the G20 in Miami, Ukraine’s president went to Brussels and criticised US mediation; all 27 EU leaders backed support for Kyiv. It matters because it exposes the US-Europe split on how to end the war.",
+   "fr": "Après le G20 de Miami, le président ukrainien, à Bruxelles, critique la médiation américaine ; les 27 approuvent à l’unanimité le soutien à Kiev. Cela révèle la fracture entre Washington et l’Europe.",
+   "de": "Nach dem G20-Gipfel in Miami kritisierte der ukrainische Präsident in Brüssel die US-Vermittlung; die 27 sagten Kiew einstimmig Unterstützung zu. Das zeigt den Riss zwischen den USA und Europa über ein Kriegsende.",
+   "es": "Tras el G20 de Miami, el presidente ucraniano criticó en Bruselas la mediación estadounidense; los 27 aprobaron por unanimidad el apoyo a Kiev. Importa porque revela la brecha entre EE. UU. y Europa sobre cómo acabar la guerra."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://oreporter.com/economia/dolar-fecha-r-5771-ibovespa-cai-066-15-dezembro-2026",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibovespa-sobe-07-e-interrompe-sequencia-de-quatro-quedas",
      "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
-     "src": "O Repórter",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Dólar fecha a R$ 5,771 e Ibovespa cai 0,66% após ata do Copom",
-      "it": "Dollaro a 5,771 real e Ibovespa -0,66% dopo i verbali del Copom",
-      "en": "Dollar closes at 5.771 reais, Ibovespa falls 0.66% after Copom minutes",
-      "fr": "Dollar à 5,771 réaux, l’Ibovespa recule de 0,66 % après les minutes du Copom",
-      "de": "Dollar bei 5,771 Real, Ibovespa nach Copom-Protokoll 0,66 % im Minus",
-      "es": "El dólar cierra en 5,771 reales y el Ibovespa cae 0,66% tras el acta del Copom"
+      "pt": "Ibovespa sobe 0,7% e dólar fica em R$ 5,77",
+      "it": "Ibovespa +0,7%, dollaro stabile a 5,77 reais",
+      "en": "Ibovespa gains 0.7%, dollar steady at R$5.77",
+      "fr": "L’Ibovespa gagne 0,7 %, le dollar reste à 5,77 reais",
+      "de": "Ibovespa +0,7 %, Dollar bei 5,77 Reais",
+      "es": "El Ibovespa sube 0,7% y el dólar queda en 5,77 reales"
      },
      "s": {
-      "pt": "A moeda chegou a passar de R$ 5,80 no dia e a Bolsa terminou aos 162.465 pontos. Por que importa: o mercado assimila que os juros altos vão durar mais.",
-      "it": "La valuta ha superato 5,80 reais durante la giornata e la Borsa ha chiuso a 162.465 punti. Perché conta: il mercato assorbe l’idea di tassi alti più a lungo.",
-      "en": "The currency topped 5.80 reais intraday and the stock index closed at 162,465 points. Why it matters: markets are pricing in high rates for longer.",
-      "fr": "La devise a dépassé 5,80 réaux en séance et la Bourse a fini à 162 465 points. Enjeu : le marché intègre des taux élevés plus longtemps.",
-      "de": "Die Währung stieg zeitweise über 5,80 Real, der Index schloss bei 162.465 Punkten. Warum es zählt: Der Markt stellt sich auf länger hohe Zinsen ein.",
-      "es": "La divisa superó 5,80 reales en la jornada y la Bolsa cerró en 162.465 puntos. Por qué importa: el mercado asume tipos altos por más tiempo."
+      "pt": "A Bolsa fechou a 163.610 pontos e interrompeu quatro quedas, puxada pelos bancos. O alívio é parcial: dezembro segue fortemente negativo.",
+      "it": "La Borsa chiude a 163.610 punti e interrompe quattro ribassi grazie alle banche. Sollievo parziale: dicembre resta molto negativo.",
+      "en": "The index closed at 163,610 points, ending a four-day slide on the back of banks. Relief is partial: December is still sharply down.",
+      "fr": "La Bourse clôture à 163 610 points et met fin à quatre baisses, portée par les banques. Répit partiel : décembre reste très négatif.",
+      "de": "Der Index schloss bei 163.610 Punkten und beendete dank der Banken vier Verlusttage. Der Dezember bleibt aber deutlich im Minus.",
+      "es": "La Bolsa cerró en 163.610 puntos y cortó cuatro caídas gracias a la banca. El alivio es parcial: diciembre sigue muy negativo."
      }
     },
     {
-     "url": "https://oespecialista.safra.com.br/ata-copom-dezembro-2026-selic-inflacao-2027/",
+     "url": "https://www.infomoney.com.br/economia/projecoes-pib-2027-desaceleracao-economia-brasil/",
      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-     "src": "O Especialista (Safra)",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Ata do Copom: juros altos por mais tempo",
-      "it": "Verbali del Copom: tassi alti più a lungo",
-      "en": "Copom minutes: rates to stay high for longer",
-      "fr": "Minutes du Copom : des taux élevés plus longtemps",
-      "de": "Copom-Protokoll: Zinsen bleiben länger hoch",
-      "es": "Acta del Copom: tipos altos por más tiempo"
+      "pt": "PIB de 2027 deve crescer menos de 1%",
+      "it": "PIL 2027, attesa una crescita sotto l’1%",
+      "en": "2027 GDP expected to grow less than 1%",
+      "fr": "PIB 2027 : une croissance attendue sous 1 %",
+      "de": "BIP 2027: Wachstum unter 1 % erwartet",
+      "es": "El PIB de 2027 crecería menos del 1%"
      },
      "s": {
-      "pt": "Com a Selic em 13,75%, o Banco Central projeta inflação de 5,1% em 2027, acima do teto de 4,5% da meta. Por que importa: crédito e financiamento devem seguir caros.",
-      "it": "Con la Selic al 13,75%, la Banca centrale stima un’inflazione del 5,1% nel 2027, sopra il tetto del 4,5%. Perché conta: credito e mutui resteranno cari.",
-      "en": "With the Selic at 13.75%, the central bank sees 5.1% inflation in 2027, above the 4.5% ceiling. Why it matters: credit and financing should stay expensive.",
-      "fr": "Avec un Selic à 13,75 %, la banque centrale prévoit 5,1 % d’inflation en 2027, au-dessus du plafond de 4,5 %. Enjeu : le crédit restera cher.",
-      "de": "Bei 13,75 % Selic erwartet die Zentralbank 2027 eine Inflation von 5,1 %, über der Obergrenze von 4,5 %. Warum es zählt: Kredite bleiben teuer.",
-      "es": "Con la Selic en 13,75%, el banco central proyecta 5,1% de inflación en 2027, por encima del techo de 4,5%. Por qué importa: el crédito seguirá caro."
+      "pt": "Com Selic a 13,75% e queda de 0,4% no 3º trimestre, a mediana do Focus caiu para 0,70%. Cresce o alerta de recessão técnica na virada do ano.",
+      "it": "Con la Selic al 13,75% e il terzo trimestre a -0,4%, la mediana del rapporto Focus scende allo 0,70%. Cresce l’allarme recessione tecnica a cavallo d’anno.",
+      "en": "With the Selic at 13.75% and Q3 down 0.4%, the Focus survey median fell to 0.70%. The risk of a technical recession around year-end is rising.",
+      "fr": "Avec un taux Selic à 13,75 % et un 3e trimestre à -0,4 %, la médiane Focus tombe à 0,70 %. Le risque de récession technique monte.",
+      "de": "Bei 13,75 % Leitzins und -0,4 % im dritten Quartal sank der Focus-Median auf 0,70 %. Das Risiko einer technischen Rezession wächst.",
+      "es": "Con la Selic al 13,75% y un tercer trimestre de -0,4%, la mediana de Focus baja al 0,70%. Crece el riesgo de recesión técnica."
      }
     },
     {
-     "url": "https://portal6.com.br/2026/12/15/dona-do-omo-comfort-e-brilhante-anuncia-investimento-de-r-1-bilhao-para-ampliar-producao-em-quatro-fabricas-no-brasil-ate-2027/",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/escala-5x2-veja-o-que-muda-partir-desta-quarta-feira",
      "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
-     "src": "Portal 6",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Unilever anuncia R$ 1 bilhão em quatro fábricas no Brasil",
-      "it": "Unilever annuncia 1 miliardo di real in quattro fabbriche in Brasile",
-      "en": "Unilever to invest 1 billion reais in four Brazilian plants",
-      "fr": "Unilever investit 1 milliard de réaux dans quatre usines au Brésil",
-      "de": "Unilever steckt 1 Milliarde Real in vier Werke in Brasilien",
-      "es": "Unilever anuncia 1.000 millones de reales en cuatro fábricas en Brasil"
+      "pt": "Escala 5x2 entra em vigor no Brasil",
+      "it": "In Brasile scatta la settimana di 5 giorni",
+      "en": "Brazil’s five-day work week takes effect",
+      "fr": "Le Brésil passe à la semaine de cinq jours",
+      "de": "Brasilien führt die Fünftagewoche ein",
+      "es": "Entra en vigor en Brasil la semana de cinco días"
      },
      "s": {
-      "pt": "A dona de Omo e Comfort vai ampliar unidades em São Paulo e Pernambuco até 2027. Por que importa: a indústria aposta no consumo, inclusive no Nordeste.",
-      "it": "La proprietaria di Omo e Comfort amplierà gli impianti a San Paolo e in Pernambuco entro il 2027. Perché conta: l’industria punta sui consumi, anche nel Nordest.",
-      "en": "The owner of Omo and Comfort will expand plants in São Paulo and Pernambuco through 2027. Why it matters: industry is betting on consumption, including in the Northeast.",
-      "fr": "Le propriétaire d’Omo et Comfort agrandira des sites à São Paulo et au Pernambouc d’ici 2027. Enjeu : l’industrie mise sur la consommation, y compris dans le Nordeste.",
-      "de": "Der Eigentümer von Omo und Comfort baut bis 2027 Werke in São Paulo und Pernambuco aus. Warum es zählt: Die Industrie setzt auf Konsum, auch im Nordosten.",
-      "es": "La dueña de Omo y Comfort ampliará plantas en São Paulo y Pernambuco hasta 2027. Por qué importa: la industria apuesta por el consumo, también en el Nordeste."
+      "pt": "A jornada cai de 44 para 42 horas, com dois dias de folga e sem corte de salário; em dezembro de 2027 vai a 40. Muda custos e escalas de comércio, serviços e turismo.",
+      "it": "L’orario scende da 44 a 42 ore, con due giorni di riposo e senza tagli di stipendio; a dicembre 2027 sarà di 40. Cambiano costi e turni di commercio, servizi e turismo.",
+      "en": "The week drops from 44 to 42 hours with two days off and no pay cut, then to 40 in December 2027. It reshapes costs and rosters in retail, services and tourism.",
+      "fr": "La durée passe de 44 à 42 heures, avec deux jours de repos sans baisse de salaire, puis à 40 en décembre 2027. Coûts et plannings changent.",
+      "de": "Die Wochenarbeitszeit sinkt von 44 auf 42 Stunden, zwei freie Tage, voller Lohn; ab Dezember 2027 sind es 40. Das verändert Kosten und Dienstpläne.",
+      "es": "La jornada baja de 44 a 42 horas, con dos días libres y sin recorte salarial; en diciembre de 2027 serán 40. Cambian costes y turnos."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://raentretenimento.com/eventos/ingressos-desconto-reveillon-aqui-se-faz-gostoso-saomigueldogostoso-3112/",
+     "url": "https://ibandrn.com.br/tiago-peixoto-e-eleito-presidente-da-camara-de-sao-miguel-do-gostoso-para-o-bienio-2027-2028/",
+     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
+     "src": "IBandRN",
+     "t": {
+      "pt": "Gostoso: Tiago Peixoto vai presidir a Câmara",
+      "it": "Gostoso: Tiago Peixoto presiederà il consiglio comunale",
+      "en": "Gostoso: Tiago Peixoto to head the town council",
+      "fr": "Gostoso : Tiago Peixoto présidera le conseil municipal",
+      "de": "Gostoso: Tiago Peixoto wird Ratspräsident",
+      "es": "Gostoso: Tiago Peixoto presidirá el concejo municipal"
+     },
+     "s": {
+      "pt": "Eleito com seis dos nove votos, ele comanda o Legislativo no biênio 2027/2028. A nova Mesa é alinhada ao grupo do prefeito eleito, Jean dos Morros.",
+      "it": "Eletto con sei voti su nove, guiderà il consiglio nel biennio 2027/2028. Il nuovo vertice è vicino al gruppo del sindaco eletto Jean dos Morros.",
+      "en": "Elected with six of nine votes, he leads the council for 2027/2028. The new board is aligned with mayor-elect Jean dos Morros.",
+      "fr": "Élu avec six voix sur neuf, il dirigera le conseil en 2027/2028. Le nouveau bureau est proche du maire élu, Jean dos Morros.",
+      "de": "Mit sechs von neun Stimmen gewählt, führt er den Rat 2027/2028. Die neue Spitze steht dem gewählten Bürgermeister Jean dos Morros nahe.",
+      "es": "Elegido con seis de nueve votos, lo dirigirá en 2027/2028. La nueva mesa es afín al alcalde electo, Jean dos Morros."
+     }
+    },
+    {
+     "url": "https://ibandrn.com.br/michelle-andrade-e-nacao-zumbi-estao-entre-as-atracoes-da-feira-da-agricultura-familiar-em-natal/",
      "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
-     "src": "RA Entretenimento",
+     "src": "IBandRN",
      "t": {
-      "pt": "Réveillon Aqui Se Faz Gostoso leva três festas ao Dune Beach & Ville",
-      "it": "Capodanno “Aqui Se Faz Gostoso”: tre feste al Dune Beach & Ville",
-      "en": "Aqui Se Faz Gostoso New Year’s brings three parties to Dune Beach & Ville",
-      "fr": "Le réveillon Aqui Se Faz Gostoso : trois fêtes au Dune Beach & Ville",
-      "de": "Silvester „Aqui Se Faz Gostoso“: drei Partys im Dune Beach & Ville",
-      "es": "La Nochevieja Aqui Se Faz Gostoso: tres fiestas en Dune Beach & Ville"
+      "pt": "Natal: Nação Zumbi e forró de graça na Fenafes",
+      "it": "Natal: Nação Zumbi e forró gratis alla Fenafes",
+      "en": "Natal: free Nação Zumbi and forró at Fenafes",
+      "fr": "Natal : Nação Zumbi et forró gratuits à la Fenafes",
+      "de": "Natal: Nação Zumbi und Forró gratis bei der Fenafes",
+      "es": "Natal: Nação Zumbi y forró gratis en la Fenafes"
      },
      "s": {
-      "pt": "São Miguel do Gostoso: festas em 31/12, 2/1 e 3/1 no Dune Beach & Ville. Por que importa: a virada coloca a vila no mapa do verão e movimenta pousadas e comércio.",
-      "it": "São Miguel do Gostoso: feste il 31/12, 2/1 e 3/1 al Dune Beach & Ville. Perché conta: il Capodanno mette il borgo sulla mappa dell’estate e muove pousadas e negozi.",
-      "en": "São Miguel do Gostoso: parties on 31 Dec, 2 and 3 Jan at Dune Beach & Ville. Why it matters: New Year’s puts the village on the summer map and boosts guesthouses and shops.",
-      "fr": "São Miguel do Gostoso : fêtes les 31/12, 2/1 et 3/1 au Dune Beach & Ville. Enjeu : le Nouvel An place le village sur la carte de l’été et anime pousadas et commerces.",
-      "de": "São Miguel do Gostoso: Partys am 31.12., 2.1. und 3.1. im Dune Beach & Ville. Warum es zählt: Silvester macht den Ort zum Sommerziel und belebt Pousadas und Läden.",
-      "es": "São Miguel do Gostoso: fiestas el 31/12, 2/1 y 3/1 en Dune Beach & Ville. Por qué importa: el Año Nuevo pone al pueblo en el mapa del verano y mueve posadas y comercios."
+      "pt": "De 17 a 19 de dezembro, no Centro Administrativo, a feira da agricultura familiar tem entrada gratuita, com Waldonys na sexta e Nação Zumbi no sábado.",
+      "it": "Dal 17 al 19 dicembre al Centro Administrativo la fiera dell’agricoltura familiare è a ingresso libero, con Waldonys venerdì e Nação Zumbi sabato.",
+      "en": "17–19 December at the Centro Administrativo, the family-farming fair is free, with Waldonys on Friday and Nação Zumbi on Saturday.",
+      "fr": "Du 17 au 19 décembre au Centro Administrativo, la foire de l’agriculture familiale est gratuite, avec Waldonys vendredi et Nação Zumbi samedi.",
+      "de": "Vom 17. bis 19. Dezember im Centro Administrativo: freier Eintritt zur Messe der Familienlandwirtschaft, mit Waldonys am Freitag und Nação Zumbi am Samstag.",
+      "es": "Del 17 al 19 de diciembre en el Centro Administrativo, la feria de agricultura familiar es gratuita, con Waldonys el viernes y Nação Zumbi el sábado."
      }
     },
     {
-     "url": "https://www.portalin.com.br/cena/lets-pipa-celebra-dez-edicoes-com-nattan-menos-e-mais-e-programacao-especial-para-o-reveillon-2027/",
+     "url": "https://pordentrodorn.com.br/2026/12/16/samuel-rosa-se-apresenta-neste-domingo-em-natal-com-grandes-sucessos-e-ultimos-ingressos-a-venda/",
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
-     "src": "Portal IN",
+     "src": "Por Dentro do RN",
      "t": {
-      "pt": "Let’s Pipa faz 10 edições com Nattan e Menos é Mais",
-      "it": "Let’s Pipa festeggia 10 edizioni con Nattan e Menos é Mais",
-      "en": "Let’s Pipa marks its 10th edition with Nattan and Menos é Mais",
-      "fr": "Let’s Pipa fête sa 10e édition avec Nattan et Menos é Mais",
-      "de": "Let’s Pipa: 10. Ausgabe mit Nattan und Menos é Mais",
-      "es": "Let’s Pipa cumple 10 ediciones con Nattan y Menos é Mais"
+      "pt": "Samuel Rosa toca em Natal neste domingo",
+      "it": "Samuel Rosa in concerto a Natal domenica",
+      "en": "Samuel Rosa plays Natal this Sunday",
+      "fr": "Samuel Rosa en concert à Natal dimanche",
+      "de": "Samuel Rosa spielt am Sonntag in Natal",
+      "es": "Samuel Rosa actúa en Natal este domingo"
      },
      "s": {
-      "pt": "De 27/12 a 2/1, na Praia de Pipa (RN), com Felipe Amorim e Zé Vaqueiro também no line-up. Por que importa: é um dos grandes polos do réveillon potiguar.",
-      "it": "Dal 27/12 al 2/1 alla Praia de Pipa (RN), in programma anche Felipe Amorim e Zé Vaqueiro. Perché conta: è uno dei grandi poli del Capodanno nel Rio Grande do Norte.",
-      "en": "From 27 Dec to 2 Jan at Praia de Pipa (RN), with Felipe Amorim and Zé Vaqueiro also on the bill. Why it matters: it is one of the state’s main New Year’s hubs.",
-      "fr": "Du 27/12 au 2/1 à la plage de Pipa (RN), avec aussi Felipe Amorim et Zé Vaqueiro. Enjeu : l’un des grands pôles du réveillon dans le Rio Grande do Norte.",
-      "de": "Vom 27.12. bis 2.1. an der Praia de Pipa (RN), auch mit Felipe Amorim und Zé Vaqueiro. Warum es zählt: einer der großen Silvester-Treffpunkte des Bundesstaats.",
-      "es": "Del 27/12 al 2/1 en la playa de Pipa (RN), también con Felipe Amorim y Zé Vaqueiro. Por qué importa: es uno de los grandes polos de fin de año del estado."
-     }
-    },
-    {
-     "url": "https://portaln10.com.br/cultura/reveillon-natal-2027-shows-programacao-fogos-360166/",
-     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
-     "src": "Portal N10",
-     "t": {
-      "pt": "Réveillon em Natal ainda sem artistas anunciados",
-      "it": "Capodanno a Natal: artisti non ancora annunciati",
-      "en": "Natal New Year’s line-up still not announced",
-      "fr": "Réveillon à Natal : les artistes pas encore annoncés",
-      "de": "Silvester in Natal: Künstler noch nicht bekannt",
-      "es": "Nochevieja en Natal: aún sin artistas anunciados"
-     },
-     "s": {
-      "pt": "A 18 dias da virada (reportagem de 13/12), a Prefeitura já preparava os fogos, mas não tinha divulgado shows nem polos. Por que importa: a programação de 31/12 pode sair a qualquer momento.",
-      "it": "A 18 giorni dal 31/12 (articolo del 13/12) il Comune preparava i fuochi ma non aveva comunicato concerti né sedi. Perché conta: il programma può uscire da un momento all’altro.",
-      "en": "With 18 days to go (report of 13 Dec), the city was preparing fireworks but had not announced shows or venues. Why it matters: the 31 Dec programme could appear any day.",
-      "fr": "À 18 jours du 31/12 (article du 13/12), la mairie préparait les feux d’artifice sans annoncer concerts ni lieux. Enjeu : le programme peut tomber à tout moment.",
-      "de": "18 Tage vor Silvester (Bericht vom 13.12.) bereitete die Stadt das Feuerwerk vor, hatte aber weder Konzerte noch Orte genannt. Warum es zählt: Das Programm kann jederzeit kommen.",
-      "es": "A 18 días del 31/12 (nota del 13/12), el ayuntamiento preparaba los fuegos sin anunciar conciertos ni sedes. Por qué importa: el programa puede salir en cualquier momento."
+      "pt": "Dia 20, às 22h, no Teatro Riachuelo, o show reúne sucessos do Skank e da carreira solo. A maioria dos setores já está esgotada.",
+      "it": "Il 20 alle 22 al Teatro Riachuelo, con i successi degli Skank e della carriera solista. Quasi tutti i settori sono esauriti.",
+      "en": "On the 20th at 10pm at Teatro Riachuelo, with Skank hits and solo songs. Most sections are already sold out.",
+      "fr": "Le 20 à 22 h au Teatro Riachuelo, avec les succès de Skank et de sa carrière solo. La plupart des places sont vendues.",
+      "de": "Am 20. um 22 Uhr im Teatro Riachuelo, mit Skank-Hits und Solo-Songs. Die meisten Bereiche sind ausverkauft.",
+      "es": "El día 20 a las 22 h en el Teatro Riachuelo, con éxitos de Skank y de su etapa solista. Casi todo está agotado."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.otempo.com.br/entretenimento/2026/12/14/justin-timberlake-fala-sobre-britney-spears-em-novo-documentario-desejo-a-ela-apenas-o-melhor",
+     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/filha-de-angelina-jolie-e-brad-pitt-quebra-o-silencio-pela-primeira-vez-e-faz-apelo-sobre-a-fama.ghtml",
      "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
-     "src": "O Tempo",
+     "src": "Vogue",
      "t": {
-      "pt": "Justin Timberlake sobre Britney: “Desejo a ela apenas o melhor”",
-      "it": "Justin Timberlake su Britney: «Le auguro solo il meglio»",
-      "en": "Justin Timberlake on Britney: “I wish her only the best”",
-      "fr": "Justin Timberlake sur Britney : « Je lui souhaite le meilleur »",
-      "de": "Justin Timberlake über Britney: „Ich wünsche ihr nur das Beste“",
-      "es": "Justin Timberlake sobre Britney: «Solo le deseo lo mejor»"
+      "pt": "Shiloh Jolie: “Não quero ser uma pessoa pública”",
+      "it": "Shiloh Jolie: “Non voglio essere un personaggio pubblico”",
+      "en": "Shiloh Jolie: “I don’t want to be a public person”",
+      "fr": "Shiloh Jolie : « Je ne veux pas être une personne publique »",
+      "de": "Shiloh Jolie: „Ich will keine öffentliche Person sein“",
+      "es": "Shiloh Jolie: “No quiero ser una persona pública”"
      },
      "s": {
-      "pt": "O cantor revisita o passado com Britney Spears em nova série documental. Por que importa: reabre um dos capítulos mais comentados do pop dos anos 2000.",
-      "it": "Il cantante ripercorre il passato con Britney Spears in una nuova docuserie. Perché conta: riapre uno dei capitoli più discussi del pop anni 2000.",
-      "en": "The singer revisits his past with Britney Spears in a new documentary series. Why it matters: it reopens one of the most talked-about chapters of 2000s pop.",
-      "fr": "Le chanteur revient sur son passé avec Britney Spears dans une nouvelle série documentaire. Enjeu : un des chapitres les plus commentés de la pop des années 2000 se rouvre.",
-      "de": "Der Sänger blickt in einer neuen Doku-Serie auf die Zeit mit Britney Spears zurück. Warum es zählt: Eines der meistdiskutierten Pop-Kapitel der 2000er wird neu aufgerollt.",
-      "es": "El cantante repasa su pasado con Britney Spears en una nueva serie documental. Por qué importa: reabre uno de los capítulos más comentados del pop de los 2000."
+      "pt": "Aos 20 anos, a filha de Angelina Jolie e Brad Pitt falou pela primeira vez e pediu privacidade. Reabre o debate sobre filhos de famosos expostos sem consentimento.",
+      "it": "A 20 anni la figlia di Angelina Jolie e Brad Pitt parla per la prima volta e chiede privacy. Riapre il dibattito sui figli dei famosi esposti senza consenso.",
+      "en": "At 20, the daughter of Angelina Jolie and Brad Pitt spoke out for the first time and asked for privacy, reviving the debate on celebrity children exposed without consent.",
+      "fr": "À 20 ans, la fille d’Angelina Jolie et Brad Pitt s’exprime pour la première fois et réclame sa vie privée.",
+      "de": "Mit 20 meldet sich die Tochter von Angelina Jolie und Brad Pitt erstmals zu Wort und bittet um Privatsphäre.",
+      "es": "A sus 20 años, la hija de Angelina Jolie y Brad Pitt habló por primera vez y pidió privacidad."
      }
     },
     {
-     "url": "https://www.metropoles.com/celebridades/anitta-usa-coleira-em-ensaio-da-grande-rio-e-e-comparada-com-virginia-veja",
-     "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
-     "src": "Metrópoles",
-     "t": {
-      "pt": "Anitta usa coleira em ensaio da Grande Rio e é comparada a Virginia",
-      "it": "Anitta con un collare alle prove della Grande Rio: paragonata a Virginia",
-      "en": "Anitta wears a collar at Grande Rio rehearsal and draws Virginia comparisons",
-      "fr": "Anitta porte un collier à la répétition de Grande Rio, comparée à Virginia",
-      "de": "Anitta mit Halsband bei Grande-Rio-Probe: Vergleiche mit Virginia",
-      "es": "Anitta usa collar en el ensayo de Grande Rio y la comparan con Virginia"
-     },
-     "s": {
-      "pt": "No primeiro ensaio de rua, em Duque de Caxias, o acessório trazia o nome do mestre de bateria. Por que importa: o Carnaval 2027 já domina as redes.",
-      "it": "Alla prima prova di strada a Duque de Caxias l’accessorio portava il nome del maestro di batteria. Perché conta: il Carnevale 2027 domina già i social.",
-      "en": "At the first street rehearsal in Duque de Caxias, the accessory bore the drum-section leader’s name. Why it matters: Carnival 2027 is already ruling social media.",
-      "fr": "À la première répétition de rue à Duque de Caxias, l’accessoire portait le nom du chef de batterie. Enjeu : le Carnaval 2027 domine déjà les réseaux.",
-      "de": "Bei der ersten Straßenprobe in Duque de Caxias trug das Accessoire den Namen des Trommelchefs. Warum es zählt: Der Karneval 2027 beherrscht schon die Netzwerke.",
-      "es": "En el primer ensayo callejero, en Duque de Caxias, el accesorio llevaba el nombre del maestro de batería. Por qué importa: el Carnaval 2027 ya domina las redes."
-     }
-    },
-    {
-     "url": "https://www.terra.com.br/diversao/gente/estou-muito-feliz-e-nao-mudaria-nada-destaque-na-netflix-com-bridgerton-nicola-coughlan-responde-as-criticas-por-romance-com-um-homem-13-anos-mais-novo,5779eca1030dd569f2198790491ebf6epw6z3lz2.html",
+     "url": "https://portalleodias.com/famosos/apos-entrevista-de-janones-marina-ruy-barbosa-nega-romance-e-esclarece-relacao-nao-existe-nada",
      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=70",
-     "src": "Terra",
+     "src": "Portal LeoDias",
      "t": {
-      "pt": "Nicola Coughlan, de Bridgerton, defende romance: “Não mudaria nada”",
-      "it": "Nicola Coughlan di Bridgerton difende la sua storia: «Non cambierei nulla»",
-      "en": "Bridgerton’s Nicola Coughlan defends her romance: “I wouldn’t change anything”",
-      "fr": "Nicola Coughlan (Bridgerton) défend son couple : « Je ne changerais rien »",
-      "de": "Nicola Coughlan aus Bridgerton verteidigt ihre Liebe: „Ich würde nichts ändern“",
-      "es": "Nicola Coughlan, de Bridgerton, defiende su romance: «No cambiaría nada»"
+      "pt": "Marina Ruy Barbosa nega romance com Janones",
+      "it": "Marina Ruy Barbosa smentisce il flirt con Janones",
+      "en": "Marina Ruy Barbosa denies romance with Janones",
+      "fr": "Marina Ruy Barbosa dément une idylle avec Janones",
+      "de": "Marina Ruy Barbosa dementiert Romanze mit Janones",
+      "es": "Marina Ruy Barbosa niega romance con Janones"
      },
      "s": {
-      "pt": "A atriz, de 39 anos, respondeu à Glamour UK às críticas pela diferença de idade para Jake Dunn, de 26. Por que importa: o debate sobre idade e gênero volta à tona.",
-      "it": "L’attrice, 39 anni, ha risposto su Glamour UK alle critiche per la differenza d’età con Jake Dunn, 26. Perché conta: torna il dibattito su età e genere.",
-      "en": "The 39-year-old actress answered critics of her age gap with Jake Dunn, 26, in Glamour UK. Why it matters: the debate on age and gender is back.",
-      "fr": "L’actrice de 39 ans a répondu dans Glamour UK aux critiques sur l’écart d’âge avec Jake Dunn, 26 ans. Enjeu : le débat sur l’âge et le genre revient.",
-      "de": "Die 39-Jährige antwortete in der Glamour UK auf Kritik am Altersunterschied zu Jake Dunn (26). Warum es zählt: Die Debatte über Alter und Geschlecht ist zurück.",
-      "es": "La actriz, de 39 años, respondió en Glamour UK a las críticas por la diferencia de edad con Jake Dunn, de 26. Por qué importa: vuelve el debate sobre edad y género."
+      "pt": "Depois de o deputado dizer que os dois se conheciam melhor, a atriz respondeu que não há nada entre eles e que o foco é a carreira.",
+      "it": "Dopo che il deputato ha detto che si stavano conoscendo, l’attrice ha risposto che non c’è nulla e che pensa alla carriera.",
+      "en": "After the congressman said they were getting to know each other, the actress said there is nothing between them and her focus is work.",
+      "fr": "Après les propos du député, l’actrice affirme qu’il n’y a rien entre eux et qu’elle se concentre sur sa carrière.",
+      "de": "Nachdem der Abgeordnete von einem Kennenlernen sprach, stellte die Schauspielerin klar: Da ist nichts.",
+      "es": "Después de que el diputado dijera que se estaban conociendo, la actriz aseguró que no hay nada entre ellos."
+     }
+    },
+    {
+     "url": "https://glamour.globo.com/entretenimento/filmes-e-series/noticia/2026/12/celine-dion-abre-bastidores-de-seu-retorno-triunfal-aos-palcos-em-novo-documentario.ghtml",
+     "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
+     "src": "Glamour",
+     "t": {
+      "pt": "Celine Dion mostra o retorno aos palcos em novo filme",
+      "it": "Celine Dion racconta il ritorno sul palco in un documentario",
+      "en": "Celine Dion’s comeback gets a new documentary",
+      "fr": "Le retour sur scène de Céline Dion en documentaire",
+      "de": "Celine Dions Bühnencomeback als neue Doku",
+      "es": "Celine Dion muestra su regreso en un nuevo documental"
+     },
+     "s": {
+      "pt": "Saiu o trailer de “Celine Dion: I Will Go On”, que acompanha a volta após uma doença neurológica rara até os shows em Paris.",
+      "it": "È uscito il trailer di “Celine Dion: I Will Go On”, sul ritorno dopo una rara malattia neurologica fino ai concerti di Parigi.",
+      "en": "The trailer for “Celine Dion: I Will Go On” follows her return from a rare neurological disease to the Paris shows.",
+      "fr": "La bande-annonce de « Celine Dion: I Will Go On » suit son retour après une maladie neurologique rare jusqu’aux concerts de Paris.",
+      "de": "Der Trailer zu „Celine Dion: I Will Go On“ begleitet die Rückkehr nach einer seltenen Nervenkrankheit bis zu den Konzerten in Paris.",
+      "es": "El tráiler de “Celine Dion: I Will Go On” sigue su regreso tras una rara enfermedad neurológica hasta los conciertos de París."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.npr.org/2026/12/15/nx-s1-6079629/putin-g20-ukraine",
-     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
-     "src": "NPR",
-     "t": {
-      "pt": "No G20, Putin fala por vídeo e é confrontado por líderes europeus",
-      "it": "Al G20 Putin parla in video e i leader europei lo contestano",
-      "en": "Putin addresses G20 by video as European leaders confront him",
-      "fr": "Au G20, Poutine intervient en vidéo et les Européens le confrontent",
-      "de": "Putin spricht per Video beim G20 – Europäer widersprechen",
-      "es": "En el G20, Putin habla por vídeo y los líderes europeos lo confrontan"
-     },
-     "s": {
-      "pt": "Putin disse estar aberto à paz, mas negou ter havido invasão; Reino Unido, França e Alemanha condenaram a guerra. Por que importa: expôs a distância entre Europa e Trump.",
-      "it": "Putin si è detto aperto alla pace ma ha negato l’invasione; Regno Unito, Francia e Germania hanno condannato la guerra. Perché conta: emerge la distanza tra Europa e Trump.",
-      "en": "Putin said he was open to peace but denied there was an invasion; Britain, France and Germany condemned the war. Why it matters: it exposed the gap between Europe and Trump.",
-      "fr": "Poutine s’est dit ouvert à la paix mais a nié toute invasion ; Londres, Paris et Berlin ont condamné la guerre. Enjeu : l’écart entre l’Europe et Trump apparaît.",
-      "de": "Putin zeigte sich friedensbereit, bestritt aber eine Invasion; London, Paris und Berlin verurteilten den Krieg. Warum es zählt: Die Kluft zwischen Europa und Trump wird sichtbar.",
-      "es": "Putin se dijo abierto a la paz pero negó una invasión; Reino Unido, Francia y Alemania condenaron la guerra. Por qué importa: exhibe la distancia entre Europa y Trump."
-     }
-    },
-    {
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-kuwaits-army-reports-fresh-drone/?id=138898700",
-     "img": "https://images.unsplash.com/photo-1561542320-9a18cd340469?w=600&q=70",
-     "src": "ABC News",
-     "t": {
-      "pt": "Estreito de Ormuz: petroleiros atingidos elevam a tensão",
-      "it": "Stretto di Hormuz: petroliere colpite, sale la tensione",
-      "en": "Strait of Hormuz: tanker strikes raise tension",
-      "fr": "Détroit d’Ormuz : des pétroliers touchés, la tension monte",
-      "de": "Straße von Hormus: Tanker getroffen, Spannung steigt",
-      "es": "Estrecho de Ormuz: petroleros alcanzados elevan la tensión"
-     },
-     "s": {
-      "pt": "A agência marítima britânica UKMTO relatou novos ataques a navios, enquanto o Irã tenta romper o bloqueio naval dos EUA. Por que importa: a rota é vital para o preço do petróleo.",
-      "it": "L’agenzia marittima britannica UKMTO ha segnalato nuovi attacchi a navi, mentre l’Iran tenta di forzare il blocco navale USA. Perché conta: la rotta è vitale per il prezzo del petrolio.",
-      "en": "Britain’s UKMTO maritime agency reported new attacks on ships as Iran seeks to break the US naval blockade. Why it matters: the route is vital to oil prices.",
-      "fr": "L’agence maritime britannique UKMTO signale de nouvelles attaques, tandis que l’Iran veut briser le blocus naval américain. Enjeu : la route pèse sur le prix du pétrole.",
-      "de": "Die britische Seebehörde UKMTO meldete neue Angriffe auf Schiffe, während Iran die US-Seeblockade brechen will. Warum es zählt: Die Route ist entscheidend für den Ölpreis.",
-      "es": "La agencia marítima británica UKMTO informó de nuevos ataques a barcos mientras Irán intenta romper el bloqueo naval de EE. UU. Por qué importa: la ruta es clave para el petróleo."
-     }
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/nuovo-colloquio-schlein-e-conte-si-sono-sentiti-per-telefono_08d8b352-476d-4136-aac6-b06e377e0fb2.html",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/17/trump-pone-il-veto-alla-legge-per-la-trasparenza-nel-caso-epstein._2878a64e-2c82-47b7-b238-f0e139e645ca.html",
      "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Itália: Schlein e Conte voltam a conversar, ainda sem acordo",
-      "it": "Schlein e Conte si risentono al telefono, l’intesa ancora manca",
-      "en": "Italy: Schlein and Conte talk again, still no deal",
-      "fr": "Italie : Schlein et Conte se reparlent, toujours sans accord",
-      "de": "Italien: Schlein und Conte reden erneut, noch keine Einigung",
-      "es": "Italia: Schlein y Conte vuelven a hablar, aún sin acuerdo"
+      "pt": "Trump veta lei sobre documentos do caso Epstein",
+      "it": "Caso Epstein, veto di Trump sulla legge per la trasparenza",
+      "en": "Trump vetoes Epstein files transparency law",
+      "fr": "Affaire Epstein : Trump oppose son veto",
+      "de": "Epstein-Akten: Trump legt Veto ein",
+      "es": "Trump veta la ley sobre los archivos de Epstein"
      },
      "s": {
-      "pt": "Após reunião de mais de quatro horas, os líderes da oposição se falaram por telefone; o nó é a Ucrânia. Por que importa: define a alternativa ao governo Meloni.",
-      "it": "Dopo un vertice di oltre quattro ore i due leader si sono sentiti al telefono; il nodo è l’Ucraina. Perché conta: è in gioco l’alternativa al governo Meloni.",
-      "en": "After a meeting of more than four hours, the opposition leaders spoke by phone; Ukraine is the sticking point. Why it matters: the alternative to Meloni is at stake.",
-      "fr": "Après plus de quatre heures de réunion, les chefs de l’opposition se sont téléphoné ; l’Ukraine bloque. Enjeu : l’alternative au gouvernement Meloni.",
-      "de": "Nach über vier Stunden Treffen telefonierten die Oppositionschefs; Streitpunkt ist die Ukraine. Warum es zählt: Es geht um die Alternative zu Meloni.",
-      "es": "Tras una reunión de más de cuatro horas, los líderes opositores hablaron por teléfono; el escollo es Ucrania. Por qué importa: está en juego la alternativa a Meloni."
+      "pt": "O presidente chama o texto de inconstitucional, mas a Câmara o aprovara por 419 a 4 e o Senado por unanimidade. Congressistas querem derrubar o veto.",
+      "it": "Il presidente lo definisce incostituzionale, ma la Camera lo aveva approvato 419 a 4 e il Senato all’unanimità. I deputati vogliono annullare il veto.",
+      "en": "He calls it unconstitutional, but the House passed it 419-4 and the Senate unanimously. Lawmakers want an override vote.",
+      "fr": "Il juge le texte inconstitutionnel, mais la Chambre l’avait voté 419 contre 4. Des élus veulent passer outre.",
+      "de": "Er nennt das Gesetz verfassungswidrig, doch das Repräsentantenhaus stimmte 419 zu 4 dafür. Abgeordnete wollen das Veto überstimmen.",
+      "es": "Lo tacha de inconstitucional, pero la Cámara lo aprobó por 419 a 4. Los congresistas quieren anular el veto."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/mondo/mediooriente/2026/12/16/lidf-colpisce-per-errore-una-struttura-onu-in-siria-morti-4-caschi_81a28ba2-9a0b-4b9b-bd78-1fe53f073fe7.html",
+     "img": "https://images.unsplash.com/photo-1561542320-9a18cd340469?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Disparo de Israel mata quatro capacetes-azuis na Síria",
+      "it": "Siria, colpo israeliano uccide per errore quattro caschi blu",
+      "en": "Israeli shell kills four UN peacekeepers in Syria",
+      "fr": "Syrie : un tir israélien tue quatre casques bleus",
+      "de": "Israelisches Geschoss tötet vier Blauhelme in Syrien",
+      "es": "Un disparo israelí mata a cuatro cascos azules en Siria"
+     },
+     "s": {
+      "pt": "O Exército israelense fala em erro e abriu investigação; as vítimas eram nepalesas. É a primeira crise do premiê Eisenkot.",
+      "it": "L’esercito israeliano parla di errore e apre un’indagine; le vittime erano nepalesi. È la prima crisi per il premier Eisenkot.",
+      "en": "Israel says it was an error and opened an inquiry; the victims were Nepalese. It is PM Eisenkot’s first crisis.",
+      "fr": "Israël parle d’erreur et ouvre une enquête ; les victimes étaient népalaises. Première crise pour le Premier ministre Eisenkot.",
+      "de": "Israel spricht von einem Fehler und ermittelt; die Opfer stammten aus Nepal. Erste Krise für Premier Eisenkot.",
+      "es": "Israel habla de un error y abre una investigación; las víctimas eran nepalíes. Primera crisis del primer ministro Eisenkot."
+     }
+    },
+    {
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/16/urso-per-ex-ilva-trattativa-in-esclusiva-con-arvedi-progetto-solido_e533c933-3ad5-4a13-8f91-a8bcf799045b.html",
+     "img": "https://images.unsplash.com/photo-1504328345606-18bbc8c9d7d1?w=600&q=70",
+     "src": "ANSA",
+     "t": {
+      "pt": "Itália escolhe Arvedi para negociar a antiga Ilva",
+      "it": "Ex Ilva, scelta Arvedi: trattativa in esclusiva",
+      "en": "Italy picks Arvedi for exclusive talks on former Ilva",
+      "fr": "Italie : Arvedi choisi pour reprendre l’ex-Ilva",
+      "de": "Italien verhandelt exklusiv mit Arvedi über Ex-Ilva",
+      "es": "Italia elige a Arvedi para negociar la antigua Ilva"
+     },
+     "s": {
+      "pt": "O grupo de Cremona propõe 2,8 bilhões de euros e dois fornos elétricos, com 5 mil empregos estimados. Está em jogo a siderurgia do país.",
+      "it": "Il gruppo di Cremona mette sul piatto 2,8 miliardi e due forni elettrici, con 5 mila occupati stimati. In gioco il futuro dell’acciaio italiano.",
+      "en": "The Cremona group offers €2.8bn and two electric furnaces, with an estimated 5,000 jobs. The future of Italian steel is at stake.",
+      "fr": "Le groupe de Crémone propose 2,8 milliards d’euros et deux fours électriques, avec 5 000 emplois estimés.",
+      "de": "Die Gruppe aus Cremona bietet 2,8 Milliarden Euro und zwei Elektroöfen, rund 5.000 Jobs. Es geht um Italiens Stahlindustrie.",
+      "es": "El grupo de Cremona plantea 2.800 millones de euros y dos hornos eléctricos, con 5.000 empleos estimados."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://wwd.com/fashion-news/fashion-features/virginia-burlina-creative-director-alexander-mcqueen-kering-1239473130/",
+     "url": "https://www.ansa.it/sito/notizie/economia/2026/12/16/il-15-di-armani-a-loreal-essilux-ed-eredi-in-linea-con-visione-del-fondatore_5f55b14e-7bd4-4eae-8027-7c4c96dddbd1.html",
      "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "WWD",
+     "src": "ANSA",
      "t": {
-      "pt": "Virginia Burlina é a nova diretora criativa da Alexander McQueen",
-      "it": "Virginia Burlina è la nuova direttrice creativa di Alexander McQueen",
-      "en": "Virginia Burlina named creative director of Alexander McQueen",
-      "fr": "Virginia Burlina, nouvelle directrice de la création d’Alexander McQueen",
-      "de": "Virginia Burlina wird Kreativdirektorin von Alexander McQueen",
-      "es": "Virginia Burlina, nueva directora creativa de Alexander McQueen"
+      "pt": "L’Oréal entra no capital da Armani",
+      "it": "Armani, il 15% a L’Oréal, EssilorLuxottica ed eredi",
+      "en": "L’Oréal buys into Armani",
+      "fr": "L’Oréal entre au capital d’Armani",
+      "de": "L’Oréal steigt bei Armani ein",
+      "es": "L’Oréal entra en el capital de Armani"
      },
      "s": {
-      "pt": "Ex-chefe de design da Maison Margiela, ela assumiu a grife britânica em dezembro. Por que importa: mais uma troca estratégica no grupo Kering.",
-      "it": "Ex responsabile del design di Maison Margiela, ha assunto la guida del marchio britannico a dicembre. Perché conta: un’altra mossa strategica in casa Kering.",
-      "en": "The former Maison Margiela design chief joined the British house in December. Why it matters: another strategic change at Kering.",
-      "fr": "L’ancienne responsable du design de Maison Margiela a rejoint la maison britannique en décembre. Enjeu : un nouveau mouvement stratégique chez Kering.",
-      "de": "Die frühere Designchefin von Maison Margiela startete im Dezember beim britischen Haus. Warum es zählt: ein weiterer strategischer Wechsel bei Kering.",
-      "es": "La exjefa de diseño de Maison Margiela se incorporó a la firma británica en diciembre. Por qué importa: otro cambio estratégico en Kering."
+      "pt": "A Fundação Armani vendeu 15%: 10% à L’Oréal, 2% à EssilorLuxottica e 3% aos herdeiros, com o objetivo de preservar a independência da casa.",
+      "it": "La Fondazione Armani cede il 15%: 10% a L’Oréal, 2% a EssilorLuxottica e 3% agli eredi, con l’intento di preservare l’indipendenza.",
+      "en": "The Armani Foundation sold 15%: 10% to L’Oréal, 2% to EssilorLuxottica and 3% to heirs, aiming to keep the house independent.",
+      "fr": "La Fondation Armani cède 15 % : 10 % à L’Oréal, 2 % à EssilorLuxottica et 3 % aux héritiers, en préservant l’indépendance.",
+      "de": "Die Armani-Stiftung verkauft 15 %: 10 % an L’Oréal, 2 % an EssilorLuxottica, 3 % an die Erben. Die Unabhängigkeit soll bleiben.",
+      "es": "La Fundación Armani vende el 15%: 10% a L’Oréal, 2% a EssilorLuxottica y 3% a los herederos, para preservar la independencia."
      }
     },
     {
-     "url": "https://fashionawards.com/BFCNews/5118/BRITISH-FASHION-COUNCIL-REVEALS-THE-WINNERS-OF--THE-FASHION-AWARDS-2026",
+     "url": "https://vogue.globo.com/noiva/noticia/2026/12/6-tendencias-de-vestidos-de-noivas-que-vao-bombar-em-2027.ghtml",
      "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
-     "src": "The Fashion Awards",
+     "src": "Vogue",
      "t": {
-      "pt": "Matthieu Blazy, da Chanel, é o estilista do ano em Londres",
-      "it": "Matthieu Blazy di Chanel è lo stilista dell’anno a Londra",
-      "en": "Chanel’s Matthieu Blazy named Designer of the Year in London",
-      "fr": "Matthieu Blazy (Chanel) sacré créateur de l’année à Londres",
-      "de": "Matthieu Blazy (Chanel) in London Designer des Jahres",
-      "es": "Matthieu Blazy, de Chanel, diseñador del año en Londres"
+      "pt": "Vestido de princesa volta para as noivas de 2027",
+      "it": "Sposa 2027, torna l’abito da principessa",
+      "en": "Princess gowns return for 2027 brides",
+      "fr": "Mariage 2027 : le retour de la robe de princesse",
+      "de": "Brautmode 2027: Das Prinzessinnenkleid kehrt zurück",
+      "es": "Vuelve el vestido de princesa para las novias de 2027"
      },
      "s": {
-      "pt": "O Fashion Awards 2026 (30/11, Royal Albert Hall) também premiou Louise Trotter e Simone Rocha. Por que importa: indica quem dita o tom das próximas coleções.",
-      "it": "I Fashion Awards 2026 (30/11, Royal Albert Hall) hanno premiato anche Louise Trotter e Simone Rocha. Perché conta: indica chi detterà il tono delle prossime collezioni.",
-      "en": "The 2026 Fashion Awards (30 Nov, Royal Albert Hall) also honoured Louise Trotter and Simone Rocha. Why it matters: it signals who will set the tone next.",
-      "fr": "Les Fashion Awards 2026 (30/11, Royal Albert Hall) ont aussi primé Louise Trotter et Simone Rocha. Enjeu : ils désignent ceux qui donneront le ton.",
-      "de": "Die Fashion Awards 2026 (30.11., Royal Albert Hall) ehrten auch Louise Trotter und Simone Rocha. Warum es zählt: Sie zeigen, wer den Ton angibt.",
-      "es": "Los Fashion Awards 2026 (30/11, Royal Albert Hall) premiaron también a Louise Trotter y Simone Rocha. Por qué importa: marca quién dictará el tono."
+      "pt": "A semana nupcial de Nova York aponta volume, renda e acabamento artesanal. Vale anotar para quem planeja casar na praia em 2027.",
+      "it": "La settimana sposa di New York indica volumi, pizzo e lavorazioni artigianali. Utile a chi progetta nozze in spiaggia nel 2027.",
+      "en": "New York Bridal Week points to volume, lace and craftsmanship. Worth noting for anyone planning a 2027 beach wedding.",
+      "fr": "La semaine nuptiale de New York annonce volume, dentelle et savoir-faire artisanal.",
+      "de": "Die New Yorker Brautmodewoche setzt auf Volumen, Spitze und Handwerk.",
+      "es": "La semana nupcial de Nueva York apunta a volumen, encaje y trabajo artesanal."
      }
     },
     {
-     "url": "https://www.terra.com.br/vida-e-estilo/horoscopo/de-viagens-solo-a-retiros-de-bem-estar-o-que-sera-tendencia-em-2027,539f698b5eec17edf70c1903beeb2d08h4a9obaa.html",
+     "url": "https://glamour.globo.com/bem-estar/noticia/2026/12/muito-alem-do-chuveiro-os-rituais-de-banho-sao-a-tendencia-de-wellness-mais-quente-do-momento.ghtml",
      "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
-     "src": "Terra",
+     "src": "Glamour",
      "t": {
-      "pt": "Viagens solo e retiros de bem-estar: as apostas para 2027",
-      "it": "Viaggi in solitaria e ritiri benessere: le tendenze del 2027",
-      "en": "Solo trips and wellness retreats: travel bets for 2027",
-      "fr": "Voyages en solo et retraites bien-être : les tendances 2027",
-      "de": "Solo-Reisen und Wellness-Retreats: die Trends für 2027",
-      "es": "Viajes en solitario y retiros de bienestar: las apuestas para 2027"
+      "pt": "Rituais de banho são a onda do bem-estar",
+      "it": "I rituali del bagno, nuova moda del benessere",
+      "en": "Bathing rituals are the hot wellness trend",
+      "fr": "Les rituels du bain, tendance bien-être",
+      "de": "Baderituale sind der neue Wellness-Trend",
+      "es": "Los rituales de baño, tendencia de bienestar"
      },
      "s": {
-      "pt": "O descanso vira prioridade no planejamento das viagens do próximo ano. Por que importa: destinos de praia e natureza tendem a ganhar com essa busca.",
-      "it": "Il riposo diventa una priorità nel programmare i viaggi del prossimo anno. Perché conta: le mete di mare e natura possono guadagnarci.",
-      "en": "Rest is becoming a priority when planning next year’s trips. Why it matters: beach and nature destinations stand to benefit.",
-      "fr": "Le repos devient prioritaire dans les projets de voyage pour l’an prochain. Enjeu : les destinations plage et nature pourraient en profiter.",
-      "de": "Erholung wird bei der Reiseplanung fürs nächste Jahr zur Priorität. Warum es zählt: Strand- und Naturziele dürften profitieren.",
-      "es": "El descanso se vuelve prioridad al planear los viajes del próximo año. Por qué importa: los destinos de playa y naturaleza pueden beneficiarse."
+      "pt": "Spas resgatam hammams e terapias milenares com água, agora também como espaço de convívio. O wellness segue puxando experiências de viagem.",
+      "it": "Le spa riscoprono hammam e antiche terapie dell’acqua, anche come luoghi di socialità. Il benessere traina le esperienze di viaggio.",
+      "en": "Spas are reviving hammams and ancient water therapies, now as social spaces too, fuelling experience travel.",
+      "fr": "Les spas remettent à l’honneur hammams et soins par l’eau, devenus aussi lieux de convivialité.",
+      "de": "Spas entdecken Hamam und alte Wassertherapien neu, auch als Treffpunkt.",
+      "es": "Los spas recuperan el hammam y las terapias de agua, ahora también como espacio social."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.aljazeera.com/economy/2026/12/15/openai-launches-ai-interface-for-controlling-computer-by-voice",
-     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
-     "src": "Al Jazeera",
-     "t": {
-      "pt": "OpenAI lança o Skydive para controlar o computador pela voz",
-      "it": "OpenAI lancia Skydive per comandare il computer con la voce",
-      "en": "OpenAI launches Skydive to control your computer by voice",
-      "fr": "OpenAI lance Skydive pour piloter l’ordinateur à la voix",
-      "de": "OpenAI startet Skydive: Computersteuerung per Stimme",
-      "es": "OpenAI lanza Skydive para controlar el ordenador con la voz"
-     },
-     "s": {
-      "pt": "O recurso está no app do ChatGPT para macOS, com versão Windows prometida. Por que importa: a disputa da IA passa da conversa para a ação.",
-      "it": "La funzione è nell’app ChatGPT per macOS, con la versione Windows promessa. Perché conta: la sfida dell’IA passa dalla chat all’azione.",
-      "en": "The feature is in the ChatGPT macOS app, with a Windows version promised. Why it matters: the AI race is moving from chat to action.",
-      "fr": "La fonction est dans l’app ChatGPT pour macOS, une version Windows est promise. Enjeu : la course à l’IA passe de la conversation à l’action.",
-      "de": "Die Funktion steckt in der ChatGPT-App für macOS, Windows soll folgen. Warum es zählt: Der KI-Wettlauf geht vom Chatten zum Handeln über.",
-      "es": "La función está en la app de ChatGPT para macOS, con versión Windows prometida. Por qué importa: la carrera de la IA pasa de conversar a actuar."
-     }
-    },
-    {
-     "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+     "url": "https://olhardigital.com.br/2026/12/16/internet-e-redes-sociais/meta-comeca-a-limitar-uso-de-redes-sociais-por-adolescentes-e-cobra-tiktok-e-youtube/",
      "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",
-     "src": "CNBC",
+     "src": "Olhar Digital",
      "t": {
-      "pt": "Google reformula o agente Gemini, que liga e faz compras",
-      "it": "Google ridisegna l’agente Gemini, che telefona e fa acquisti",
-      "en": "Google overhauls Gemini agent that can call and shop",
-      "fr": "Google refond son agent Gemini, qui appelle et achète",
-      "de": "Google baut Gemini-Agent um: Er telefoniert und kauft ein",
-      "es": "Google rediseña el agente Gemini, que llama y compra"
+      "pt": "Meta começa a limitar o uso por adolescentes",
+      "it": "Meta inizia a limitare i social per gli adolescenti",
+      "en": "Meta starts limiting teen social media use",
+      "fr": "Meta commence à limiter l’usage des ados",
+      "de": "Meta beschränkt die Nutzung für Teenager",
+      "es": "Meta empieza a limitar el uso de adolescentes"
      },
      "s": {
-      "pt": "Grátis primeiro nos EUA, Canadá, Austrália e Coreia do Sul, ele pede aprovação antes de enviar mensagens ou pagar. Por que importa: assistentes passam a agir pelo usuário.",
-      "it": "Gratis inizialmente in USA, Canada, Australia e Corea del Sud, chiede conferma prima di inviare messaggi o pagare. Perché conta: gli assistenti agiscono al posto dell’utente.",
-      "en": "Free first in the US, Canada, Australia and South Korea, it asks for approval before sending messages or paying. Why it matters: assistants now act on users’ behalf.",
-      "fr": "Gratuit d’abord aux États-Unis, au Canada, en Australie et en Corée du Sud, il demande un accord avant d’envoyer ou payer. Enjeu : les assistants agissent à notre place.",
-      "de": "Zunächst gratis in den USA, Kanada, Australien und Südkorea, fragt er vor Nachrichten oder Zahlungen um Erlaubnis. Warum es zählt: Assistenten handeln für die Nutzer.",
-      "es": "Gratis primero en EE. UU., Canadá, Australia y Corea del Sur, pide aprobación antes de enviar mensajes o pagar. Por qué importa: los asistentes actúan por el usuario."
+      "pt": "Nos EUA, Instagram e Facebook passam a sugerir pausas a cada 15 minutos; limite diário de 2 horas vem em fevereiro. É parte de um acordo de US$ 17,1 bilhões com os estados.",
+      "it": "Negli USA, Instagram e Facebook suggeriscono una pausa ogni 15 minuti; a febbraio arriva il limite di 2 ore. Fa parte di un accordo da 17,1 miliardi di dollari con gli Stati.",
+      "en": "In the US, break reminders every 15 minutes start now; a two-hour daily limit follows in February, under a $17.1bn settlement with the states.",
+      "fr": "Aux États-Unis, rappels de pause toutes les 15 minutes, puis limite de 2 heures en février, dans le cadre d’un accord de 17,1 milliards de dollars.",
+      "de": "In den USA gibt es Pausenhinweise alle 15 Minuten, ab Februar ein 2-Stunden-Limit – Teil eines 17,1-Milliarden-Vergleichs.",
+      "es": "En EE. UU. habrá avisos cada 15 minutos y en febrero un límite de 2 horas, dentro de un acuerdo de 17.100 millones de dólares."
      }
     },
     {
-     "url": "https://9to5mac.com/2026/12/15/mac-mini-made-in-the-us-shipping-customers/",
+     "url": "https://www.infomoney.com.br/mercados/dow-jones-futuro-avanca-com-anuncios-bilionarios-de-samsung-apple-e-anthropic/",
      "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
-     "src": "9to5Mac",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Apple começa a enviar Mac mini montado nos EUA",
-      "it": "Apple inizia a spedire i Mac mini assemblati negli USA",
-      "en": "Apple starts shipping US-assembled Mac minis",
-      "fr": "Apple expédie les premiers Mac mini assemblés aux États-Unis",
-      "de": "Apple liefert erste in den USA montierte Mac mini aus",
-      "es": "Apple empieza a enviar el Mac mini ensamblado en EE. UU."
+      "pt": "Samsung anuncia até US$ 133 bi em chips nos EUA",
+      "it": "Samsung: fino a 133 miliardi per i chip negli USA",
+      "en": "Samsung plans up to $133bn for US chipmaking",
+      "fr": "Samsung : jusqu’à 133 milliards pour les puces aux USA",
+      "de": "Samsung plant bis zu 133 Mrd. Dollar für US-Chips",
+      "es": "Samsung anuncia hasta 133.000 millones en chips en EE. UU."
      },
      "s": {
-      "pt": "As primeiras unidades saem da fábrica de Houston, no Texas. Por que importa: é um passo na estratégia de trazer produção para os Estados Unidos.",
-      "it": "Le prime unità escono dallo stabilimento di Houston, in Texas. Perché conta: è un passo nella strategia di riportare produzione negli Stati Uniti.",
-      "en": "The first units are leaving the Houston, Texas plant. Why it matters: it is a step in the push to bring production to the US.",
-      "fr": "Les premières unités sortent de l’usine de Houston, au Texas. Enjeu : une étape dans la relocalisation de la production aux États-Unis.",
-      "de": "Die ersten Geräte kommen aus dem Werk in Houston, Texas. Warum es zählt: ein Schritt, Produktion in die USA zu holen.",
-      "es": "Las primeras unidades salen de la planta de Houston, Texas. Por qué importa: es un paso para llevar producción a Estados Unidos."
+      "pt": "O plano, somado a outros acordos de IA, reacendeu o apetite por ações de tecnologia. A corrida pelos chips segue ditando o mercado.",
+      "it": "Il piano, insieme ad altri accordi sull’IA, ha riacceso l’interesse per i titoli tech. La corsa ai chip continua a guidare i mercati.",
+      "en": "Alongside other AI deals, the plan revived appetite for tech stocks. The chip race keeps driving markets.",
+      "fr": "Avec d’autres accords dans l’IA, ce plan relance l’appétit pour la tech.",
+      "de": "Zusammen mit weiteren KI-Deals beflügelt der Plan die Tech-Aktien.",
+      "es": "Junto a otros acuerdos de IA, el plan reaviva el interés por las tecnológicas."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira",
+     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
+     "src": "Agência Brasil",
+     "t": {
+      "pt": "Acervo da Biblioteca Nacional vai treinar IA brasileira",
+      "it": "La Biblioteca Nazionale addestrerà un’IA brasiliana",
+      "en": "National Library to help train a Brazilian AI",
+      "fr": "La Bibliothèque nationale va nourrir une IA brésilienne",
+      "de": "Nationalbibliothek soll brasilianische KI trainieren",
+      "es": "La Biblioteca Nacional entrenará una IA brasileña"
+     },
+     "s": {
+      "pt": "Mais de 3 milhões de documentos de livre acesso entrarão no projeto com a Abin e o LNCC. A aposta é soberania digital.",
+      "it": "Oltre 3 milioni di documenti liberi entrano nel progetto con l’agenzia Abin e il laboratorio LNCC. La scommessa è la sovranità digitale.",
+      "en": "Over 3 million open documents will feed the project with intelligence agency Abin and the LNCC lab, a bet on digital sovereignty.",
+      "fr": "Plus de 3 millions de documents libres alimenteront le projet, au nom de la souveraineté numérique.",
+      "de": "Über 3 Millionen frei zugängliche Dokumente fließen ein; Ziel ist digitale Souveränität.",
+      "es": "Más de 3 millones de documentos abiertos alimentarán el proyecto, en busca de soberanía digital."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.boston.com/real-estate/luxury-homes/2026/12/11/mark-wahlberg-florida-mansion-sale/",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/aracaju-lidera-valorizacao-imobiliaria-2026/",
      "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",
-     "src": "Boston.com",
+     "src": "Forbes Brasil",
      "t": {
-      "pt": "Mansão de US$ 59,5 milhões na Flórida é ligada a Mark Wahlberg",
-      "it": "Villa da 59,5 milioni di dollari in Florida: acquirente sarebbe Mark Wahlberg",
-      "en": "$59.5 million Florida mansion sale linked to Mark Wahlberg",
-      "fr": "Une villa à 59,5 millions de dollars en Floride liée à Mark Wahlberg",
-      "de": "59,5-Millionen-Dollar-Villa in Florida: Käufer soll Mark Wahlberg sein",
-      "es": "Mansión de 59,5 millones de dólares en Florida, vinculada a Mark Wahlberg"
+      "pt": "Aracaju lidera a valorização de imóveis no Brasil",
+      "it": "Aracaju guida la corsa dei prezzi immobiliari in Brasile",
+      "en": "Aracaju leads Brazil’s property price gains",
+      "fr": "Aracaju en tête de la hausse immobilière au Brésil",
+      "de": "Aracaju führt Brasiliens Immobilienboom an",
+      "es": "Aracaju lidera la revalorización inmobiliaria en Brasil"
      },
      "s": {
-      "pt": "Segundo a imprensa, o ator seria o comprador em Delray Beach, numa venda recorde para a região. Por que importa: o altíssimo padrão segue aquecido.",
-      "it": "Secondo la stampa l’attore sarebbe l’acquirente a Delray Beach, con una vendita record per la zona. Perché conta: l’altissima gamma resta calda.",
-      "en": "Reports say the actor is the buyer in Delray Beach, in a record sale for the area. Why it matters: the very top of the market stays hot.",
-      "fr": "Selon la presse, l’acteur serait l’acheteur à Delray Beach, une vente record pour le secteur. Enjeu : le très haut de gamme reste dynamique.",
-      "de": "Laut Berichten ist der Schauspieler der Käufer in Delray Beach – ein Rekord für die Gegend. Warum es zählt: Das Top-Segment bleibt stark.",
-      "es": "Según la prensa, el actor sería el comprador en Delray Beach, una venta récord en la zona. Por qué importa: el lujo más alto sigue fuerte."
+      "pt": "Alta de 13,35% no índice FipeZAP, a maior entre 56 cidades, com luxo na orla e compradores de fora. O litoral do Nordeste está no radar.",
+      "it": "+13,35% nell’indice FipeZAP, il massimo tra 56 città, con lusso sul lungomare e acquirenti da fuori. La costa del Nordest è nel mirino.",
+      "en": "Up 13.35% on the FipeZAP index, the most among 56 cities, with beachfront luxury and out-of-state buyers. The coastal Northeast is on the radar.",
+      "fr": "+13,35 % à l’indice FipeZAP, record sur 56 villes, porté par le luxe en bord de mer.",
+      "de": "+13,35 % im FipeZAP-Index, Spitze unter 56 Städten, mit Luxus am Strand.",
+      "es": "+13,35% en el índice FipeZAP, el mayor de 56 ciudades, con lujo frente al mar."
      }
     },
     {
-     "url": "https://www.correiobraziliense.com.br/cbradar/as-casas-de-2027-ganham-cores-acolhedoras-moveis-curvos-e-tecnologia-inteligente/",
+     "url": "https://elle.com.br/lifestyle/tendencias-de-cores-para-2027",
      "img": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=70",
-     "src": "Correio Braziliense",
+     "src": "ELLE",
      "t": {
-      "pt": "Casas de 2027: cores acolhedoras, móveis curvos e tecnologia",
-      "it": "Casa 2027: colori caldi, mobili curvi e tecnologia",
-      "en": "2027 homes: warm colours, curved furniture and smart tech",
-      "fr": "Maisons 2027 : couleurs chaudes, meubles arrondis et domotique",
-      "de": "Wohnen 2027: warme Farben, runde Möbel und smarte Technik",
-      "es": "Casas de 2027: colores cálidos, muebles curvos y tecnología"
+      "pt": "Azul-esverdeado dá o tom das casas em 2027",
+      "it": "Il verde-azzurro colora le case del 2027",
+      "en": "Blue-green sets the tone for homes in 2027",
+      "fr": "Le bleu-vert, couleur maison de 2027",
+      "de": "Blaugrün prägt die Wohnfarben 2027",
+      "es": "El azul verdoso marca las casas de 2027"
      },
      "s": {
-      "pt": "A decoração troca a frieza por aconchego e soluções inteligentes. Por que importa: ajuda quem planeja construir ou reformar no próximo ano.",
-      "it": "L’arredo abbandona le atmosfere fredde per calore e soluzioni intelligenti. Perché conta: utile a chi costruisce o ristruttura l’anno prossimo.",
-      "en": "Interiors are swapping coldness for warmth and smart solutions. Why it matters: useful for anyone building or renovating next year.",
-      "fr": "La déco délaisse la froideur pour la chaleur et les solutions intelligentes. Enjeu : utile à qui construit ou rénove l’an prochain.",
-      "de": "Die Einrichtung wird wärmer und intelligenter statt kühl. Warum es zählt: nützlich für alle, die nächstes Jahr bauen oder renovieren.",
-      "es": "La decoración cambia la frialdad por calidez y soluciones inteligentes. Por qué importa: útil para quien construya o reforme el próximo año."
+      "pt": "A Pantone escolheu o Aqua Splash, e marcas de tinta também apostam em tons que acolhem. A casa vira contrapeso à vida digital.",
+      "it": "Pantone ha scelto Aqua Splash e anche i marchi di vernici puntano su toni accoglienti. La casa diventa contrappeso alla vita digitale.",
+      "en": "Pantone picked Aqua Splash and paint brands also lean to soothing shades: home as a counterweight to digital life.",
+      "fr": "Pantone a choisi Aqua Splash ; les marques de peinture misent aussi sur des tons apaisants.",
+      "de": "Pantone wählt Aqua Splash; auch Farbhersteller setzen auf beruhigende Töne.",
+      "es": "Pantone eligió Aqua Splash y las marcas de pintura apuestan por tonos acogedores."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://variety.com/2026/film/awards/golden-globes-nominations-2027-1236963529/",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/16/dunesday-previsto-il-box-office-piu-ricco-della-storia-con-500_cb7d8d57-05d6-4e4c-8f56-2f137eea926b.html",
      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "Variety",
+     "src": "ANSA",
      "t": {
-      "pt": "Globo de Ouro 2027: A Odisseia lidera com nove indicações",
-      "it": "Golden Globe 2027: The Odyssey guida con nove candidature",
-      "en": "Golden Globes 2027: The Odyssey leads with nine nominations",
-      "fr": "Golden Globes 2027 : L’Odyssée en tête avec neuf nominations",
-      "de": "Golden Globes 2027: The Odyssey führt mit neun Nominierungen",
-      "es": "Globos de Oro 2027: La Odisea lidera con nueve nominaciones"
+      "pt": "“Dunesday” pode bater recorde de bilheteria",
+      "it": "“Dunesday”, atteso il weekend più ricco della storia",
+      "en": "“Dunesday” could set a box office record",
+      "fr": "« Dunesday » vers un record au box-office",
+      "de": "„Dunesday“ könnte Kassenrekord brechen",
+      "es": "“Dunesday” apunta a récord de taquilla"
      },
      "s": {
-      "pt": "Na TV, Beef lidera; a cerimônia é em 10 de janeiro. Por que importa: a lista dá a largada na temporada de premiações rumo ao Oscar.",
-      "it": "In TV guida Beef; la cerimonia è il 10 gennaio. Perché conta: le candidature aprono la stagione dei premi verso gli Oscar.",
-      "en": "Beef leads in TV; the ceremony is on 10 January. Why it matters: the list kicks off awards season on the road to the Oscars.",
-      "fr": "Côté séries, Beef domine ; cérémonie le 10 janvier. Enjeu : la liste lance la saison des prix jusqu’aux Oscars.",
-      "de": "Bei den Serien führt Beef; die Gala ist am 10. Januar. Warum es zählt: Die Liste eröffnet die Preissaison auf dem Weg zu den Oscars.",
-      "es": "En TV lidera Beef; la gala es el 10 de enero. Por qué importa: la lista abre la temporada de premios rumbo a los Óscar."
+      "pt": "“Vingadores: Doutor Destino” e “Duna: Parte Três” chegam juntos aos cinemas dos EUA no dia 18, com previsão de US$ 500 milhões.",
+      "it": "“Avengers: Doomsday” e “Dune - Parte Tre” escono insieme negli USA il 18, con previsioni di 500 milioni di dollari.",
+      "en": "“Avengers: Doomsday” and “Dune: Part Three” open together in the US on the 18th, with $500m forecast.",
+      "fr": "« Avengers : Doomsday » et « Dune : Partie 3 » sortent ensemble aux USA le 18, avec 500 millions de dollars attendus.",
+      "de": "„Avengers: Doomsday“ und „Dune: Teil Drei“ starten am 18. gemeinsam in den USA; erwartet werden 500 Mio. Dollar.",
+      "es": "“Avengers: Doomsday” y “Dune: Parte Tres” se estrenan juntos en EE. UU. el 18, con 500 millones previstos."
      }
     },
     {
-     "url": "https://en.ilsole24ore.com/art/figc-galliani-appointed-president-AJF9JalC",
+     "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-12/esqui-cross-country-ribera-e-ouro-e-aline-rocha-prata-na-finlandia",
      "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
-     "src": "Il Sole 24 Ore",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Galliani, aos 82 anos, é o novo presidente do futebol italiano",
-      "it": "Galliani, a 82 anni, è il nuovo presidente della Figc",
-      "en": "Galliani, 82, elected president of Italian football federation",
-      "fr": "Galliani, 82 ans, élu président de la fédération italienne de football",
-      "de": "Galliani (82) neuer Präsident des italienischen Fußballverbands",
-      "es": "Galliani, con 82 años, nuevo presidente del fútbol italiano"
+      "pt": "Brasil leva ouro e prata no esqui na Finlândia",
+      "it": "Sci di fondo: oro e argento al Brasile in Finlandia",
+      "en": "Brazil takes ski gold and silver in Finland",
+      "fr": "Ski de fond : or et argent pour le Brésil",
+      "de": "Skilanglauf: Gold und Silber für Brasilien",
+      "es": "Oro y plata para Brasil en esquí en Finlandia"
      },
      "s": {
-      "pt": "O ex-dirigente do Milan venceu Giovanni Malagò com 61,9% dos votos em 14/12. Por que importa: assume com a missão de tirar o futebol italiano da crise.",
-      "it": "L’ex dirigente del Milan ha battuto Giovanni Malagò con il 61,9% il 14/12. Perché conta: deve portare il calcio italiano fuori dalla crisi.",
-      "en": "The former Milan executive beat Giovanni Malagò with 61.9% on 14 Dec. Why it matters: his task is to lead Italian football out of crisis.",
-      "fr": "L’ancien dirigeant de l’AC Milan a battu Giovanni Malagò avec 61,9 % le 14/12. Enjeu : sortir le football italien de la crise.",
-      "de": "Der frühere Milan-Manager schlug Giovanni Malagò am 14.12. mit 61,9 %. Warum es zählt: Er soll Italiens Fußball aus der Krise führen.",
-      "es": "El exdirectivo del Milan venció a Giovanni Malagò con el 61,9% el 14/12. Por qué importa: debe sacar al fútbol italiano de la crisis."
+      "pt": "Cristian Ribera venceu e Aline Rocha foi segunda no sprint paralímpico da Copa do Mundo em Vuokatti. O país se firma nos esportes de inverno.",
+      "it": "Cristian Ribera vince e Aline Rocha è seconda nella sprint paralimpica di Coppa del Mondo a Vuokatti. Il Brasile si afferma sulla neve.",
+      "en": "Cristian Ribera won and Aline Rocha came second in the World Cup Para sprint in Vuokatti: Brazil is making its mark on snow.",
+      "fr": "Cristian Ribera s’impose et Aline Rocha finit deuxième du sprint paralympique à Vuokatti.",
+      "de": "Cristian Ribera gewann, Aline Rocha wurde Zweite im Para-Sprint in Vuokatti.",
+      "es": "Cristian Ribera ganó y Aline Rocha fue segunda en el sprint paralímpico de Vuokatti."
      }
     }
    ]
