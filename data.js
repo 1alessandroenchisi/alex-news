@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "22/12/2026",
+ "date": "23/12/2026",
  "quote": {
-  "pt": "“Não é porque as coisas são difíceis que não ousamos; é porque não ousamos que elas são difíceis.” — Sêneca",
-  "it": "“Non è perché le cose sono difficili che non osiamo; è perché non osiamo che sono difficili.” — Seneca",
-  "en": "“It is not because things are difficult that we do not dare; it is because we do not dare that they are difficult.” — Seneca",
-  "fr": "« Ce n’est pas parce que les choses sont difficiles que nous n’osons pas ; c’est parce que nous n’osons pas qu’elles sont difficiles. » — Sénèque",
-  "de": "„Nicht weil die Dinge schwierig sind, wagen wir sie nicht; weil wir sie nicht wagen, sind sie schwierig.“ — Seneca",
-  "es": "“No es porque las cosas sean difíciles que no nos atrevemos; es porque no nos atrevemos que son difíciles.” — Séneca"
+  "pt": "“Uma jornada de mil milhas começa com um único passo.” — Lao Tsé",
+  "it": "“Un viaggio di mille miglia comincia con un singolo passo.” — Lao Tzu",
+  "en": "“A journey of a thousand miles begins with a single step.” — Lao Tzu",
+  "fr": "« Un voyage de mille lieues commence par un premier pas. » — Lao Tseu",
+  "de": "„Eine Reise von tausend Meilen beginnt mit einem einzigen Schritt.“ — Laotse",
+  "es": "“Un viaje de mil millas comienza con un solo paso.” — Lao Tsé"
  },
  "hero": {
-  "url": "https://olhardigital.com.br/2026/12/21/ciencia-e-espaco/foguete-da-spacex-e-visto-nos-ceus-do-brasil-durante-missao-da-starship-veja-as-imagens/",
-  "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1200&q=75",
-  "src": "Olhar Digital",
+  "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/kiev-raid-russo-su-ponte-nord-330mila-senza-elettricita_5a21a225-515f-4e5d-a152-4930741e107c.html",
+  "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=1200&q=75",
+  "src": "ANSA",
   "t": {
-   "pt": "Starship cruza o céu do Nordeste, inclusive do RN, no 16º voo de teste",
-   "it": "La Starship attraversa il cielo del Nordest, anche del Rio Grande do Norte, nel 16º volo di prova",
-   "en": "Starship streaks across Brazil’s Northeast sky, including Rio Grande do Norte, on its 16th test flight",
-   "fr": "Starship traverse le ciel du Nordeste brésilien, dont le Rio Grande do Norte, lors de son 16e vol d’essai",
-   "de": "Starship zieht beim 16. Testflug über den Himmel des brasilianischen Nordostens, auch über Rio Grande do Norte",
-   "es": "La Starship cruza el cielo del Nordeste brasileño, incluido Rio Grande do Norte, en su 16º vuelo de prueba"
+   "pt": "Raid russo atinge Kiev na véspera da trégua de Natal; 330 mil ficam sem luz",
+   "it": "Raid russo su Kiev alla vigilia della tregua di Natale: 330mila senza elettricità",
+   "en": "Russian strike hits Kyiv on the eve of the Christmas truce; 330,000 lose power",
+   "fr": "Frappe russe sur Kiev à la veille de la trêve de Noël : 330 000 foyers sans électricité",
+   "de": "Russischer Angriff auf Kiew am Vorabend der Weihnachtsruhe: 330.000 ohne Strom",
+   "es": "Ataque ruso a Kiev en vísperas de la tregua de Navidad: 330.000 sin electricidad"
   },
   "s": {
-   "pt": "Na noite de segunda (21), moradores de PB, CE, PI, PE, RN e SE viram a passagem do foguete da SpaceX, lançado às 18h12 (Brasília). O propulsor Super Heavy foi capturado pela torre cerca de 6,5 minutos após a decolagem e a nave liberou 24 satélites Starlink V3. Importa porque, se a nave também for recuperada, será a primeira vez que os dois estágios voltam no mesmo voo.",
-   "it": "Lunedì sera (21) abitanti di PB, CE, PI, PE, RN e SE hanno visto passare il razzo di SpaceX, lanciato alle 18:12 (Brasília). Il booster Super Heavy è stato catturato dalla torre circa 6,5 minuti dopo il decollo e la nave ha rilasciato 24 satelliti Starlink V3. Conta perché, se anche la nave verrà recuperata, per la prima volta i due stadi rientreranno nello stesso volo.",
-   "en": "On Monday night (21) residents of PB, CE, PI, PE, RN and SE watched the SpaceX rocket pass overhead after its 6:12 pm (Brasília) launch. The Super Heavy booster was caught by the tower about 6.5 minutes after liftoff and the ship released 24 Starlink V3 satellites. It matters because, if the ship is also recovered, both stages will return on the same flight for the first time.",
-   "fr": "Lundi soir (21), des habitants de PB, CE, PI, PE, RN et SE ont vu passer la fusée de SpaceX, lancée à 18 h 12 (Brasília). Le booster Super Heavy a été capturé par la tour environ 6,5 minutes après le décollage et le vaisseau a déployé 24 satellites Starlink V3. Enjeu : si le vaisseau est lui aussi récupéré, ce sera la première fois que les deux étages reviennent sur un même vol.",
-   "de": "Am Montagabend (21) sahen Anwohner in PB, CE, PI, PE, RN und SE die SpaceX-Rakete vorbeiziehen, gestartet um 18:12 Uhr (Brasília). Der Super-Heavy-Booster wurde rund 6,5 Minuten nach dem Start vom Turm gefangen, das Raumschiff setzte 24 Starlink-V3-Satelliten aus. Das zählt, weil erstmals beide Stufen im selben Flug zurückkehren würden, falls auch das Schiff geborgen wird.",
-   "es": "En la noche del lunes (21), habitantes de PB, CE, PI, PE, RN y SE vieron pasar el cohete de SpaceX, lanzado a las 18:12 (Brasilia). El propulsor Super Heavy fue capturado por la torre unos 6,5 minutos después del despegue y la nave liberó 24 satélites Starlink V3. Importa porque, si la nave también se recupera, será la primera vez que las dos etapas regresan en el mismo vuelo."
+   "pt": "Na manhã de 23/12, mísseis balísticos russos atingiram a Ponte Norte de Kiev (4 feridos) e cerca de 330 mil pessoas ficaram sem eletricidade; a imprensa ucraniana fala em ao menos 2 mortos e 18 feridos no ataque maciço da noite. A primeira trégua de Natal, anunciada por Moscou, vai das 00h01 de 24/12 às 00h01 de 26/12, e a Rússia diz ter derrubado 852 drones ucranianos nesta madrugada. Importa porque a pausa nasceu de um telefonema entre Trump e Putin e já começa sob teste.",
+   "it": "La mattina del 23/12 missili balistici russi hanno colpito il Ponte Nord di Kiev (4 feriti) e circa 330mila persone sono rimaste senza elettricità; i media ucraini parlano di almeno 2 morti e 18 feriti nel massiccio attacco notturno. La prima tregua di Natale annunciata da Mosca va dalle 00:01 del 24/12 alle 00:01 del 26/12, e la Russia dice di aver abbattuto 852 droni ucraini stanotte. Conta perché la pausa è nata da una telefonata tra Trump e Putin e parte già sotto stress.",
+   "en": "On the morning of 23/12 Russian ballistic missiles hit Kyiv’s North Bridge (4 injured) and about 330,000 people lost electricity; Ukrainian media report at least 2 dead and 18 injured in the massive overnight attack. The first Christmas truce announced by Moscow runs from 00:01 on 24/12 to 00:01 on 26/12, and Russia says it shot down 852 Ukrainian drones overnight. It matters because the pause grew out of a Trump–Putin phone call and starts under strain.",
+   "fr": "Au matin du 23/12, des missiles balistiques russes ont frappé le pont Nord de Kiev (4 blessés) et environ 330 000 personnes ont perdu l’électricité ; les médias ukrainiens font état d’au moins 2 morts et 18 blessés lors de l’attaque massive de la nuit. La première trêve de Noël annoncée par Moscou court de 00 h 01 le 24/12 à 00 h 01 le 26/12, et la Russie affirme avoir abattu 852 drones ukrainiens cette nuit. Enjeu : cette pause est née d’un appel Trump–Poutine et démarre sous tension.",
+   "de": "Am Morgen des 23.12. trafen russische ballistische Raketen die Nordbrücke von Kiew (4 Verletzte), rund 330.000 Menschen waren ohne Strom; ukrainische Medien melden mindestens 2 Tote und 18 Verletzte beim massiven nächtlichen Angriff. Die von Moskau angekündigte erste Weihnachtsruhe gilt von 00:01 Uhr am 24.12. bis 00:01 Uhr am 26.12., und Russland will in der Nacht 852 ukrainische Drohnen abgeschossen haben. Das zählt, weil die Pause aus einem Telefonat von Trump und Putin entstand und schon unter Spannung beginnt.",
+   "es": "En la mañana del 23/12, misiles balísticos rusos alcanzaron el puente Norte de Kiev (4 heridos) y unas 330.000 personas se quedaron sin electricidad; los medios ucranianos hablan de al menos 2 muertos y 18 heridos en el ataque masivo de la noche. La primera tregua de Navidad anunciada por Moscú va de las 00:01 del 24/12 a las 00:01 del 26/12, y Rusia dice haber derribado 852 drones ucranianos esta madrugada. Importa porque la pausa nació de una llamada entre Trump y Putin y empieza ya bajo presión."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+     "url": "https://www.campograndenews.com.br/economia/dolar-recua-a-r-5-65-em-pregao-marcado-pela-cautela-antes-do-natal",
+     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
+     "src": "Campo Grande News",
+     "t": {
+      "pt": "Dólar recua a R$ 5,65 e Ibovespa cai 0,86% antes do Natal",
+      "it": "Dollaro a 5,65 R$ e Ibovespa -0,86% prima di Natale",
+      "en": "Dollar slips to R$ 5.65 and Ibovespa falls 0.86% before Christmas",
+      "fr": "Le dollar recule à 5,65 R$ et l’Ibovespa perd 0,86 % avant Noël",
+      "de": "Dollar sinkt auf 5,65 R$, Ibovespa verliert vor Weihnachten 0,86 %",
+      "es": "El dólar baja a R$ 5,65 y el Ibovespa cae 0,86 % antes de Navidad"
+     },
+     "s": {
+      "pt": "Na terça (22), o dólar comercial fechou perto de R$ 5,65, em leve queda, e o Ibovespa recuou 0,86%, para cerca de 165,9 mil pontos, interrompendo quatro altas seguidas. Pesaram Vale, Bradesco e Itaú, a cautela fiscal e a liquidez baixa da semana de Natal. Importa porque o mês segue no vermelho e o IPCA-15 de hoje (23) pode mexer com as apostas de juros.",
+      "it": "Martedì (22) il dollaro commerciale ha chiuso intorno a 5,65 R$, in lieve calo, e l’Ibovespa ha perso lo 0,86% a circa 165,9 mila punti, interrompendo quattro rialzi consecutivi. Hanno pesato Vale, Bradesco e Itaú, la cautela fiscale e la bassa liquidità della settimana di Natale. Conta perché il mese resta in rosso e l’IPCA-15 di oggi (23) può spostare le scommesse sui tassi.",
+      "en": "On Tuesday (22) the commercial dollar closed near R$ 5.65, slightly lower, and the Ibovespa fell 0.86% to about 165,900 points, ending four straight gains. Vale, Bradesco and Itaú weighed, along with fiscal caution and thin Christmas-week liquidity. It matters because the month is still in the red and today’s (23) IPCA-15 could shift interest-rate bets.",
+      "fr": "Mardi (22), le dollar commercial a clôturé près de 5,65 R$, en léger recul, et l’Ibovespa a cédé 0,86 % à environ 165 900 points, mettant fin à quatre hausses d’affilée. Vale, Bradesco et Itaú ont pesé, de même que la prudence budgétaire et la faible liquidité de la semaine de Noël. Enjeu : le mois reste dans le rouge et l’IPCA-15 d’aujourd’hui (23) peut bousculer les paris sur les taux.",
+      "de": "Am Dienstag (22) schloss der Handelsdollar nahe 5,65 R$, leicht im Minus, und der Ibovespa verlor 0,86 % auf rund 165.900 Punkte – das beendete vier Gewinntage in Folge. Belastet haben Vale, Bradesco und Itaú, fiskalische Vorsicht und die dünne Weihnachtsliquidität. Das zählt, weil der Monat im Minus bleibt und der heutige (23.) IPCA-15 die Zinswetten verschieben kann.",
+      "es": "El martes (22) el dólar comercial cerró cerca de R$ 5,65, en ligera baja, y el Ibovespa cayó 0,86 % hasta unos 165.900 puntos, cortando cuatro alzas seguidas. Pesaron Vale, Bradesco e Itaú, la cautela fiscal y la poca liquidez de la semana de Navidad. Importa porque el mes sigue en rojo y el IPCA-15 de hoy (23) puede mover las apuestas de tasas."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bc-comunica-exposicao-de-dados-de-471-mil-chaves-pix",
+     "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
+     "src": "Agência Brasil",
+     "t": {
+      "pt": "BC comunica exposição de dados de 471 mil chaves Pix",
+      "it": "La Banca Centrale segnala l’esposizione dei dati di 471 mila chiavi Pix",
+      "en": "Central Bank reports exposure of data from 471,000 Pix keys",
+      "fr": "La Banque centrale signale l’exposition des données de 471 000 clés Pix",
+      "de": "Zentralbank meldet Offenlegung von Daten zu 471.000 Pix-Schlüsseln",
+      "es": "El Banco Central comunica la exposición de datos de 471.000 claves Pix"
+     },
+     "s": {
+      "pt": "O Banco Central informou na terça (22) que dados de 471.843 chaves Pix de clientes da Neon Pagamentos ficaram expostos entre 1º/8 e 27/11: nome, CPF, instituição, agência, conta e a própria chave, mas não saldos, senhas nem extratos. É o 7º incidente do tipo em 2026. Importa porque o BC vai investigar o caso; a Neon, que tem 27 milhões de clientes, nega perda de dados.",
+      "it": "Martedì (22) la Banca Centrale ha comunicato che i dati di 471.843 chiavi Pix di clienti di Neon Pagamentos sono rimasti esposti tra l’1/8 e il 27/11: nome, CPF, istituto, agenzia, conto e la chiave stessa, ma non saldi, password né estratti. È il 7º incidente del genere nel 2026. Conta perché la BC indagherà; Neon, con 27 milioni di clienti, nega la perdita di dati.",
+      "en": "The Central Bank said on Tuesday (22) that data from 471,843 Pix keys of Neon Pagamentos customers were exposed between 1 Aug and 27 Nov: name, CPF, institution, branch, account and the key itself, but not balances, passwords or statements. It is the 7th incident of its kind in 2026. It matters because the bank will investigate; Neon, with 27 million customers, denies any data loss.",
+      "fr": "La Banque centrale a indiqué mardi (22) que les données de 471 843 clés Pix de clients de Neon Pagamentos ont été exposées entre le 1er août et le 27 novembre : nom, CPF, établissement, agence, compte et la clé elle-même, mais ni soldes, ni mots de passe, ni relevés. C’est le 7e incident de ce type en 2026. Enjeu : la BC va enquêter ; Neon, 27 millions de clients, nie toute perte de données.",
+      "de": "Die Zentralbank teilte am Dienstag (22) mit, dass Daten von 471.843 Pix-Schlüsseln von Neon-Pagamentos-Kunden zwischen dem 1.8. und 27.11. offenlagen: Name, CPF, Institut, Filiale, Konto und der Schlüssel selbst, nicht aber Kontostände, Passwörter oder Auszüge. Es ist der 7. Vorfall dieser Art 2026. Das zählt, weil die Zentralbank ermitteln wird; Neon mit 27 Millionen Kunden bestreitet einen Datenverlust.",
+      "es": "El Banco Central informó el martes (22) que datos de 471.843 claves Pix de clientes de Neon Pagamentos quedaron expuestos entre el 1º/8 y el 27/11: nombre, CPF, institución, agencia, cuenta y la propia clave, pero no saldos, contraseñas ni extractos. Es el 7º incidente de este tipo en 2026. Importa porque el BC investigará; Neon, con 27 millones de clientes, niega pérdida de datos."
+     }
+    },
+    {
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
      "src": "Agência Brasil",
      "t": {
-      "pt": "STF aprova súmula vinculante contra as “pautas-bomba”",
-      "it": "STF approva una súmula vincolante contro le “pautas-bomba”",
-      "en": "Supreme Court approves binding rule against fiscal “bomb” bills",
-      "fr": "Le STF adopte une règle contraignante contre les « pautas-bomba »",
-      "de": "STF beschließt bindende Regel gegen fiskalische „Bombenvorlagen“",
-      "es": "El STF aprueba una súmula vinculante contra las “pautas-bomba”"
+      "pt": "Focus eleva inflação de 2027 para 5,38% e vê Selic de 12,75% no fim do ano",
+      "it": "Il Focus alza l’inflazione 2027 al 5,38% e vede la Selic al 12,75% a fine anno",
+      "en": "Focus raises 2027 inflation to 5.38% and sees Selic at 12.75% by year-end",
+      "fr": "Focus relève l’inflation 2027 à 5,38 % et voit la Selic à 12,75 % fin d’année",
+      "de": "Focus hebt Inflation 2027 auf 5,38 % an und sieht Selic Ende 2027 bei 12,75 %",
+      "es": "Focus eleva la inflación de 2027 a 5,38 % y ve la Selic en 12,75 % a fin de año"
      },
      "s": {
-      "pt": "Por unanimidade, o Supremo aprovou súmula que barra propostas que aumentam gastos ou benefícios fiscais sem apresentar o impacto nas contas públicas ou compensações. Vale para União, estados e municípios. Importa porque freia projetos que pressionam o orçamento sem indicar quem paga a conta.",
-      "it": "All’unanimità il Supremo ha approvato una súmula che blocca le proposte che aumentano spese o benefici fiscali senza indicarne l’impatto sui conti pubblici o le compensazioni. Vale per Unione, stati e comuni. Conta perché frena i progetti che gravano sul bilancio senza dire chi paga.",
-      "en": "The Supreme Court unanimously approved a binding rule blocking proposals that raise spending or tax benefits without showing the impact on public accounts or offsets. It applies to the federal government, states and municipalities. It matters because it curbs bills that strain the budget without saying who pays.",
-      "fr": "À l’unanimité, la Cour suprême a adopté une règle contraignante qui bloque les propositions augmentant dépenses ou avantages fiscaux sans en présenter l’impact sur les comptes publics ni de compensation. Elle vaut pour l’Union, les États et les communes. Enjeu : freiner les projets qui pèsent sur le budget sans dire qui paie.",
-      "de": "Einstimmig hat das Oberste Gericht eine bindende Regel beschlossen, die Vorhaben stoppt, die Ausgaben oder Steuervorteile erhöhen, ohne Auswirkungen auf die Staatsfinanzen oder Ausgleich zu nennen. Sie gilt für Bund, Staaten und Gemeinden. Das zählt, weil sie Vorlagen bremst, die den Haushalt belasten, ohne zu sagen, wer zahlt.",
-      "es": "Por unanimidad, el Supremo aprobó una súmula que frena propuestas que aumentan gastos o beneficios fiscales sin presentar el impacto en las cuentas públicas ni compensaciones. Vale para la Unión, los estados y los municipios. Importa porque frena proyectos que presionan el presupuesto sin decir quién paga."
-     }
-    },
-    {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/turistas-estrangeiros-gastam-recorde-de-r-555-bi-no-brasil-em-2026",
-     "img": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600&q=70",
-     "src": "Agência Brasil",
-     "t": {
-      "pt": "Turistas estrangeiros gastam recorde de R$ 55,5 bi no Brasil",
-      "it": "Turisti stranieri spendono un record di 55,5 mld di R$ in Brasile",
-      "en": "Foreign tourists spend a record R$ 55.5 bn in Brazil",
-      "fr": "Les touristes étrangers dépensent un record de 55,5 Md R$ au Brésil",
-      "de": "Ausländische Touristen geben Rekord von 55,5 Mrd. R$ in Brasilien aus",
-      "es": "Turistas extranjeros gastan un récord de R$ 55,5 mil millones en Brasil"
-     },
-     "s": {
-      "pt": "De janeiro a novembro, o gasto de turistas internacionais somou R$ 55,5 bilhões (US$ 10,1 bi), alta de 7,88% sobre o mesmo período de 2025, segundo o Ministério do Turismo. O país já superou, com um ano de antecedência, a meta de divisas para 2027. Importa porque confirma o turismo como motor de renda e emprego, inclusive no Nordeste.",
-      "it": "Da gennaio a novembre la spesa dei turisti internazionali ha raggiunto 55,5 miliardi di R$ (10,1 mld di US$), +7,88% sullo stesso periodo del 2025, secondo il Ministero del Turismo. Il Paese ha già superato, con un anno d’anticipo, l’obiettivo di valuta estera per il 2027. Conta perché conferma il turismo come motore di reddito e lavoro.",
-      "en": "From January to November, international tourists spent R$ 55.5 billion (US$ 10.1 bn), up 7.88% on the same period of 2025, according to the Tourism Ministry. Brazil has already beaten its 2027 foreign-exchange target a year early. It matters because it confirms tourism as an engine of income and jobs.",
-      "fr": "De janvier à novembre, les dépenses des touristes internationaux ont atteint 55,5 milliards de R$ (10,1 Md USD), soit +7,88 % sur un an, selon le ministère du Tourisme. Le pays a déjà dépassé, avec un an d’avance, son objectif de devises pour 2027. Enjeu : le tourisme confirme son rôle de moteur de revenus et d’emplois.",
-      "de": "Von Januar bis November gaben internationale Touristen 55,5 Mrd. R$ (10,1 Mrd. US$) aus, 7,88 % mehr als im Vorjahreszeitraum, so das Tourismusministerium. Brasilien hat sein Devisenziel für 2027 damit ein Jahr früher übertroffen. Das zählt, weil der Tourismus damit als Motor für Einkommen und Jobs bestätigt wird.",
-      "es": "De enero a noviembre, el gasto de turistas internacionales sumó R$ 55,5 mil millones (US$ 10.100 millones), un 7,88% más que en el mismo periodo de 2025, según el Ministerio de Turismo. El país ya superó, con un año de antelación, la meta de divisas para 2027. Importa porque confirma al turismo como motor de renta y empleo."
-     }
-    },
-    {
-     "url": "https://www.infomoney.com.br/mercados/so-4-acoes-da-bolsa-superaram-o-cdi-em-todos-os-anos-do-governo-lula-3-veja-quais/",
-     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
-     "src": "InfoMoney",
-     "t": {
-      "pt": "Só 4 ações da Bolsa bateram o CDI em todos os anos do governo Lula 3",
-      "it": "Solo 4 azioni della Borsa hanno battuto il CDI ogni anno del governo Lula 3",
-      "en": "Only 4 stocks beat the CDI every year of Lula’s third term",
-      "fr": "Seules 4 actions ont battu le CDI chaque année du 3e mandat de Lula",
-      "de": "Nur 4 Aktien schlugen in jedem Jahr von Lulas dritter Amtszeit den CDI",
-      "es": "Solo 4 acciones de la Bolsa superaron el CDI cada año del gobierno Lula 3"
-     },
-     "s": {
-      "pt": "Levantamento da Elos Ayta aponta que, de 210 ativos analisados, apenas Aura, Embraer, Copasa e Caixa Seguridade superaram o CDI em todos os anos desde 2023. Eles subiram entre 210% e 1.454%, contra 62,74% do CDI até 18/12. Importa porque mostra como poucas empresas venceram os juros altos.",
-      "it": "Un’analisi di Elos Ayta indica che, su 210 titoli esaminati, solo Aura, Embraer, Copasa e Caixa Seguridade hanno battuto il CDI in ogni anno dal 2023. Sono saliti tra il 210% e il 1.454%, contro il 62,74% del CDI fino al 18/12. Conta perché mostra quanto poche aziende abbiano battuto i tassi alti.",
-      "en": "A study by Elos Ayta finds that, of 210 assets analyzed, only Aura, Embraer, Copasa and Caixa Seguridade beat the CDI in every year since 2023. They rose between 210% and 1,454%, against the CDI’s 62.74% through Dec. 18. It matters because it shows how few companies beat high interest rates.",
-      "fr": "Selon Elos Ayta, sur 210 actifs analysés, seuls Aura, Embraer, Copasa et Caixa Seguridade ont battu le CDI chaque année depuis 2023. Ils ont gagné entre 210 % et 1 454 %, contre 62,74 % pour le CDI au 18/12. Enjeu : très peu d’entreprises ont su battre les taux élevés.",
-      "de": "Laut Elos Ayta schlugen von 210 untersuchten Werten nur Aura, Embraer, Copasa und Caixa Seguridade seit 2023 jedes Jahr den CDI. Sie legten zwischen 210 % und 1.454 % zu, der CDI 62,74 % (bis 18.12.). Das zählt, weil nur wenige Unternehmen die hohen Zinsen schlagen konnten.",
-      "es": "Un estudio de Elos Ayta indica que, de 210 activos analizados, solo Aura, Embraer, Copasa y Caixa Seguridade superaron el CDI cada año desde 2023. Subieron entre 210% y 1.454%, frente al 62,74% del CDI hasta el 18/12. Importa porque muestra cuán pocas empresas vencieron a las tasas altas."
+      "pt": "O boletim Focus de segunda (21) manteve o IPCA de 2026 em 5,20% e subiu o de 2027 de 5,32% para 5,38%, ambos acima do teto da meta (4,5%). A Selic está em 13,75% e a aposta para o fim de 2027 caiu de 13% para 12,75%. Importa porque o mercado vê os juros caindo, mas devagar, com a inflação ainda teimosa.",
+      "it": "Il bollettino Focus di lunedì (21) ha lasciato l’IPCA 2026 al 5,20% e alzato quello 2027 dal 5,32% al 5,38%, entrambi sopra il tetto dell’obiettivo (4,5%). La Selic è al 13,75% e la stima per fine 2027 è scesa dal 13% al 12,75%. Conta perché il mercato vede tassi in calo, ma lento, con un’inflazione ancora ostinata.",
+      "en": "Monday’s (21) Focus survey kept 2026 IPCA at 5.20% and raised 2027 from 5.32% to 5.38%, both above the 4.5% target ceiling. The Selic stands at 13.75% and the end-2027 forecast fell from 13% to 12.75%. It matters because the market expects rates to fall, but slowly, with inflation still stubborn.",
+      "fr": "Le bulletin Focus de lundi (21) a maintenu l’IPCA 2026 à 5,20 % et relevé celui de 2027 de 5,32 % à 5,38 %, tous deux au-dessus du plafond de la cible (4,5 %). La Selic est à 13,75 % et la prévision pour fin 2027 est passée de 13 % à 12,75 %. Enjeu : le marché voit les taux baisser, mais lentement, avec une inflation encore tenace.",
+      "de": "Der Focus-Bericht vom Montag (21) beließ den IPCA 2026 bei 5,20 % und hob den für 2027 von 5,32 % auf 5,38 % an, beide über der Zielobergrenze (4,5 %). Die Selic liegt bei 13,75 %, die Prognose für Ende 2027 sank von 13 % auf 12,75 %. Das zählt, weil der Markt sinkende, aber nur langsam fallende Zinsen erwartet – bei zäher Inflation.",
+      "es": "El boletín Focus del lunes (21) mantuvo el IPCA de 2026 en 5,20 % y subió el de 2027 de 5,32 % a 5,38 %, ambos sobre el techo de la meta (4,5 %). La Selic está en 13,75 % y la previsión para fines de 2027 bajó de 13 % a 12,75 %. Importa porque el mercado ve tasas a la baja, pero despacio, con una inflación aún terca."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agorarn.com.br/cultura/reveillon-2027-rn-festas-quatro-cidades/",
+     "url": "https://www.otempo.com.br/turismo/2026/12/22/sao-miguel-do-gostoso-o-que-fazer-praias-e-dicas-para-conhecer-o-destino-no-rn",
+     "img": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600&q=70",
+     "src": "O Tempo",
+     "t": {
+      "pt": "São Miguel do Gostoso: guia mostra o que fazer no destino do litoral potiguar",
+      "it": "São Miguel do Gostoso: una guida racconta cosa fare nella meta del litorale potiguar",
+      "en": "São Miguel do Gostoso: guide shows what to do at the Rio Grande do Norte coast hotspot",
+      "fr": "São Miguel do Gostoso : un guide dit quoi faire sur cette destination du littoral potiguar",
+      "de": "São Miguel do Gostoso: Reiseführer zeigt, was man an der Küste von Rio Grande do Norte tun kann",
+      "es": "São Miguel do Gostoso: una guía muestra qué hacer en el destino del litoral potiguar"
+     },
+     "s": {
+      "pt": "Publicado na terça (22), o guia do jornal O Tempo apresenta São Miguel do Gostoso: ex-vilarejo de pescadores a cerca de 100 km de Natal, com pouco mais de 10 mil habitantes, que virou um dos destinos mais charmosos do Nordeste desde que o turismo começou, por volta do ano 2000. Os ventos fortes e constantes atraem praticantes de surfe e windsurfe. Importa porque coloca o destino na vitrine nacional na largada da alta temporada.",
+      "it": "Pubblicata martedì (22), la guida del giornale O Tempo presenta São Miguel do Gostoso: ex villaggio di pescatori a circa 100 km da Natal, con poco più di 10mila abitanti, diventato una delle mete più affascinanti del Nordest da quando il turismo è iniziato, intorno al 2000. I venti forti e costanti attirano praticanti di surf e windsurf. Conta perché porta la destinazione sulla vetrina nazionale all’inizio dell’alta stagione.",
+      "en": "Published on Tuesday (22), O Tempo’s guide profiles São Miguel do Gostoso: a former fishing village about 100 km from Natal, with just over 10,000 residents, that became one of the Northeast’s most charming destinations after tourism began around 2000. Strong, steady winds draw surfers and windsurfers. It matters because it puts the destination in the national spotlight at the start of high season.",
+      "fr": "Publié mardi (22), le guide du journal O Tempo présente São Miguel do Gostoso : ancien village de pêcheurs à environ 100 km de Natal, un peu plus de 10 000 habitants, devenu l’une des destinations les plus charmantes du Nordeste depuis le début du tourisme vers 2000. Des vents forts et constants attirent surfeurs et véliplanchistes. Enjeu : la destination passe sous les projecteurs nationaux à l’ouverture de la haute saison.",
+      "de": "Der am Dienstag (22) erschienene Führer der Zeitung O Tempo stellt São Miguel do Gostoso vor: ein ehemaliges Fischerdorf rund 100 km von Natal, mit gut 10.000 Einwohnern, das seit dem Beginn des Tourismus um das Jahr 2000 zu einem der charmantesten Ziele des Nordostens wurde. Starke, beständige Winde ziehen Surfer und Windsurfer an. Das zählt, weil es das Ziel zum Start der Hochsaison ins nationale Rampenlicht rückt.",
+      "es": "Publicada el martes (22), la guía del diario O Tempo presenta São Miguel do Gostoso: antiguo pueblo de pescadores a unos 100 km de Natal, con poco más de 10.000 habitantes, que se volvió uno de los destinos más encantadores del Nordeste desde que empezó el turismo, hacia el año 2000. Los vientos fuertes y constantes atraen a surfistas y windsurfistas. Importa porque pone el destino en la vitrina nacional al comenzar la temporada alta."
+     }
+    },
+    {
+     "url": "https://www.tenhomaisdiscosqueamigos.com/2026/12/22/reveillon-opcao-nordeste-pipa/",
+     "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
+     "src": "Tenho Mais Discos Que Amigos",
+     "t": {
+      "pt": "Let’s Pipa completa 10 anos com Réveillon de uma semana, de 27/12 a 2/1",
+      "it": "Let’s Pipa compie 10 anni con un Capodanno di una settimana, dal 27/12 al 2/1",
+      "en": "Let’s Pipa turns 10 with a week-long New Year’s party, 27 Dec to 2 Jan",
+      "fr": "Let’s Pipa fête ses 10 ans avec une semaine de Réveillon, du 27/12 au 2/1",
+      "de": "Let’s Pipa wird 10 und feiert Silvester eine Woche lang, vom 27.12. bis 2.1.",
+      "es": "Let’s Pipa cumple 10 años con un Réveillon de una semana, del 27/12 al 2/1"
+     },
+     "s": {
+      "pt": "O festival ocupa a Praia de Pipa (Tibau do Sul) de 27/12 a 2/1, com cinco noites open bar para 4 mil pessoas por noite, seis dias de beach club, dois boat days e Arena Wellness. Entre as atrações citadas estão Nattan, Zé Vaqueiro, Cat Dealers e Furacão 2000. Importa porque é um dos grandes polos da virada no RN; as datas das festas variam entre as listagens, então vale conferir na bilheteria.",
+      "it": "Il festival occupa la spiaggia di Pipa (Tibau do Sul) dal 27/12 al 2/1, con cinque notti open bar per 4mila persone a sera, sei giorni di beach club, due boat day e Arena Wellness. Tra gli artisti citati Nattan, Zé Vaqueiro, Cat Dealers e Furacão 2000. Conta perché è uno dei grandi poli del Capodanno nel RN; le date delle feste variano tra le liste, meglio verificare alla biglietteria.",
+      "en": "The festival takes over Pipa Beach (Tibau do Sul) from 27 Dec to 2 Jan, with five open-bar nights for 4,000 people each, six beach-club days, two boat days and a Wellness Arena. Acts mentioned include Nattan, Zé Vaqueiro, Cat Dealers and Furacão 2000. It matters because it is one of the big New Year hubs in RN; party dates vary between listings, so check with the box office.",
+      "fr": "Le festival investit la plage de Pipa (Tibau do Sul) du 27/12 au 2/1, avec cinq soirées open bar pour 4 000 personnes chacune, six jours de beach club, deux boat days et une Arena Wellness. Parmi les artistes cités : Nattan, Zé Vaqueiro, Cat Dealers et Furacão 2000. Enjeu : c’est l’un des grands pôles du Nouvel An dans le RN ; les dates des soirées varient selon les listes, mieux vaut vérifier à la billetterie.",
+      "de": "Das Festival belegt den Strand von Pipa (Tibau do Sul) vom 27.12. bis 2.1., mit fünf Open-Bar-Nächten für je 4.000 Personen, sechs Beach-Club-Tagen, zwei Boat Days und einer Wellness-Arena. Genannte Acts: Nattan, Zé Vaqueiro, Cat Dealers und Furacão 2000. Das zählt, weil es einer der großen Silvester-Hotspots in RN ist; die Partydaten variieren je nach Liste, daher an der Kasse prüfen.",
+      "es": "El festival toma la playa de Pipa (Tibau do Sul) del 27/12 al 2/1, con cinco noches open bar para 4.000 personas cada una, seis días de beach club, dos boat days y Arena Wellness. Entre los artistas citados: Nattan, Zé Vaqueiro, Cat Dealers y Furacão 2000. Importa porque es uno de los grandes polos del Año Nuevo en RN; las fechas de las fiestas varían según los listados, conviene confirmar en taquilla."
+     }
+    },
+    {
+     "url": "https://agorarn.com.br/cultura/verao-clap-pirangi-janeiro-2027/",
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Réveillon do Gostoso chega à 8ª edição, de 26/12 a 1º/1",
-      "it": "Il Réveillon do Gostoso arriva all’8ª edizione, dal 26/12 al 1º/1",
-      "en": "Réveillon do Gostoso hits its 8th edition, Dec 26 to Jan 1",
-      "fr": "Le Réveillon do Gostoso fête sa 8e édition, du 26/12 au 1er/1",
-      "de": "Réveillon do Gostoso feiert 8. Ausgabe, vom 26.12. bis 1.1.",
-      "es": "El Réveillon do Gostoso llega a su 8ª edición, del 26/12 al 1/1"
+      "pt": "Verão Clap leva Nattan, Zé Vaqueiro, Luan Santana e Tarcísio do Acordeon a Pirangi",
+      "it": "Verão Clap porta a Pirangi Nattan, Zé Vaqueiro, Luan Santana e Tarcísio do Acordeon",
+      "en": "Verão Clap brings Nattan, Zé Vaqueiro, Luan Santana and Tarcísio do Acordeon to Pirangi",
+      "fr": "Verão Clap amène Nattan, Zé Vaqueiro, Luan Santana et Tarcísio do Acordeon à Pirangi",
+      "de": "Verão Clap bringt Nattan, Zé Vaqueiro, Luan Santana und Tarcísio do Acordeon nach Pirangi",
+      "es": "Verão Clap lleva a Nattan, Zé Vaqueiro, Luan Santana y Tarcísio do Acordeon a Pirangi"
      },
      "s": {
-      "pt": "São Miguel do Gostoso, a cerca de 100 km de Natal, recebe a 8ª edição do Réveillon do Gostoso: cinco noites de festa com open bar, de 26/12 a 1º/1, e eventos diurnos até 2/1. Na virada, sobem ao palco Arca de Noé e Greg & Gont. Importa porque o evento já está no calendário turístico nacional e atrai visitantes de fora.",
-      "it": "São Miguel do Gostoso, a circa 100 km da Natal, ospita l’8ª edizione del Réveillon do Gostoso: cinque notti di festa con open bar dal 26/12 al 1º/1 ed eventi diurni fino al 2/1. A mezzanotte salgono sul palco Arca de Noé e Greg & Gont. Conta perché l’evento è ormai nel calendario turistico nazionale.",
-      "en": "São Miguel do Gostoso, about 100 km from Natal, hosts the 8th Réveillon do Gostoso: five open-bar nights from Dec 26 to Jan 1, plus daytime events through Jan 2. At midnight, Arca de Noé and Greg & Gont take the stage. It matters because the event is now on Brazil’s tourism calendar and draws visitors from afar.",
-      "fr": "São Miguel do Gostoso, à environ 100 km de Natal, accueille la 8e édition du Réveillon do Gostoso : cinq nuits de fête avec open bar du 26/12 au 1er/1, et des événements en journée jusqu’au 2/1. À minuit, Arca de Noé et Greg & Gont montent sur scène. Enjeu : l’événement figure désormais au calendrier touristique national.",
-      "de": "São Miguel do Gostoso, rund 100 km von Natal entfernt, richtet die 8. Ausgabe des Réveillon do Gostoso aus: fünf Open-Bar-Nächte vom 26.12. bis 1.1., dazu Tagesveranstaltungen bis 2.1. Zum Jahreswechsel stehen Arca de Noé und Greg & Gont auf der Bühne. Das zählt, weil das Event inzwischen im nationalen Tourismuskalender steht.",
-      "es": "São Miguel do Gostoso, a unos 100 km de Natal, recibe la 8ª edición del Réveillon do Gostoso: cinco noches de fiesta con open bar del 26/12 al 1/1 y eventos diurnos hasta el 2/1. En la medianoche suben al escenario Arca de Noé y Greg & Gont. Importa porque el evento ya figura en el calendario turístico nacional."
-     }
-    },
-    {
-     "url": "https://tribunadonorte.com.br/economia/ocupacao-hoteleira-deve-superar-90-no-reveillon-potiguar-projeta-abih-rn/",
-     "img": "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=600&q=70",
-     "src": "Tribuna do Norte",
-     "t": {
-      "pt": "Ocupação hoteleira no RN deve passar de 90% no Réveillon",
-      "it": "L’occupazione alberghiera nel RN supererà il 90% a Capodanno",
-      "en": "Hotel occupancy in RN set to top 90% over New Year",
-      "fr": "Le taux d’occupation hôtelière du RN devrait dépasser 90 % au Nouvel An",
-      "de": "Hotelauslastung in RN dürfte zu Silvester über 90 % liegen",
-      "es": "La ocupación hotelera en RN superaría el 90% en Fin de Año"
-     },
-     "s": {
-      "pt": "A ABIH-RN projeta ocupação acima de 90% no Réveillon, superando a estimativa inicial de 87%. Natal, Pipa e São Miguel do Gostoso estão entre os destinos mais procurados, com muitas reservas fechadas de última hora. Importa porque bares e restaurantes, segundo a Abrasel, ainda veem movimento abaixo do esperado.",
-      "it": "L’ABIH-RN prevede un’occupazione oltre il 90% a Capodanno, sopra la stima iniziale dell’87%. Natal, Pipa e São Miguel do Gostoso sono tra le mete più richieste, con molte prenotazioni dell’ultimo minuto. Conta perché bar e ristoranti, secondo l’Abrasel, vedono ancora un movimento sotto le attese.",
-      "en": "ABIH-RN projects occupancy above 90% over New Year, beating its initial 87% estimate. Natal, Pipa and São Miguel do Gostoso are among the most sought-after destinations, with many last-minute bookings. It matters because bars and restaurants, per Abrasel, still report less traffic than expected.",
-      "fr": "L’ABIH-RN prévoit un taux d’occupation supérieur à 90 % au Nouvel An, au-delà de l’estimation initiale de 87 %. Natal, Pipa et São Miguel do Gostoso figurent parmi les destinations les plus demandées, avec beaucoup de réservations de dernière minute. Enjeu : bars et restaurants, selon l’Abrasel, voient encore une fréquentation en deçà des attentes.",
-      "de": "Der Hotelverband ABIH-RN erwartet zu Silvester eine Auslastung von über 90 %, mehr als die anfangs geschätzten 87 %. Natal, Pipa und São Miguel do Gostoso gehören zu den gefragtesten Zielen, viele Buchungen kommen kurzfristig. Das zählt, weil Bars und Restaurants laut Abrasel noch weniger Betrieb als erwartet melden.",
-      "es": "La ABIH-RN proyecta una ocupación superior al 90% en Fin de Año, por encima de la estimación inicial del 87%. Natal, Pipa y São Miguel do Gostoso figuran entre los destinos más buscados, con muchas reservas de último momento. Importa porque bares y restaurantes, según la Abrasel, aún ven un movimiento inferior al esperado."
-     }
-    },
-    {
-     "url": "https://agorarn.com.br/politica/jean-dos-morros-eleito-prefeito-sao-miguel-do-gostoso/",
-     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-     "src": "Agora RN",
-     "t": {
-      "pt": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso",
-      "it": "Jean dos Morros eletto sindaco di São Miguel do Gostoso",
-      "en": "Jean dos Morros elected mayor of São Miguel do Gostoso",
-      "fr": "Jean dos Morros élu maire de São Miguel do Gostoso",
-      "de": "Jean dos Morros zum Bürgermeister von São Miguel do Gostoso gewählt",
-      "es": "Jean dos Morros es elegido alcalde de São Miguel do Gostoso"
-     },
-     "s": {
-      "pt": "Na eleição suplementar de 6 de dezembro, o prefeito interino Jean dos Morros (PSD) teve 5.875 votos, 82,35% dos válidos, contra 1.259 de Katiana de Lula (PT). A votação foi convocada após a cassação do prefeito anterior e do vice. Importa porque encerra a interinidade e dá estabilidade política ao município turístico.",
-      "it": "Alle elezioni suppletive del 6 dicembre il sindaco ad interim Jean dos Morros (PSD) ha ottenuto 5.875 voti, l’82,35% dei validi, contro i 1.259 di Katiana de Lula (PT). Il voto era stato indetto dopo la revoca del sindaco precedente e del vice. Conta perché chiude l’interinato e dà stabilità politica al comune turistico.",
-      "en": "In the Dec 6 special election, interim mayor Jean dos Morros (PSD) won 5,875 votes, 82.35% of valid ballots, against 1,259 for Katiana de Lula (PT). The vote was called after the previous mayor and deputy were removed from office. It matters because it ends the interim period and brings political stability to the tourist town.",
-      "fr": "Lors de l’élection partielle du 6 décembre, le maire par intérim Jean dos Morros (PSD) a obtenu 5 875 voix, soit 82,35 % des suffrages valides, contre 1 259 pour Katiana de Lula (PT). Le scrutin avait été convoqué après la destitution du précédent maire et de son adjoint. Enjeu : fin de l’intérim et stabilité politique pour la commune touristique.",
-      "de": "Bei der Nachwahl am 6. Dezember erhielt der Interimsbürgermeister Jean dos Morros (PSD) 5.875 Stimmen, 82,35 % der gültigen, gegen 1.259 für Katiana de Lula (PT). Die Wahl war nach der Amtsenthebung des früheren Bürgermeisters und seines Vizes angesetzt worden. Das zählt, weil sie das Interim beendet und dem Urlaubsort politische Stabilität bringt.",
-      "es": "En la elección suplementaria del 6 de diciembre, el alcalde interino Jean dos Morros (PSD) obtuvo 5.875 votos, el 82,35% de los válidos, frente a 1.259 de Katiana de Lula (PT). La votación se convocó tras la destitución del alcalde anterior y su vice. Importa porque pone fin al interinato y da estabilidad política al municipio turístico."
+      "pt": "Os shows acontecem em dois sábados de janeiro de 2027 na praia de Pirangi: dia 9, Nattan e Zé Vaqueiro; dia 16, Luan Santana e Tarcísio do Acordeon. Os ingressos estão em pré-venda (Ticket Bolt e Evenyx). Importa porque amplia o calendário de shows do litoral potiguar para depois da virada.",
+      "it": "I concerti si tengono in due sabati di gennaio 2027 sulla spiaggia di Pirangi: il 9, Nattan e Zé Vaqueiro; il 16, Luan Santana e Tarcísio do Acordeon. I biglietti sono in prevendita (Ticket Bolt ed Evenyx). Conta perché allarga il calendario dei concerti del litorale potiguar a dopo il Capodanno.",
+      "en": "The shows take place on two Saturdays in January 2027 at Pirangi beach: the 9th, Nattan and Zé Vaqueiro; the 16th, Luan Santana and Tarcísio do Acordeon. Tickets are in pre-sale (Ticket Bolt and Evenyx). It matters because it extends the Rio Grande do Norte coast’s concert calendar past New Year.",
+      "fr": "Les concerts ont lieu deux samedis de janvier 2027 sur la plage de Pirangi : le 9, Nattan et Zé Vaqueiro ; le 16, Luan Santana et Tarcísio do Acordeon. Les billets sont en prévente (Ticket Bolt et Evenyx). Enjeu : le calendrier des concerts du littoral potiguar se prolonge après le Nouvel An.",
+      "de": "Die Shows finden an zwei Samstagen im Januar 2027 am Strand von Pirangi statt: am 9. Nattan und Zé Vaqueiro, am 16. Luan Santana und Tarcísio do Acordeon. Tickets gibt es im Vorverkauf (Ticket Bolt und Evenyx). Das zählt, weil es den Konzertkalender der Küste von Rio Grande do Norte über Silvester hinaus verlängert.",
+      "es": "Los shows se realizan en dos sábados de enero de 2027 en la playa de Pirangi: el 9, Nattan y Zé Vaqueiro; el 16, Luan Santana y Tarcísio do Acordeon. Las entradas están en preventa (Ticket Bolt y Evenyx). Importa porque amplía el calendario de shows del litoral potiguar más allá del Año Nuevo."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://portalleodias.com/esportes/vila-em-festa-neymar-renova-com-o-santos-apos-especulacoes",
-     "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
-     "src": "Portal LeoDias",
-     "t": {
-      "pt": "Neymar renova com o Santos até o fim de 2027",
-      "it": "Neymar rinnova con il Santos fino a fine 2027",
-      "en": "Neymar renews with Santos through the end of 2027",
-      "fr": "Neymar prolonge avec Santos jusqu’à fin 2027",
-      "de": "Neymar verlängert bei Santos bis Ende 2027",
-      "es": "Neymar renueva con el Santos hasta fines de 2027"
-     },
-     "s": {
-      "pt": "O Santos oficializou na segunda (21) a permanência do camisa 10 até 31 de dezembro de 2027, menos de 24 horas após o jogador empurrar o assunto para a diretoria. Ele lidera o time na volta à Libertadores. Importa porque encerra o suspense sobre o maior astro do futebol brasileiro.",
-      "it": "Il Santos ha ufficializzato lunedì (21) la permanenza del numero 10 fino al 31 dicembre 2027, meno di 24 ore dopo che il giocatore aveva rimandato la questione alla dirigenza. Guiderà la squadra nel ritorno in Libertadores. Conta perché chiude il suspense sulla più grande star del calcio brasiliano.",
-      "en": "Santos made official on Monday (21) that the No. 10 stays through Dec. 31, 2027, less than 24 hours after the player pushed the matter to the board. He will lead the team on its return to the Libertadores. It matters because it ends the suspense over Brazilian football’s biggest star.",
-      "fr": "Santos a officialisé lundi (21) le maintien du numéro 10 jusqu’au 31 décembre 2027, moins de 24 heures après que le joueur a renvoyé la question à la direction. Il mènera l’équipe pour le retour en Libertadores. Enjeu : fin du suspense autour de la plus grande star du football brésilien.",
-      "de": "Santos hat am Montag (21) offiziell bekanntgegeben, dass der Spieler mit der Nummer 10 bis zum 31. Dezember 2027 bleibt, weniger als 24 Stunden nachdem er das Thema an die Klubführung verwiesen hatte. Er führt das Team zurück in die Libertadores. Das zählt, weil die Spannung um den größten Star des brasilianischen Fußballs endet.",
-      "es": "El Santos oficializó el lunes (21) la permanencia del camiseta 10 hasta el 31 de diciembre de 2027, menos de 24 horas después de que el jugador derivara el tema a la directiva. Liderará al equipo en el regreso a la Libertadores. Importa porque termina el suspenso sobre la mayor estrella del fútbol brasileño."
-     }
-    },
-    {
-     "url": "https://portalleodias.com/famosos/apos-rixa-de-uma-decada-ana-hickmann-tira-adriane-galisteu-no-amigo-oculto-da-record",
+     "url": "https://www.purepeople.com.br/noticia/sabrina-sato-filho-prestes-a-nascer-rio-anitta-paolla-oliveira-fazem-homenagem-e-esposa-de-nicolas-prattes-decora-maternidade-com-referencias-cariocas_a427824/1",
      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?w=600&q=70",
-     "src": "Portal LeoDias",
+     "src": "Purepeople",
      "t": {
-      "pt": "Ana Hickmann tira Adriane Galisteu no amigo oculto da Record",
-      "it": "Ana Hickmann pesca Adriane Galisteu all’amico segreto di Record",
-      "en": "Ana Hickmann draws Adriane Galisteu in Record’s Secret Santa",
-      "fr": "Ana Hickmann tire Adriane Galisteu au Père Noël secret de Record",
-      "de": "Ana Hickmann zieht Adriane Galisteu beim Wichteln von Record",
-      "es": "Ana Hickmann saca a Adriane Galisteu en el amigo secreto de Record"
+      "pt": "Sabrina Sato, prestes a ter Rio, recebe homenagem de Anitta e Paolla Oliveira",
+      "it": "Sabrina Sato, a un passo dal parto di Rio, riceve il tributo di Anitta e Paolla Oliveira",
+      "en": "Sabrina Sato, about to welcome Rio, is honored by Anitta and Paolla Oliveira",
+      "fr": "Sabrina Sato, sur le point d’accueillir Rio, reçoit l’hommage d’Anitta et Paolla Oliveira",
+      "de": "Sabrina Sato, kurz vor der Geburt von Rio, erhält Tribut von Anitta und Paolla Oliveira",
+      "es": "Sabrina Sato, a punto de tener a Rio, recibe homenaje de Anitta y Paolla Oliveira"
      },
      "s": {
-      "pt": "Após uma rixa que durou de 2012 a 2022, as duas apresentadoras mostraram que a briga ficou no passado: no amigo oculto de Natal do elenco da Record, Ana Hickmann tirou o nome de Galisteu e a presenteou, segundo o Portal LeoDias. Importa porque sela a paz entre dois rostos fortes da emissora.",
-      "it": "Dopo un litigio durato dal 2012 al 2022, le due conduttrici hanno mostrato che la lite è alle spalle: nell’amico segreto di Natale del cast di Record, Ana Hickmann ha pescato il nome di Galisteu e le ha fatto il regalo, secondo il Portal LeoDias. Conta perché suggella la pace tra due volti forti della rete.",
-      "en": "After a feud that ran from 2012 to 2022, the two hosts showed it is behind them: in Record’s cast Secret Santa, Ana Hickmann drew Galisteu’s name and gave her the gift, per Portal LeoDias. It matters because it seals the peace between two strong faces of the network.",
-      "fr": "Après une querelle de 2012 à 2022, les deux animatrices montrent que c’est du passé : lors du Père Noël secret du casting de Record, Ana Hickmann a tiré le nom de Galisteu et lui a fait un cadeau, selon Portal LeoDias. Enjeu : la paix entre deux visages forts de la chaîne.",
-      "de": "Nach einem Streit von 2012 bis 2022 zeigen die beiden Moderatorinnen, dass er Vergangenheit ist: Beim Weihnachtswichteln der Record-Stars zog Ana Hickmann Galisteus Namen und beschenkte sie, so Portal LeoDias. Das zählt, weil es den Frieden zwischen zwei starken Gesichtern des Senders besiegelt.",
-      "es": "Tras una pelea que duró de 2012 a 2022, las dos presentadoras mostraron que quedó atrás: en el amigo secreto navideño del elenco de Record, Ana Hickmann sacó el nombre de Galisteu y le hizo el regalo, según Portal LeoDias. Importa porque sella la paz entre dos rostros fuertes del canal."
+      "pt": "Prestes a dar à luz Rio, primeiro filho de Nicolas Prattes, Sabrina Sato ganhou um vídeo-homenagem de Anitta, Paolla Oliveira e outras rainhas do Carnaval. A maternidade terá decoração com bondinho, Cristo Redentor e doces personalizados, e Anitta já a espera na Sapucaí em 2027. Importa porque junta maternidade e Carnaval, dois assuntos que mobilizam o público.",
+      "it": "Prossima a partorire Rio, primo figlio di Nicolas Prattes, Sabrina Sato ha ricevuto un video-tributo da Anitta, Paolla Oliveira e altre regine del Carnevale. La maternità avrà decorazioni con tram panoramico, Cristo Redentore e dolci personalizzati, e Anitta la aspetta già al Sambodromo nel 2027. Conta perché unisce maternità e Carnevale, due temi che coinvolgono il pubblico.",
+      "en": "About to give birth to Rio, Nicolas Prattes’s first child, Sabrina Sato received a tribute video from Anitta, Paolla Oliveira and other Carnival queens. The maternity ward will be decorated with a cable car, Christ the Redeemer and custom sweets, and Anitta is already expecting her at the Sapucaí in 2027. It matters because it blends motherhood and Carnival, two topics that rally the public.",
+      "fr": "Sur le point d’accoucher de Rio, premier enfant de Nicolas Prattes, Sabrina Sato a reçu une vidéo-hommage d’Anitta, Paolla Oliveira et d’autres reines du Carnaval. La maternité sera décorée avec téléphérique, Christ Rédempteur et douceurs personnalisées, et Anitta l’attend déjà au Sapucaí en 2027. Enjeu : elle mêle maternité et Carnaval, deux sujets qui mobilisent le public.",
+      "de": "Kurz vor der Geburt von Rio, dem ersten Kind von Nicolas Prattes, erhielt Sabrina Sato ein Tribut-Video von Anitta, Paolla Oliveira und weiteren Karnevalsköniginnen. Die Entbindungsstation wird mit Seilbahn, Christusstatue und individuellen Süßigkeiten dekoriert, und Anitta erwartet sie 2027 schon im Sapucaí. Das zählt, weil es Mutterschaft und Karneval verbindet – zwei Themen, die das Publikum bewegen.",
+      "es": "A punto de dar a luz a Rio, primer hijo de Nicolas Prattes, Sabrina Sato recibió un video-homenaje de Anitta, Paolla Oliveira y otras reinas del Carnaval. La maternidad tendrá decoración con teleférico, Cristo Redentor y dulces personalizados, y Anitta ya la espera en el Sapucaí en 2027. Importa porque une maternidad y Carnaval, dos temas que movilizan al público."
      }
     },
     {
-     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/paris-hilton-combina-looks-com-o-marido-e-os-filhos-na-tailandia-minha-turminha.ghtml",
+     "url": "https://www.purepeople.com.br/noticia/festa-de-aniversario-da-filha-de-zeze-di-camargo-e-graciele-lacerda-decoracao-infantil-fazendinha-fotos-com-wanessa-camargo-looks-elegantes_a427817/1",
      "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
-     "src": "Vogue",
+     "src": "Purepeople",
      "t": {
-      "pt": "Paris Hilton combina looks com marido e filhos na Tailândia",
-      "it": "Paris Hilton coordina i look con marito e figli in Thailandia",
-      "en": "Paris Hilton matches outfits with husband and kids in Thailand",
-      "fr": "Paris Hilton assortit ses tenues à celles de son mari et de ses enfants en Thaïlande",
-      "de": "Paris Hilton trägt in Thailand Partnerlook mit Mann und Kindern",
-      "es": "Paris Hilton combina looks con su marido e hijos en Tailandia"
+      "pt": "Filha de Zezé Di Camargo e Graciele Lacerda ganha festa de 2 anos com bolo de 5 andares",
+      "it": "La figlia di Zezé Di Camargo e Graciele Lacerda festeggia 2 anni con una torta a 5 piani",
+      "en": "Zezé Di Camargo and Graciele Lacerda’s daughter gets a 2nd-birthday bash with a 5-tier cake",
+      "fr": "La fille de Zezé Di Camargo et Graciele Lacerda fête ses 2 ans avec un gâteau à 5 étages",
+      "de": "Tochter von Zezé Di Camargo und Graciele Lacerda feiert 2. Geburtstag mit fünfstöckiger Torte",
+      "es": "La hija de Zezé Di Camargo y Graciele Lacerda celebra sus 2 años con una torta de 5 pisos"
      },
      "s": {
-      "pt": "A socialite postou fotos em Koh Samui com os filhos Phoenix, que fará 4 anos em janeiro, e London, que fez 3 em novembro, todos de looks combinando; o marido, Carter Reum, também aparece. “Vivendo no paraíso”, escreveu. Importa porque o clima de família e viagem de fim de ano segue como tendência nas redes.",
-      "it": "La socialite ha pubblicato foto a Koh Samui con i figli Phoenix, che compirà 4 anni a gennaio, e London, che ne ha fatti 3 a novembre, tutti con look coordinati; compare anche il marito Carter Reum. «Vivendo no paraíso», ha scritto. Conta perché famiglia e viaggi di fine anno restano un trend sui social.",
-      "en": "The socialite posted photos from Koh Samui with her children Phoenix, who turns 4 in January, and London, who turned 3 in November, all in matching looks; husband Carter Reum joins in one shot. “Living in paradise,” she wrote. It matters because family-and-travel content remains a year-end social trend.",
-      "fr": "La mondaine a publié des photos à Koh Samui avec ses enfants Phoenix, qui aura 4 ans en janvier, et London, qui a eu 3 ans en novembre, tous en tenues assorties ; son mari Carter Reum apparaît aussi. « Vivre au paradis », a-t-elle écrit. Enjeu : famille et voyage de fin d’année restent une tendance sur les réseaux.",
-      "de": "Die Socialite postete Fotos aus Koh Samui mit ihren Kindern Phoenix, der im Januar 4 wird, und London, die im November 3 wurde, alle im Partnerlook; auch Ehemann Carter Reum ist auf einem Bild zu sehen. „Living in paradise“, schrieb sie. Das zählt, weil Familien- und Reiseposts zum Jahresende ein Social-Media-Trend bleiben.",
-      "es": "La socialité publicó fotos en Koh Samui con sus hijos Phoenix, que cumplirá 4 años en enero, y London, que cumplió 3 en noviembre, todos con looks a juego; su marido, Carter Reum, también aparece. “Viviendo en el paraíso”, escribió. Importa porque el contenido de familia y viajes de fin de año sigue siendo tendencia en redes."
+      "pt": "Clara fez a festa antecipada de 2 anos em Cotia (SP), com tema fazendinha, cerca de 200 convidados, bota gigante, touro mecânico, ordenha de vaca e shows de Mundo Bita e Galinha Pintadinha. A montagem levou 3 dias e envolveu 78 empresas. Importa porque mostra a escala das festas de celebridades do sertanejo; o aniversário de verdade é em 25/12.",
+      "it": "Clara ha festeggiato in anticipo i 2 anni a Cotia (SP), a tema fattoria, con circa 200 invitati, uno stivale gigante, toro meccanico, mungitura di una mucca e show di Mundo Bita e Galinha Pintadinha. L’allestimento è durato 3 giorni e ha coinvolto 78 aziende. Conta perché mostra la scala delle feste dei vip del sertanejo; il compleanno vero è il 25/12.",
+      "en": "Clara held her early 2nd-birthday party in Cotia (SP), with a farm theme, about 200 guests, a giant boot, a mechanical bull, cow milking and shows by Mundo Bita and Galinha Pintadinha. Setup took 3 days and involved 78 companies. It matters because it shows the scale of sertanejo celebrity parties; her real birthday is 25 Dec.",
+      "fr": "Clara a fêté ses 2 ans en avance à Cotia (SP), sur le thème de la ferme, avec environ 200 invités, une botte géante, un taureau mécanique, une traite de vache et des spectacles de Mundo Bita et Galinha Pintadinha. Le montage a pris 3 jours et mobilisé 78 entreprises. Enjeu : cela montre l’ampleur des fêtes de célébrités du sertanejo ; l’anniversaire réel est le 25/12.",
+      "de": "Clara feierte ihren 2. Geburtstag vorab in Cotia (SP) mit Bauernhof-Motto, rund 200 Gästen, Riesenstiefel, mechanischem Bullen, Kuhmelken und Shows von Mundo Bita und Galinha Pintadinha. Der Aufbau dauerte 3 Tage und band 78 Firmen ein. Das zählt, weil es die Dimension der Sertanejo-Promipartys zeigt; der echte Geburtstag ist am 25.12.",
+      "es": "Clara celebró por adelantado sus 2 años en Cotia (SP), con temática de granja, unos 200 invitados, una bota gigante, toro mecánico, ordeño de vaca y shows de Mundo Bita y Galinha Pintadinha. El montaje llevó 3 días e involucró a 78 empresas. Importa porque muestra la escala de las fiestas de famosos del sertanejo; el cumpleaños real es el 25/12."
+     }
+    },
+    {
+     "url": "https://caras.com.br/atualidades/aos-71-papa-leao-xiv-recebe-campeao-da-formula-1-kimi-antonelli-no-vaticano.phtml",
+     "img": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=600&q=70",
+     "src": "Caras",
+     "t": {
+      "pt": "Papa Leão XIV recebe Kimi Antonelli, campeão de F1, no Vaticano",
+      "it": "Papa Leone XIV riceve in Vaticano Kimi Antonelli, campione di F1",
+      "en": "Pope Leo XIV receives F1 champion Kimi Antonelli at the Vatican",
+      "fr": "Le pape Léon XIV reçoit au Vatican le champion de F1 Kimi Antonelli",
+      "de": "Papst Leo XIV empfängt F1-Champion Kimi Antonelli im Vatikan",
+      "es": "El papa León XIV recibe en el Vaticano al campeón de F1 Kimi Antonelli"
+     },
+     "s": {
+      "pt": "O papa recebeu o italiano Kimi Antonelli, de 20 anos, campeão mundial de 2026 pela Mercedes, que lhe deu um capacete com dedicatória; o papa presenteou o piloto e a família com rosários. Antonelli é o campeão mais jovem da história e o primeiro italiano desde Ascari, em 1953. Importa porque une o esporte e o Vaticano na semana do Natal.",
+      "it": "Il papa ha ricevuto l’italiano Kimi Antonelli, 20 anni, campione del mondo 2026 con la Mercedes, che gli ha donato un casco con dedica; il papa ha regalato rosari al pilota e alla famiglia. Antonelli è il campione più giovane della storia e il primo italiano dopo Ascari, nel 1953. Conta perché unisce sport e Vaticano nella settimana di Natale.",
+      "en": "The pope received Italy’s Kimi Antonelli, 20, the 2026 world champion with Mercedes, who gave him a signed helmet with a dedication; the pope gave the driver and his family rosaries. Antonelli is the youngest champion in history and the first Italian since Ascari in 1953. It matters because it links sport and the Vatican in Christmas week.",
+      "fr": "Le pape a reçu l’Italien Kimi Antonelli, 20 ans, champion du monde 2026 avec Mercedes, qui lui a offert un casque dédicacé ; le pape a offert des chapelets au pilote et à sa famille. Antonelli est le plus jeune champion de l’histoire et le premier Italien depuis Ascari en 1953. Enjeu : il réunit sport et Vatican en pleine semaine de Noël.",
+      "de": "Der Papst empfing den Italiener Kimi Antonelli, 20, Weltmeister 2026 mit Mercedes, der ihm einen Helm mit Widmung schenkte; der Papst gab dem Piloten und seiner Familie Rosenkränze. Antonelli ist der jüngste Champion der Geschichte und der erste Italiener seit Ascari 1953. Das zählt, weil es Sport und Vatikan in der Weihnachtswoche zusammenbringt.",
+      "es": "El papa recibió al italiano Kimi Antonelli, de 20 años, campeón mundial 2026 con Mercedes, quien le regaló un casco con dedicatoria; el papa obsequió rosarios al piloto y a su familia. Antonelli es el campeón más joven de la historia y el primer italiano desde Ascari, en 1953. Importa porque une el deporte y el Vaticano en la semana de Navidad."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/il-campo-largo-trova-lintesa-sul-programma.-schlein-grande-risultato-politico_e11ae75e-44d3-4648-b098-7846714b8904.html",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/22/la-camera-approva-la-manovra-con-210-si-il-testo-passa-al-senato_ead39e19-ac11-431c-94bf-13899e5fce50.html",
      "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Itália: campo largo fecha acordo sobre o programa",
-      "it": "Campo largo, intesa sul programma. Schlein: «Grande risultato politico»",
-      "en": "Italy: centre-left “campo largo” agrees on a joint programme",
-      "fr": "Italie : le « campo largo » s’entend sur le programme",
-      "de": "Italien: Mitte-Links-Bündnis „campo largo“ einigt sich aufs Programm",
-      "es": "Italia: el “campo largo” cierra un acuerdo sobre el programa"
+      "pt": "Câmara italiana aprova a lei orçamentária com 210 votos; texto vai ao Senado",
+      "it": "La Camera approva la manovra con 210 sì: il testo passa al Senato",
+      "en": "Italy’s lower house passes the budget law with 210 votes; text goes to the Senate",
+      "fr": "La Chambre italienne adopte la loi de finances par 210 voix ; le texte passe au Sénat",
+      "de": "Italiens Abgeordnetenkammer verabschiedet Haushaltsgesetz mit 210 Stimmen; Text geht an den Senat",
+      "es": "La Cámara italiana aprueba la ley de presupuesto con 210 votos; el texto pasa al Senado"
      },
      "s": {
-      "pt": "A coalizão de oposição italiana divulgou uma nota comum: “O país volte a crescer sem deixar ninguém para trás”, com “apoio e empenho por uma paz negociada” na Ucrânia. Elly Schlein falou em “grande resultado político”. Importa porque dá ao bloco um programa único para enfrentar a direita no governo.",
-      "it": "La coalizione di opposizione italiana ha diffuso una nota comune: «Il Paese torni a crescere senza lasciare indietro nessuno», con «sostegno e impegno per una pace negoziata» in Ucraina. Elly Schlein ha parlato di «grande risultato politico». Conta perché dà al fronte un programma unico per sfidare la destra al governo.",
-      "en": "Italy’s opposition coalition issued a joint statement: “The country must grow again without leaving anyone behind,” with “support and commitment to a negotiated peace” in Ukraine. Elly Schlein called it a “great political result.” It matters because it gives the bloc a single programme to challenge the right in government.",
-      "fr": "La coalition d’opposition italienne a publié une note commune : « Que le pays recommence à croître sans laisser personne de côté », avec « soutien et engagement pour une paix négociée » en Ukraine. Elly Schlein parle d’un « grand résultat politique ». Enjeu : le bloc dispose d’un programme unique face à la droite au pouvoir.",
-      "de": "Die italienische Oppositionskoalition veröffentlichte eine gemeinsame Erklärung: „Das Land soll wieder wachsen, ohne jemanden zurückzulassen“, mit „Unterstützung und Einsatz für einen Verhandlungsfrieden“ in der Ukraine. Elly Schlein sprach von einem „großen politischen Ergebnis“. Das zählt, weil der Block damit ein gemeinsames Programm gegen die regierende Rechte hat.",
-      "es": "La coalición opositora italiana difundió una nota conjunta: “Que el país vuelva a crecer sin dejar a nadie atrás”, con “apoyo y compromiso por una paz negociada” en Ucrania. Elly Schlein habló de un “gran resultado político”. Importa porque da al bloque un programa único frente a la derecha en el gobierno."
+      "pt": "Na noite de terça (22), a Câmara dos Deputados da Itália aprovou a lei orçamentária (manovra) com 210 votos a favor e 139 contra. O texto segue ao Senado e precisa passar pelas duas Casas até 31/12. Importa porque o prazo é apertado: sem aprovação até lá, o país entraria em exercício provisório.",
+      "it": "Nella serata di martedì (22) la Camera dei Deputati ha approvato la manovra con 210 voti favorevoli e 139 contrari. Il testo passa ora al Senato e deve essere approvato dalle due Camere entro il 31/12. Conta perché i tempi sono stretti: senza via libera entro quella data, scatterebbe l’esercizio provvisorio.",
+      "en": "On Tuesday evening (22) Italy’s Chamber of Deputies passed the budget law (manovra) with 210 votes for and 139 against. The text now goes to the Senate and must clear both houses by 31 Dec. It matters because time is tight: without approval by then, the country would fall into provisional budgeting.",
+      "fr": "Mardi soir (22), la Chambre des députés italienne a adopté la loi de finances (manovra) par 210 voix contre 139. Le texte passe au Sénat et doit être voté par les deux chambres avant le 31/12. Enjeu : le calendrier est serré ; sans vote d’ici là, le pays passerait en exercice provisoire.",
+      "de": "Am Dienstagabend (22) verabschiedete Italiens Abgeordnetenkammer das Haushaltsgesetz (Manovra) mit 210 Ja- gegen 139 Nein-Stimmen. Der Text geht nun an den Senat und muss bis zum 31.12. beide Kammern passieren. Das zählt, weil die Zeit knapp ist: ohne Beschluss bis dahin droht die vorläufige Haushaltsführung.",
+      "es": "En la noche del martes (22), la Cámara de Diputados de Italia aprobó la ley de presupuesto (manovra) con 210 votos a favor y 139 en contra. El texto pasa ahora al Senado y debe aprobarse en ambas cámaras antes del 31/12. Importa porque el plazo es ajustado: sin aprobación, el país entraría en ejercicio provisional."
      }
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/asia/2026/12/22/pechino-restrizioni-usa-sui-chip-riprovevoli-e-oltraggiose_2e97038a-025c-40d1-af13-13150b61e624.html",
+     "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/23/eisenkot-a-trump-iran-paghera-prezzo-molto-alto-in-caso-di-attacco-con_87921f4d-771d-4699-be4a-655992a775c7.html",
      "img": "https://images.unsplash.com/photo-1561542320-9a18cd340469?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Pequim chama de “repreensíveis” as restrições dos EUA aos chips",
-      "it": "Pechino: «Restrizioni Usa sui chip riprovevoli e oltraggiose»",
-      "en": "Beijing slams US chip restrictions as “reprehensible and outrageous”",
-      "fr": "Pékin juge les restrictions américaines sur les puces « répréhensibles et outrageantes »",
-      "de": "Peking nennt US-Chipbeschränkungen „verwerflich und empörend“",
-      "es": "Pekín tilda de “reprochables e indignantes” las restricciones de EE. UU. a los chips"
+      "pt": "Eisenkot vê Trump em Mar-a-Lago e alerta o Irã sobre armas químicas",
+      "it": "Eisenkot da Trump a Mar-a-Lago: all’Iran avverte sulle armi chimiche",
+      "en": "Eisenkot meets Trump at Mar-a-Lago and warns Iran over chemical weapons",
+      "fr": "Eisenkot rencontre Trump à Mar-a-Lago et met en garde l’Iran sur les armes chimiques",
+      "de": "Eisenkot trifft Trump in Mar-a-Lago und warnt Iran vor Chemiewaffen",
+      "es": "Eisenkot se reúne con Trump en Mar-a-Lago y advierte a Irán sobre armas químicas"
      },
      "s": {
-      "pt": "A China classificou as restrições dos EUA aos chips como “reprováveis e ultrajantes”, acusou Washington de ignorar as regras internacionais e disse estar pronta para tomar contramedidas. Importa porque a disputa tecnológica entre as duas maiores economias pode mexer nas cadeias globais de semicondutores.",
-      "it": "La Cina ha definito «riprovevoli e oltraggiose» le restrizioni Usa sui chip, ha accusato Washington di ignorare le regole internazionali e si è detta pronta a contromisure. Conta perché lo scontro tecnologico tra le due maggiori economie può incidere sulle catene globali dei semiconduttori.",
-      "en": "China called the US chip restrictions “reprehensible and outrageous,” accused Washington of ignoring international rules and said it is ready with countermeasures. It matters because the tech rivalry between the two largest economies can shake global semiconductor supply chains.",
-      "fr": "La Chine a qualifié les restrictions américaines sur les puces de « répréhensibles et outrageantes », accusé Washington d’ignorer les règles internationales et se dit prête à des contre-mesures. Enjeu : la rivalité technologique entre les deux premières économies peut ébranler les chaînes mondiales de semi-conducteurs.",
-      "de": "China nannte die US-Chipbeschränkungen „verwerflich und empörend“, warf Washington vor, internationale Regeln zu ignorieren, und kündigte Gegenmaßnahmen an. Das zählt, weil der Tech-Streit der beiden größten Volkswirtschaften die globalen Halbleiter-Lieferketten erschüttern kann.",
-      "es": "China calificó las restricciones de EE. UU. a los chips de “reprochables e indignantes”, acusó a Washington de ignorar las reglas internacionales y dijo estar lista para contramedidas. Importa porque la disputa tecnológica entre las dos mayores economías puede sacudir las cadenas globales de semiconductores."
+      "pt": "O premiê israelense Gadi Eisenkot, no cargo desde 10/12, reuniu-se na terça (22) com Donald Trump em Mar-a-Lago, numa conversa de cerca de meia hora. Disse que quem usar armas químicas ou não convencionais pagaria um preço muito alto; Trump afirmou que não há plano imediato para o Irã. Importa porque ocorre em meio à tensão no Oriente Médio e já mexeu com o preço do gás na Europa.",
+      "it": "Il premier israeliano Gadi Eisenkot, in carica dal 10/12, ha incontrato martedì (22) Donald Trump a Mar-a-Lago, in un colloquio di circa mezz’ora. Ha detto che chi userà armi chimiche o non convenzionali pagherebbe un prezzo molto alto; Trump ha affermato che non c’è un piano immediato per l’Iran. Conta perché avviene in piena tensione in Medio Oriente e ha già mosso il prezzo del gas in Europa.",
+      "en": "Israeli Prime Minister Gadi Eisenkot, in office since 10 Dec, met Donald Trump at Mar-a-Lago on Tuesday (22) for a conversation of about half an hour. He said anyone using chemical or unconventional weapons would pay a very high price; Trump said there is no immediate plan for Iran. It matters because it comes amid Middle East tension and has already moved gas prices in Europe.",
+      "fr": "Le Premier ministre israélien Gadi Eisenkot, en poste depuis le 10/12, a rencontré mardi (22) Donald Trump à Mar-a-Lago, pour un entretien d’environ une demi-heure. Il a dit que quiconque utiliserait des armes chimiques ou non conventionnelles paierait un prix très élevé ; Trump a affirmé qu’il n’y a pas de plan immédiat pour l’Iran. Enjeu : cela survient en pleine tension au Moyen-Orient et a déjà fait bouger le prix du gaz en Europe.",
+      "de": "Israels Ministerpräsident Gadi Eisenkot, seit dem 10.12. im Amt, traf am Dienstag (22) Donald Trump in Mar-a-Lago zu einem Gespräch von rund einer halben Stunde. Er sagte, wer chemische oder unkonventionelle Waffen einsetze, zahle einen sehr hohen Preis; Trump erklärte, es gebe keinen unmittelbaren Plan für den Iran. Das zählt, weil es inmitten der Spannungen im Nahen Osten geschieht und die Gaspreise in Europa bereits bewegt hat.",
+      "es": "El primer ministro israelí Gadi Eisenkot, en el cargo desde el 10/12, se reunió el martes (22) con Donald Trump en Mar-a-Lago, en una conversación de media hora. Dijo que quien use armas químicas o no convencionales pagaría un precio muy alto; Trump afirmó que no hay un plan inmediato para Irán. Importa porque ocurre en plena tensión en Oriente Medio y ya movió el precio del gas en Europa."
      }
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/22/mosca-nuovo-bombardamento-su-un-ponte-a-zaporizhzhia_e01640de-83a9-435e-a6b5-86b3d4e5c2b0.html",
-     "img": "https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=600&q=70",
-     "src": "ANSA",
+     "url": "https://www.adnkronos.com/politica/dl-milleproroghe-misure_7f007G1XHdZ9Zx9U4kMEYG",
+     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+     "src": "Adnkronos",
      "t": {
-      "pt": "Ucrânia: novo bombardeio russo contra uma ponte em Zaporíjia",
-      "it": "Ucraina: nuovo bombardamento di Mosca su un ponte a Zaporizhzhia",
-      "en": "Ukraine: new Russian strike on a bridge in Zaporizhzhia",
-      "fr": "Ukraine : nouveau bombardement russe sur un pont à Zaporijjia",
-      "de": "Ukraine: neuer russischer Angriff auf eine Brücke in Saporischschja",
-      "es": "Ucrania: nuevo bombardeo ruso contra un puente en Zaporiyia"
+      "pt": "Itália aprova o decreto Milleproroghe: RG de papel vale até o fim de 2027",
+      "it": "Milleproroghe, ok del Cdm: carta d’identità cartacea valida fino a fine 2027",
+      "en": "Italy approves Milleproroghe decree: paper ID cards stay valid through 2027",
+      "fr": "L’Italie adopte le décret Milleproroghe : la carte d’identité papier reste valable jusqu’à fin 2027",
+      "de": "Italien beschließt Milleproroghe-Dekret: Papier-Personalausweis gilt bis Ende 2027",
+      "es": "Italia aprueba el decreto Milleproroghe: el DNI en papel vale hasta fines de 2027"
      },
      "s": {
-      "pt": "A ANSA informa de um novo bombardeio de Moscou contra uma ponte na região de Zaporíjia, no sul da Ucrânia. O ataque ocorre enquanto o debate sobre uma paz negociada segue aberto na Europa. Importa porque pontes e estradas são infraestrutura essencial para civis e logística.",
-      "it": "L’ANSA riferisce di un nuovo bombardamento di Mosca su un ponte a Zaporizhzhia, nel sud dell’Ucraina. L’attacco arriva mentre in Europa resta aperto il dibattito su una pace negoziata. Conta perché ponti e strade sono infrastrutture essenziali per civili e logistica.",
-      "en": "ANSA reports a new Moscow strike on a bridge in Zaporizhzhia, in southern Ukraine. The attack comes as debate over a negotiated peace remains open in Europe. It matters because bridges and roads are essential infrastructure for civilians and logistics.",
-      "fr": "L’ANSA rapporte un nouveau bombardement de Moscou sur un pont à Zaporijjia, dans le sud de l’Ukraine. L’attaque survient alors que le débat sur une paix négociée reste ouvert en Europe. Enjeu : ponts et routes sont des infrastructures essentielles pour les civils et la logistique.",
-      "de": "ANSA meldet einen neuen Angriff Moskaus auf eine Brücke in Saporischschja im Süden der Ukraine. Er erfolgt, während die Debatte über einen Verhandlungsfrieden in Europa offen bleibt. Das zählt, weil Brücken und Straßen für Zivilisten und Logistik lebenswichtige Infrastruktur sind.",
-      "es": "ANSA informa de un nuevo bombardeo de Moscú contra un puente en Zaporiyia, en el sur de Ucrania. El ataque ocurre mientras el debate sobre una paz negociada sigue abierto en Europa. Importa porque puentes y carreteras son infraestructura esencial para civiles y logística."
+      "pt": "O Conselho de Ministros aprovou na terça (22) o decreto que prorroga prazos prestes a vencer: a carta de identidade em papel segue válida até 31/12/2027, a atualização bienal das multas de trânsito não vale em 2027 e o prazo do pedido de CIG passa de 7 para 30 dias. Importa porque o pacote de fim de ano evita que regras expirem em 1º de janeiro.",
+      "it": "Martedì (22) il Consiglio dei ministri ha approvato il decreto che proroga scadenze imminenti: la carta d’identità cartacea resta valida fino al 31/12/2027, l’adeguamento biennale delle multe stradali non scatta nel 2027 e il termine per la domanda di CIG passa da 7 a 30 giorni. Conta perché il pacchetto di fine anno evita che norme scadano il 1° gennaio.",
+      "en": "On Tuesday (22) the Council of Ministers approved the decree extending soon-to-expire deadlines: paper ID cards stay valid until 31 Dec 2027, the biennial update of traffic fines does not apply in 2027, and the deadline to apply for CIG wage support goes from 7 to 30 days. It matters because the year-end package keeps rules from lapsing on 1 January.",
+      "fr": "Mardi (22), le Conseil des ministres a approuvé le décret qui prolonge des échéances proches : la carte d’identité papier reste valable jusqu’au 31/12/2027, l’actualisation biennale des amendes routières ne s’applique pas en 2027 et le délai de demande de CIG passe de 7 à 30 jours. Enjeu : ce paquet de fin d’année évite que des règles expirent le 1er janvier.",
+      "de": "Am Dienstag (22) billigte der Ministerrat das Dekret, das bald ablaufende Fristen verlängert: Der Papier-Personalausweis bleibt bis 31.12.2027 gültig, die zweijährliche Anpassung der Verkehrsbußen entfällt 2027, und die Antragsfrist für das Kurzarbeitergeld CIG steigt von 7 auf 30 Tage. Das zählt, weil das Jahresendpaket verhindert, dass Regeln am 1. Januar auslaufen.",
+      "es": "El martes (22) el Consejo de Ministros aprobó el decreto que prorroga plazos a punto de vencer: el documento de identidad en papel sigue válido hasta el 31/12/2027, la actualización bienal de las multas de tráfico no se aplica en 2027 y el plazo para pedir la CIG pasa de 7 a 30 días. Importa porque el paquete de fin de año evita que normas caduquen el 1 de enero."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://vogue.globo.com/moda/noticia/2026/12/como-usar-saia-de-paetes-6-ideias-de-looks-para-as-festas-de-fim-de-ano-e-para-o-dia-a-dia.ghtml",
+     "url": "https://www.purepeople.com.br/noticia/tendencia-de-moda-para-natal-e-festas-de-fim-de-ano-estilista-sugere-meia-calca-colorida_a427787/1",
      "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
-     "src": "Vogue",
+     "src": "Purepeople",
      "t": {
-      "pt": "Saia de paetê: 6 looks para as festas e para o dia a dia",
-      "it": "Gonna di paillettes: 6 look per le feste e per tutti i giorni",
-      "en": "Sequin skirt: 6 looks for the holidays and everyday",
-      "fr": "Jupe à paillettes : 6 looks pour les fêtes et le quotidien",
-      "de": "Paillettenrock: 6 Looks für die Feiertage und den Alltag",
-      "es": "Falda de lentejuelas: 6 looks para las fiestas y el día a día"
+      "pt": "Meia-calça colorida é a aposta para as festas de fim de ano",
+      "it": "Calze colorate: la scommessa per le feste di fine anno",
+      "en": "Colored tights are the pick for year-end parties",
+      "fr": "Les collants colorés, le pari des fêtes de fin d’année",
+      "de": "Farbige Strumpfhosen sind der Tipp für die Festtage",
+      "es": "Las medias de colores, la apuesta para las fiestas de fin de año"
      },
      "s": {
-      "pt": "Passarelas de inverno 2026/27 de Celine, Chanel, Rabanne e Burberry brincaram com as proporções das lantejoulas. O segredo para dar informalidade é combinar a saia com peças clássicas, como camisa bem cortada, blazer de alfaiataria, trench coat e tricô. Importa porque o brilho deixa de ser exclusivo do Réveillon.",
-      "it": "Le passerelle inverno 2026/27 di Celine, Chanel, Rabanne e Burberry hanno giocato con le proporzioni dei paillettes. Il segreto per renderla informale è abbinare la gonna a capi classici: camicia ben tagliata, blazer sartoriale, trench e maglieria. Conta perché il brillante non è più solo da Capodanno.",
-      "en": "Celine, Chanel, Rabanne and Burberry played with sequin proportions on the winter 2026/27 runways. The secret to a casual feel is pairing the skirt with classics: a well-cut shirt, tailored blazer, trench coat and knitwear. It matters because sparkle is no longer reserved for New Year’s Eve.",
-      "fr": "Aux défilés hiver 2026/27, Celine, Chanel, Rabanne et Burberry ont joué avec les proportions des paillettes. Le secret pour la porter au quotidien : l’associer à des classiques, comme une chemise bien coupée, un blazer de tailleur, un trench ou une maille. Enjeu : le brillant n’est plus réservé au réveillon.",
-      "de": "Auf den Winterschauen 2026/27 spielten Celine, Chanel, Rabanne und Burberry mit den Proportionen von Pailletten. Das Geheimnis für Lässigkeit: den Rock mit Klassikern kombinieren, etwa gut geschnittenem Hemd, Blazer, Trenchcoat und Strick. Das zählt, weil Glitzer nicht mehr nur Silvester gehört.",
-      "es": "En las pasarelas de invierno 2026/27, Celine, Chanel, Rabanne y Burberry jugaron con las proporciones de las lentejuelas. El secreto para darle informalidad es combinarla con piezas clásicas, como camisa bien cortada, blazer sastre, trench y tejidos. Importa porque el brillo ya no es solo para Nochevieja."
+      "pt": "A estilista Erea Louro recomenda meias-calças coloridas para o Natal e o Réveillon, com o roxo como tom essencial da temporada, além de vermelho, bordô e marrom-chocolate. A dica é combiná-las com um pretinho básico minimalista e usar meias sem reforço na ponta para sandálias. Importa porque dá cor a um look básico de última hora.",
+      "it": "La stilista Erea Louro consiglia collant colorati per Natale e Capodanno, con il viola come tono essenziale della stagione, oltre a rosso, bordeaux e cioccolato. Il consiglio è abbinarli a un little black dress minimalista e scegliere collant senza rinforzo sulla punta per i sandali. Conta perché dà colore a un look semplice all’ultimo minuto.",
+      "en": "Stylist Erea Louro recommends colored tights for Christmas and New Year’s Eve, with purple as the season’s essential shade, plus red, burgundy and chocolate brown. The tip is to pair them with a minimalist little black dress and choose tights without reinforced toes for sandals. It matters because it adds color to a basic last-minute look.",
+      "fr": "La styliste Erea Louro recommande des collants colorés pour Noël et le Réveillon, avec le violet comme teinte essentielle de la saison, ainsi que rouge, bordeaux et brun chocolat. Le conseil : les associer à une petite robe noire minimaliste et choisir des collants sans renfort aux orteils pour les sandales. Enjeu : ils donnent de la couleur à un look basique de dernière minute.",
+      "de": "Stylistin Erea Louro empfiehlt farbige Strumpfhosen für Weihnachten und Silvester, mit Lila als Must-have-Ton der Saison sowie Rot, Bordeaux und Schokobraun. Der Tipp: zum minimalistischen kleinen Schwarzen kombinieren und für Sandalen Strumpfhosen ohne verstärkte Spitze wählen. Das zählt, weil es einem schlichten Last-Minute-Look Farbe gibt.",
+      "es": "La estilista Erea Louro recomienda medias de colores para Navidad y Fin de Año, con el morado como tono esencial de la temporada, además de rojo, burdeos y marrón chocolate. El consejo es combinarlas con un pequeño vestido negro minimalista y elegir medias sin refuerzo en la punta para sandalias. Importa porque da color a un look básico de última hora."
      }
     },
     {
-     "url": "https://vogue.globo.com/beleza/noticia/2026/12/uma-das-materias-primas-mais-nobres-da-perfumaria-a-iris-revela-facetas-inesperadas-em-novas-fragrancias.ghtml",
+     "url": "https://www.marieclaire.com/beauty/skincare/aesthetic-treatment-trends-2027/",
      "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
-     "src": "Vogue",
+     "src": "Marie Claire",
      "t": {
-      "pt": "Íris, matéria-prima nobre da perfumaria, ganha novas facetas",
-      "it": "L’iris, nobile materia prima della profumeria, rivela nuove sfaccettature",
-      "en": "Iris, perfumery’s noble ingredient, reveals new facets",
-      "fr": "L’iris, matière noble de la parfumerie, dévoile de nouvelles facettes",
-      "de": "Iris, der edle Rohstoff der Parfümerie, zeigt neue Facetten",
-      "es": "El iris, materia prima noble de la perfumería, revela nuevas facetas"
+      "pt": "Os 8 tratamentos estéticos que devem bombar em 2027",
+      "it": "Gli 8 trattamenti estetici che esploderanno nel 2027",
+      "en": "The 8 aesthetic treatments set to be everywhere in 2027",
+      "fr": "Les 8 soins esthétiques qui vont s’imposer en 2027",
+      "de": "Die 8 ästhetischen Behandlungen, die 2027 überall sein werden",
+      "es": "Los 8 tratamientos estéticos que arrasarán en 2027"
      },
      "s": {
-      "pt": "Associada a notas atalcadas e ao acorde de batom, a íris vive um novo boom. A perfumista Delphine Jelk reinterpretou L’Heure Bleue, da Guerlain (1912), com uma tintura de íris que torna o clássico mais fresco e luminoso. Importa porque mostra como a perfumaria renova clássicos sem perder a identidade.",
-      "it": "Associato a note cipriate e all’accordo rossetto, l’iris vive un nuovo boom. La profumiera Delphine Jelk ha reinterpretato L’Heure Bleue di Guerlain (1912) con una tintura di iris che rende il classico più fresco e luminoso. Conta perché mostra come la profumeria rinnovi i classici senza perderne l’identità.",
-      "en": "Tied to powdery notes and the lipstick accord, iris is enjoying a new boom. Perfumer Delphine Jelk reinterpreted Guerlain’s L’Heure Bleue (1912) with an iris tincture that makes the classic fresher and more luminous. It matters because it shows how perfumery renews classics without losing their identity.",
-      "fr": "Associé aux notes poudrées et à l’accord rouge à lèvres, l’iris connaît un nouvel essor. La parfumeuse Delphine Jelk a réinterprété L’Heure Bleue de Guerlain (1912) avec une teinture d’iris qui rend le classique plus frais et lumineux. Enjeu : la parfumerie renouvelle ses classiques sans perdre leur identité.",
-      "de": "Mit pudrigen Noten und dem Lippenstift-Akkord verbunden, erlebt Iris einen neuen Boom. Parfümeurin Delphine Jelk hat Guerlains L’Heure Bleue (1912) mit einer Iris-Tinktur neu interpretiert, die den Klassiker frischer und leuchtender macht. Das zählt, weil die Parfümerie Klassiker erneuert, ohne ihre Identität zu verlieren.",
-      "es": "Asociado a notas empolvadas y al acorde de labial, el iris vive un nuevo auge. La perfumista Delphine Jelk reinterpretó L’Heure Bleue de Guerlain (1912) con una tintura de iris que vuelve al clásico más fresco y luminoso. Importa porque muestra cómo la perfumería renueva clásicos sin perder identidad."
+      "pt": "Ouvindo médicos, dermatologistas e cirurgiões plásticos, a Marie Claire aponta tendências para 2027, como o Boey, injetável de ação curta da Allergan Aesthetics, já aprovado no Canadá e em 30 países europeus: começa a suavizar linhas de expressão em cerca de 8 horas e o efeito dura 2 a 3 semanas. A aprovação nos EUA está pendente. Importa porque sinaliza o avanço de procedimentos de efeito rápido.",
+      "it": "Interpellando medici, dermatologi e chirurghi plastici, Marie Claire indica le tendenze per il 2027, come Boey, iniettabile a breve durata di Allergan Aesthetics, già approvato in Canada e in 30 paesi europei: inizia a distendere le rughe d’espressione in circa 8 ore e l’effetto dura 2-3 settimane. L’approvazione negli USA è in sospeso. Conta perché segnala l’avanzata dei trattamenti a effetto rapido.",
+      "en": "Drawing on doctors, dermatologists and plastic surgeons, Marie Claire flags 2027 trends such as Boey, a short-acting injectable from Allergan Aesthetics already approved in Canada and 30 European countries: it starts softening expression lines in about 8 hours and lasts 2–3 weeks. US approval is pending. It matters because it signals the rise of fast-acting procedures.",
+      "fr": "S’appuyant sur médecins, dermatologues et chirurgiens plasticiens, Marie Claire repère les tendances 2027, comme Boey, injectable à action courte d’Allergan Aesthetics, déjà approuvé au Canada et dans 30 pays européens : il commence à lisser les rides d’expression en environ 8 heures et l’effet dure 2 à 3 semaines. L’autorisation aux États-Unis est en attente. Enjeu : l’essor des soins à effet rapide.",
+      "de": "Auf Basis von Ärzten, Dermatologen und plastischen Chirurgen nennt Marie Claire Trends für 2027, etwa Boey, ein kurz wirksames Injektionsmittel von Allergan Aesthetics, bereits in Kanada und 30 europäischen Ländern zugelassen: Es glättet Mimikfalten nach etwa 8 Stunden, die Wirkung hält 2–3 Wochen. Die US-Zulassung steht aus. Das zählt, weil es den Aufstieg schnell wirkender Behandlungen zeigt.",
+      "es": "Con la opinión de médicos, dermatólogos y cirujanos plásticos, Marie Claire apunta tendencias para 2027, como Boey, inyectable de acción corta de Allergan Aesthetics, ya aprobado en Canadá y en 30 países europeos: empieza a suavizar las líneas de expresión en unas 8 horas y el efecto dura de 2 a 3 semanas. La aprobación en EE. UU. está pendiente. Importa porque marca el avance de los procedimientos de efecto rápido."
      }
     },
     {
-     "url": "https://elle.com.br/moda/candice-swanepoel-no-volume-26-da-elle-brasil",
+     "url": "https://elle.com.br/lifestyle/receitas-para-ceia",
      "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
      "src": "ELLE Brasil",
      "t": {
-      "pt": "Candice Swanepoel estrela as quatro capas da ELLE Brasil",
-      "it": "Candice Swanepoel firma le quattro copertine di ELLE Brasil",
-      "en": "Candice Swanepoel stars on four ELLE Brazil covers",
-      "fr": "Candice Swanepoel en couverture des quatre éditions d’ELLE Brasil",
-      "de": "Candice Swanepoel ziert vier Cover der ELLE Brasil",
-      "es": "Candice Swanepoel protagoniza las cuatro portadas de ELLE Brasil"
+      "pt": "Ceia de Natal: 3 receitas para adiantar e congelar sem perder o sabor",
+      "it": "Cena di Natale: 3 ricette da preparare in anticipo e congelare senza perdere sapore",
+      "en": "Christmas dinner: 3 recipes to make ahead and freeze without losing flavor",
+      "fr": "Réveillon de Noël : 3 recettes à préparer d’avance et à congeler sans perdre de goût",
+      "de": "Weihnachtsessen: 3 Rezepte zum Vorbereiten und Einfrieren ohne Geschmacksverlust",
+      "es": "Cena de Navidad: 3 recetas para adelantar y congelar sin perder sabor"
      },
      "s": {
-      "pt": "A modelo sul-africana veio ao Brasil no início do mês apenas para posar para a edição Volume 26, a última impressa do ano, com quatro capas e ensaio de 24 páginas fotografado por Lufre. A revista chega junto à 3ª edição da ELLE Joias. Importa porque reúne moda, arte e joalheria no fechamento de 2026.",
-      "it": "La top sudafricana è venuta in Brasile a inizio mese solo per posare per il Volume 26, l’ultima edizione cartacea dell’anno, con quattro copertine e un servizio di 24 pagine fotografato da Lufre. La rivista esce con la 3ª edizione di ELLE Joias. Conta perché unisce moda, arte e gioielleria a chiusura del 2026.",
-      "en": "The South African model came to Brazil earlier this month solely to pose for Volume 26, the year’s last print issue, with four covers and a 24-page shoot by Lufre. It arrives alongside the third ELLE Joias edition. It matters because it blends fashion, art and jewellery to close out 2026.",
-      "fr": "Le top sud-africain est venu au Brésil début décembre uniquement pour poser pour le Volume 26, dernier numéro papier de l’année, avec quatre couvertures et un shooting de 24 pages signé Lufre. Le magazine paraît avec la 3e édition d’ELLE Joias. Enjeu : mode, art et joaillerie réunis pour clore 2026.",
-      "de": "Das südafrikanische Model reiste Anfang des Monats nur für Volume 26 nach Brasilien, die letzte Printausgabe des Jahres, mit vier Covern und einer 24-seitigen Strecke von Lufre. Das Heft erscheint zusammen mit der 3. Ausgabe von ELLE Joias. Das zählt, weil es Mode, Kunst und Schmuck zum Jahresabschluss 2026 vereint.",
-      "es": "La modelo sudafricana vino a Brasil a principios de mes solo para posar en el Volumen 26, la última edición impresa del año, con cuatro portadas y un ensayo de 24 páginas fotografiado por Lufre. La revista llega junto con la 3ª edición de ELLE Joias. Importa porque reúne moda, arte y joyería para cerrar 2026."
+      "pt": "A ELLE Brasil reuniu três receitas de chefs: torta de cenoura e emmental, bobó de lagostim com farofa de banana-da-terra e New York Cheesecake, que aguenta até um mês no freezer sem a calda de frutas vermelhas. Importa porque deixa a cozinha mais leve na véspera de Natal.",
+      "it": "ELLE Brasil ha raccolto tre ricette di chef: torta di carote ed emmental, bobó di gamberi con farofa di platano e New York Cheesecake, che resiste fino a un mese in freezer senza la salsa di frutti rossi. Conta perché alleggerisce la cucina alla vigilia di Natale.",
+      "en": "ELLE Brasil gathered three chef recipes: carrot and emmental pie, crayfish bobó with plantain farofa, and a New York cheesecake that keeps up to a month in the freezer without the red-berry sauce. It matters because it lightens the kitchen load on Christmas Eve’s eve.",
+      "fr": "ELLE Brasil a réuni trois recettes de chefs : tarte à la carotte et à l’emmental, bobó de langoustines avec farofa de banane plantain et New York cheesecake, qui se garde jusqu’à un mois au congélateur sans le coulis de fruits rouges. Enjeu : alléger la cuisine à la veille de Noël.",
+      "de": "ELLE Brasil hat drei Rezepte von Köchen gesammelt: Karotten-Emmentaler-Tarte, Bobó mit Langustinen und Kochbananen-Farofa sowie New York Cheesecake, der ohne Beerensoße bis zu einen Monat im Gefrierfach hält. Das zählt, weil es die Küche kurz vor Weihnachten entlastet.",
+      "es": "ELLE Brasil reunió tres recetas de chefs: tarta de zanahoria y emmental, bobó de langostino con farofa de plátano y New York Cheesecake, que aguanta hasta un mes en el congelador sin la salsa de frutos rojos. Importa porque alivia la cocina en vísperas de Navidad."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://olhardigital.com.br/2026/12/21/pro/openai-vende-acesso-antecipado-a-modelos-de-ia-por-centenas-de-milhoes-diz-site/",
-     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
-     "src": "Olhar Digital",
-     "t": {
-      "pt": "OpenAI vende acesso antecipado a modelos de IA por centenas de milhões",
-      "it": "OpenAI vende l’accesso anticipato ai modelli di IA per centinaia di milioni",
-      "en": "OpenAI sells early access to AI models for hundreds of millions",
-      "fr": "OpenAI vend un accès anticipé à ses modèles d’IA pour des centaines de millions",
-      "de": "OpenAI verkauft frühen Zugang zu KI-Modellen für Hunderte Millionen",
-      "es": "OpenAI vende acceso anticipado a modelos de IA por cientos de millones"
-     },
-     "s": {
-      "pt": "Segundo reportagem do Axios, a OpenAI oferece acesso a modelos ainda não lançados em acordos que podem chegar a centenas de milhões de dólares; a Anthropic também negocia acesso a sistemas em desenvolvimento com empresas selecionadas. Importa porque cria um novo modelo de receita e uma corrida por quem usa a IA primeiro.",
-      "it": "Secondo un’inchiesta di Axios, OpenAI offre accesso a modelli non ancora lanciati con accordi che possono arrivare a centinaia di milioni di dollari; anche Anthropic negozia l’accesso ai suoi sistemi in sviluppo con aziende selezionate. Conta perché crea un nuovo modello di ricavi e una corsa a chi usa l’IA per primo.",
-      "en": "According to an Axios report, OpenAI is offering access to unreleased models in deals that can reach hundreds of millions of dollars; Anthropic is also negotiating access to systems in development with select companies. It matters because it creates a new revenue model and a race to use AI first.",
-      "fr": "Selon Axios, OpenAI propose l’accès à des modèles non encore lancés dans des accords pouvant atteindre des centaines de millions de dollars ; Anthropic négocie aussi l’accès à ses systèmes en développement avec des entreprises choisies. Enjeu : un nouveau modèle de revenus et une course à qui utilise l’IA en premier.",
-      "de": "Laut Axios bietet OpenAI Zugang zu noch nicht veröffentlichten Modellen in Deals von bis zu Hunderten Millionen Dollar an; auch Anthropic verhandelt mit ausgewählten Firmen über Zugang zu Systemen in Entwicklung. Das zählt, weil es ein neues Erlösmodell und ein Rennen um den frühesten KI-Einsatz schafft.",
-      "es": "Según un reportaje de Axios, OpenAI ofrece acceso a modelos aún no lanzados en acuerdos que pueden llegar a cientos de millones de dólares; Anthropic también negocia acceso a sistemas en desarrollo con empresas seleccionadas. Importa porque crea un nuevo modelo de ingresos y una carrera por usar la IA primero."
-     }
-    },
-    {
-     "url": "https://olhardigital.com.br/2026/12/22/inteligencia-artificial/entre-avancos-e-tropecos-o-que-mudou-na-ia-em-2026/",
+     "url": "https://olhardigital.com.br/2026/12/22/seguranca/apple-corrige-falha-grave-no-iphone-que-pode-ter-sido-explorada-em-ataques/",
      "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
      "src": "Olhar Digital",
      "t": {
-      "pt": "Entre avanços e tropeços: o que mudou na IA em 2026",
-      "it": "Tra progressi e inciampi: cosa è cambiato nell’IA nel 2026",
-      "en": "Between leaps and stumbles: what changed in AI in 2026",
-      "fr": "Entre avancées et faux pas : ce qui a changé dans l’IA en 2026",
-      "de": "Zwischen Fortschritt und Rückschlägen: Was sich 2026 in der KI änderte",
-      "es": "Entre avances y tropiezos: qué cambió en la IA en 2026"
+      "pt": "Apple corrige falha grave no iPhone que pode ter sido explorada em ataques",
+      "it": "Apple corregge una grave falla dell’iPhone che potrebbe essere stata sfruttata in attacchi",
+      "en": "Apple fixes serious iPhone flaw that may have been exploited in attacks",
+      "fr": "Apple corrige une faille grave de l’iPhone possiblement exploitée dans des attaques",
+      "de": "Apple schließt schwere iPhone-Lücke, die womöglich bei Angriffen genutzt wurde",
+      "es": "Apple corrige una falla grave del iPhone que pudo ser explotada en ataques"
      },
      "s": {
-      "pt": "O Olhar Digital faz o balanço de um ano em que a IA enfrentou o teste da vida real: agentes autônomos ganharam espaço e os modelos de ponta ficaram parecidos entre si, mas persistem erros em tarefas longas, custos altos e dificuldade de provar retorno financeiro. Importa porque o foco passa do hype para o resultado.",
-      "it": "Olhar Digital fa il bilancio di un anno in cui l’IA ha affrontato la prova della vita reale: gli agenti autonomi hanno guadagnato spazio e i modelli di punta si somigliano sempre più, ma restano errori nei compiti lunghi, costi alti e difficoltà a dimostrare il ritorno economico. Conta perché l’attenzione passa dall’hype ai risultati.",
-      "en": "Olhar Digital reviews a year in which AI faced the real-life test: autonomous agents gained ground and top models grew more alike, but errors on long tasks, high costs and difficulty proving financial returns persist. It matters because the focus is shifting from hype to results.",
-      "fr": "Olhar Digital dresse le bilan d’une année où l’IA a affronté l’épreuve du réel : les agents autonomes ont gagné du terrain et les modèles de pointe se ressemblent de plus en plus, mais les erreurs sur les tâches longues, les coûts élevés et la difficulté à prouver un retour financier persistent. Enjeu : on passe du hype aux résultats.",
-      "de": "Olhar Digital zieht Bilanz eines Jahres, in dem die KI den Praxistest bestand: Autonome Agenten gewannen an Boden, Spitzenmodelle wurden sich ähnlicher, doch Fehler bei langen Aufgaben, hohe Kosten und der schwer belegbare finanzielle Nutzen bleiben. Das zählt, weil der Fokus vom Hype auf Ergebnisse wechselt.",
-      "es": "Olhar Digital hace el balance de un año en que la IA enfrentó la prueba de la vida real: los agentes autónomos ganaron espacio y los modelos de punta se parecen cada vez más, pero persisten errores en tareas largas, costos altos y dificultad para demostrar retorno financiero. Importa porque el foco pasa del hype a los resultados."
+      "pt": "Em 21/12, a Apple lançou o iOS 27.3.1 e atualizações para iPad, Mac, Watch, TV e Safari, que corrigem três falhas. A mais grave, no sistema de backup, permitia executar código por meio de um banco de dados SQLite malicioso, e a empresa diz que pode ter sido usada em ataques “direcionados”. Importa porque quem não atualizou segue exposto; vale instalar a versão agora.",
+      "it": "Il 21/12 Apple ha rilasciato iOS 27.3.1 e aggiornamenti per iPad, Mac, Watch, TV e Safari, che correggono tre falle. La più grave, nel sistema di backup, permetteva di eseguire codice tramite un database SQLite malevolo, e l’azienda dice che potrebbe essere stata usata in attacchi “mirati”. Conta perché chi non ha aggiornato resta esposto: conviene installare subito la versione.",
+      "en": "On 21 Dec Apple released iOS 27.3.1 and updates for iPad, Mac, Watch, TV and Safari fixing three flaws. The most serious, in the backup system, allowed code execution through a malicious SQLite database, and the company says it may have been used in “targeted” attacks. It matters because anyone who has not updated stays exposed; install the update now.",
+      "fr": "Le 21/12, Apple a publié iOS 27.3.1 et des mises à jour pour iPad, Mac, Watch, TV et Safari corrigeant trois failles. La plus grave, dans le système de sauvegarde, permettait d’exécuter du code via une base SQLite malveillante, et l’entreprise indique qu’elle a pu servir à des attaques « ciblées ». Enjeu : qui n’a pas mis à jour reste exposé ; mieux vaut installer la version maintenant.",
+      "de": "Am 21.12. veröffentlichte Apple iOS 27.3.1 sowie Updates für iPad, Mac, Watch, TV und Safari, die drei Lücken schließen. Die schwerste, im Backup-System, erlaubte Codeausführung über eine manipulierte SQLite-Datenbank, und Apple sagt, sie könnte bei „gezielten“ Angriffen genutzt worden sein. Das zählt, weil Nutzer ohne Update gefährdet bleiben; am besten sofort installieren.",
+      "es": "El 21/12 Apple lanzó iOS 27.3.1 y actualizaciones para iPad, Mac, Watch, TV y Safari que corrigen tres fallas. La más grave, en el sistema de copias de seguridad, permitía ejecutar código mediante una base de datos SQLite maliciosa, y la empresa dice que pudo usarse en ataques “dirigidos”. Importa porque quien no actualizó sigue expuesto; conviene instalar la versión ya."
      }
     },
     {
-     "url": "https://olhardigital.com.br/2026/12/21/inteligencia-artificial/aplicativos-falsos-do-meta-muse-na-app-store-roubam-contas-do-facebook/",
-     "img": "https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=600&q=70",
-     "src": "Olhar Digital",
+     "url": "https://canaltech.com.br/games/xbox-sofre-apagao-global-derruba-game-pass-e-barra-gta-6/",
+     "img": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=600&q=70",
+     "src": "Canaltech",
      "t": {
-      "pt": "Apps falsos do Meta Muse na App Store roubam contas do Facebook",
-      "it": "App false di Meta Muse sull’App Store rubano account Facebook",
-      "en": "Fake Meta Muse apps on the App Store steal Facebook accounts",
-      "fr": "De faux apps Meta Muse sur l’App Store volent des comptes Facebook",
-      "de": "Gefälschte Meta-Muse-Apps im App Store stehlen Facebook-Konten",
-      "es": "Apps falsas de Meta Muse en la App Store roban cuentas de Facebook"
+      "pt": "Xbox sofre apagão global e derruba login e Game Pass",
+      "it": "Xbox, blackout globale: giù login e Game Pass",
+      "en": "Xbox suffers global outage, knocking out sign-in and Game Pass",
+      "fr": "Xbox victime d’une panne mondiale : connexion et Game Pass hors service",
+      "de": "Xbox erlebt weltweiten Ausfall: Anmeldung und Game Pass down",
+      "es": "Xbox sufre una caída global que derriba el inicio de sesión y Game Pass"
      },
      "s": {
-      "pt": "O pesquisador de segurança Hussein Saleh identificou quatro apps fraudulentos que imitam o agente de IA Meta Muse e tentam roubar credenciais do Facebook. Usando anúncios pagos, aparecem nas buscas acima do aplicativo oficial. Importa porque mostra como golpistas pegam carona em lançamentos de IA; o ideal é conferir o desenvolvedor antes de baixar.",
-      "it": "Il ricercatore di sicurezza Hussein Saleh ha individuato quattro app fraudolente che imitano l’agente di IA Meta Muse e cercano di rubare le credenziali di Facebook. Con annunci a pagamento compaiono nelle ricerche sopra l’app ufficiale. Conta perché i truffatori sfruttano i lanci di IA; meglio verificare lo sviluppatore prima di scaricare.",
-      "en": "Security researcher Hussein Saleh found four fraudulent apps imitating Meta’s AI agent Meta Muse that try to steal Facebook credentials. Using paid ads, they show up in searches above the official app. It matters because scammers piggyback on AI launches; check the developer before downloading.",
-      "fr": "Le chercheur en sécurité Hussein Saleh a repéré quatre apps frauduleuses imitant l’agent d’IA Meta Muse et cherchant à voler des identifiants Facebook. Grâce à des annonces payantes, elles apparaissent dans les recherches au-dessus de l’app officielle. Enjeu : les escrocs profitent des lancements d’IA ; vérifiez le développeur avant de télécharger.",
-      "de": "Sicherheitsforscher Hussein Saleh entdeckte vier betrügerische Apps, die den KI-Agenten Meta Muse nachahmen und Facebook-Zugangsdaten stehlen wollen. Mit bezahlter Werbung erscheinen sie in den Suchergebnissen über der offiziellen App. Das zählt, weil Betrüger KI-Starts ausnutzen; vor dem Download den Entwickler prüfen.",
-      "es": "El investigador de seguridad Hussein Saleh identificó cuatro apps fraudulentas que imitan al agente de IA Meta Muse e intentan robar credenciales de Facebook. Con anuncios pagados, aparecen en las búsquedas por encima de la app oficial. Importa porque los estafadores se cuelgan de los lanzamientos de IA; conviene revisar el desarrollador antes de descargar."
+      "pt": "O serviço online do Xbox caiu na terça (22), por volta das 7h (Brasília), com mais de 3,5 mil queixas no Downdetector: usuários ficaram sem login, jogos e Game Pass. A Microsoft atribuiu o problema a um erro de sincronização de servidores e disse que a maioria já conseguia reconectar, com recuperação gradual. Importa porque é mais uma falha de peso da empresa, após o apagão do Microsoft 365 em novembro.",
+      "it": "Il servizio online di Xbox è andato giù martedì (22) intorno alle 7 (Brasília), con oltre 3.500 segnalazioni su Downdetector: utenti senza login, giochi e Game Pass. Microsoft ha attribuito il guasto a un errore di sincronizzazione dei server e ha detto che la maggior parte riusciva a riconnettersi, con recupero graduale. Conta perché è un altro guasto di peso dell’azienda, dopo il blackout di Microsoft 365 di novembre.",
+      "en": "Xbox’s online service went down on Tuesday (22) around 7 am (Brasília), with more than 3,500 Downdetector reports: users lost sign-in, games and Game Pass. Microsoft blamed a server synchronization error and said most players could reconnect, with gradual recovery. It matters because it is another major failure for the company, after November’s Microsoft 365 outage.",
+      "fr": "Le service en ligne Xbox est tombé mardi (22) vers 7 h (Brasília), avec plus de 3 500 signalements sur Downdetector : connexion, jeux et Game Pass inaccessibles. Microsoft a invoqué une erreur de synchronisation des serveurs et indiqué que la plupart des joueurs pouvaient se reconnecter, avec un rétablissement progressif. Enjeu : nouvelle panne majeure pour l’entreprise, après celle de Microsoft 365 en novembre.",
+      "de": "Der Xbox-Onlinedienst fiel am Dienstag (22) gegen 7 Uhr (Brasília) aus, mit über 3.500 Meldungen bei Downdetector: Anmeldung, Spiele und Game Pass waren nicht erreichbar. Microsoft nannte einen Server-Synchronisationsfehler und sagte, die meisten Spieler könnten sich wieder verbinden, die Erholung verlaufe schrittweise. Das zählt, weil es eine weitere größere Panne des Konzerns nach dem Microsoft-365-Ausfall im November ist.",
+      "es": "El servicio en línea de Xbox cayó el martes (22), hacia las 7 h (Brasilia), con más de 3.500 reportes en Downdetector: usuarios sin inicio de sesión, juegos ni Game Pass. Microsoft atribuyó la falla a un error de sincronización de servidores y dijo que la mayoría ya podía reconectarse, con recuperación gradual. Importa porque es otra falla de peso de la empresa, tras la caída de Microsoft 365 en noviembre."
+     }
+    },
+    {
+     "url": "https://canaltech.com.br/smartphone/chip-do-galaxy-s27-chega-sem-tecnologia-que-deixa-celular-mais-rapido/",
+     "img": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=600&q=70",
+     "src": "Canaltech",
+     "t": {
+      "pt": "Samsung lança o Exynos 2700, mas sem memória LPDDR6",
+      "it": "Samsung lancia l’Exynos 2700, ma senza memoria LPDDR6",
+      "en": "Samsung launches the Exynos 2700, but without LPDDR6 memory",
+      "fr": "Samsung lance l’Exynos 2700, mais sans mémoire LPDDR6",
+      "de": "Samsung bringt den Exynos 2700 – aber ohne LPDDR6-Speicher",
+      "es": "Samsung lanza el Exynos 2700, pero sin memoria LPDDR6"
+     },
+     "s": {
+      "pt": "Em 22/12, a Samsung apresentou o Exynos 2700, previsto para parte da linha Galaxy S27 em 2027. O chip, de 2 nm de segunda geração, promete CPU 19% mais rápida e NPU 33% mais potente que o Exynos 2600, mas aceita só LPDDR5X, sem a LPDDR6, que daria até 45% mais desempenho. Importa porque a escolha de memória pode limitar o ganho de desempenho.",
+      "it": "Il 22/12 Samsung ha presentato l’Exynos 2700, previsto su parte della gamma Galaxy S27 nel 2027. Il chip, a 2 nm di seconda generazione, promette una CPU più veloce del 19% e una NPU più potente del 33% rispetto all’Exynos 2600, ma supporta solo LPDDR5X, non la LPDDR6, che darebbe fino al 45% di prestazioni in più. Conta perché la scelta della memoria può limitare il guadagno di prestazioni.",
+      "en": "On 22 Dec Samsung unveiled the Exynos 2700, expected in part of the Galaxy S27 line in 2027. The second-generation 2 nm chip promises a 19% faster CPU and 33% stronger NPU than the Exynos 2600, but supports only LPDDR5X, not LPDDR6, which would add up to 45% more performance. It matters because the memory choice may cap the performance gain.",
+      "fr": "Le 22/12, Samsung a dévoilé l’Exynos 2700, attendu sur une partie de la gamme Galaxy S27 en 2027. Cette puce de 2 nm de deuxième génération promet un CPU 19 % plus rapide et un NPU 33 % plus puissant que l’Exynos 2600, mais ne gère que la LPDDR5X, pas la LPDDR6, qui apporterait jusqu’à 45 % de performances en plus. Enjeu : le choix de mémoire peut limiter le gain de performance.",
+      "de": "Am 22.12. stellte Samsung den Exynos 2700 vor, der 2027 in Teilen der Galaxy-S27-Reihe erwartet wird. Der 2-nm-Chip der zweiten Generation verspricht eine 19 % schnellere CPU und eine 33 % stärkere NPU als der Exynos 2600, unterstützt aber nur LPDDR5X statt LPDDR6, die bis zu 45 % mehr Leistung brächte. Das zählt, weil die Speicherwahl den Leistungsgewinn begrenzen kann.",
+      "es": "El 22/12 Samsung presentó el Exynos 2700, previsto para parte de la línea Galaxy S27 en 2027. El chip de 2 nm de segunda generación promete una CPU 19 % más rápida y una NPU 33 % más potente que el Exynos 2600, pero solo admite LPDDR5X, no LPDDR6, que aportaría hasta un 45 % más de rendimiento. Importa porque la elección de memoria puede limitar la mejora de rendimiento."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/waldorf-astoria-predio-supertall-florida-miami/",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/aluguel-salas-comerciais-fipezap-novembro/",
      "img": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=600&q=70",
      "src": "Forbes Brasil",
      "t": {
-      "pt": "Waldorf Astoria chega a 320 m e é o prédio mais alto da Flórida",
-      "it": "Il Waldorf Astoria arriva a 320 m ed è l’edificio più alto della Florida",
-      "en": "Waldorf Astoria hits 320 m, Florida’s tallest building",
-      "fr": "Le Waldorf Astoria atteint 320 m et devient le plus haut immeuble de Floride",
-      "de": "Waldorf Astoria erreicht 320 m und ist Floridas höchstes Gebäude",
-      "es": "El Waldorf Astoria alcanza 320 m y es el edificio más alto de Florida"
+      "pt": "Leblon e Ipanema lideram preços de imóveis comerciais; aluguel sobe 11,87% em 12 meses",
+      "it": "Leblon e Ipanema in testa ai prezzi degli immobili commerciali; affitti +11,87% in 12 mesi",
+      "en": "Leblon and Ipanema top commercial property prices; rents up 11.87% in 12 months",
+      "fr": "Leblon et Ipanema en tête des prix de l’immobilier commercial ; loyers +11,87 % sur 12 mois",
+      "de": "Leblon und Ipanema führen bei Gewerbeimmobilienpreisen; Mieten +11,87 % in 12 Monaten",
+      "es": "Leblon e Ipanema lideran los precios de inmuebles comerciales; alquiler sube 11,87 % en 12 meses"
      },
      "s": {
-      "pt": "O Waldorf Astoria Hotel & Residences, de uso misto e com hotel Hilton, atingiu a altura final de 320 metros (1.049 pés) e superou a Panorama Tower como recordista de Miami. É o primeiro arranha-céu “supertall” da cidade, com entrega prevista para meados de 2028. Importa porque marca uma nova fase do mercado de luxo em Miami.",
-      "it": "Il Waldorf Astoria Hotel & Residences, a uso misto e con hotel Hilton, ha raggiunto l’altezza finale di 320 metri (1.049 piedi) superando la Panorama Tower come record di Miami. È il primo grattacielo “supertall” della città, con consegna prevista a metà 2028. Conta perché segna una nuova fase del mercato di lusso a Miami.",
-      "en": "The mixed-use Waldorf Astoria Hotel & Residences, with a Hilton hotel, has reached its final height of 320 metres (1,049 ft), topping Panorama Tower as Miami’s record holder. It is the city’s first “supertall” skyscraper, due for delivery in mid-2028. It matters because it marks a new phase for Miami’s luxury market.",
-      "fr": "Le Waldorf Astoria Hotel & Residences, immeuble mixte avec hôtel Hilton, a atteint sa hauteur finale de 320 mètres (1 049 pieds), devançant la Panorama Tower comme record de Miami. C’est le premier gratte-ciel « supertall » de la ville, livraison prévue mi-2028. Enjeu : une nouvelle phase pour le marché du luxe à Miami.",
-      "de": "Das Mischnutzungsprojekt Waldorf Astoria Hotel & Residences mit Hilton-Hotel hat seine Endhöhe von 320 Metern (1.049 Fuß) erreicht und die Panorama Tower als Miamis Rekordhalter abgelöst. Es ist der erste „Supertall“-Wolkenkratzer der Stadt, Fertigstellung Mitte 2028. Das zählt, weil es eine neue Phase des Luxusmarkts in Miami markiert.",
-      "es": "El Waldorf Astoria Hotel & Residences, de uso mixto y con hotel Hilton, alcanzó su altura final de 320 metros (1.049 pies) y superó a la Panorama Tower como récord de Miami. Es el primer rascacielos “supertall” de la ciudad, con entrega prevista para mediados de 2028. Importa porque marca una nueva fase del mercado de lujo en Miami."
+      "pt": "Segundo o FipeZAP de novembro, o aluguel de salas comerciais subiu 0,28% no mês e 11,87% em 12 meses, acima do IPCA de 4,47% no ano; a venda caiu 0,02% no mês. O m² mais caro para comprar está no Leblon (R$ 33.795), seguido por Ipanema (R$ 26.063). Importa porque só o aluguel venceu a inflação, com Salvador (24,7%) e Rio (19,3%) na frente.",
+      "it": "Secondo il FipeZAP di novembre, l’affitto di uffici commerciali è salito dello 0,28% nel mese e dell’11,87% in 12 mesi, sopra l’IPCA del 4,47% da inizio anno; le vendite sono calate dello 0,02% nel mese. Il m² più caro per comprare è a Leblon (33.795 R$), seguito da Ipanema (26.063 R$). Conta perché solo gli affitti hanno battuto l’inflazione, con Salvador (24,7%) e Rio (19,3%) in testa.",
+      "en": "According to November’s FipeZAP index, commercial office rents rose 0.28% in the month and 11.87% over 12 months, above the year-to-date IPCA of 4.47%; sale prices fell 0.02% in the month. The priciest square metre to buy is in Leblon (R$ 33,795), followed by Ipanema (R$ 26,063). It matters because only rents beat inflation, led by Salvador (24.7%) and Rio (19.3%).",
+      "fr": "Selon le FipeZAP de novembre, les loyers de bureaux ont progressé de 0,28 % sur le mois et de 11,87 % sur 12 mois, au-dessus de l’IPCA de 4,47 % depuis janvier ; les prix de vente ont reculé de 0,02 % sur le mois. Le m² le plus cher à l’achat est à Leblon (33 795 R$), devant Ipanema (26 063 R$). Enjeu : seuls les loyers ont battu l’inflation, avec Salvador (24,7 %) et Rio (19,3 %) en tête.",
+      "de": "Laut FipeZAP für November stiegen die Büromieten um 0,28 % im Monat und 11,87 % in 12 Monaten, über dem IPCA von 4,47 % seit Jahresbeginn; die Verkaufspreise sanken im Monat um 0,02 %. Der teuerste Quadratmeter zum Kauf liegt in Leblon (33.795 R$), vor Ipanema (26.063 R$). Das zählt, weil nur die Mieten die Inflation schlugen, angeführt von Salvador (24,7 %) und Rio (19,3 %).",
+      "es": "Según el FipeZAP de noviembre, el alquiler de oficinas subió 0,28 % en el mes y 11,87 % en 12 meses, por encima del IPCA de 4,47 % en el año; la venta cayó 0,02 % en el mes. El m² más caro para comprar está en Leblon (R$ 33.795), seguido de Ipanema (R$ 26.063). Importa porque solo el alquiler superó la inflación, con Salvador (24,7 %) y Río (19,3 %) al frente."
      }
     },
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/cor-pantone-2027-valorizacao-imovel/",
+     "url": "https://patch.com/new-york/upper-west-side-nyc/73m-penthouse-becomes-upper-west-sides-most-expensive-home-sale-14",
      "img": "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=70",
-     "src": "Forbes Brasil",
+     "src": "Patch",
      "t": {
-      "pt": "Aqua Splash, cor Pantone de 2027, pode valorizar a revenda do imóvel?",
-      "it": "Aqua Splash, colore Pantone 2027: può far salire il valore di rivendita?",
-      "en": "Can Pantone’s 2027 color Aqua Splash lift a home’s resale value?",
-      "fr": "La couleur Pantone 2027, Aqua Splash, peut-elle valoriser la revente ?",
-      "de": "Kann Pantones Farbe 2027 Aqua Splash den Wiederverkaufswert steigern?",
-      "es": "¿Puede Aqua Splash, el color Pantone 2027, subir el valor de reventa?"
+      "pt": "Cobertura de US$ 73 milhões é a maior venda do Upper West Side em 14 anos",
+      "it": "Attico da 73 milioni di dollari: la vendita più cara dell’Upper West Side in 14 anni",
+      "en": "$73 million penthouse is the Upper West Side’s biggest sale in 14 years",
+      "fr": "Un penthouse à 73 millions de dollars, plus grosse vente de l’Upper West Side en 14 ans",
+      "de": "Penthouse für 73 Millionen Dollar ist größter Verkauf der Upper West Side seit 14 Jahren",
+      "es": "Un ático de US$ 73 millones es la mayor venta del Upper West Side en 14 años"
      },
      "s": {
-      "pt": "A Pantone escolheu o azul-turquesa Aqua Splash como cor de 2027. Segundo pesquisa da Zillow citada pela Forbes, a pintura certa pode elevar ofertas em até R$ 12,9 mil, mas o tom exige estratégia em fachadas e ambientes amplos. Importa porque tendências de cor influenciam a decisão de quem vende ou reforma.",
-      "it": "Pantone ha scelto il turchese Aqua Splash come colore del 2027. Secondo una ricerca di Zillow citata da Forbes, la tinta giusta può far salire le offerte fino a 12,9 mila R$, ma la tonalità richiede strategia su facciate e ambienti ampi. Conta perché le tendenze di colore influenzano chi vende o ristruttura.",
-      "en": "Pantone picked the turquoise-blue Aqua Splash as its 2027 color. Per Zillow research cited by Forbes, the right paint can lift offers by up to R$ 12.9k, but the shade calls for strategy on facades and large rooms. It matters because color trends shape the choices of anyone selling or renovating.",
-      "fr": "Pantone a choisi le bleu turquoise Aqua Splash comme couleur 2027. D’après une étude Zillow citée par Forbes, la bonne peinture peut augmenter les offres jusqu’à 12,9 mille R$, mais la teinte demande une stratégie sur les façades et les grandes pièces. Enjeu : les tendances couleur influencent vendeurs et rénovateurs.",
-      "de": "Pantone hat das Türkisblau Aqua Splash zur Farbe 2027 gekürt. Laut einer von Forbes zitierten Zillow-Studie kann die richtige Farbe die Angebote um bis zu 12,9 Tsd. R$ erhöhen, doch der Ton verlangt Strategie bei Fassaden und großen Räumen. Das zählt, weil Farbtrends Verkäufer und Renovierer beeinflussen.",
-      "es": "Pantone eligió el azul turquesa Aqua Splash como color de 2027. Según una investigación de Zillow citada por Forbes, la pintura adecuada puede elevar las ofertas hasta R$ 12,9 mil, pero el tono exige estrategia en fachadas y ambientes amplios. Importa porque las tendencias de color influyen en quien vende o reforma."
+      "pt": "Uma cobertura no 62º andar de uma torre de 70 andares, na 50 West 66th Street, em Nova York, foi vendida por US$ 73 milhões (pedia US$ 85 milhões), com fechamento em 14/12. Tem 6 quartos e cerca de 900 m² internos. Importa porque é a segunda maior venda da história do bairro, atrás dos US$ 88 milhões do 15 Central Park West, em 2012.",
+      "it": "Un attico al 62º piano di una torre di 70 piani, al 50 West 66th Street, a New York, è stato venduto per 73 milioni di dollari (ne chiedeva 85), con chiusura il 14/12. Ha 6 camere e circa 900 m² interni. Conta perché è la seconda vendita più cara della storia del quartiere, dopo gli 88 milioni del 15 Central Park West nel 2012.",
+      "en": "A penthouse on the 62nd floor of a 70-storey tower at 50 West 66th Street, New York, sold for $73 million (asking $85 million), closing on 14 Dec. It has 6 bedrooms and about 900 m² of interior space. It matters because it is the second-largest sale in the neighborhood’s history, behind the $88 million paid at 15 Central Park West in 2012.",
+      "fr": "Un penthouse au 62e étage d’une tour de 70 étages, au 50 West 66th Street, à New York, s’est vendu 73 millions de dollars (prix demandé : 85 millions), avec signature le 14/12. Il compte 6 chambres et environ 900 m² intérieurs. Enjeu : c’est la deuxième plus grosse vente de l’histoire du quartier, derrière les 88 millions du 15 Central Park West en 2012.",
+      "de": "Ein Penthouse im 62. Stock eines 70-stöckigen Turms in der 50 West 66th Street in New York wurde für 73 Millionen Dollar verkauft (verlangt: 85 Millionen), Abschluss am 14.12. Es hat 6 Schlafzimmer und rund 900 m² Innenfläche. Das zählt, weil es der zweitgrößte Verkauf in der Geschichte des Viertels ist, hinter den 88 Millionen für 15 Central Park West im Jahr 2012.",
+      "es": "Un ático en el piso 62 de una torre de 70 plantas, en 50 West 66th Street, Nueva York, se vendió por US$ 73 millones (pedía US$ 85 millones), con cierre el 14/12. Tiene 6 dormitorios y unos 900 m² interiores. Importa porque es la segunda mayor venta de la historia del barrio, detrás de los US$ 88 millones de 15 Central Park West en 2012."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://portaln10.com.br/cultura/a-bela-e-os-tenores-tributo-andrea-bocelli-natal-2027-361132/",
-     "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
-     "src": "Portal N10",
+     "url": "https://www.inter.it/en/news/inter-lazio-supercoppa-italiana-2026-27",
+     "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
+     "src": "Inter.it",
      "t": {
-      "pt": "Tributo a Andrea Bocelli chega a Natal em 29 de maio de 2027",
-      "it": "Tributo ad Andrea Bocelli a Natal il 29 maggio 2027",
-      "en": "Andrea Bocelli tribute comes to Natal on May 29, 2027",
-      "fr": "Hommage à Andrea Bocelli à Natal le 29 mai 2027",
-      "de": "Andrea-Bocelli-Tribut kommt am 29. Mai 2027 nach Natal",
-      "es": "Tributo a Andrea Bocelli llega a Natal el 29 de mayo de 2027"
+      "pt": "Lazio vence a Inter por 2 a 1 e fica com a Supercopa da Itália",
+      "it": "La Lazio batte l’Inter 2-1 e vince la Supercoppa italiana",
+      "en": "Lazio beat Inter 2-1 to win the Italian Super Cup",
+      "fr": "La Lazio bat l’Inter 2-1 et remporte la Supercoupe d’Italie",
+      "de": "Lazio schlägt Inter 2:1 und gewinnt den italienischen Supercup",
+      "es": "La Lazio vence 2-1 al Inter y se lleva la Supercopa de Italia"
      },
      "s": {
-      "pt": "O trio A Bela e os Tenores interpreta clássicos da música italiana em 29 de maio de 2027, às 17h, no Teatro Riachuelo, em Natal. Os ingressos já estão à venda na Uhuu e na bilheteria do teatro. Importa porque abre a agenda cultural potiguar de 2027 com um espetáculo de música lírica.",
-      "it": "Il trio A Bela e os Tenores interpreta classici della musica italiana il 29 maggio 2027, alle 17, al Teatro Riachuelo di Natal. I biglietti sono già in vendita su Uhuu e alla biglietteria del teatro. Conta perché apre l’agenda culturale potiguar del 2027 con uno spettacolo di musica lirica.",
-      "en": "The trio A Bela e os Tenores performs Italian music classics on May 29, 2027, at 5 pm, at Teatro Riachuelo in Natal. Tickets are already on sale on Uhuu and at the theatre box office. It matters because it opens Rio Grande do Norte’s 2027 cultural calendar with a lyrical show.",
-      "fr": "Le trio A Bela e os Tenores interprète des classiques de la musique italienne le 29 mai 2027, à 17 h, au Teatro Riachuelo de Natal. Les billets sont déjà en vente sur Uhuu et à la billetterie du théâtre. Enjeu : un spectacle lyrique ouvre l’agenda culturel potiguar de 2027.",
-      "de": "Das Trio A Bela e os Tenores spielt am 29. Mai 2027 um 17 Uhr im Teatro Riachuelo in Natal Klassiker der italienischen Musik. Tickets gibt es bereits bei Uhuu und an der Theaterkasse. Das zählt, weil ein lyrisches Konzert den Kulturkalender von Rio Grande do Norte 2027 eröffnet.",
-      "es": "El trío A Bela e os Tenores interpreta clásicos de la música italiana el 29 de mayo de 2027, a las 17 h, en el Teatro Riachuelo de Natal. Las entradas ya están a la venta en Uhuu y en la taquilla del teatro. Importa porque abre la agenda cultural potiguar de 2027 con un espectáculo lírico."
+      "pt": "No San Siro, na terça (22), Isaksen marcou duas vezes (aos 29’ e aos 56’) e Spence descontou aos 76’ para a Inter. O goleiro Mandas fez 4 defesas e Lautaro acertou a trave. Importa porque é o 6º título da Lazio na Supercopa e o primeiro troféu do clube desde 2019/20.",
+      "it": "A San Siro, martedì (22), Isaksen ha segnato due volte (al 29’ e al 56’) e Spence ha accorciato al 76’ per l’Inter. Il portiere Mandas ha fatto 4 parate e Lautaro ha colpito la traversa. Conta perché è il 6º titolo della Lazio in Supercoppa e il primo trofeo del club dal 2019/20.",
+      "en": "At San Siro on Tuesday (22), Isaksen scored twice (29’ and 56’) and Spence pulled one back for Inter at 76’. Goalkeeper Mandas made 4 saves and Lautaro hit the post. It matters because it is Lazio’s 6th Super Cup and the club’s first trophy since 2019/20.",
+      "fr": "À San Siro, mardi (22), Isaksen a marqué deux fois (29’ et 56’) et Spence a réduit l’écart pour l’Inter à la 76e. Le gardien Mandas a réalisé 4 arrêts et Lautaro a touché le poteau. Enjeu : c’est la 6e Supercoupe de la Lazio et son premier trophée depuis 2019/20.",
+      "de": "In San Siro traf Isaksen am Dienstag (22) zweimal (29. und 56. Minute), Spence verkürzte in der 76. Minute für Inter. Torwart Mandas hatte 4 Paraden, Lautaro traf den Pfosten. Das zählt, weil es Lazios 6. Supercup-Titel und der erste Pokal des Klubs seit 2019/20 ist.",
+      "es": "En San Siro, el martes (22), Isaksen marcó dos goles (29’ y 56’) y Spence descontó a los 76’ para el Inter. El portero Mandas hizo 4 paradas y Lautaro pegó en el palo. Importa porque es la 6ª Supercopa de la Lazio y el primer trofeo del club desde 2019/20."
      }
     },
     {
-     "url": "https://olhardigital.com.br/2026/12/22/internet-e-redes-sociais/inter-de-milao-x-lazio-onde-assistir-ao-jogo-da-supercopa-italiana/",
-     "img": "https://images.unsplash.com/photo-1554068865-24cecd4e34b8?w=600&q=70",
+     "url": "https://olhardigital.com.br/2026/12/21/cinema-e-streaming/netflix-lancamentos-da-semana-21-a-27-de-dezembro/",
+     "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Olhar Digital",
      "t": {
-      "pt": "Inter x Lazio decidem hoje a Supercopa Italiana, às 17h",
-      "it": "Inter-Lazio, oggi alle 17 la finale di Supercoppa Italiana",
-      "en": "Inter vs Lazio decide the Italian Super Cup today, 5 pm",
-      "fr": "Inter-Lazio : finale de la Supercoupe d’Italie aujourd’hui, 17 h",
-      "de": "Inter gegen Lazio: Finale des italienischen Supercups heute, 17 Uhr",
-      "es": "Inter-Lazio definen hoy la Supercopa de Italia, a las 17 h"
+      "pt": "Netflix na semana do Natal: Brad Pitt como Cliff Booth e o fim de Emily em Paris",
+      "it": "Netflix nella settimana di Natale: Brad Pitt è Cliff Booth e finisce Emily in Paris",
+      "en": "Netflix in Christmas week: Brad Pitt as Cliff Booth and the end of Emily in Paris",
+      "fr": "Netflix pendant la semaine de Noël : Brad Pitt en Cliff Booth et la fin d’Emily in Paris",
+      "de": "Netflix in der Weihnachtswoche: Brad Pitt als Cliff Booth und das Ende von Emily in Paris",
+      "es": "Netflix en la semana de Navidad: Brad Pitt como Cliff Booth y el final de Emily en París"
      },
      "s": {
-      "pt": "Inter de Milão e Lazio fazem hoje (22), às 17h de Brasília, a final da Supercopa Italiana 2026/27, em jogo único no Giuseppe Meazza, em Milão, com transmissão ao vivo pelo YouTube. Os dois times chegam após goleadas no Campeonato Italiano. Importa porque o título do jogo único abre o calendário de troféus da temporada.",
-      "it": "Inter e Lazio giocano oggi (22), alle 17 di Brasília, la finale della Supercoppa Italiana 2026/27, in gara unica al Giuseppe Meazza di Milano, con diretta su YouTube. Le due squadre arrivano dopo goleade in campionato. Conta perché il titolo in gara secca apre il calendario dei trofei della stagione.",
-      "en": "Inter Milan and Lazio meet today (22), at 5 pm Brasília time, in the 2026/27 Italian Super Cup final, a single match at Milan’s Giuseppe Meazza, streamed live on YouTube. Both sides arrive after big league wins. It matters because the one-off title opens the season’s trophy calendar.",
-      "fr": "L’Inter et la Lazio s’affrontent aujourd’hui (22), à 17 h de Brasília, en finale de la Supercoupe d’Italie 2026/27, en match unique au Giuseppe Meazza de Milan, diffusé en direct sur YouTube. Les deux équipes arrivent après de larges victoires en championnat. Enjeu : le titre en match sec ouvre le calendrier des trophées.",
-      "de": "Inter Mailand und Lazio treffen heute (22) um 17 Uhr Brasília-Zeit im Finale des italienischen Supercups 2026/27 aufeinander, ein einziges Spiel im Giuseppe Meazza in Mailand, live auf YouTube. Beide Teams kommen nach hohen Siegen in der Liga. Das zählt, weil der Titel im Einzelspiel den Trophäenkalender der Saison eröffnet.",
-      "es": "Inter de Milán y Lazio se enfrentan hoy (22), a las 17 h de Brasilia, en la final de la Supercopa de Italia 2026/27, a partido único en el Giuseppe Meazza de Milán, con transmisión en vivo por YouTube. Ambos llegan tras goleadas en la liga. Importa porque el título a partido único abre el calendario de trofeos de la temporada."
+      "pt": "Em 23/12 estreia “As Novas Desventuras de Cliff Booth”, com Brad Pitt, roteiro de Tarantino e direção de David Fincher; em 24/12 chega a 6ª e última temporada de “Emily em Paris”. A plataforma também exibe ao vivo dois jogos da NFL em 25/12. Importa porque a maratona de fim de ano já tem programação pronta.",
+      "it": "Il 23/12 debutta “As Novas Desventuras de Cliff Booth”, con Brad Pitt, sceneggiatura di Tarantino e regia di David Fincher; il 24/12 arriva la 6ª e ultima stagione di “Emily in Paris”. La piattaforma trasmette anche due partite NFL in diretta il 25/12. Conta perché la maratona di fine anno ha già il suo palinsesto.",
+      "en": "On 23 Dec “As Novas Desventuras de Cliff Booth” premieres, with Brad Pitt, a Tarantino script and David Fincher directing; on 24 Dec the 6th and final season of “Emily in Paris” arrives. The platform also streams two NFL games live on 25 Dec. It matters because the year-end binge schedule is already set.",
+      "fr": "Le 23/12 sort « As Novas Desventuras de Cliff Booth », avec Brad Pitt, un scénario de Tarantino et la réalisation de David Fincher ; le 24/12 arrive la 6e et dernière saison d’« Emily in Paris ». La plateforme diffuse aussi deux matchs de NFL en direct le 25/12. Enjeu : le programme de binge de fin d’année est déjà bouclé.",
+      "de": "Am 23.12. startet „As Novas Desventuras de Cliff Booth“ mit Brad Pitt, Drehbuch von Tarantino und Regie von David Fincher; am 24.12. folgt die 6. und letzte Staffel von „Emily in Paris“. Die Plattform zeigt am 25.12. außerdem zwei NFL-Spiele live. Das zählt, weil das Binge-Programm zum Jahresende schon feststeht.",
+      "es": "El 23/12 se estrena “As Novas Desventuras de Cliff Booth”, con Brad Pitt, guion de Tarantino y dirección de David Fincher; el 24/12 llega la 6ª y última temporada de “Emily en París”. La plataforma también transmite en vivo dos partidos de la NFL el 25/12. Importa porque la maratón de fin de año ya tiene programación lista."
      }
     }
    ]
