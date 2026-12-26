@@ -121,6 +121,27 @@ window.ANT_DATA = {
    },
    "items": [
     {
+     "url": "https://www.dunebeachville.com.br/reveillon/",
+     "img": "https://www.dunebeachville.com.br/media/og-reveillon-praia-do-dune.jpg",
+     "src": "Dune Beach & Ville",
+     "t": {
+      "pt": "ESPECIAL FIM DE ANO · Gostoso: o Réveillon Aqui Se Faz Gostoso 2027 será na Praia do Dune, em frente ao Dune Beach & Ville",
+      "it": "SPECIALE FINE ANNO · Gostoso: il Réveillon Aqui Se Faz Gostoso 2027 si farà sulla Praia do Dune, di fronte al Dune Beach & Ville",
+      "en": "YEAR-END SPECIAL · Gostoso: the Réveillon Aqui Se Faz Gostoso 2027 takes place at Praia do Dune, in front of Dune Beach & Ville",
+      "fr": "SPÉCIAL FIN D’ANNÉE · Gostoso : le Réveillon Aqui Se Faz Gostoso 2027 aura lieu sur la Praia do Dune, face au Dune Beach & Ville",
+      "de": "JAHRESENDE-SPECIAL · Gostoso: Das Réveillon Aqui Se Faz Gostoso 2027 findet am Praia do Dune statt, direkt vor dem Dune Beach & Ville",
+      "es": "ESPECIAL FIN DE AÑO · Gostoso: el Réveillon Aqui Se Faz Gostoso 2027 será en la Praia do Dune, frente al Dune Beach & Ville"
+     },
+     "s": {
+      "pt": "Em São Miguel do Gostoso (RN), o Réveillon Aqui Se Faz Gostoso 2027 tem festas em 31/12/2026, 02/01/2027 e 03/01/2027, na Praia do Dune, em frente ao condomínio Dune Beach & Ville. Ingressos e programação ficam na página oficial da Ingresse e no Instagram dos organizadores, @reveillonaquisefazgostoso. Importa porque leva a virada do ano à faixa de praia do Dune, um dos cartões-postais de Gostoso. Conheça o condomínio em www.dunebeachville.com.br e siga @dunegostoso.",
+      "it": "A São Miguel do Gostoso (RN), il Réveillon Aqui Se Faz Gostoso 2027 prevede feste il 31/12/2026, il 02/01/2027 e il 03/01/2027, sulla Praia do Dune, di fronte al condominio Dune Beach & Ville. Biglietti e programma sono sulla pagina ufficiale di Ingresse e sull’Instagram degli organizzatori, @reveillonaquisefazgostoso. Conta perché porta il passaggio d’anno sul tratto di spiaggia del Dune, una delle cartoline di Gostoso. Scopri il condominio su www.dunebeachville.com.br e segui @dunegostoso.",
+      "en": "In São Miguel do Gostoso (RN), the Réveillon Aqui Se Faz Gostoso 2027 has parties on 31 Dec 2026, 2 Jan 2027 and 3 Jan 2027, at Praia do Dune, in front of the Dune Beach & Ville condominium. Tickets and the programme are on the official Ingresse page and on the organisers’ Instagram, @reveillonaquisefazgostoso. It matters because it brings the New Year’s Eve party to the Dune stretch of beach, one of Gostoso’s postcard spots. Discover the condominium at www.dunebeachville.com.br and follow @dunegostoso.",
+      "fr": "À São Miguel do Gostoso (RN), le Réveillon Aqui Se Faz Gostoso 2027 propose des fêtes le 31/12/2026, le 02/01/2027 et le 03/01/2027, sur la Praia do Dune, face au condominium Dune Beach & Ville. Billets et programme sont sur la page officielle d’Ingresse et sur l’Instagram des organisateurs, @reveillonaquisefazgostoso. Enjeu : le passage à la nouvelle année se fait sur le front de mer du Dune, une des cartes postales de Gostoso. Découvrez le condominium sur www.dunebeachville.com.br et suivez @dunegostoso.",
+      "de": "In São Miguel do Gostoso (RN) bietet das Réveillon Aqui Se Faz Gostoso 2027 Partys am 31.12.2026, 02.01.2027 und 03.01.2027 am Praia do Dune, direkt vor dem Condominium Dune Beach & Ville. Tickets und Programm gibt es auf der offiziellen Ingresse-Seite und auf dem Instagram der Veranstalter, @reveillonaquisefazgostoso. Das zählt, weil der Jahreswechsel an den Strandabschnitt des Dune kommt, eines der Postkartenmotive von Gostoso. Das Condominium finden Sie unter www.dunebeachville.com.br, folgen Sie @dunegostoso.",
+      "es": "En São Miguel do Gostoso (RN), el Réveillon Aqui Se Faz Gostoso 2027 tiene fiestas el 31/12/2026, el 02/01/2027 y el 03/01/2027, en la Praia do Dune, frente al condominio Dune Beach & Ville. Las entradas y la programación están en la página oficial de Ingresse y en el Instagram de los organizadores, @reveillonaquisefazgostoso. Importa porque lleva la fiesta de fin de año al tramo de playa del Dune, una de las postales de Gostoso. Conoce el condominio en www.dunebeachville.com.br y sigue a @dunegostoso."
+     }
+    },
+    {
      "url": "https://agorarn.com.br/cultura/reveillon-2027-rn-festas-quatro-cidades/",
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
@@ -160,27 +181,6 @@ window.ANT_DATA = {
       "fr": "La mairie de Natal a annoncé le Nouvel An 2027 sur deux sites, avec feux d’artifice des deux côtés. À Ponta Negra, la fête commence à 21 h le 31/12 avec un DJ et GG Bismarck, Pablo en tête d’affiche et Ricardo Chaves jusqu’à l’aube ; à Redinha, Abiel ouvre sur le pranchão et Tony Salles, ex-Parangolé, enchaîne en trio elétrico. Enjeu : le maire promet « le plus grand réveillon de l’histoire de Natal », avec des shows gratuits pour le littoral.",
       "de": "Die Stadt Natal hat Silvester 2027 an zwei Orten angekündigt, beide mit Feuerwerk. In Ponta Negra beginnt die Party am 31.12. um 21 Uhr mit DJ und GG Bismarck, Hauptact ist Pablo, Ricardo Chaves spielt bis zum Morgengrauen; in Redinha eröffnet Abiel auf dem Pranchão, danach folgt Tony Salles, Ex-Parangolé, auf dem Trio elétrico. Das zählt, weil der Bürgermeister das „größte Silvester der Geschichte Natals“ verspricht, mit kostenlosen Shows an der Küste.",
       "es": "El Ayuntamiento de Natal anunció el Fin de Año 2027 en dos polos, con fuegos artificiales en ambos. En Ponta Negra la fiesta empieza a las 21 h del 31/12 con DJ y GG Bismarck, con Pablo como atracción principal y Ricardo Chaves hasta el amanecer; en Redinha abre Abiel en el pranchão y sigue Tony Salles, ex-Parangolé, en trío eléctrico. Importa porque el alcalde promete el «mayor Réveillon de la historia de Natal», con shows gratuitos para quien baje al litoral."
-     }
-    },
-    {
-     "url": "https://agorarn.com.br/rn/praia-do-madeiro-familia-ilhada-helicoptero/",
-     "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
-     "src": "Agora RN",
-     "t": {
-      "pt": "Maré sobe e família de turistas é resgatada de helicóptero na Baía dos Golfinhos, em Pipa",
-      "it": "Sale la marea e una famiglia di turisti viene salvata in elicottero alla Baía dos Golfinhos, a Pipa",
-      "en": "Tide rises and a tourist family is rescued by helicopter at Baía dos Golfinhos in Pipa",
-      "fr": "La marée monte et une famille de touristes est secourue en hélicoptère à la Baía dos Golfinhos, à Pipa",
-      "de": "Flut steigt: Touristenfamilie wird in der Baía dos Golfinhos in Pipa per Hubschrauber gerettet",
-      "es": "Sube la marea y una familia de turistas es rescatada en helicóptero en la Baía dos Golfinhos, en Pipa"
-     },
-     "s": {
-      "pt": "A família ficou isolada junto à falésia pela elevação da maré, em Tibau do Sul, e foi içada pelo helicóptero Potiguar 01, do Ciopaer, com apoio do Corpo de Bombeiros; ninguém se feriu. Com a maré cheia a água fecha a passagem entre o mar e o paredão. Importa em plena alta temporada: antes de caminhar pelas praias de Pipa, consulte a tábua de marés e saia com folga.",
-      "it": "La famiglia è rimasta isolata contro la falesia per l’alzarsi della marea, a Tibau do Sul, ed è stata recuperata dall’elicottero Potiguar 01 del Ciopaer con il supporto dei vigili del fuoco; nessun ferito. Con l’alta marea l’acqua chiude il passaggio tra il mare e la parete. Conta in piena alta stagione: prima di camminare sulle spiagge di Pipa, controllare la tabella delle maree e partire con largo anticipo.",
-      "en": "The family was cut off against the cliff by the rising tide in Tibau do Sul and was winched out by the Ciopaer’s Potiguar 01 helicopter with fire-service support; nobody was hurt. At high tide the water closes the passage between the sea and the cliff. It matters in peak season: before walking Pipa’s beaches, check the tide table and leave with plenty of margin.",
-      "fr": "La famille s’est retrouvée coincée contre la falaise par la marée montante, à Tibau do Sul, et a été hélitreuillée par l’hélicoptère Potiguar 01 du Ciopaer avec l’appui des pompiers ; personne n’a été blessé. À marée haute, l’eau ferme le passage entre la mer et la paroi. Enjeu en pleine haute saison : avant de marcher sur les plages de Pipa, consultez l’horaire des marées et gardez de la marge.",
-      "de": "Die Familie wurde in Tibau do Sul von der steigenden Flut an der Steilküste eingeschlossen und vom Ciopaer-Hubschrauber Potiguar 01 mit Unterstützung der Feuerwehr gerettet; niemand wurde verletzt. Bei Flut schließt das Wasser den Durchgang zwischen Meer und Felswand. Das zählt in der Hochsaison: Vor Strandwanderungen in Pipa die Gezeitentabelle prüfen und mit viel Zeitpuffer losgehen.",
-      "es": "La familia quedó aislada junto al acantilado por la subida de la marea, en Tibau do Sul, y fue rescatada por el helicóptero Potiguar 01 del Ciopaer con apoyo de los bomberos; nadie resultó herido. Con la marea alta el agua cierra el paso entre el mar y el paredón. Importa en plena temporada alta: antes de caminar por las playas de Pipa, consulte la tabla de mareas y salga con margen."
      }
     }
    ]
