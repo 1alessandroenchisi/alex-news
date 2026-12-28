@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "27/12/2026",
+ "date": "28/12/2026",
  "quote": {
-  "pt": "“Tudo vale a pena se a alma não é pequena.” — Fernando Pessoa",
-  "it": "«Tutto vale la pena se l’anima non è piccola.» — Fernando Pessoa",
-  "en": "“Everything is worth it if the soul is not small.” — Fernando Pessoa",
-  "fr": "« Tout vaut la peine si l’âme n’est pas petite. » — Fernando Pessoa",
-  "de": "„Alles lohnt sich, wenn die Seele nicht klein ist.“ — Fernando Pessoa",
-  "es": "“Todo vale la pena si el alma no es pequeña.” — Fernando Pessoa"
+  "pt": "“A imaginação é mais importante que o conhecimento.” — Albert Einstein",
+  "it": "«L’immaginazione è più importante della conoscenza.» — Albert Einstein",
+  "en": "“Imagination is more important than knowledge.” — Albert Einstein",
+  "fr": "« L’imagination est plus importante que le savoir. » — Albert Einstein",
+  "de": "„Fantasie ist wichtiger als Wissen.“ — Albert Einstein",
+  "es": "“La imaginación es más importante que el conocimiento.” — Albert Einstein"
  },
  "hero": {
-  "url": "https://istoe.com.br/dolar-cai-ibovespa-sobe-equipe-economica-natal",
-  "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=1200&q=75",
-  "src": "IstoÉ",
+  "url": "https://www.infomoney.com.br/mundo/trump-anuncia-ataque-militar-contra-cuba/",
+  "img": "https://images.unsplash.com/photo-1529107386315-e1a2ed48a620?w=1200&q=75",
+  "src": "InfoMoney",
   "t": {
-   "pt": "Trabuco no comando da Fazenda: nomes da equipe econômica animam o mercado",
-   "it": "Trabuco alla guida delle Finanze: i nomi della squadra economica rassicurano il mercato",
-   "en": "Trabuco to lead the Finance Ministry: economic team names lift the market",
-   "fr": "Trabuco aux Finances : les noms de l’équipe économique rassurent le marché",
-   "de": "Trabuco an der Spitze des Finanzministeriums: Namen des Wirtschaftsteams stützen den Markt",
-   "es": "Trabuco al frente de Hacienda: los nombres del equipo económico animan al mercado"
+   "pt": "Trump anuncia ataque de precisão contra Cuba e diz que não há novos raides previstos",
+   "it": "Trump annuncia un attacco di precisione contro Cuba e dice che non sono previsti nuovi raid",
+   "en": "Trump announces precision strike on Cuba and says no further attacks are planned",
+   "fr": "Trump annonce une frappe de précision contre Cuba et dit qu’aucune nouvelle attaque n’est prévue",
+   "de": "Trump verkündet Präzisionsschlag gegen Kuba und sagt, weitere Angriffe seien nicht geplant",
+   "es": "Trump anuncia un ataque de precisión contra Cuba y dice que no se prevén nuevos ataques"
   },
   "s": {
-   "pt": "Segundo a IstoÉ, o último pregão antes do Natal foi marcado pela definição da equipe do futuro ministro da Fazenda, Luiz Carlos Trabuco: entre os nomes citados estão Samuel Pessôa (Política Econômica), Felipe Salto (Tesouro), George Santoro (Secretaria-Executiva) e Laura Carvalho (Reformas Econômicas). Na quarta (23), o Ibovespa subiu 0,63% e o dólar fechou a R$ 5,648. Importa porque os nomes dão o primeiro sinal da linha da política econômica de 2027.",
-   "it": "Secondo IstoÉ, l’ultima seduta prima di Natale è stata dominata dalla definizione della squadra del futuro ministro delle Finanze, Luiz Carlos Trabuco: tra i nomi citati Samuel Pessôa (Politica economica), Felipe Salto (Tesoro), George Santoro (Segreteria esecutiva) e Laura Carvalho (Riforme economiche). Mercoledì 23 l’Ibovespa è salito dello 0,63% e il dollaro ha chiuso a 5,648 reais. Conta perché i nomi sono il primo segnale della linea di politica economica del 2027.",
-   "en": "According to IstoÉ, the last trading session before Christmas was shaped by the line-up of the future finance minister, Luiz Carlos Trabuco: names cited include Samuel Pessôa (Economic Policy), Felipe Salto (Treasury), George Santoro (Executive Secretariat) and Laura Carvalho (Economic Reforms). On Wednesday (23) the Ibovespa rose 0.63% and the dollar closed at R$ 5.648. It matters because the names are the first signal of 2027 economic policy.",
-   "fr": "Selon IstoÉ, la dernière séance avant Noël a été marquée par la composition de l’équipe du futur ministre des Finances, Luiz Carlos Trabuco : parmi les noms cités, Samuel Pessôa (Politique économique), Felipe Salto (Trésor), George Santoro (Secrétariat exécutif) et Laura Carvalho (Réformes économiques). Mercredi (23), l’Ibovespa a gagné 0,63 % et le dollar a clôturé à 5,648 reais. Enjeu : ces noms sont le premier signal de la politique économique de 2027.",
-   "de": "Laut IstoÉ prägte die Aufstellung des künftigen Finanzministers Luiz Carlos Trabuco den letzten Handelstag vor Weihnachten: Genannt werden unter anderem Samuel Pessôa (Wirtschaftspolitik), Felipe Salto (Schatzamt), George Santoro (Exekutivsekretariat) und Laura Carvalho (Wirtschaftsreformen). Am Mittwoch (23.) stieg der Ibovespa um 0,63 %, der Dollar schloss bei 5,648 Real. Das zählt, weil die Namen das erste Signal für die Wirtschaftspolitik 2027 sind.",
-   "es": "Según IstoÉ, la última sesión antes de Navidad estuvo marcada por la definición del equipo del futuro ministro de Hacienda, Luiz Carlos Trabuco: entre los nombres citados están Samuel Pessôa (Política Económica), Felipe Salto (Tesoro), George Santoro (Secretaría Ejecutiva) y Laura Carvalho (Reformas Económicas). El miércoles (23) el Ibovespa subió 0,63% y el dólar cerró en 5,648 reales. Importa porque los nombres son la primera señal de la política económica de 2027."
+   "pt": "Segundo a InfoMoney, Donald Trump anunciou nesta segunda (28) um “ataque de precisão” das forças americanas, liderado pelo Comando Sul, que teria destruído uma instalação militar e um estaleiro naval no Porto de Havana usados para construir e testar drones de ataque. Não havia confirmação das autoridades cubanas, e parlamentares americanos dizem que um ataque sem aval do Congresso seria ilegal. Segundo a ANSA, Trump disse ao Wall Street Journal que não há novos ataques previstos, enquanto o Irã condenou a ação. Importa porque abre uma nova frente de tensão no Caribe e reacende o debate sobre o papel do Congresso em operações militares.",
+   "it": "Secondo InfoMoney, Donald Trump ha annunciato lunedì 28 un «attacco di precisione» delle forze americane, guidato dal Comando Sud, che avrebbe distrutto un’installazione militare e un cantiere navale nel porto dell’Avana usati per costruire e testare droni d’attacco. Nessuna conferma dalle autorità cubane, e parlamentari americani sostengono che un attacco senza il via libera del Congresso sarebbe illegale. Secondo l’ANSA, Trump ha detto al Wall Street Journal che non sono previsti altri attacchi, mentre l’Iran ha condannato l’azione. Conta perché apre un nuovo fronte di tensione nei Caraibi e riaccende il dibattito sul ruolo del Congresso nelle operazioni militari.",
+   "en": "According to InfoMoney, Donald Trump announced on Monday (28) a “precision strike” by US forces, led by Southern Command, that reportedly destroyed a military facility and a naval shipyard in Havana’s port used to build and test attack drones. Cuban authorities had not confirmed it, and US lawmakers say a strike without Congress’s approval would be illegal. According to ANSA, Trump told the Wall Street Journal no further attacks are planned, while Iran condemned the action. It matters because it opens a new front of tension in the Caribbean and revives the debate over Congress’s role in military action.",
+   "fr": "Selon InfoMoney, Donald Trump a annoncé lundi (28) une « frappe de précision » des forces américaines, menée par le Commandement Sud, qui aurait détruit une installation militaire et un chantier naval du port de La Havane servant à construire et tester des drones d’attaque. Les autorités cubaines n’avaient pas confirmé, et des parlementaires américains estiment qu’une frappe sans l’aval du Congrès serait illégale. Selon l’ANSA, Trump a dit au Wall Street Journal qu’aucune nouvelle attaque n’est prévue, tandis que l’Iran a condamné l’action. Enjeu : un nouveau front de tension dans les Caraïbes et un débat relancé sur le rôle du Congrès dans les opérations militaires.",
+   "de": "Laut InfoMoney hat Donald Trump am Montag (28.) einen „Präzisionsschlag“ der US-Streitkräfte unter Führung des Südkommandos verkündet, der eine Militäranlage und eine Marinewerft im Hafen von Havanna zerstört haben soll, die zum Bau und Test von Angriffsdrohnen dienten. Die kubanischen Behörden hatten dies nicht bestätigt, und US-Abgeordnete sagen, ein Angriff ohne Zustimmung des Kongresses wäre rechtswidrig. Laut ANSA sagte Trump dem Wall Street Journal, weitere Angriffe seien nicht geplant, während der Iran die Aktion verurteilte. Das zählt, weil es eine neue Spannungsfront in der Karibik eröffnet und die Debatte über die Rolle des Kongresses bei Militäreinsätzen neu entfacht.",
+   "es": "Según InfoMoney, Donald Trump anunció este lunes (28) un “ataque de precisión” de las fuerzas estadounidenses, liderado por el Comando Sur, que habría destruido una instalación militar y un astillero naval en el puerto de La Habana usados para construir y probar drones de ataque. Las autoridades cubanas no lo habían confirmado, y legisladores estadounidenses dicen que un ataque sin aval del Congreso sería ilegal. Según ANSA, Trump dijo al Wall Street Journal que no se prevén nuevos ataques, mientras Irán condenó la acción. Importa porque abre un nuevo frente de tensión en el Caribe y reaviva el debate sobre el papel del Congreso en operaciones militares."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://ohoje.com/2026/12/24/dolar-recua-e-ibovespa-fecha-em-alta-no-ultimo-pregao-antes-do-natal/",
+     "url": "https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/",
      "img": "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&q=70",
-     "src": "O Hoje",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Dólar cai a R$ 5,64 e Ibovespa sobe 0,63% antes do Natal",
-      "it": "Dollaro in calo a 5,64 reais e Ibovespa +0,63% prima di Natale",
-      "en": "Dollar falls to R$ 5.64 and Ibovespa gains 0.63% before Christmas",
-      "fr": "Le dollar recule à 5,64 reais et l’Ibovespa gagne 0,63 % avant Noël",
-      "de": "Dollar fällt auf 5,64 Real, Ibovespa legt vor Weihnachten 0,63 % zu",
-      "es": "El dólar baja a 5,64 reales y el Ibovespa sube 0,63% antes de Navidad"
+      "pt": "Ibovespa em 2026: dos 200 mil pontos ao circuit breaker, um ano de extremos",
+      "it": "Ibovespa nel 2026: dai 200 mila punti al circuit breaker, un anno di estremi",
+      "en": "Ibovespa in 2026: from 200,000 points to a circuit breaker, a year of extremes",
+      "fr": "Ibovespa en 2026 : des 200 000 points au coupe-circuit, une année d’extrêmes",
+      "de": "Ibovespa 2026: von 200.000 Punkten bis zum Circuit Breaker – ein Jahr der Extreme",
+      "es": "Ibovespa en 2026: de los 200.000 puntos al circuit breaker, un año de extremos"
      },
      "s": {
-      "pt": "O Ibovespa fechou a quarta (23) aos 166.987 pontos, com alta de 1,17% na semana, e o dólar recuou 0,10%, a R$ 5,648, em pregão de baixa liquidez. Importa porque o IPCA-15 de dezembro (0,67%) saiu em linha com o esperado e o dólar ainda acumula alta de 1,43% no mês.",
-      "it": "L’Ibovespa ha chiuso mercoledì 23 a 166.987 punti, +1,17% nella settimana, mentre il dollaro è sceso dello 0,10% a 5,648 reais in una seduta poco scambiata. Conta perché l’IPCA-15 di dicembre (0,67%) è uscito in linea con le attese e il dollaro segna ancora +1,43% nel mese.",
-      "en": "The Ibovespa closed Wednesday (23) at 166,987 points, up 1.17% on the week, and the dollar slipped 0.10% to R$ 5.648 in a thin-volume session. It matters because December’s IPCA-15 (0.67%) came in line with forecasts and the dollar is still up 1.43% this month.",
-      "fr": "L’Ibovespa a clôturé mercredi (23) à 166 987 points, en hausse de 1,17 % sur la semaine, et le dollar a reculé de 0,10 % à 5,648 reais dans une séance peu animée. Enjeu : l’IPCA-15 de décembre (0,67 %) est conforme aux prévisions et le dollar reste en hausse de 1,43 % sur le mois.",
-      "de": "Der Ibovespa schloss am Mittwoch (23.) bei 166.987 Punkten, plus 1,17 % auf Wochensicht, der Dollar gab 0,10 % auf 5,648 Real nach – bei dünnem Handel. Das zählt, weil der IPCA-15 für Dezember (0,67 %) den Erwartungen entsprach und der Dollar im Monat noch 1,43 % im Plus liegt.",
-      "es": "El Ibovespa cerró el miércoles (23) en 166.987 puntos, con alza de 1,17% en la semana, y el dólar bajó 0,10% a 5,648 reales en una sesión de poca liquidez. Importa porque el IPCA-15 de diciembre (0,67%) salió en línea con lo esperado y el dólar aún sube 1,43% en el mes."
+      "pt": "A InfoMoney lembra que a Bolsa passou pela primeira vez dos 200 mil pontos, teve a maior alta diária em mais de seis anos e, poucas semanas depois, despencou quase 14%, acionando o circuit breaker pela primeira vez desde a pandemia. Importa porque eleições, contas públicas e a escolha da equipe econômica ditaram os movimentos de Bolsa, dólar e juros, e as dúvidas fiscais ainda pesavam em dezembro.",
+      "it": "InfoMoney ricorda che la Borsa ha superato per la prima volta i 200 mila punti, ha segnato il maggior rialzo giornaliero in oltre sei anni e, poche settimane dopo, è crollata di quasi il 14%, facendo scattare il circuit breaker per la prima volta dalla pandemia. Conta perché elezioni, conti pubblici e scelta della squadra economica hanno guidato Borsa, dollaro e tassi, e i dubbi fiscali pesavano ancora a dicembre.",
+      "en": "InfoMoney recalls that the Brazilian stock market topped 200,000 points for the first time, posted its biggest daily gain in over six years and, a few weeks later, plunged almost 14%, triggering the circuit breaker for the first time since the pandemic. It matters because elections, public finances and the choice of the economic team drove stocks, the dollar and interest rates, and fiscal doubts still weighed in December.",
+      "fr": "InfoMoney rappelle que la Bourse a dépassé pour la première fois les 200 000 points, enregistré sa plus forte hausse quotidienne en plus de six ans puis, quelques semaines plus tard, chuté de près de 14 %, déclenchant le coupe-circuit pour la première fois depuis la pandémie. Enjeu : élections, comptes publics et choix de l’équipe économique ont dicté les mouvements de la Bourse, du dollar et des taux, et les doutes budgétaires pesaient encore en décembre.",
+      "de": "InfoMoney erinnert daran, dass die Börse erstmals die Marke von 200.000 Punkten überschritt, den größten Tagesgewinn seit über sechs Jahren verbuchte und wenige Wochen später um fast 14 % einbrach – der erste Circuit Breaker seit der Pandemie. Das zählt, weil Wahlen, Staatsfinanzen und die Wahl des Wirtschaftsteams Börse, Dollar und Zinsen bewegten und die Haushaltszweifel im Dezember noch belasteten.",
+      "es": "InfoMoney recuerda que la Bolsa superó por primera vez los 200.000 puntos, registró su mayor alza diaria en más de seis años y, pocas semanas después, se desplomó casi 14%, activando el circuit breaker por primera vez desde la pandemia. Importa porque elecciones, cuentas públicas y la elección del equipo económico marcaron la Bolsa, el dólar y los tipos, y las dudas fiscales aún pesaban en diciembre."
      }
     },
     {
-     "url": "https://www.opovo.com.br/noticias/economia/2026/12/21/amp/focus-selic-no-fim-de-2027-passa-de-1300-para-1275.html",
-     "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
-     "src": "O Povo",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/decreto-que-fixa-salario-minimo-em-r-1743-e-publicado",
+     "img": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&q=70",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Focus: mercado vê Selic em 12,75% no fim de 2027",
-      "it": "Focus: il mercato vede la Selic al 12,75% a fine 2027",
-      "en": "Focus: market sees Selic at 12.75% at end of 2027",
-      "fr": "Focus : le marché voit la Selic à 12,75 % fin 2027",
-      "de": "Focus: Markt sieht Selic Ende 2027 bei 12,75 %",
-      "es": "Focus: el mercado ve la Selic en 12,75% a fines de 2027"
+      "pt": "Decreto fixa o salário mínimo em R$ 1.743 a partir de 1º de janeiro",
+      "it": "Decreto fissa il salario minimo a 1.743 reais dal 1º gennaio",
+      "en": "Decree sets the minimum wage at R$ 1,743 from January 1",
+      "fr": "Un décret fixe le salaire minimum à 1 743 reais à partir du 1er janvier",
+      "de": "Dekret setzt den Mindestlohn ab 1. Januar auf 1.743 Real fest",
+      "es": "Decreto fija el salario mínimo en 1.743 reales desde el 1 de enero"
      },
      "s": {
-      "pt": "A mediana do Focus para a Selic no fim de 2027 caiu de 13,00% para 12,75%, após quatro semanas estável. O Copom manteve a taxa em 13,75% no dia 9, por unanimidade, depois de cinco cortes de 0,25 ponto. Importa porque mostra o ritmo de queda dos juros que o mercado espera para o crédito em 2027.",
-      "it": "La mediana del Focus per la Selic a fine 2027 è scesa dal 13,00% al 12,75%, dopo quattro settimane di stabilità. Il Copom ha mantenuto il tasso al 13,75% il giorno 9, all’unanimità, dopo cinque tagli da 0,25 punti. Conta perché indica il ritmo di discesa dei tassi che il mercato si aspetta per il credito nel 2027.",
-      "en": "The Focus median for the Selic at end-2027 fell from 13.00% to 12.75% after four stable weeks. The Copom held the rate at 13.75% on the 9th, unanimously, after five 0.25-point cuts. It matters because it shows the pace of rate cuts the market expects for credit in 2027.",
-      "fr": "La médiane Focus pour la Selic fin 2027 passe de 13,00 % à 12,75 %, après quatre semaines de stabilité. Le Copom a maintenu le taux à 13,75 % le 9, à l’unanimité, après cinq baisses de 0,25 point. Enjeu : cela montre le rythme de baisse des taux attendu par le marché pour le crédit en 2027.",
-      "de": "Der Focus-Median für die Selic Ende 2027 sank nach vier stabilen Wochen von 13,00 % auf 12,75 %. Der Copom hielt den Satz am 9. einstimmig bei 13,75 %, nach fünf Senkungen um je 0,25 Punkte. Das zählt, weil es das vom Markt erwartete Tempo der Zinssenkungen für Kredite 2027 zeigt.",
-      "es": "La mediana del Focus para la Selic a fines de 2027 bajó de 13,00% a 12,75%, tras cuatro semanas estable. El Copom mantuvo la tasa en 13,75% el día 9, por unanimidad, tras cinco recortes de 0,25 punto. Importa porque muestra el ritmo de bajada de tasas que el mercado espera para el crédito en 2027."
+      "pt": "O decreto, publicado em edição extra do Diário Oficial na quarta (23), eleva o piso de R$ 1.621 para R$ 1.743: alta de R$ 122, ou 7,5%. O valor diário será de R$ 58,10 e o da hora, R$ 8,30 (42 h semanais) ou R$ 8,72 (40 h). Importa porque o piso é referência para salários e benefícios a partir de janeiro de 2027.",
+      "it": "Il decreto, pubblicato in edizione straordinaria della Gazzetta Ufficiale mercoledì 23, porta il minimo da 1.621 a 1.743 reais: +122 reais, cioè +7,5%. Il valore giornaliero sarà di 58,10 reais e quello orario di 8,30 (42 ore settimanali) o 8,72 (40 ore). Conta perché il minimo è il riferimento per salari e prestazioni da gennaio 2027.",
+      "en": "The decree, published in an extra edition of the Official Gazette on Wednesday (23), raises the floor from R$ 1,621 to R$ 1,743: an increase of R$ 122, or 7.5%. The daily value will be R$ 58.10 and the hourly value R$ 8.30 (42-hour week) or R$ 8.72 (40-hour week). It matters because the minimum wage is the reference for pay and benefits from January 2027.",
+      "fr": "Le décret, publié en édition extraordinaire du Journal officiel mercredi (23), relève le plancher de 1 621 à 1 743 reais : +122 reais, soit +7,5 %. La valeur journalière sera de 58,10 reais et l’horaire de 8,30 (42 h par semaine) ou 8,72 (40 h). Enjeu : le salaire minimum sert de référence pour les salaires et prestations dès janvier 2027.",
+      "de": "Das Dekret, am Mittwoch (23.) in einer Sonderausgabe des Amtsblatts veröffentlicht, hebt den Mindestlohn von 1.621 auf 1.743 Real an: plus 122 Real bzw. 7,5 %. Der Tageswert beträgt 58,10 Real, der Stundenwert 8,30 (42-Stunden-Woche) bzw. 8,72 (40 Stunden). Das zählt, weil der Mindestlohn ab Januar 2027 Bezugsgröße für Löhne und Leistungen ist.",
+      "es": "El decreto, publicado en edición extra del Diario Oficial el miércoles (23), eleva el piso de 1.621 a 1.743 reales: 122 reales más, es decir 7,5%. El valor diario será de 58,10 reales y el de la hora, 8,30 (42 h semanales) u 8,72 (40 h). Importa porque el salario mínimo es referencia para sueldos y beneficios desde enero de 2027."
      }
     },
     {
-     "url": "https://www.opovo.com.br/noticias/politica/2026/12/25/amp/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets.html",
-     "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=600&q=70",
-     "src": "O Povo",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-anuncia-pacote-de-apoio-vitimas-das-chuvas-em-ms",
+     "img": "https://images.unsplash.com/photo-1436491865332-7a61a109cc05?w=600&q=70",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "it": "Nel discorso di fine anno Lula celebra la fine della scala 6x1 e delle scommesse online",
-      "en": "In year-end address, Lula hails end of the 6x1 schedule and online betting",
-      "fr": "Dans son allocution, Lula salue la fin de l’échelle 6x1 et des paris en ligne",
-      "de": "In seiner Ansprache feiert Lula das Ende der 6x1-Arbeitswoche und der Online-Wetten",
-      "es": "En su discurso, Lula celebra el fin de la escala 6x1 y de las apuestas en línea"
+      "pt": "Banco do Brasil anuncia pacote de apoio às vítimas das chuvas em MS",
+      "it": "Banco do Brasil annuncia un pacchetto di sostegno alle vittime delle piogge nel Mato Grosso do Sul",
+      "en": "Banco do Brasil announces support package for rain victims in Mato Grosso do Sul",
+      "fr": "Banco do Brasil annonce un plan d’aide aux victimes des pluies au Mato Grosso do Sul",
+      "de": "Banco do Brasil kündigt Hilfspaket für Regenopfer in Mato Grosso do Sul an",
+      "es": "Banco do Brasil anuncia paquete de apoyo a víctimas de las lluvias en Mato Grosso do Sul"
      },
      "s": {
-      "pt": "No pronunciamento, Lula destacou o fim da jornada 6x1, a proibição das bets, a menor taxa de desemprego da história e o imposto de renda zero até R$ 5 mil; para 2027 anunciou o fim do imposto sobre a cesta básica. Importa porque o balanço indica a agenda econômica do próximo mandato (dados citados pelo presidente).",
-      "it": "Nel discorso Lula ha citato la fine della settimana 6x1, il divieto delle scommesse online, il tasso di disoccupazione più basso della storia e l’imposta sul reddito zero fino a 5.000 reais; per il 2027 ha annunciato la fine dell’imposta sul paniere base. Conta perché il bilancio indica l’agenda economica del prossimo mandato (dati citati dal presidente).",
-      "en": "In the address Lula highlighted the end of the 6x1 work schedule, the ban on online betting, the lowest unemployment rate on record and zero income tax up to R$ 5,000; for 2027 he announced the end of the tax on the basic food basket. It matters because the review signals the economic agenda of the next term (figures as cited by the president).",
-      "fr": "Dans son allocution, Lula a cité la fin de la semaine 6x1, l’interdiction des paris en ligne, le plus bas taux de chômage de l’histoire et l’impôt sur le revenu nul jusqu’à 5 000 reais ; pour 2027, il a annoncé la fin de la taxe sur le panier de base. Enjeu : ce bilan indique l’agenda économique du prochain mandat (chiffres cités par le président).",
-      "de": "In der Ansprache nannte Lula das Ende der 6x1-Arbeitswoche, das Verbot von Online-Wetten, die niedrigste Arbeitslosenquote der Geschichte und null Einkommensteuer bis 5.000 Real; für 2027 kündigte er das Ende der Steuer auf den Grundnahrungskorb an. Das zählt, weil die Bilanz die Wirtschaftsagenda der nächsten Amtszeit andeutet (Zahlen laut Präsident).",
-      "es": "En el discurso Lula destacó el fin de la jornada 6x1, la prohibición de las apuestas en línea, la menor tasa de desempleo de la historia y el impuesto a la renta cero hasta 5.000 reales; para 2027 anunció el fin del impuesto a la canasta básica. Importa porque el balance indica la agenda económica del próximo mandato (datos citados por el presidente)."
+      "pt": "Após as fortes chuvas que atingiram Mato Grosso do Sul durante o Natal, o BB anunciou assistência humanitária (com R$ 100 mil em ajuda e doações), condições especiais de crédito, prorrogação de financiamentos e atendimento prioritário para acionar seguros. Importa porque o pacote atende famílias, empresas e produtores rurais atingidos.",
+      "it": "Dopo le forti piogge che hanno colpito il Mato Grosso do Sul a Natale, il BB ha annunciato assistenza umanitaria (con 100 mila reais in aiuti e donazioni), condizioni speciali di credito, proroga dei finanziamenti e assistenza prioritaria per attivare le assicurazioni. Conta perché il pacchetto riguarda famiglie, imprese e produttori agricoli colpiti.",
+      "en": "After the heavy rains that hit Mato Grosso do Sul over Christmas, BB announced humanitarian aid (including R$ 100,000 in assistance and donations), special credit terms, loan extensions and priority service to claim insurance. It matters because the package covers families, businesses and farmers affected.",
+      "fr": "Après les fortes pluies qui ont touché le Mato Grosso do Sul pendant Noël, la BB a annoncé une aide humanitaire (dont 100 000 reais d’assistance et de dons), des conditions de crédit spéciales, la prolongation des financements et un traitement prioritaire pour activer les assurances. Enjeu : le plan vise familles, entreprises et producteurs ruraux touchés.",
+      "de": "Nach den heftigen Regenfällen in Mato Grosso do Sul an Weihnachten kündigte die BB humanitäre Hilfe (u. a. 100.000 Real Hilfe und Spenden), Sonderkonditionen bei Krediten, Verlängerung von Finanzierungen und vorrangige Bearbeitung von Versicherungsfällen an. Das zählt, weil das Paket betroffene Familien, Unternehmen und Landwirte erreicht.",
+      "es": "Tras las fuertes lluvias que azotaron Mato Grosso do Sul durante la Navidad, el BB anunció asistencia humanitaria (con 100.000 reales en ayuda y donaciones), condiciones especiales de crédito, prórroga de financiamientos y atención prioritaria para activar seguros. Importa porque el paquete alcanza a familias, empresas y productores rurales afectados."
      }
     }
    ]
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agorarn.com.br/cultura/reveillon-2027-rn-festas-quatro-cidades/",
+     "url": "https://agorarn.com.br/politica/jean-dos-morros-eleito-prefeito-sao-miguel-do-gostoso/",
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Réveillon do Gostoso: Pagode do Chuvisco hoje, Thiaguinho dia 30",
-      "it": "Réveillon do Gostoso: oggi Pagode do Chuvisco, Thiaguinho il 30",
-      "en": "Réveillon do Gostoso: Pagode do Chuvisco today, Thiaguinho on the 30th",
-      "fr": "Réveillon do Gostoso : Pagode do Chuvisco aujourd’hui, Thiaguinho le 30",
-      "de": "Réveillon do Gostoso: heute Pagode do Chuvisco, Thiaguinho am 30.",
-      "es": "Réveillon do Gostoso: hoy Pagode do Chuvisco, Thiaguinho el 30"
+      "pt": "Jean dos Morros é eleito prefeito de São Miguel do Gostoso com 82% dos votos",
+      "it": "Jean dos Morros eletto sindaco di São Miguel do Gostoso con l’82% dei voti",
+      "en": "Jean dos Morros elected mayor of São Miguel do Gostoso with 82% of the vote",
+      "fr": "Jean dos Morros élu maire de São Miguel do Gostoso avec 82 % des voix",
+      "de": "Jean dos Morros mit 82 % der Stimmen zum Bürgermeister von São Miguel do Gostoso gewählt",
+      "es": "Jean dos Morros es elegido alcalde de São Miguel do Gostoso con el 82% de los votos"
      },
      "s": {
-      "pt": "A 8ª edição do Réveillon do Gostoso vai de 26/12 a 1º/01, com cinco noites de festa e eventos de dia no Pénareia Beach Club (até 2/01). Hoje (27) tem Pagode do Chuvisco e Suba Crew de dia e a Mixed by Mixed à noite; Jorge & Mateus no dia 29, Thiaguinho no dia 30 e Arca de Noé e Greg & Gont na virada. Importa porque a virada de Gostoso já faz parte do calendário turístico do país.",
-      "it": "L’8ª edizione del Réveillon do Gostoso va dal 26/12 al 1º/01, con cinque notti di festa ed eventi diurni al Pénareia Beach Club (fino al 2/01). Oggi (27) Pagode do Chuvisco e Suba Crew di giorno e Mixed by Mixed di sera; Jorge & Mateus il 29, Thiaguinho il 30 e Arca de Noé e Greg & Gont a Capodanno. Conta perché il Capodanno di Gostoso è ormai nel calendario turistico del Paese.",
-      "en": "The 8th Réveillon do Gostoso runs from 26/12 to 1/01, with five party nights plus daytime events at Pénareia Beach Club (to 2/01). Today (27) brings Pagode do Chuvisco and Suba Crew by day and Mixed by Mixed at night; Jorge & Mateus on the 29th, Thiaguinho on the 30th and Arca de Noé and Greg & Gont on New Year’s Eve. It matters because Gostoso’s New Year is now on the national tourist calendar.",
-      "fr": "La 8e édition du Réveillon do Gostoso se tient du 26/12 au 1er/01, avec cinq nuits de fête et des événements de jour au Pénareia Beach Club (jusqu’au 2/01). Aujourd’hui (27) : Pagode do Chuvisco et Suba Crew en journée, Mixed by Mixed le soir ; Jorge & Mateus le 29, Thiaguinho le 30, Arca de Noé et Greg & Gont pour la Saint-Sylvestre. Enjeu : le Nouvel An de Gostoso figure désormais au calendrier touristique national.",
-      "de": "Die 8. Ausgabe des Réveillon do Gostoso läuft vom 26.12. bis 1.1., mit fünf Partynächten und Tagesevents im Pénareia Beach Club (bis 2.1.). Heute (27.) spielen tagsüber Pagode do Chuvisco und Suba Crew, abends Mixed by Mixed; Jorge & Mateus am 29., Thiaguinho am 30., Arca de Noé und Greg & Gont an Silvester. Das zählt, weil Gostosos Jahreswechsel inzwischen im nationalen Tourismuskalender steht.",
-      "es": "La 8.ª edición del Réveillon do Gostoso va del 26/12 al 1/01, con cinco noches de fiesta y eventos diurnos en el Pénareia Beach Club (hasta el 2/01). Hoy (27) hay Pagode do Chuvisco y Suba Crew de día y Mixed by Mixed de noche; Jorge & Mateus el 29, Thiaguinho el 30 y Arca de Noé y Greg & Gont en la víspera. Importa porque el fin de año de Gostoso ya está en el calendario turístico del país."
+      "pt": "Na eleição suplementar de 6 de dezembro, o prefeito interino (PSD) somou 5.875 votos (82,35%) contra 1.259 de Katiana de Lula (PT), uma diferença de 4.616 votos. A nova votação foi convocada após a cassação de Léo de Doquinha e do vice por abuso de poder. Importa porque define o comando da prefeitura de um dos destinos mais procurados do litoral potiguar.",
+      "it": "Nelle elezioni suppletive del 6 dicembre, il sindaco ad interim (PSD) ha ottenuto 5.875 voti (82,35%) contro i 1.259 di Katiana de Lula (PT), con 4.616 voti di scarto. Il nuovo voto è stato indetto dopo la revoca del mandato di Léo de Doquinha e del vice per abuso di potere. Conta perché stabilisce chi guida il comune di una delle mete più cercate del litorale potiguaro.",
+      "en": "In the December 6 special election, the interim mayor (PSD) took 5,875 votes (82.35%) against 1,259 for Katiana de Lula (PT), a margin of 4,616. The new vote was called after Léo de Doquinha and his deputy lost their mandates for abuse of power. It matters because it settles who runs city hall in one of the most sought-after destinations on the Potiguar coast.",
+      "fr": "Lors de l’élection partielle du 6 décembre, le maire par intérim (PSD) a obtenu 5 875 voix (82,35 %) contre 1 259 pour Katiana de Lula (PT), soit 4 616 voix d’écart. Le nouveau scrutin a été convoqué après la destitution de Léo de Doquinha et de son adjoint pour abus de pouvoir. Enjeu : cela fixe qui dirige la mairie d’une des destinations les plus prisées du littoral potiguar.",
+      "de": "Bei der Nachwahl am 6. Dezember erhielt der Interimsbürgermeister (PSD) 5.875 Stimmen (82,35 %) gegen 1.259 für Katiana de Lula (PT) – ein Vorsprung von 4.616 Stimmen. Die Neuwahl wurde angesetzt, nachdem Léo de Doquinha und sein Stellvertreter wegen Machtmissbrauchs ihr Amt verloren. Das zählt, weil damit feststeht, wer das Rathaus eines der gefragtesten Ziele der Potiguar-Küste führt.",
+      "es": "En la elección suplementaria del 6 de diciembre, el alcalde interino (PSD) sumó 5.875 votos (82,35%) frente a 1.259 de Katiana de Lula (PT), una diferencia de 4.616. La nueva votación se convocó tras la destitución de Léo de Doquinha y su vice por abuso de poder. Importa porque define quién gobierna el ayuntamiento de uno de los destinos más buscados del litoral potiguar."
      }
     },
     {
-     "url": "https://portaln10.com.br/cultura/reveillon-lets-pipa-2027-programacao-shows-ingressos-361585/",
-     "img": "https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=600&q=70",
-     "src": "Portal N10",
+     "url": "https://tribunadonorte.com.br/natal/oleo-atinge-todas-as-praias-de-natal-e-prefeitura-monta-forca-tarefa-para-limpeza/",
+     "img": "https://images.unsplash.com/photo-1502680390469-be75c86b636f?w=600&q=70",
+     "src": "Tribuna do Norte",
      "t": {
-      "pt": "Réveillon Let’s Pipa abre hoje com Léo Foguete e Cat Dealers",
-      "it": "Il Réveillon Let’s Pipa apre oggi con Léo Foguete e Cat Dealers",
-      "en": "Réveillon Let’s Pipa opens today with Léo Foguete and Cat Dealers",
-      "fr": "Le Réveillon Let’s Pipa s’ouvre aujourd’hui avec Léo Foguete et Cat Dealers",
-      "de": "Réveillon Let’s Pipa startet heute mit Léo Foguete und Cat Dealers",
-      "es": "El Réveillon Let’s Pipa abre hoy con Léo Foguete y Cat Dealers"
+      "pt": "Óleo atinge todas as praias de Natal; Prefeitura monta força-tarefa com 100 trabalhadores",
+      "it": "Il petrolio raggiunge tutte le spiagge di Natal; il Comune mobilita 100 operatori",
+      "en": "Oil reaches all of Natal’s beaches; city hall deploys a 100-worker task force",
+      "fr": "Du pétrole atteint toutes les plages de Natal ; la mairie mobilise 100 agents",
+      "de": "Öl erreicht alle Strände von Natal; Stadt setzt Einsatzteam mit 100 Arbeitern ein",
+      "es": "El petróleo llega a todas las playas de Natal; el ayuntamiento moviliza a 100 trabajadores"
      },
      "s": {
-      "pt": "A 10ª edição do festival privado (maiores de 18 anos) começa neste domingo (27), na Praia de Pipa, com cinco noites de shows até 31/12: Menos é Mais na terça (29), Nattan e Zé Vaqueiro na quarta (30) e Felipe Amorim na virada. O Solana Beach Club segue até 2/01. Importa porque mostra a força das festas de virada no litoral potiguar.",
-      "it": "La 10ª edizione del festival privato (maggiorenni) parte oggi, domenica 27, a Praia de Pipa, con cinque notti di concerti fino al 31/12: Menos é Mais martedì 29, Nattan e Zé Vaqueiro mercoledì 30 e Felipe Amorim a Capodanno. Il Solana Beach Club prosegue fino al 2/01. Conta perché mostra il peso delle feste di fine anno sul litorale potiguar.",
-      "en": "The 10th edition of the private festival (18+) starts this Sunday (27) at Pipa Beach, with five nights of shows to 31/12: Menos é Mais on Tuesday (29), Nattan and Zé Vaqueiro on Wednesday (30) and Felipe Amorim on New Year’s Eve. Solana Beach Club runs to 2/01. It matters because it shows the weight of New Year parties on the Potiguar coast.",
-      "fr": "La 10e édition du festival privé (18+) démarre ce dimanche (27) sur la plage de Pipa, avec cinq soirées de concerts jusqu’au 31/12 : Menos é Mais mardi (29), Nattan et Zé Vaqueiro mercredi (30) et Felipe Amorim pour le réveillon. Le Solana Beach Club continue jusqu’au 2/01. Enjeu : cela montre le poids des fêtes de fin d’année sur le littoral potiguar.",
-      "de": "Die 10. Ausgabe des privaten Festivals (ab 18) beginnt an diesem Sonntag (27.) am Strand von Pipa, mit fünf Konzertnächten bis 31.12.: Menos é Mais am Dienstag (29.), Nattan und Zé Vaqueiro am Mittwoch (30.), Felipe Amorim an Silvester. Der Solana Beach Club läuft bis 2.1. Das zählt, weil es das Gewicht der Silvesterpartys an der Küste von Rio Grande do Norte zeigt.",
-      "es": "La 10.ª edición del festival privado (mayores de 18) arranca este domingo (27) en la playa de Pipa, con cinco noches de shows hasta el 31/12: Menos é Mais el martes (29), Nattan y Zé Vaqueiro el miércoles (30) y Felipe Amorim en la víspera. El Solana Beach Club sigue hasta el 2/01. Importa porque muestra el peso de las fiestas de fin de año en el litoral potiguar."
+      "pt": "Resíduos de óleo foram achados de Ponta Negra à Redinha no sábado (26) e no domingo (27); nesta segunda (28), 100 trabalhadores da Urbana e da Semsur e duas máquinas de limpeza fazem uma varredura completa da faixa de areia. O Saiba Mais registrou ainda uma tartaruga morta com óleo em Pium (Parnamirim) e resíduos em Nísia Floresta. Importa para quem viaja neste fim de ano: os relatos citados se concentram no litoral da Grande Natal.",
+      "it": "Residui di petrolio sono stati trovati da Ponta Negra a Redinha sabato 26 e domenica 27; lunedì 28 cento operatori di Urbana e Semsur e due macchine per la pulizia fanno una bonifica completa della sabbia. Saiba Mais ha segnalato anche una tartaruga morta con petrolio a Pium (Parnamirim) e residui a Nísia Floresta. Conta per chi viaggia a fine anno: le segnalazioni citate si concentrano sul litorale della Grande Natal.",
+      "en": "Oil residue was found from Ponta Negra to Redinha on Saturday (26) and Sunday (27); on Monday (28), 100 workers from Urbana and Semsur and two cleaning machines are sweeping the whole strip of sand. Saiba Mais also reported a dead turtle covered in oil in Pium (Parnamirim) and residue in Nísia Floresta. It matters for year-end travelers: the reports cited are concentrated on the Greater Natal coast.",
+      "fr": "Des résidus de pétrole ont été trouvés de Ponta Negra à Redinha samedi (26) et dimanche (27) ; lundi (28), 100 agents d’Urbana et de la Semsur et deux machines nettoient toute la bande de sable. Saiba Mais a aussi signalé une tortue morte couverte de pétrole à Pium (Parnamirim) et des résidus à Nísia Floresta. Enjeu pour les voyageurs de fin d’année : les signalements cités se concentrent sur le littoral du Grand Natal.",
+      "de": "Ölreste wurden am Samstag (26.) und Sonntag (27.) von Ponta Negra bis Redinha gefunden; am Montag (28.) räumen 100 Arbeiter von Urbana und Semsur mit zwei Reinigungsmaschinen den gesamten Sandstreifen. Saiba Mais meldete zudem eine tote, ölverschmierte Schildkröte in Pium (Parnamirim) und Rückstände in Nísia Floresta. Das zählt für Reisende zum Jahreswechsel: Die genannten Meldungen konzentrieren sich auf die Küste von Groß-Natal.",
+      "es": "Se hallaron residuos de petróleo desde Ponta Negra hasta Redinha el sábado (26) y el domingo (27); este lunes (28), 100 trabajadores de Urbana y Semsur y dos máquinas limpian toda la franja de arena. Saiba Mais también informó de una tortuga muerta con petróleo en Pium (Parnamirim) y residuos en Nísia Floresta. Importa para quien viaja a fin de año: los reportes citados se concentran en el litoral de la Gran Natal."
      }
     },
     {
-     "url": "https://agorarn.com.br/natal/reveillon-natal-pablo-grafith-programacao/",
-     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "Agora RN",
+     "url": "https://pordentrodorn.com.br/2026/12/22/pela-primeira-vez-em-natal-creedence-traz-a-capital-potiguar-os-classicos-de-uma-das-maiores-lendas-do-rock-mundial/",
+     "img": "https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=600&q=70",
+     "src": "Por Dentro do RN",
      "t": {
-      "pt": "Réveillon de Natal terá Pablo, Grafith e Tony Salles em Ponta Negra e Redinha",
-      "it": "Capodanno a Natal con Pablo, Grafith e Tony Salles a Ponta Negra e Redinha",
-      "en": "Natal’s New Year party: Pablo, Grafith and Tony Salles at Ponta Negra and Redinha",
-      "fr": "Réveillon de Natal : Pablo, Grafith et Tony Salles à Ponta Negra et Redinha",
-      "de": "Silvester in Natal: Pablo, Grafith und Tony Salles in Ponta Negra und Redinha",
-      "es": "Réveillon de Natal: Pablo, Grafith y Tony Salles en Ponta Negra y Redinha"
+      "pt": "Revisiting Creedence estreia em Natal em 21 de abril de 2027, no Teatro Riachuelo",
+      "it": "Revisiting Creedence debutta a Natal il 21 aprile 2027 al Teatro Riachuelo",
+      "en": "Revisiting Creedence makes its Natal debut on April 21, 2027, at Teatro Riachuelo",
+      "fr": "Revisiting Creedence fait ses débuts à Natal le 21 avril 2027, au Teatro Riachuelo",
+      "de": "Revisiting Creedence gibt am 21. April 2027 im Teatro Riachuelo sein Natal-Debüt",
+      "es": "Revisiting Creedence debuta en Natal el 21 de abril de 2027, en el Teatro Riachuelo"
      },
      "s": {
-      "pt": "A festa da virada da capital potiguar terá shows de Pablo, Grafith, Ricardo Chaves e Tony Salles nos polos de Ponta Negra e da Redinha, ambos com queima de fogos. Importa porque o investimento em pirotecnia é de R$ 1 milhão, reforçando a virada como motor do turismo de fim de ano em Natal.",
-      "it": "La festa di Capodanno della capitale potiguar avrà concerti di Pablo, Grafith, Ricardo Chaves e Tony Salles nei poli di Ponta Negra e Redinha, entrambi con fuochi d’artificio. Conta perché l’investimento in pirotecnica è di 1 milione di reais, a conferma del Capodanno come motore del turismo di fine anno a Natal.",
-      "en": "The state capital’s New Year party will feature Pablo, Grafith, Ricardo Chaves and Tony Salles at the Ponta Negra and Redinha hubs, both with fireworks. It matters because pyrotechnics spending is R$ 1 million, underlining New Year as an engine of year-end tourism in Natal.",
-      "fr": "La fête du Nouvel An de la capitale potiguar réunira Pablo, Grafith, Ricardo Chaves et Tony Salles sur les pôles de Ponta Negra et de Redinha, tous deux avec feux d’artifice. Enjeu : l’investissement pyrotechnique est de 1 million de reais, ce qui confirme le réveillon comme moteur du tourisme de fin d’année à Natal.",
-      "de": "Die Silvesterparty der Hauptstadt von Rio Grande do Norte bringt Pablo, Grafith, Ricardo Chaves und Tony Salles an die Standorte Ponta Negra und Redinha, beide mit Feuerwerk. Das zählt, weil die Pyrotechnik 1 Million Real kostet – Silvester ist Motor des Jahresend-Tourismus in Natal.",
-      "es": "La fiesta de fin de año de la capital potiguar tendrá shows de Pablo, Grafith, Ricardo Chaves y Tony Salles en los polos de Ponta Negra y Redinha, ambos con fuegos artificiales. Importa porque la inversión en pirotecnia es de 1 millón de reales, lo que refuerza el réveillon como motor del turismo de fin de año en Natal."
+      "pt": "A banda, liderada por Dan McGuinness e Kurt Griffey, que deram continuidade à trajetória do Creedence Clearwater Revisited, toca pela primeira vez na capital potiguar na quarta-feira 21 de abril de 2027 (feriado de Tiradentes), com ingressos à venda pela Blueticket. Importa porque amplia a agenda musical do RN para o primeiro semestre de 2027.",
+      "it": "La band, guidata da Dan McGuinness e Kurt Griffey, che hanno proseguito il percorso dei Creedence Clearwater Revisited, suona per la prima volta nella capitale potiguara mercoledì 21 aprile 2027 (festa di Tiradentes), con biglietti in vendita su Blueticket. Conta perché amplia l’agenda musicale del RN per il primo semestre 2027.",
+      "en": "The band, led by Dan McGuinness and Kurt Griffey, who carried on the path of Creedence Clearwater Revisited, plays the Potiguar capital for the first time on Wednesday, April 21, 2027 (Tiradentes holiday), with tickets on sale via Blueticket. It matters because it widens RN’s music calendar for the first half of 2027.",
+      "fr": "Le groupe, mené par Dan McGuinness et Kurt Griffey, qui ont poursuivi l’aventure de Creedence Clearwater Revisited, joue pour la première fois dans la capitale potiguar le mercredi 21 avril 2027 (jour férié de Tiradentes), billets en vente sur Blueticket. Enjeu : cela étoffe l’agenda musical du RN pour le premier semestre 2027.",
+      "de": "Die Band unter Dan McGuinness und Kurt Griffey, die den Weg von Creedence Clearwater Revisited fortgeführt haben, spielt am Mittwoch, 21. April 2027 (Feiertag Tiradentes), erstmals in der Hauptstadt des Bundesstaats; Tickets gibt es über Blueticket. Das zählt, weil es den Musikkalender des RN für das erste Halbjahr 2027 erweitert.",
+      "es": "La banda, liderada por Dan McGuinness y Kurt Griffey, que dieron continuidad a la trayectoria de Creedence Clearwater Revisited, toca por primera vez en la capital potiguar el miércoles 21 de abril de 2027 (feriado de Tiradentes), con entradas a la venta en Blueticket. Importa porque amplía la agenda musical del RN para el primer semestre de 2027."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.purepeople.com.br/noticia/fotos-de-natal-dos-famosos-bruno-gagliasso-giovanna-ewbank-rafa-kalimann-nattan-angelica-e-mais-celebram-em-familia_a427908/1",
-     "img": "https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=600&q=70",
-     "src": "Purepeople",
+     "url": "https://portalleodias.com/famosos/sandra-annenberg-relata-como-foi-a-descoberta-de-tumor-cancerigeno-impacto-forte",
+     "img": "https://images.unsplash.com/photo-1504707748692-419802cf939d?w=600&q=70",
+     "src": "Portal LeoDias",
      "t": {
-      "pt": "Natal dos famosos: Gagliasso e Ewbank no Japão, Kalimann e Nattan entre presentes",
-      "it": "Natale dei vip: Gagliasso ed Ewbank in Giappone, Kalimann e Nattan tra i regali",
-      "en": "Celebrity Christmas: Gagliasso and Ewbank in Japan, Kalimann and Nattan among gifts",
-      "fr": "Noël des stars : Gagliasso et Ewbank au Japon, Kalimann et Nattan parmi les cadeaux",
-      "de": "Promi-Weihnachten: Gagliasso und Ewbank in Japan, Kalimann und Nattan zwischen Geschenken",
-      "es": "Navidad de famosos: Gagliasso y Ewbank en Japón, Kalimann y Nattan entre regalos"
+      "pt": "Sandra Annenberg conta como descobriu um câncer ósseo raro: “Impacto forte”",
+      "it": "Sandra Annenberg racconta come ha scoperto un raro tumore osseo: «Impatto forte»",
+      "en": "Sandra Annenberg recounts how she found out about a rare bone cancer: “Strong impact”",
+      "fr": "Sandra Annenberg raconte comment elle a découvert un cancer des os rare : « Choc fort »",
+      "de": "Sandra Annenberg erzählt, wie sie von einem seltenen Knochenkrebs erfuhr: „Starker Einschlag“",
+      "es": "Sandra Annenberg cuenta cómo descubrió un cáncer óseo raro: “Impacto fuerte”"
      },
      "s": {
-      "pt": "Galeria do Purepeople reúne 15 registros: Bruno Gagliasso e Giovanna Ewbank com uma árvore oriental no Japão, Rafa Kalimann e Nattan entre presentes estilo anos 90, além de Huck e Angélica, Thaila Ayala e Mari Fernandez. Importa porque o Natal virou a maior vitrine de família e estilo dos famosos nas redes.",
-      "it": "La galleria di Purepeople raccoglie 15 scatti: Bruno Gagliasso e Giovanna Ewbank con un albero orientale in Giappone, Rafa Kalimann e Nattan tra regali in stile anni ’90, oltre a Huck e Angélica, Thaila Ayala e Mari Fernandez. Conta perché il Natale è ormai la grande vetrina di famiglia e stile dei vip sui social.",
-      "en": "Purepeople’s gallery gathers 15 snaps: Bruno Gagliasso and Giovanna Ewbank with an Oriental tree in Japan, Rafa Kalimann and Nattan among ’90s-style gifts, plus Huck and Angélica, Thaila Ayala and Mari Fernandez. It matters because Christmas has become celebrities’ biggest family-and-style showcase on social media.",
-      "fr": "La galerie de Purepeople réunit 15 clichés : Bruno Gagliasso et Giovanna Ewbank devant un sapin oriental au Japon, Rafa Kalimann et Nattan parmi des cadeaux façon années 90, ainsi que Huck et Angélica, Thaila Ayala et Mari Fernandez. Enjeu : Noël est devenu la grande vitrine famille et style des célébrités sur les réseaux.",
-      "de": "Die Galerie von Purepeople zeigt 15 Bilder: Bruno Gagliasso und Giovanna Ewbank mit einem orientalischen Baum in Japan, Rafa Kalimann und Nattan zwischen Geschenken im 90er-Stil sowie Huck und Angélica, Thaila Ayala und Mari Fernandez. Das zählt, weil Weihnachten zur größten Familien- und Stilbühne der Promis in sozialen Medien geworden ist.",
-      "es": "La galería de Purepeople reúne 15 registros: Bruno Gagliasso y Giovanna Ewbank con un árbol oriental en Japón, Rafa Kalimann y Nattan entre regalos estilo años 90, además de Huck y Angélica, Thaila Ayala y Mari Fernandez. Importa porque la Navidad se volvió la mayor vitrina de familia y estilo de los famosos en redes."
+      "pt": "Em entrevista ao “Fantástico” exibida no domingo (27), a apresentadora do “Globo Repórter” disse que chorou ao saber do condrossarcoma de grau 2, um tipo raro de câncer ósseo diagnosticado após uma cirurgia em abril: “eu estava com câncer e não sabia”. Importa porque o relato chama atenção para os cânceres silenciosos.",
+      "it": "In un’intervista a “Fantástico” andata in onda domenica 27, la conduttrice di “Globo Repórter” ha detto di aver pianto scoprendo il condrosarcoma di grado 2, un raro tumore osseo diagnosticato dopo un intervento ad aprile: «avevo un cancro e non lo sapevo». Conta perché il racconto richiama l’attenzione sui tumori silenziosi.",
+      "en": "In an interview with “Fantástico” aired Sunday (27), the “Globo Repórter” host said she cried on learning of the grade 2 chondrosarcoma, a rare bone cancer diagnosed after surgery in April: “I had cancer and didn’t know it.” It matters because her account draws attention to silent cancers.",
+      "fr": "Dans une interview à « Fantástico » diffusée dimanche (27), la présentatrice de « Globo Repórter » a dit avoir pleuré en apprenant l’existence d’un chondrosarcome de grade 2, un cancer des os rare diagnostiqué après une opération en avril : « j’avais un cancer sans le savoir ». Enjeu : son récit attire l’attention sur les cancers silencieux.",
+      "de": "In einem am Sonntag (27.) ausgestrahlten Interview mit „Fantástico“ sagte die Moderatorin von „Globo Repórter“, sie habe geweint, als sie vom Chondrosarkom Grad 2 erfuhr, einem seltenen Knochenkrebs, der nach einer Operation im April diagnostiziert wurde: „Ich hatte Krebs und wusste es nicht.“ Das zählt, weil ihr Bericht auf stille Krebserkrankungen aufmerksam macht.",
+      "es": "En una entrevista con “Fantástico” emitida el domingo (27), la presentadora de “Globo Repórter” dijo que lloró al conocer el condrosarcoma de grado 2, un tipo raro de cáncer óseo diagnosticado tras una cirugía en abril: “tenía cáncer y no lo sabía”. Importa porque su relato llama la atención sobre los cánceres silenciosos."
      }
     },
     {
-     "url": "https://www.purepeople.com.br/noticia/vestido-vermelho-e-mais-no-natal-2026-fotos-revelam-roupas-de-angelica-eva-huck-ticiane-pinheiro-rafaella-justus-eliana-virginia-e-mais-famosas_a427933/1",
-     "img": "https://images.unsplash.com/photo-1501386761578-eac5c94b800a?w=600&q=70",
-     "src": "Purepeople",
+     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/timothee-chalamet-jacob-elordi-e-lewis-hamilton-ganham-homeagem-de-natal-de-kris-jenner.ghtml",
+     "img": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=600&q=70",
+     "src": "Glamour",
      "t": {
-      "pt": "Looks do Natal 2026: vestido vermelho de Ticiane e Angélica, fenda de Larissa Manoela",
-      "it": "Look di Natale 2026: abito rosso per Ticiane e Angélica, spacco di Larissa Manoela",
-      "en": "Christmas 2026 looks: red dresses for Ticiane and Angélica, Larissa Manoela’s high slit",
-      "fr": "Looks de Noël 2026 : robes rouges pour Ticiane et Angélica, fente de Larissa Manoela",
-      "de": "Weihnachtslooks 2026: rote Kleider für Ticiane und Angélica, Larissa Manoelas hoher Schlitz",
-      "es": "Looks de Navidad 2026: vestidos rojos de Ticiane y Angélica, abertura de Larissa Manoela"
+      "pt": "Kris Jenner coloca Chalamet, Elordi e Hamilton na casa de gengibre de Natal",
+      "it": "Kris Jenner mette Chalamet, Elordi e Hamilton nella casetta di pan di zenzero di Natale",
+      "en": "Kris Jenner puts Chalamet, Elordi and Hamilton on the family gingerbread house",
+      "fr": "Kris Jenner ajoute Chalamet, Elordi et Hamilton à la maison en pain d’épices de Noël",
+      "de": "Kris Jenner setzt Chalamet, Elordi und Hamilton auf das Lebkuchenhaus der Familie",
+      "es": "Kris Jenner pone a Chalamet, Elordi y Hamilton en la casa de jengibre de Navidad"
      },
      "s": {
-      "pt": "Ticiane Pinheiro e Angélica combinaram vestido vermelho com as filhas, Larissa Manoela escolheu um look verde com fenda poderosa e Eliana fugiu do tradicional; Patricia Poeta, Rayssa Leal e Marina Ruy Barbosa também aparecem nas 20 fotos. Importa porque os looks do Natal já ditam a produção da virada.",
-      "it": "Ticiane Pinheiro e Angélica hanno abbinato l’abito rosso alle figlie, Larissa Manoela ha scelto un look verde con spacco audace ed Eliana ha evitato il tradizionale; nelle 20 foto anche Patricia Poeta, Rayssa Leal e Marina Ruy Barbosa. Conta perché i look di Natale anticipano già la scelta per Capodanno.",
-      "en": "Ticiane Pinheiro and Angélica matched red dresses with their daughters, Larissa Manoela picked a green look with a bold slit and Eliana avoided the traditional; Patricia Poeta, Rayssa Leal and Marina Ruy Barbosa also appear in the 20 photos. It matters because Christmas looks already set the tone for New Year’s Eve.",
-      "fr": "Ticiane Pinheiro et Angélica ont assorti leur robe rouge à celle de leurs filles, Larissa Manoela a choisi un look vert à la fente audacieuse et Eliana a évité le classique ; Patricia Poeta, Rayssa Leal et Marina Ruy Barbosa figurent aussi parmi les 20 photos. Enjeu : les looks de Noël donnent déjà le ton du réveillon.",
-      "de": "Ticiane Pinheiro und Angélica trugen rote Kleider passend zu ihren Töchtern, Larissa Manoela wählte einen grünen Look mit kühnem Schlitz, Eliana wich vom Klassischen ab; auch Patricia Poeta, Rayssa Leal und Marina Ruy Barbosa sind unter den 20 Fotos. Das zählt, weil die Weihnachtslooks schon den Ton für Silvester angeben.",
-      "es": "Ticiane Pinheiro y Angélica combinaron vestido rojo con sus hijas, Larissa Manoela eligió un look verde con abertura audaz y Eliana huyó de lo tradicional; Patricia Poeta, Rayssa Leal y Marina Ruy Barbosa también aparecen en las 20 fotos. Importa porque los looks de Navidad ya marcan la pauta para fin de año."
+      "pt": "Os nomes de Timothée Chalamet, Lewis Hamilton e Jacob Elordi, namorados de Kylie Jenner, Kim Kardashian e Kendall Jenner, apareceram na famosa casa de gengibre, sobremesa típica dos EUA, da família Kardashian/Jenner, segundo a Glamour. Importa porque marca a entrada “oficial” dos três em uma das tradições de Natal do clã.",
+      "it": "I nomi di Timothée Chalamet, Lewis Hamilton e Jacob Elordi, fidanzati di Kylie Jenner, Kim Kardashian e Kendall Jenner, sono comparsi sulla celebre casetta di pan di zenzero, dolce tipico degli USA, della famiglia Kardashian/Jenner, secondo Glamour. Conta perché segna l’ingresso «ufficiale» dei tre in una delle tradizioni natalizie del clan.",
+      "en": "The names of Timothée Chalamet, Lewis Hamilton and Jacob Elordi, partners of Kylie Jenner, Kim Kardashian and Kendall Jenner, appeared on the Kardashian/Jenner family’s famous gingerbread house, a typical US Christmas treat, according to Glamour. It matters because it marks their “official” entry into one of the clan’s Christmas traditions.",
+      "fr": "Les noms de Timothée Chalamet, Lewis Hamilton et Jacob Elordi, compagnons de Kylie Jenner, Kim Kardashian et Kendall Jenner, sont apparus sur la célèbre maison en pain d’épices, dessert typique des États-Unis, de la famille Kardashian/Jenner, selon Glamour. Enjeu : cela marque leur entrée « officielle » dans l’une des traditions de Noël du clan.",
+      "de": "Die Namen von Timothée Chalamet, Lewis Hamilton und Jacob Elordi, Partner von Kylie Jenner, Kim Kardashian und Kendall Jenner, standen laut Glamour auf dem berühmten Lebkuchenhaus der Familie Kardashian/Jenner, einer typischen US-Süßigkeit. Das zählt, weil es ihren „offiziellen“ Einstieg in eine der Weihnachtstraditionen des Clans markiert.",
+      "es": "Los nombres de Timothée Chalamet, Lewis Hamilton y Jacob Elordi, parejas de Kylie Jenner, Kim Kardashian y Kendall Jenner, aparecieron en la famosa casa de jengibre, postre típico de EE. UU., de la familia Kardashian/Jenner, según Glamour. Importa porque marca su entrada “oficial” en una de las tradiciones navideñas del clan."
      }
     },
     {
-     "url": "https://www.purepeople.com.br/noticia/neymar-feliz-natal-fotos-da-festa-do-jogador-bruna-biancardi-e-filhas-revelam-roupa-combinada-e-visita-de-personagem-icone-do-fim-de-ano-videos_a427914/1",
-     "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
-     "src": "Purepeople",
+     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/claudia-raia-abre-album-de-fotos-de-festa-de-aniversario-de-60-anos.ghtml",
+     "img": "https://images.unsplash.com/photo-1514525253161-7a46d19cd819?w=600&q=70",
+     "src": "Glamour",
      "t": {
-      "pt": "Natal de Neymar e Bruna Biancardi tem visita surpresa e Mavie abrindo presente",
-      "it": "Natale di Neymar e Bruna Biancardi: visita a sorpresa e Mavie scarta il regalo",
-      "en": "Neymar and Bruna Biancardi’s Christmas: surprise visitor and Mavie opening a gift",
-      "fr": "Noël de Neymar et Bruna Biancardi : visite surprise et Mavie ouvre son cadeau",
-      "de": "Weihnachten bei Neymar und Bruna Biancardi: Überraschungsbesuch und Mavie beim Auspacken",
-      "es": "Navidad de Neymar y Bruna Biancardi: visita sorpresa y Mavie abriendo su regalo"
+      "pt": "Claudia Raia abre o álbum da festa dos 60 anos com família e amigos famosos",
+      "it": "Claudia Raia apre l’album della festa dei 60 anni con famiglia e amici famosi",
+      "en": "Claudia Raia opens the photo album of her 60th birthday party with family and famous friends",
+      "fr": "Claudia Raia dévoile l’album de sa fête des 60 ans avec famille et amis célèbres",
+      "de": "Claudia Raia zeigt das Fotoalbum ihrer 60-Jahr-Feier mit Familie und prominenten Freunden",
+      "es": "Claudia Raia abre el álbum de la fiesta de sus 60 años con familia y amigos famosos"
      },
      "s": {
-      "pt": "Mavie, filha mais velha de Neymar e Bruna Biancardi, mostrou empolgação ao abrir o presente em festa na quinta (24); segundo o Purepeople, a visita da noite não foi nem Papai nem Mamãe Noel, mas um personagem clássico do fim de ano presente desde 1957. Importa porque o Natal do jogador do Santos segue entre os mais acompanhados.",
-      "it": "Mavie, la figlia maggiore di Neymar e Bruna Biancardi, ha mostrato entusiasmo scartando il regalo alla festa di giovedì 24; secondo Purepeople l’ospite della serata non era né Babbo né Mamma Natale ma un personaggio classico di fine anno presente dal 1957. Conta perché il Natale del giocatore del Santos resta tra i più seguiti.",
-      "en": "Mavie, Neymar and Bruna Biancardi’s eldest daughter, showed excitement opening her gift at the party on Thursday (24); according to Purepeople, the evening’s visitor was neither Santa nor Mrs. Claus but a classic year-end character around since 1957. It matters because the Santos player’s Christmas remains among the most followed.",
-      "fr": "Mavie, fille aînée de Neymar et Bruna Biancardi, a montré son enthousiasme en ouvrant son cadeau lors de la fête de jeudi (24) ; selon Purepeople, le visiteur n’était ni le Père ni la Mère Noël mais un personnage classique de fin d’année présent depuis 1957. Enjeu : le Noël du joueur de Santos reste parmi les plus suivis.",
-      "de": "Mavie, die älteste Tochter von Neymar und Bruna Biancardi, packte bei der Feier am Donnerstag (24.) begeistert ihr Geschenk aus; laut Purepeople war der Besucher weder Weihnachtsmann noch Weihnachtsfrau, sondern eine klassische Jahresend-Figur seit 1957. Das zählt, weil Weihnachten beim Santos-Spieler zu den meistverfolgten gehört.",
-      "es": "Mavie, hija mayor de Neymar y Bruna Biancardi, mostró entusiasmo al abrir su regalo en la fiesta del jueves (24); según Purepeople, la visita no fue ni Papá ni Mamá Noel sino un personaje clásico de fin de año presente desde 1957. Importa porque la Navidad del jugador del Santos sigue entre las más seguidas."
+      "pt": "A atriz fez uma comemoração intimista, com familiares e amigos famosos, e divulgou o álbum de fotos do aniversário de 60 anos, publicado pela Glamour neste domingo (27). Vale pelo clima de fim de ano: festa pequena, rostos conhecidos e muitas imagens para as redes.",
+      "it": "L’attrice ha organizzato una festa intima, con familiari e amici famosi, e ha mostrato l’album di foto del suo 60º compleanno, pubblicato da Glamour domenica 27. Vale per il clima di fine anno: festa piccola, volti noti e tante immagini per i social.",
+      "en": "The actress held an intimate celebration with relatives and famous friends and shared the photo album of her 60th birthday, published by Glamour on Sunday (27). Worth a look for the year-end mood: a small party, familiar faces and plenty of images for social media.",
+      "fr": "L’actrice a organisé une fête intimiste, avec des proches et des amis célèbres, et dévoilé l’album photo de ses 60 ans, publié par Glamour dimanche (27). À voir pour l’ambiance de fin d’année : petite fête, visages connus et beaucoup d’images pour les réseaux.",
+      "de": "Die Schauspielerin feierte im kleinen Kreis mit Familie und prominenten Freunden und zeigte das Fotoalbum ihres 60. Geburtstags, das Glamour am Sonntag (27.) veröffentlichte. Sehenswert wegen der Jahresend-Stimmung: kleine Feier, bekannte Gesichter und viele Bilder für die sozialen Netzwerke.",
+      "es": "La actriz hizo una celebración íntima, con familiares y amigos famosos, y mostró el álbum de fotos de su cumpleaños número 60, publicado por Glamour este domingo (27). Vale por el clima de fin de año: fiesta pequeña, caras conocidas y muchas imágenes para las redes."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning",
+     "url": "https://www.infomoney.com.br/brasil/quem-e-sergei-cherkasov-espiao-russo-extraditado-pelo-brasil-em-troca-de-lele-villar/",
      "img": "https://images.unsplash.com/photo-1561542320-9a18cd340469?w=600&q=70",
-     "src": "Al Jazeera",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Rússia lança ataque em massa a Kiev horas antes da trégua de Natal",
-      "it": "La Russia lancia un attacco di massa su Kiev poche ore prima della tregua di Natale",
-      "en": "Russia launches massive strike on Kyiv hours before Christmas truce",
-      "fr": "La Russie lance une attaque massive sur Kiev quelques heures avant la trêve de Noël",
-      "de": "Russland greift Kiew massiv an, Stunden vor der Weihnachtswaffenruhe",
-      "es": "Rusia lanza un ataque masivo contra Kiev horas antes de la tregua de Navidad"
+      "pt": "Brasil extradita espião russo e Lelê Villar volta da Rússia com outros cinco brasileiros",
+      "it": "Il Brasile estrada una spia russa e Lelê Villar torna dalla Russia con altri cinque brasiliani",
+      "en": "Brazil extradites Russian spy and Lelê Villar returns from Russia with five other Brazilians",
+      "fr": "Le Brésil extrade un espion russe et Lelê Villar rentre de Russie avec cinq autres Brésiliens",
+      "de": "Brasilien liefert russischen Spion aus, Lelê Villar kehrt mit fünf weiteren Brasilianern zurück",
+      "es": "Brasil extradita a un espía ruso y Lelê Villar vuelve de Rusia con otros cinco brasileños"
      },
      "s": {
-      "pt": "Segundo Zelensky, a Rússia usou 40 mísseis de cruzeiro, 36 balísticos e 295 drones; quatro usinas que abastecem Kiev foram danificadas e ao menos cinco pessoas morreram em pontes. A trégua entrou em vigor às 23h01 locais de quarta (23) e valia até sexta (25). Importa porque o cessar-fogo começou sob ataque, o que mina a confiança nas próximas pausas.",
-      "it": "Secondo Zelensky, la Russia ha usato 40 missili da crociera, 36 balistici e 295 droni; quattro centrali che servono Kiev sono state danneggiate e almeno cinque persone sono morte sui ponti. La tregua è scattata alle 23:01 locali di mercoledì 23 e valeva fino a venerdì 25. Conta perché il cessate il fuoco è partito sotto attacco, minando la fiducia nelle prossime pause.",
-      "en": "According to Zelenskyy, Russia used 40 cruise missiles, 36 ballistic missiles and 295 drones; four power plants serving Kyiv were damaged and at least five people died on bridges. The truce took effect at 11:01pm local time Wednesday (23) and ran to Friday (25). It matters because the ceasefire began under attack, undermining trust in the next pauses.",
-      "fr": "Selon Zelensky, la Russie a utilisé 40 missiles de croisière, 36 balistiques et 295 drones ; quatre centrales alimentant Kiev ont été endommagées et au moins cinq personnes sont mortes sur des ponts. La trêve est entrée en vigueur à 23h01 locales mercredi (23) jusqu’à vendredi (25). Enjeu : le cessez-le-feu a commencé sous les frappes, ce qui mine la confiance dans les prochaines pauses.",
-      "de": "Laut Selenskyj setzte Russland 40 Marschflugkörper, 36 ballistische Raketen und 295 Drohnen ein; vier Kraftwerke für Kiew wurden beschädigt, mindestens fünf Menschen starben auf Brücken. Die Waffenruhe galt ab 23:01 Uhr Ortszeit am Mittwoch (23.) bis Freitag (25.). Das zählt, weil die Feuerpause unter Beschuss begann und das Vertrauen in weitere Pausen schwächt.",
-      "es": "Según Zelenski, Rusia usó 40 misiles de crucero, 36 balísticos y 295 drones; cuatro centrales que abastecen a Kiev fueron dañadas y al menos cinco personas murieron en puentes. La tregua entró en vigor a las 23:01 locales del miércoles (23) y duraba hasta el viernes (25). Importa porque el alto el fuego empezó bajo ataque, lo que debilita la confianza en las próximas pausas."
+      "pt": "Em acordo entre Brasília e Moscou, o Brasil extraditou neste domingo (27) o espião Sergei Cherkasov, preso desde 2022 por falsificação de documentos, e a Rússia libertou seis brasileiros, entre eles a atleta de futebol de areia Lelê Villar, presa há um ano e cinco meses por 6 g de haxixe. Cherkasov usava o nome falso de Victor Muller Ferreira e foi descoberto ao obter um cargo no Tribunal Internacional de Haia. Importa porque a troca encerra um caso de peso diplomático entre os dois países.",
+      "it": "In base a un accordo tra Brasilia e Mosca, domenica 27 il Brasile ha estradato la spia Sergei Cherkasov, in carcere dal 2022 per falsificazione di documenti, e la Russia ha liberato sei brasiliani, tra cui l’atleta di beach soccer Lelê Villar, detenuta da un anno e cinque mesi per 6 g di hashish. Cherkasov usava il nome falso di Victor Muller Ferreira ed è stato scoperto quando ha ottenuto un incarico alla Corte penale internazionale dell’Aia. Conta perché lo scambio chiude un caso di peso diplomatico tra i due Paesi.",
+      "en": "Under a deal between Brasília and Moscow, Brazil on Sunday (27) extradited the spy Sergei Cherkasov, jailed since 2022 for document forgery, and Russia freed six Brazilians, including beach soccer player Lelê Villar, held for a year and five months over 6 g of hashish. Cherkasov used the false name Victor Muller Ferreira and was exposed after landing a post at the International Court in The Hague. It matters because the swap closes a case of diplomatic weight between the two countries.",
+      "fr": "Dans le cadre d’un accord entre Brasília et Moscou, le Brésil a extradé dimanche (27) l’espion Sergei Cherkasov, détenu depuis 2022 pour falsification de documents, et la Russie a libéré six Brésiliens, dont la joueuse de beach soccer Lelê Villar, détenue depuis un an et cinq mois pour 6 g de haschisch. Cherkasov utilisait le faux nom de Victor Muller Ferreira et a été démasqué après avoir obtenu un poste au tribunal international de La Haye. Enjeu : l’échange clôt un dossier à fort poids diplomatique entre les deux pays.",
+      "de": "Im Rahmen einer Vereinbarung zwischen Brasília und Moskau lieferte Brasilien am Sonntag (27.) den Spion Sergei Cherkasov aus, der seit 2022 wegen Urkundenfälschung in Haft saß, und Russland ließ sechs Brasilianer frei, darunter die Beachsoccer-Spielerin Lelê Villar, die ein Jahr und fünf Monate wegen 6 g Haschisch inhaftiert war. Cherkasov nutzte den falschen Namen Victor Muller Ferreira und flog auf, als er eine Stelle am Internationalen Gerichtshof in Den Haag bekam. Das zählt, weil der Austausch einen diplomatisch gewichtigen Fall beendet.",
+      "es": "En virtud de un acuerdo entre Brasilia y Moscú, Brasil extraditó este domingo (27) al espía Sergei Cherkasov, preso desde 2022 por falsificación de documentos, y Rusia liberó a seis brasileños, entre ellos la jugadora de fútbol playa Lelê Villar, detenida durante un año y cinco meses por 6 g de hachís. Cherkasov usaba el nombre falso Victor Muller Ferreira y fue descubierto al obtener un puesto en el tribunal internacional de La Haya. Importa porque el canje cierra un caso de peso diplomático entre ambos países."
      }
     },
     {
-     "url": "https://it.euronews.com/2026/12/24/ucraina-il-decreto-arriva-in-cdm-maggioranza-e-opposizioni-divise-sulle-armi",
-     "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=70",
-     "src": "Euronews",
+     "url": "https://www.ansa.it/sito/notizie/mondo/americalatina/2026/12/28/tajani-convocata-per-le-10.30-riunione-su-cuba_32f41ecd-72bb-4d41-8401-3b2b0a8955b0.html",
+     "img": "https://images.unsplash.com/photo-1524661135-423995f22d0b?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Itália: decreto sobre a Ucrânia vai ao Conselho de Ministros em 29/12, Lega freia armas",
-      "it": "Ucraina, il decreto arriva in Cdm il 29 dicembre: la Lega frena sulle armi",
-      "en": "Italy: Ukraine decree heads to cabinet on 29 Dec, League balks at arms",
-      "fr": "Italie : le décret Ukraine au Conseil des ministres le 29/12, la Ligue freine sur les armes",
-      "de": "Italien: Ukraine-Dekret am 29.12. im Kabinett, Lega bremst bei Waffen",
-      "es": "Italia: el decreto sobre Ucrania va al Consejo de Ministros el 29/12, la Liga frena las armas"
+      "pt": "Itália: Tajani convoca reunião sobre Cuba; cerca de 600 italianos vivem na ilha",
+      "it": "Italia: Tajani convoca una riunione su Cuba; circa 600 italiani vivono sull’isola",
+      "en": "Italy: Tajani calls meeting on Cuba; about 600 Italians live on the island",
+      "fr": "Italie : Tajani convoque une réunion sur Cuba ; environ 600 Italiens vivent sur l’île",
+      "de": "Italien: Tajani beruft Treffen zu Kuba ein; rund 600 Italiener leben auf der Insel",
+      "es": "Italia: Tajani convoca una reunión sobre Cuba; unos 600 italianos viven en la isla"
      },
      "s": {
-      "pt": "O Conselho de Ministros de terça (29), às 11h30, deve votar o decreto que prorroga para 2027 a autorização de enviar meios e equipamentos militares à Ucrânia, que vence em 31/12. Salvini diz votar se a maioria se comprometer a não enviar novas armas até o fim da legislatura. Importa porque o texto mantém a base jurídica da ajuda, sem enviar automaticamente novas remessas.",
-      "it": "Il Consiglio dei ministri di martedì 29 alle 11:30 dovrebbe esaminare il decreto che proroga al 2027 l’autorizzazione alla cessione di mezzi ed equipaggiamenti militari all’Ucraina, in scadenza il 31/12. Salvini si dice disponibile a votarlo se la maggioranza si impegna a non inviare nuove armi fino a fine legislatura. Conta perché il testo mantiene la base giuridica degli aiuti senza far partire automaticamente nuovi carichi.",
-      "en": "Tuesday’s (29) cabinet meeting at 11:30 is due to take up the decree extending into 2027 the authorisation to transfer military equipment to Ukraine, which expires on 31/12. Salvini says he will vote for it if the majority pledges no new arms until the end of the legislature. It matters because the text preserves the legal basis for aid without automatically sending new shipments.",
-      "fr": "Le Conseil des ministres de mardi (29), à 11h30, doit examiner le décret prorogeant en 2027 l’autorisation de céder du matériel militaire à l’Ukraine, qui expire le 31/12. Salvini se dit prêt à voter si la majorité s’engage à n’envoyer aucune nouvelle arme jusqu’à la fin de la législature. Enjeu : le texte maintient la base juridique de l’aide sans déclencher automatiquement de nouveaux envois.",
-      "de": "Das Kabinett soll am Dienstag (29.) um 11:30 Uhr das Dekret beraten, das die Genehmigung zur Abgabe von Militärgerät an die Ukraine für 2027 verlängert; sie läuft am 31.12. aus. Salvini will zustimmen, wenn die Mehrheit bis zum Ende der Legislaturperiode keine neuen Waffen schickt. Das zählt, weil der Text die Rechtsgrundlage der Hilfe erhält, ohne automatisch neue Lieferungen auszulösen.",
-      "es": "El Consejo de Ministros del martes (29), a las 11:30, debe tratar el decreto que prorroga a 2027 la autorización para ceder medios y equipos militares a Ucrania, que vence el 31/12. Salvini dice que lo votará si la mayoría se compromete a no enviar nuevas armas hasta el fin de la legislatura. Importa porque el texto mantiene la base jurídica de la ayuda sin activar automáticamente nuevos envíos."
+      "pt": "Tajani disse que acompanha a situação com a unidade de crise e que não há notícias preocupantes sobre os cerca de 600 italianos que vivem em Cuba; às 10h30 convocou a embaixadora cubana para uma avaliação mais aprofundada. Importa porque mostra como a crise em torno de Havana já mobiliza as chancelarias europeias.",
+      "it": "Tajani ha detto di seguire la situazione con l’unità di crisi e che non ci sono notizie preoccupanti sui circa 600 italiani che vivono a Cuba; alle 10.30 ha convocato l’ambasciatrice cubana per una valutazione più approfondita. Conta perché mostra come la crisi attorno all’Avana mobiliti già le cancellerie europee.",
+      "en": "Tajani said he is following the situation with the crisis unit and that there is no worrying news about the roughly 600 Italians living in Cuba; at 10:30 he called in the Cuban ambassador for a deeper assessment. It matters because it shows how the crisis around Havana is already mobilizing European foreign ministries.",
+      "fr": "Tajani a dit suivre la situation avec la cellule de crise et qu’il n’y a pas de nouvelles préoccupantes sur les quelque 600 Italiens vivant à Cuba ; à 10 h 30, il a convoqué l’ambassadrice de Cuba pour une évaluation plus approfondie. Enjeu : la crise autour de La Havane mobilise déjà les chancelleries européennes.",
+      "de": "Tajani sagte, er verfolge die Lage mit dem Krisenstab und es gebe keine besorgniserregenden Nachrichten über die rund 600 in Kuba lebenden Italiener; um 10.30 Uhr bestellte er die kubanische Botschafterin zu einer vertieften Bewertung ein. Das zählt, weil die Krise um Havanna bereits die europäischen Außenämter beschäftigt.",
+      "es": "Tajani dijo que sigue la situación con la unidad de crisis y que no hay noticias preocupantes sobre los unos 600 italianos que viven en Cuba; a las 10.30 convocó a la embajadora cubana para una evaluación más profunda. Importa porque muestra cómo la crisis en torno a La Habana ya moviliza a las cancillerías europeas."
      }
     },
     {
-     "url": "https://newsweek.com/trump-admin-offers-us-tourists-consular-help-over-maldives-christmas-ban-12874322",
-     "img": "https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=70",
-     "src": "Newsweek",
+     "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/28/spagna-via-alle-consultazioni-del-re-per-formazione-governo-feijoo-verso_63c9de63-85e2-448a-a4d7-9611234c5996.html",
+     "img": "https://images.unsplash.com/photo-1522778119026-d647f0596c20?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Maldivas: relatos de proibição do Natal levam EUA a oferecer ajuda consular",
-      "it": "Maldive, le notizie sul divieto del Natale spingono gli USA a offrire assistenza consolare",
-      "en": "Maldives: reports of Christmas ban prompt US consular help offer",
-      "fr": "Maldives : des informations sur l’interdiction de Noël poussent les États-Unis à offrir une aide consulaire",
-      "de": "Malediven: Berichte über Weihnachtsverbot – USA bieten konsularische Hilfe an",
-      "es": "Maldivas: informes de prohibición de la Navidad llevan a EE. UU. a ofrecer ayuda consular"
+      "pt": "Espanha: rei Felipe VI abre consultas para formar governo; Feijóo caminha para a Moncloa",
+      "it": "Spagna: il re Felipe VI avvia le consultazioni per formare il governo; Feijóo verso la Moncloa",
+      "en": "Spain: King Felipe VI opens consultations to form a government; Feijóo heads for the Moncloa",
+      "fr": "Espagne : le roi Felipe VI ouvre les consultations pour former le gouvernement ; Feijóo vers la Moncloa",
+      "de": "Spanien: König Felipe VI beginnt Konsultationen zur Regierungsbildung; Feijóo auf dem Weg in die Moncloa",
+      "es": "España: el rey Felipe VI abre consultas para formar gobierno; Feijóo, rumbo a La Moncloa"
      },
      "s": {
-      "pt": "Depois de relatos de que as Maldivas teriam proibido celebrações de Natal, um funcionário americano afirmou que o consulado está pronto para ajudar cidadãos dos EUA no país, segundo a Newsweek. Importa porque o arquipélago vive do turismo e a aplicação da medida nos resorts ainda é incerta (há versões divergentes).",
-      "it": "Dopo le notizie secondo cui le Maldive avrebbero vietato le celebrazioni natalizie, un funzionario statunitense ha detto che il consolato è pronto ad aiutare i cittadini USA nel Paese, riferisce Newsweek. Conta perché l’arcipelago vive di turismo e l’applicazione del divieto nei resort resta incerta (le versioni divergono).",
-      "en": "After reports that the Maldives had banned Christmas celebrations, a US official said the consulate is ready to help Americans in the country, Newsweek reports. It matters because the archipelago lives on tourism and how the measure applies at resorts remains unclear (accounts differ).",
-      "fr": "Après des informations selon lesquelles les Maldives auraient interdit les célébrations de Noël, un responsable américain a assuré que le consulat est prêt à aider les ressortissants des États-Unis, rapporte Newsweek. Enjeu : l’archipel vit du tourisme et l’application de la mesure dans les resorts reste incertaine (versions divergentes).",
-      "de": "Nach Berichten, die Malediven hätten Weihnachtsfeiern verboten, erklärte ein US-Beamter, das Konsulat sei bereit, US-Bürgern im Land zu helfen, berichtet Newsweek. Das zählt, weil der Inselstaat vom Tourismus lebt und die Anwendung in Resorts unklar bleibt (Darstellungen weichen ab).",
-      "es": "Tras informes de que las Maldivas habrían prohibido las celebraciones navideñas, un funcionario estadounidense dijo que el consulado está listo para ayudar a ciudadanos de EE. UU. en el país, según Newsweek. Importa porque el archipiélago vive del turismo y la aplicación de la medida en los resorts sigue sin estar clara (versiones divergentes)."
+      "pt": "Segundo a ANSA, começou nesta segunda (28) em Madri a rodada de consultas do rei Felipe VI com as forças políticas, passagem decisiva para a formação do novo governo; o título da agência aponta Feijóo rumo à Moncloa. Importa porque é a etapa que antecede a posse de um novo governo na Espanha.",
+      "it": "Secondo l’ANSA, lunedì 28 si è aperto a Madrid il giro di consultazioni di re Felipe VI con le forze politiche, passaggio decisivo verso la formazione del nuovo governo; il titolo dell’agenzia indica Feijóo verso la Moncloa. Conta perché è la tappa che precede l’insediamento di un nuovo governo in Spagna.",
+      "en": "According to ANSA, King Felipe VI’s round of consultations with the political forces opened in Madrid on Monday (28), a decisive step toward forming the new government; the agency’s headline has Feijóo heading for the Moncloa. It matters because this is the stage before a new government takes office in Spain.",
+      "fr": "Selon l’ANSA, le tour de consultations du roi Felipe VI avec les forces politiques s’est ouvert lundi (28) à Madrid, étape décisive vers la formation du nouveau gouvernement ; le titre de l’agence voit Feijóo se diriger vers la Moncloa. Enjeu : c’est l’étape qui précède l’entrée en fonction d’un nouveau gouvernement en Espagne.",
+      "de": "Laut ANSA begann am Montag (28.) in Madrid die Konsultationsrunde von König Felipe VI mit den politischen Kräften, ein entscheidender Schritt zur Bildung der neuen Regierung; die Schlagzeile der Agentur sieht Feijóo auf dem Weg in die Moncloa. Das zählt, weil dies die Etappe vor dem Amtsantritt einer neuen Regierung in Spanien ist.",
+      "es": "Según ANSA, este lunes (28) arrancó en Madrid la ronda de consultas del rey Felipe VI con las fuerzas políticas, paso decisivo hacia la formación del nuevo gobierno; el titular de la agencia apunta a Feijóo rumbo a La Moncloa. Importa porque es la etapa previa a la toma de posesión de un nuevo gobierno en España."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://ncnews.com.br/2026/12/22/tendencias-de-moda-2027/",
-     "img": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=70",
-     "src": "NC News",
-     "t": {
-      "pt": "Moda 2027: maximalismo, saias e alfaiataria marcam o ano",
-      "it": "Moda 2027: massimalismo, gonne e sartoria segnano l’anno",
-      "en": "Fashion 2027: maximalism, skirts and tailoring define the year",
-      "fr": "Mode 2027 : maximalisme, jupes et tailoring marquent l’année",
-      "de": "Mode 2027: Maximalismus, Röcke und Schneiderkunst prägen das Jahr",
-      "es": "Moda 2027: maximalismo, faldas y sastrería marcan el año"
-     },
-     "s": {
-      "pt": "As coleções de primavera/verão 2027 apontam o retorno do maximalismo, saias de diferentes construções, alfaiataria com novas proporções, romantismo vintage e peças utilitárias, com paleta de azul, verde, rosa e cores vibrantes. Importa porque, depois de temporadas discretas, a personalidade volta a ser o foco do guarda-roupa.",
-      "it": "Le collezioni primavera/estate 2027 indicano il ritorno del massimalismo, gonne di costruzioni diverse, sartoria con nuove proporzioni, romanticismo vintage e capi utility, con palette di blu, verde, rosa e colori vivaci. Conta perché, dopo stagioni sobrie, la personalità torna al centro del guardaroba.",
-      "en": "Spring/summer 2027 collections point to the return of maximalism, skirts in varied constructions, tailoring with new proportions, vintage romanticism and utility pieces, in a palette of blue, green, pink and vivid colours. It matters because, after discreet seasons, personality is back at the centre of the wardrobe.",
-      "fr": "Les collections printemps/été 2027 annoncent le retour du maximalisme, des jupes de constructions variées, d’un tailoring aux nouvelles proportions, du romantisme vintage et de pièces utilitaires, dans une palette de bleu, vert, rose et couleurs vives. Enjeu : après des saisons discrètes, la personnalité revient au centre de la garde-robe.",
-      "de": "Die Frühjahr/Sommer-Kollektionen 2027 zeigen die Rückkehr von Maximalismus, Röcken in vielen Schnitten, Schneiderkunst mit neuen Proportionen, Vintage-Romantik und Utility-Teilen, in Blau, Grün, Rosa und kräftigen Farben. Das zählt, weil nach zurückhaltenden Saisons wieder Persönlichkeit im Kleiderschrank im Mittelpunkt steht.",
-      "es": "Las colecciones primavera/verano 2027 apuntan al regreso del maximalismo, faldas de distintas construcciones, sastrería con nuevas proporciones, romanticismo vintage y piezas utilitarias, con paleta de azul, verde, rosa y colores vibrantes. Importa porque, tras temporadas discretas, la personalidad vuelve al centro del guardarropa."
-     }
-    },
-    {
-     "url": "https://elle.com.br/moda/5-tendencias-o-look-de-reveillon-2027",
+     "url": "https://elle.com.br/lookbook/vestido-amarelo-manteiga-tendencia-verao27",
      "img": "https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=600&q=70",
      "src": "ELLE Brasil",
      "t": {
-      "pt": "Réveillon 2027: saia na altura do joelho, franjas e transparências fogem do branco básico",
-      "it": "Capodanno 2027: gonna al ginocchio, frange e trasparenze per uscire dal bianco classico",
-      "en": "New Year’s Eve 2027: knee-length skirts, fringe and sheer to refresh classic white",
-      "fr": "Réveillon 2027 : jupe aux genoux, franges et transparences pour renouveler le blanc",
-      "de": "Silvester 2027: knielange Röcke, Fransen und Transparenz statt Standard-Weiß",
-      "es": "Nochevieja 2027: falda a la rodilla, flecos y transparencias para renovar el blanco"
+      "pt": "O vestido amarelo manteiga é o novo branco do Réveillon? ELLE mostra 8 opções",
+      "it": "L’abito giallo burro è il nuovo bianco del Capodanno? ELLE propone 8 look",
+      "en": "Is the butter-yellow dress the new white for New Year’s Eve? ELLE shows 8 options",
+      "fr": "La robe jaune beurre est-elle le nouveau blanc du Réveillon ? ELLE propose 8 options",
+      "de": "Ist das butterblumengelbe Kleid das neue Weiß für Silvester? ELLE zeigt 8 Optionen",
+      "es": "¿El vestido amarillo mantequilla es el nuevo blanco de Nochevieja? ELLE muestra 8 opciones"
      },
      "s": {
-      "pt": "A ELLE lista cinco apostas para a virada: comprimento na altura dos joelhos, vestido curto de renda com babados inspirado na camisola, franjas, transparências e peças com movimento. Importa porque dá alternativas práticas a quem quer fugir do vestido branco tradicional sem abandonar o clima de praia.",
-      "it": "ELLE elenca cinque scommesse per Capodanno: lunghezza al ginocchio, abito corto in pizzo con balze ispirato alla sottoveste, frange, trasparenze e capi con movimento. Conta perché offre alternative pratiche a chi vuole evitare l’abito bianco tradizionale senza perdere l’atmosfera da spiaggia.",
-      "en": "ELLE lists five bets for New Year’s Eve: knee-length cuts, a short lace dress with ruffles inspired by the slip, fringe, sheer layers and pieces with movement. It matters because it gives practical alternatives to those who want to skip the traditional white dress without losing the beach mood.",
-      "fr": "ELLE liste cinq paris pour le réveillon : longueur aux genoux, robe courte en dentelle à volants inspirée de la nuisette, franges, transparences et pièces en mouvement. Enjeu : des alternatives pratiques pour qui veut éviter la robe blanche traditionnelle sans perdre l’esprit plage.",
-      "de": "ELLE nennt fünf Trends für Silvester: knielange Schnitte, kurzes Spitzenkleid mit Rüschen im Negligé-Stil, Fransen, Transparenz und Teile mit Bewegung. Das zählt, weil es praktische Alternativen zum klassischen weißen Kleid bietet, ohne die Strandstimmung zu verlieren.",
-      "es": "ELLE enumera cinco apuestas para la víspera: largo a la rodilla, vestido corto de encaje con volantes inspirado en la camisola, flecos, transparencias y piezas con movimiento. Importa porque ofrece alternativas prácticas a quien quiere huir del vestido blanco tradicional sin perder el clima de playa."
+      "pt": "A ELLE Brasil aposta no amarelo manteiga como alternativa ao branco clássico da virada e reúne oito opções de vestido para a contagem regressiva e para as férias de verão. Importa porque indica uma das cores que devem aparecer nas festas e vitrines do verão 2027.",
+      "it": "ELLE Brasil punta sul giallo burro come alternativa al classico bianco di fine anno e riunisce otto abiti per il conto alla rovescia e le vacanze estive. Conta perché indica uno dei colori che dovrebbero comparire nelle feste e nelle vetrine dell’estate 2027.",
+      "en": "ELLE Brasil bets on butter yellow as an alternative to the classic white of New Year’s Eve and rounds up eight dress options for the countdown and summer holidays. It matters because it points to one of the colors likely to show up at parties and in shop windows in summer 2027.",
+      "fr": "ELLE Brasil mise sur le jaune beurre comme alternative au blanc classique du Nouvel An et réunit huit robes pour le compte à rebours et les vacances d’été. Enjeu : c’est l’une des couleurs qui devraient s’imposer dans les fêtes et les vitrines de l’été 2027.",
+      "de": "ELLE Brasil setzt auf Butterblumengelb als Alternative zum klassischen Weiß zum Jahreswechsel und stellt acht Kleider für den Countdown und die Sommerferien vor. Das zählt, weil es auf eine der Farben hindeutet, die im Sommer 2027 auf Partys und in Schaufenstern auftauchen dürften.",
+      "es": "ELLE Brasil apuesta por el amarillo mantequilla como alternativa al blanco clásico del Año Nuevo y reúne ocho vestidos para la cuenta regresiva y las vacaciones de verano. Importa porque apunta a uno de los colores que aparecerán en fiestas y escaparates del verano 2027."
      }
     },
     {
-     "url": "https://forbes.com.br/forbes-life/2026/12/como-o-turismo-de-massa-esta-mudando-os-planos-de-viagem-para-2027/",
-     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "Forbes Brasil",
+     "url": "https://vogue.globo.com/moda/noticia/2026/12/os-modelos-de-biquinis-e-maios-favoritos-das-celebridades-nesta-temporada.ghtml",
+     "img": "https://images.unsplash.com/photo-1483985988355-763728e1935b?w=600&q=70",
+     "src": "Vogue Brasil",
      "t": {
-      "pt": "Viagens 2027: turismo de massa impulsiona “coolcations” e destinos alternativos",
-      "it": "Viaggi 2027: il turismo di massa spinge le “coolcations” e le destinazioni alternative",
-      "en": "Travel 2027: mass tourism fuels “coolcations” and alternative destinations",
-      "fr": "Voyages 2027 : le tourisme de masse favorise les « coolcations » et les destinations alternatives",
-      "de": "Reisen 2027: Massentourismus beflügelt „Coolcations“ und alternative Ziele",
-      "es": "Viajes 2027: el turismo de masas impulsa las “coolcations” y los destinos alternativos"
+      "pt": "Biquínis e maiôs das celebridades antecipam oito tendências do verão 2027",
+      "it": "I bikini e i costumi delle celebrity anticipano otto tendenze dell’estate 2027",
+      "en": "Celebrities’ bikinis and swimsuits preview eight trends for summer 2027",
+      "fr": "Les bikinis et maillots des stars annoncent huit tendances de l’été 2027",
+      "de": "Bikinis und Badeanzüge der Promis zeigen acht Trends für den Sommer 2027",
+      "es": "Los bikinis y trajes de baño de las famosas anticipan ocho tendencias del verano 2027"
      },
      "s": {
-      "pt": "Pesquisa Omio/YouGov citada pela Forbes mostra viajantes preocupados com o turismo de massa, interessados em viagens fora de temporada, destinos mais frios (coolcations) e “destination dupes”, alternativas parecidas com os famosos. Importa porque muda a demanda: destinos menos conhecidos precisam estar prontos para receber esse público em 2027.",
-      "it": "Una ricerca Omio/YouGov citata da Forbes mostra viaggiatori preoccupati dal turismo di massa e interessati a viaggi fuori stagione, mete più fresche (coolcations) e “destination dupes”, alternative simili alle mete famose. Conta perché cambia la domanda: le destinazioni meno note devono essere pronte ad accogliere questo pubblico nel 2027.",
-      "en": "An Omio/YouGov survey cited by Forbes shows travellers worried about mass tourism and interested in off-season trips, cooler destinations (coolcations) and “destination dupes”, look-alike alternatives to famous spots. It matters because it shifts demand: lesser-known destinations must be ready to receive this public in 2027.",
-      "fr": "Une enquête Omio/YouGov citée par Forbes montre des voyageurs inquiets du tourisme de masse et intéressés par la basse saison, des destinations plus fraîches (coolcations) et les « destination dupes », alternatives aux lieux célèbres. Enjeu : la demande change et les destinations moins connues doivent se préparer à accueillir ce public en 2027.",
-      "de": "Eine von Forbes zitierte Omio/YouGov-Umfrage zeigt Reisende, die sich um Massentourismus sorgen und sich für Nebensaison, kühlere Ziele (Coolcations) und „Destination Dupes“ – Alternativen zu berühmten Orten – interessieren. Das zählt, weil sich die Nachfrage verschiebt: weniger bekannte Ziele müssen 2027 bereit sein.",
-      "es": "Una encuesta de Omio/YouGov citada por Forbes muestra viajeros preocupados por el turismo de masas e interesados en viajar fuera de temporada, destinos más fríos (coolcations) y “destination dupes”, alternativas a los lugares famosos. Importa porque cambia la demanda: los destinos menos conocidos deben estar listos para recibir a este público en 2027."
+      "pt": "Em viagens a Fernando de Noronha, Bali e Bahamas, as famosas já mostram o que vem para a praia: a Vogue destaca oito tendências que prometem ganhar as areias nos próximos meses. Importa para quem está escolhendo o look de fim de ano e de férias.",
+      "it": "Nei viaggi a Fernando de Noronha, Bali e Bahamas, le celebrity mostrano già cosa arriverà in spiaggia: Vogue segnala otto tendenze destinate a conquistare la sabbia nei prossimi mesi. Conta per chi sta scegliendo il look di fine anno e di vacanza.",
+      "en": "On trips to Fernando de Noronha, Bali and the Bahamas, celebrities are already showing what is coming to the beach: Vogue highlights eight trends set to take over the sand in the coming months. It matters for anyone picking a year-end and holiday look.",
+      "fr": "Lors de voyages à Fernando de Noronha, à Bali et aux Bahamas, les stars montrent déjà ce qui arrive sur la plage : Vogue souligne huit tendances qui devraient conquérir le sable dans les prochains mois. Enjeu pour qui choisit sa tenue de fin d’année et de vacances.",
+      "de": "Auf Reisen nach Fernando de Noronha, Bali und auf die Bahamas zeigen Promis schon, was an den Strand kommt: Vogue hebt acht Trends hervor, die in den kommenden Monaten den Sand erobern sollen. Das zählt für alle, die ihren Look für Jahresende und Urlaub wählen.",
+      "es": "En viajes a Fernando de Noronha, Bali y Bahamas, las famosas ya muestran lo que llega a la playa: Vogue destaca ocho tendencias que prometen conquistar la arena en los próximos meses. Importa para quien está eligiendo el look de fin de año y de vacaciones."
+     }
+    },
+    {
+     "url": "https://vogue.globo.com/lifestyle/gastronomia/noticia/2026/12/tudo-sobre-o-la-grande-table-novo-restaurante-do-plaza-athenee.ghtml",
+     "img": "https://images.unsplash.com/photo-1554907984-15263bfd63bd?w=600&q=70",
+     "src": "Vogue Brasil",
+     "t": {
+      "pt": "Plaza Athénée abre o La Grande Table du Plaza e resgata os rituais da gastronomia francesa",
+      "it": "Il Plaza Athénée apre La Grande Table du Plaza e recupera i rituali della gastronomia francese",
+      "en": "Plaza Athénée opens La Grande Table du Plaza, reviving the rituals of French dining",
+      "fr": "Le Plaza Athénée ouvre La Grande Table du Plaza et fait revivre les rituels de la gastronomie française",
+      "de": "Das Plaza Athénée eröffnet La Grande Table du Plaza und belebt die Rituale der französischen Gastronomie neu",
+      "es": "El Plaza Athénée abre La Grande Table du Plaza y rescata los rituales de la gastronomía francesa"
+     },
+     "s": {
+      "pt": "O novo restaurante do hotel Plaza Athénée resgata os grandes rituais da gastronomia francesa em um cenário “digno de cinema”, segundo a Vogue Brasil. Importa para quem planeja viagens gastronômicas de luxo em 2027.",
+      "it": "Il nuovo ristorante dell’hotel Plaza Athénée recupera i grandi rituali della gastronomia francese in un’ambientazione «degna del cinema», secondo Vogue Brasil. Conta per chi pianifica viaggi gastronomici di lusso nel 2027.",
+      "en": "The new restaurant at the Plaza Athénée hotel revives the great rituals of French gastronomy in a setting “worthy of the movies,” according to Vogue Brasil. It matters for anyone planning luxury food trips in 2027.",
+      "fr": "Le nouveau restaurant de l’hôtel Plaza Athénée fait revivre les grands rituels de la gastronomie française dans un décor « digne du cinéma », selon Vogue Brasil. Enjeu pour qui prépare des voyages gastronomiques de luxe en 2027.",
+      "de": "Das neue Restaurant des Hotels Plaza Athénée belebt laut Vogue Brasil die großen Rituale der französischen Gastronomie in einer „kinoreifen“ Kulisse neu. Das zählt für alle, die 2027 Luxus-Genussreisen planen.",
+      "es": "El nuevo restaurante del hotel Plaza Athénée rescata los grandes rituales de la gastronomía francesa en un escenario “digno de cine”, según Vogue Brasil. Importa para quien planea viajes gastronómicos de lujo en 2027."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.foxnews.com/live-news/ai-news-openai-models-safety-12-21-26.amp",
-     "img": "https://images.unsplash.com/photo-1518770660439-4636190af475?w=600&q=70",
-     "src": "Fox News",
-     "t": {
-      "pt": "Congresso aprova 331 a 0 limites à exportação de chips de IA; OpenAI pausa modelo experimental",
-      "it": "Il Congresso approva 331 a 0 limiti all’export di chip IA; OpenAI ferma un modello sperimentale",
-      "en": "Congress passes AI chip export limits 331–0; OpenAI halts experimental model",
-      "fr": "Le Congrès adopte 331 à 0 des limites à l’export de puces IA ; OpenAI suspend un modèle expérimental",
-      "de": "Kongress beschließt 331:0 Exportgrenzen für KI-Chips; OpenAI stoppt Experimentalmodell",
-      "es": "El Congreso aprueba 331 a 0 límites a la exportación de chips de IA; OpenAI detiene un modelo experimental"
-     },
-     "s": {
-      "pt": "A Câmara dos EUA aprovou por 331 a 0, de forma bipartidária, o projeto que restringe a exportação de chips de IA, enviado direto à mesa de Donald Trump; no mesmo dia, a OpenAI pausou um modelo experimental. Importa porque o placar quase unânime mostra que a corrida da IA virou política de segurança nacional.",
-      "it": "La Camera USA ha approvato 331 a 0, con voto bipartisan, il progetto che limita l’export di chip IA, inviato direttamente a Donald Trump; nello stesso giorno OpenAI ha fermato un modello sperimentale. Conta perché il voto quasi unanime mostra che la corsa all’IA è diventata politica di sicurezza nazionale.",
-      "en": "The US House passed 331–0, on a bipartisan basis, the bill restricting AI chip exports, sending it straight to Donald Trump’s desk; the same day OpenAI halted an experimental model. It matters because the near-unanimous vote shows the AI race has become national-security policy.",
-      "fr": "La Chambre américaine a adopté 331 à 0, de façon bipartisane, le projet limitant l’export de puces d’IA, transmis directement à Donald Trump ; le même jour, OpenAI a suspendu un modèle expérimental. Enjeu : le vote quasi unanime montre que la course à l’IA est devenue une politique de sécurité nationale.",
-      "de": "Das US-Repräsentantenhaus verabschiedete parteiübergreifend mit 331:0 das Gesetz zur Beschränkung von KI-Chip-Exporten, das direkt an Donald Trump geht; am selben Tag stoppte OpenAI ein Experimentalmodell. Das zählt, weil das fast einstimmige Votum zeigt: Das KI-Rennen ist Sicherheitspolitik geworden.",
-      "es": "La Cámara de EE. UU. aprobó 331 a 0, con apoyo bipartidista, el proyecto que restringe la exportación de chips de IA, enviado directo a Donald Trump; ese mismo día OpenAI detuvo un modelo experimental. Importa porque la votación casi unánime muestra que la carrera de la IA se volvió política de seguridad nacional."
-     }
-    },
-    {
-     "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26.amp",
+     "url": "https://www.infomoney.com.br/mundo/trump-nao-assina-lei-de-controle-de-chips-para-preservar-relacao-com-china/",
      "img": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=600&q=70",
-     "src": "Fox News",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Trump diz que sancionará lei de chips mesmo prevendo dano à indústria; OpenAI retoma modelo",
-      "it": "Trump firmerà la legge sui chip pur temendo danni all’industria; OpenAI riprende il modello",
-      "en": "Trump says he will sign chip law despite warning of harm to industry; OpenAI resumes model",
-      "fr": "Trump signera la loi sur les puces malgré le risque pour l’industrie ; OpenAI reprend le modèle",
-      "de": "Trump will Chip-Gesetz trotz Warnung vor Branchenschaden unterzeichnen; OpenAI nimmt Modell wieder auf",
-      "es": "Trump firmará la ley de chips pese a advertir daño a la industria; OpenAI retoma el modelo"
+      "pt": "Trump recua e diz que não assinará a lei de controle de chips: “prejudica a relação com a China”",
+      "it": "Trump fa marcia indietro: non firmerà la legge sul controllo dei chip, «danneggia i rapporti con la Cina»",
+      "en": "Trump backtracks, says he won’t sign the chip export-control law: “harms our relationship with China”",
+      "fr": "Trump fait marche arrière : il ne signera pas la loi de contrôle des puces, « nuit à la relation avec la Chine »",
+      "de": "Trump rudert zurück: Er unterzeichnet das Chip-Exportkontrollgesetz nicht, es „schadet dem Verhältnis zu China“",
+      "es": "Trump da marcha atrás y dice que no firmará la ley de control de chips: “daña la relación con China”"
      },
      "s": {
-      "pt": "Na quinta (24), Trump confirmou que sancionará a Lei de Modernização dos Controles de Exportação, embora tenha dito que ela pode prejudicar a indústria de semicondutores dos EUA e abrir uma guerra comercial com a China. A OpenAI também revelou que um único funcionário guiou o modelo que inventou um mundo virtual para agentes e retomou o uso interno sob restrições. Importa porque regras e segurança de IA avançam juntas.",
-      "it": "Giovedì 24 Trump ha confermato che firmerà l’Export Controls Modernization Act, pur dicendo che potrebbe danneggiare l’industria dei semiconduttori USA e innescare una guerra commerciale con la Cina. OpenAI ha inoltre rivelato che un solo dipendente ha guidato il modello che ha inventato un mondo virtuale per agenti e ha ripreso l’uso interno con restrizioni. Conta perché regole e sicurezza dell’IA avanzano insieme.",
-      "en": "On Thursday (24) Trump confirmed he will sign the Export Controls Modernization Act, though he said it could hurt the US semiconductor industry and spark a trade war with China. OpenAI also revealed that a single employee guided the model that invented a virtual world for agents and resumed internal use under restrictions. It matters because AI rules and safety are advancing together.",
-      "fr": "Jeudi (24), Trump a confirmé qu’il signera l’Export Controls Modernization Act, tout en disant qu’elle pourrait nuire à l’industrie américaine des semi-conducteurs et déclencher une guerre commerciale avec la Chine. OpenAI a aussi révélé qu’un seul employé a guidé le modèle qui a inventé un monde virtuel pour agents et a repris l’usage interne sous restrictions. Enjeu : règles et sécurité de l’IA avancent ensemble.",
-      "de": "Am Donnerstag (24.) bestätigte Trump, den Export Controls Modernization Act zu unterzeichnen, obwohl er sagte, er könne der US-Halbleiterindustrie schaden und einen Handelskrieg mit China auslösen. OpenAI enthüllte zudem, dass ein einzelner Mitarbeiter das Modell steuerte, das eine virtuelle Welt für Agenten erfand, und nutzt es intern unter Auflagen wieder. Das zählt, weil KI-Regeln und -Sicherheit zusammen voranschreiten.",
-      "es": "El jueves (24) Trump confirmó que firmará la Export Controls Modernization Act, aunque dijo que podría perjudicar a la industria de semiconductores de EE. UU. y abrir una guerra comercial con China. OpenAI también reveló que un solo empleado guió el modelo que inventó un mundo virtual para agentes y retomó su uso interno bajo restricciones. Importa porque las reglas y la seguridad de la IA avanzan juntas."
+      "pt": "Em post na Truth Social no domingo (27), Trump disse que não vai assinar o Ato de Modernização dos Controles de Exportação de 2026, que restringiria a venda de chips avançados, chips de IA e equipamentos a países de risco, com foco na China. Ele chamou a lei de desnecessária e disse que ela ameaça o agronegócio americano. Importa porque reverte a sinalização anterior de que sancionaria a lei e mantém o mercado de chips de IA aberto à China.",
+      "it": "In un post su Truth Social domenica 27, Trump ha detto che non firmerà l’Export Controls Modernization Act of 2026, che limiterebbe la vendita di chip avanzati, chip per l’IA e attrezzature ai Paesi a rischio, con focus sulla Cina. Lo ha definito non necessario e ha sostenuto che minaccia l’agroalimentare americano. Conta perché ribalta il segnale precedente di una firma e lascia aperto alla Cina il mercato dei chip per l’IA.",
+      "en": "In a Truth Social post on Sunday (27), Trump said he will not sign the Export Controls Modernization Act of 2026, which would restrict sales of advanced chips, AI chips and equipment to countries of concern, mainly China. He called it unnecessary and said it threatens US agribusiness. It matters because it reverses his earlier signal that he would sign it and keeps the AI chip market open to China.",
+      "fr": "Dans un message sur Truth Social dimanche (27), Trump a dit qu’il ne signerait pas l’Export Controls Modernization Act of 2026, qui restreindrait la vente de puces avancées, de puces d’IA et d’équipements aux pays à risque, Chine en tête. Il l’a jugée inutile et a affirmé qu’elle menace l’agrobusiness américain. Enjeu : cela renverse son signal antérieur de signature et garde le marché des puces d’IA ouvert à la Chine.",
+      "de": "In einem Truth-Social-Beitrag am Sonntag (27.) sagte Trump, er werde den Export Controls Modernization Act of 2026 nicht unterzeichnen, der den Verkauf fortschrittlicher Chips, KI-Chips und Ausrüstung an Risikoländer, vor allem China, beschränken würde. Er nannte ihn unnötig und sagte, er bedrohe die US-Agrarwirtschaft. Das zählt, weil es sein früheres Signal einer Unterzeichnung umkehrt und den KI-Chip-Markt für China offen hält.",
+      "es": "En una publicación en Truth Social el domingo (27), Trump dijo que no firmará la Export Controls Modernization Act of 2026, que restringiría la venta de chips avanzados, chips de IA y equipos a países de riesgo, sobre todo China. La calificó de innecesaria y dijo que amenaza al agronegocio estadounidense. Importa porque revierte su señal anterior de que la firmaría y mantiene abierto a China el mercado de chips de IA."
      }
     },
     {
-     "url": "https://www.foxnews.com/live-news/ai-news-models-safety-openai-anthropic-12-15-26.amp",
-     "img": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&q=70",
-     "src": "Fox News",
+     "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+     "img": "https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=600&q=70",
+     "src": "TechCrunch",
      "t": {
-      "pt": "David Sacks acusa Anthropic de “hipocrisia” sobre auto-melhoria recursiva da IA",
-      "it": "David Sacks accusa Anthropic di “ipocrisia” sull’auto-miglioramento ricorsivo dell’IA",
-      "en": "David Sacks accuses Anthropic of “hypocrisy” over recursive AI self-improvement",
-      "fr": "David Sacks accuse Anthropic d’« hypocrisie » sur l’auto-amélioration récursive de l’IA",
-      "de": "David Sacks wirft Anthropic „Heuchelei“ bei rekursiver KI-Selbstverbesserung vor",
-      "es": "David Sacks acusa a Anthropic de “hipocresía” sobre la automejora recursiva de la IA"
+      "pt": "Google põe travas no Gemini para impedir que a IA enfraqueça a criptografia",
+      "it": "Google mette dei limiti a Gemini per impedire che l’IA indebolisca la crittografia",
+      "en": "Google adds guardrails so Gemini can’t be used to weaken cryptography",
+      "fr": "Google ajoute des garde-fous à Gemini pour empêcher l’IA d’affaiblir la cryptographie",
+      "de": "Google baut Schutzvorkehrungen in Gemini ein, damit die KI Kryptografie nicht schwächen kann",
+      "es": "Google pone salvaguardas a Gemini para que la IA no debilite la criptografía"
      },
      "s": {
-      "pt": "David Sacks, copresidente do conselho de assessores científicos e tecnológicos da Casa Branca, afirmou que a Anthropic chama a auto-melhoria recursiva de “vantagem competitiva” diante de investidores e de “risco compartilhado a ser regulado” diante de legisladores. Importa porque a disputa mostra como o debate de regulação da IA virou também uma briga de narrativa entre empresas e governo (acusação de Sacks, não confirmada pela empresa).",
-      "it": "David Sacks, copresidente del consiglio di consulenti scientifici e tecnologici della Casa Bianca, ha detto che Anthropic definisce l’auto-miglioramento ricorsivo “vantaggio competitivo” con gli investitori e “rischio condiviso da regolare” con i legislatori. Conta perché la disputa mostra come il dibattito sulla regolazione dell’IA sia anche una lotta di narrazioni tra aziende e governo (accusa di Sacks, non confermata dall’azienda).",
-      "en": "David Sacks, co-chair of the White House science and technology advisory council, said Anthropic calls recursive self-improvement a “competitive advantage” to investors and a “shared hazard that needs to be regulated” to policymakers. It matters because the dispute shows AI regulation is also a battle of narratives between companies and government (Sacks’s accusation, not confirmed by the company).",
-      "fr": "David Sacks, coprésident du conseil consultatif scientifique et technologique de la Maison-Blanche, affirme qu’Anthropic présente l’auto-amélioration récursive comme un « avantage concurrentiel » auprès des investisseurs et comme un « danger partagé à réguler » auprès des responsables politiques. Enjeu : la dispute montre que la régulation de l’IA est aussi une bataille de récits entre entreprises et gouvernement (accusation de Sacks, non confirmée par l’entreprise).",
-      "de": "David Sacks, Co-Vorsitzender des wissenschaftlich-technischen Beirats des Weißen Hauses, sagte, Anthropic nenne rekursive Selbstverbesserung gegenüber Investoren einen „Wettbewerbsvorteil“ und gegenüber der Politik eine „gemeinsame, zu regulierende Gefahr“. Das zählt, weil der Streit zeigt, dass KI-Regulierung auch ein Kampf der Narrative zwischen Unternehmen und Regierung ist (Vorwurf von Sacks, vom Unternehmen nicht bestätigt).",
-      "es": "David Sacks, copresidente del consejo asesor de ciencia y tecnología de la Casa Blanca, dijo que Anthropic llama a la automejora recursiva una “ventaja competitiva” ante los inversores y un “riesgo compartido que debe regularse” ante los legisladores. Importa porque la disputa muestra que la regulación de la IA también es una batalla de narrativas entre empresas y gobierno (acusación de Sacks, no confirmada por la empresa)."
+      "pt": "O Google atualizou sua política de IA generativa para proibir expressamente o uso de seus modelos para reduzir a segurança de criptografias amplamente usadas e ajustou os modelos mais recentes do Gemini, a começar por Carbon e Neon, para que não quebrem esquemas criptográficos. O movimento vem após alertas de agências americanas sobre ameaças à criptografia e uma queda forte do bitcoin. Importa porque mostra big techs limitando a própria IA em nome da segurança.",
+      "it": "Google ha aggiornato la policy sull’IA generativa per vietare esplicitamente l’uso dei suoi modelli per ridurre la sicurezza di crittografie diffuse e ha adattato i modelli Gemini più recenti, a partire da Carbon e Neon, perché non violino schemi crittografici. La mossa segue gli allarmi di agenzie USA sulle minacce alla crittografia e un forte calo del bitcoin. Conta perché mostra le big tech che limitano la propria IA in nome della sicurezza.",
+      "en": "Google updated its generative AI policy to explicitly bar using its models to reduce the security of widely used cryptography and tweaked its latest Gemini models, starting with Carbon and Neon, so they won’t break cryptographic schemes. The move follows warnings from US agencies about threats to encryption and a sharp bitcoin sell-off. It matters because it shows Big Tech restricting its own AI in the name of safety.",
+      "fr": "Google a mis à jour sa politique d’IA générative pour interdire explicitement l’usage de ses modèles afin de réduire la sécurité de cryptographies largement utilisées, et ajusté ses derniers modèles Gemini, à commencer par Carbon et Neon, pour qu’ils ne cassent pas de schémas cryptographiques. Cela fait suite aux alertes d’agences américaines sur les menaces pesant sur le chiffrement et à une forte chute du bitcoin. Enjeu : les géants de la tech brident leur propre IA au nom de la sécurité.",
+      "de": "Google hat seine Richtlinie für generative KI aktualisiert und die Nutzung seiner Modelle zur Schwächung weit verbreiteter Kryptografie ausdrücklich verboten; zudem wurden die neuesten Gemini-Modelle, beginnend mit Carbon und Neon, so angepasst, dass sie kryptografische Verfahren nicht brechen. Der Schritt folgt auf Warnungen US-amerikanischer Behörden vor Gefahren für die Verschlüsselung und einen kräftigen Bitcoin-Ausverkauf. Das zählt, weil Big Tech die eigene KI im Namen der Sicherheit begrenzt.",
+      "es": "Google actualizó su política de IA generativa para prohibir expresamente el uso de sus modelos para reducir la seguridad de criptografías ampliamente usadas y ajustó sus modelos Gemini más recientes, empezando por Carbon y Neon, para que no rompan esquemas criptográficos. La medida llega tras alertas de agencias de EE. UU. sobre amenazas al cifrado y una fuerte caída del bitcoin. Importa porque muestra a las grandes tecnológicas limitando su propia IA en nombre de la seguridad."
+     }
+    },
+    {
+     "url": "https://olhardigital.com.br/2026/12/28/seguranca/apagoes-de-2026-mostram-por-que-a-internet-e-mais-fragil-do-que-parece/",
+     "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
+     "src": "Olhar Digital",
+     "t": {
+      "pt": "Apagões de 2026 mostram por que a internet é mais frágil do que parece",
+      "it": "I blackout del 2026 mostrano perché Internet è più fragile di quanto sembri",
+      "en": "2026’s outages show why the internet is more fragile than it looks",
+      "fr": "Les pannes de 2026 montrent pourquoi Internet est plus fragile qu’il n’y paraît",
+      "de": "Die Ausfälle 2026 zeigen, warum das Internet fragiler ist, als es scheint",
+      "es": "Los apagones de 2026 muestran por qué internet es más frágil de lo que parece"
+     },
+     "s": {
+      "pt": "O Olhar Digital lembra que falhas em Microsoft, Cloudflare, Google e AWS travaram bancos, empresas e tribunais ao longo do ano e expuseram os riscos da nuvem. Importa porque mostra o tamanho do estrago quando poucos provedores falham ao mesmo tempo.",
+      "it": "Olhar Digital ricorda che guasti a Microsoft, Cloudflare, Google e AWS hanno bloccato banche, aziende e tribunali nel corso dell’anno, mostrando i rischi del cloud. Conta perché mostra la portata del danno quando pochi fornitori si fermano insieme.",
+      "en": "Olhar Digital recalls that failures at Microsoft, Cloudflare, Google and AWS froze banks, companies and courts during the year and exposed the risks of the cloud. It matters because it shows how much damage follows when a few providers fail at once.",
+      "fr": "Olhar Digital rappelle que des pannes chez Microsoft, Cloudflare, Google et AWS ont paralysé banques, entreprises et tribunaux au fil de l’année et révélé les risques du cloud. Enjeu : on mesure les dégâts quand quelques fournisseurs tombent en même temps.",
+      "de": "Olhar Digital erinnert daran, dass Ausfälle bei Microsoft, Cloudflare, Google und AWS im Lauf des Jahres Banken, Unternehmen und Gerichte lahmlegten und die Risiken der Cloud offenlegten. Das zählt, weil es zeigt, wie groß der Schaden ist, wenn wenige Anbieter gleichzeitig ausfallen.",
+      "es": "Olhar Digital recuerda que fallos en Microsoft, Cloudflare, Google y AWS paralizaron bancos, empresas y tribunales a lo largo del año y expusieron los riesgos de la nube. Importa porque muestra el tamaño del daño cuando fallan a la vez pocos proveedores."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://diariodorio.com/economia/mercado-imobiliario/2026/12/08/cobertura-de-ipanema-que-recebeu-tancredo-neves-e-donald-trump-entra-a-venda-por-rs-90-milhoes.html",
-     "img": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=70",
-     "src": "Diário do Rio",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/ron-desantis-compra-casa-florida/",
+     "img": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=600&q=70",
+     "src": "Forbes Brasil",
      "t": {
-      "pt": "Cobertura de 1.100 m² em Ipanema, que já recebeu Tancredo e Trump, vai a venda por R$ 90 milhões",
-      "it": "Attico di 1.100 m² a Ipanema, che ospitò Tancredo e Trump, in vendita a 90 milioni di reais",
-      "en": "1,100 m² Ipanema penthouse that hosted Tancredo and Trump goes on sale for R$ 90 million",
-      "fr": "Penthouse de 1 100 m² à Ipanema, qui a reçu Tancredo et Trump, en vente à 90 millions de reais",
-      "de": "1.100-m²-Penthouse in Ipanema, einst Gastgeber von Tancredo und Trump, für 90 Mio. Real zu verkaufen",
-      "es": "Penthouse de 1.100 m² en Ipanema, que recibió a Tancredo y Trump, sale a la venta por 90 millones de reales"
+      "pt": "DeSantis fez campanha contra as elites e compra casa de R$ 8,5 milhões em condomínio com campo de golfe",
+      "it": "DeSantis, in campagna contro le élite, compra una casa da 8,5 milioni di reais in un condominio con campo da golf",
+      "en": "DeSantis campaigned against elites and buys an R$ 8.5 million home in a golf-course gated community",
+      "fr": "DeSantis, qui a fait campagne contre les élites, achète une maison à 8,5 millions de reais dans une résidence avec golf",
+      "de": "DeSantis machte Wahlkampf gegen die Eliten und kauft ein Haus für 8,5 Mio. Real in einer Golfanlage",
+      "es": "DeSantis hizo campaña contra las élites y compra una casa de 8,5 millones de reales en un condominio con campo de golf"
      },
      "s": {
-      "pt": "O imóvel de 1.100 m², endereço de encontros políticos e festas da alta sociedade carioca nos anos 1980, tem quatro suítes, jardins suspensos e vista de 360 graus. Importa porque mostra o apelo do alto padrão com história e vista no Rio, segmento em que o diferencial é o que a casa agrega à vida de quem a compra.",
-      "it": "L’immobile di 1.100 m², sede di incontri politici e feste dell’alta società carioca negli anni ’80, ha quattro suite, giardini sospesi e vista a 360 gradi. Conta perché mostra il richiamo dell’alto di gamma con storia e panorama a Rio, segmento in cui fa la differenza ciò che la casa aggiunge alla vita di chi la compra.",
-      "en": "The 1,100 m² property, a venue for political meetings and high-society parties in 1980s Rio, has four suites, hanging gardens and 360-degree views. It matters because it shows the pull of high-end homes with history and views in Rio, a segment where the edge is what the home adds to its owner’s life.",
-      "fr": "Ce bien de 1 100 m², lieu de rencontres politiques et de fêtes de la haute société carioca dans les années 1980, compte quatre suites, des jardins suspendus et une vue à 360 degrés. Enjeu : il montre l’attrait du haut de gamme chargé d’histoire et de vue à Rio, segment où la différence tient à ce que la maison apporte à la vie de son propriétaire.",
-      "de": "Die 1.100 m² große Immobilie, in den 1980ern Ort politischer Treffen und Feste der Rio-Gesellschaft, hat vier Suiten, hängende Gärten und 360-Grad-Blick. Das zählt, weil es die Anziehungskraft des Luxussegments mit Geschichte und Aussicht in Rio zeigt – dort entscheidet, was das Haus dem Leben der Käufer hinzufügt.",
-      "es": "El inmueble de 1.100 m², sede de encuentros políticos y fiestas de la alta sociedad carioca en los años 1980, tiene cuatro suites, jardines colgantes y vista de 360 grados. Importa porque muestra el atractivo del alto estándar con historia y vista en Río, segmento donde el diferencial es lo que la casa aporta a la vida de quien la compra."
+      "pt": "O governador da Flórida, que deixa o cargo e é apontado como possível candidato à Presidência em 2028, comprou uma casa de R$ 8,5 milhões em um condomínio fechado com campo de golfe, segundo a Forbes. Importa porque o negócio contrasta com o discurso populista da campanha que perdeu para Trump nas primárias republicanas e mostra o apelo dos condomínios fechados de alto padrão.",
+      "it": "Il governatore della Florida, che lascia l’incarico ed è indicato come possibile candidato alla presidenza nel 2028, ha comprato una casa da 8,5 milioni di reais in un condominio chiuso con campo da golf, secondo Forbes. Conta perché l’acquisto contrasta con il discorso populista della campagna persa contro Trump alle primarie repubblicane e mostra il richiamo dei condomini chiusi di alto livello.",
+      "en": "The Florida governor, who is leaving office and is floated as a possible 2028 presidential candidate, bought an R$ 8.5 million home in a gated golf community, according to Forbes. It matters because the purchase contrasts with the populist rhetoric of the campaign he lost to Trump in the Republican primary and shows the pull of upscale gated communities.",
+      "fr": "Le gouverneur de Floride, qui quitte son poste et est cité comme possible candidat à la présidentielle de 2028, a acheté une maison de 8,5 millions de reais dans une résidence fermée avec golf, selon Forbes. Enjeu : l’achat contraste avec le discours populiste de la campagne perdue face à Trump aux primaires républicaines et montre l’attrait des résidences fermées haut de gamme.",
+      "de": "Der scheidende Gouverneur von Florida, der als möglicher Präsidentschaftskandidat 2028 gehandelt wird, hat laut Forbes ein Haus für 8,5 Mio. Real in einer abgeschlossenen Golfanlage gekauft. Das zählt, weil der Kauf im Kontrast zur populistischen Rhetorik seines in den republikanischen Vorwahlen gegen Trump verlorenen Wahlkampfs steht und die Anziehungskraft gehobener Gated Communities zeigt.",
+      "es": "El gobernador de Florida, que deja el cargo y suena como posible candidato presidencial en 2028, compró una casa de 8,5 millones de reales en un condominio cerrado con campo de golf, según Forbes. Importa porque la compra contrasta con el discurso populista de la campaña que perdió ante Trump en las primarias republicanas y muestra el atractivo de los condominios cerrados de alto nivel."
      }
     },
     {
-     "url": "https://elle.com.br/lifestyle/tendencias-de-decoracao-para-2027",
-     "img": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=70",
-     "src": "ELLE Brasil",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/tendencias-reforma-banheiros-2027/",
+     "img": "https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=600&q=70",
+     "src": "Forbes Brasil",
      "t": {
-      "pt": "Casa 2027: detox digital, color drenching e eletrodomésticos com IA",
-      "it": "Casa 2027: digital detox, color drenching ed elettrodomestici con IA",
-      "en": "Home 2027: digital detox, color drenching and AI appliances",
-      "fr": "Maison 2027 : détox numérique, color drenching et électroménager à IA",
-      "de": "Zuhause 2027: Digital Detox, Color Drenching und KI-Geräte",
-      "es": "Casa 2027: detox digital, color drenching y electrodomésticos con IA"
+      "pt": "Relatório da NKBA aponta sete tendências para banheiros em 2027: refúgio de bem-estar",
+      "it": "Il rapporto NKBA indica sette tendenze per i bagni nel 2027: rifugio di benessere",
+      "en": "NKBA report points to seven bathroom trends for 2027: a wellness retreat",
+      "fr": "Le rapport de la NKBA relève sept tendances pour les salles de bains en 2027 : un refuge bien-être",
+      "de": "NKBA-Bericht nennt sieben Badtrends für 2027: Wellness-Rückzugsort",
+      "es": "El informe de la NKBA señala siete tendencias de baños para 2027: un refugio de bienestar"
      },
      "s": {
-      "pt": "Segundo a ELLE, eletrodomésticos com inteligência artificial, ambientes inteiramente coloridos (color drenching) e espaços externos para gatos estão entre as tendências de decoração de 2027; o relatório da Zillow também destaca cômodos livres de tecnologia e banheiros estilo spa. Importa porque, para quem compra ou reforma, bem-estar e menos telas viram critério de valor da casa.",
-      "it": "Secondo ELLE, elettrodomestici con intelligenza artificiale, ambienti interamente colorati (color drenching) e spazi esterni per gatti sono tra le tendenze d’arredo 2027; il rapporto Zillow evidenzia anche stanze senza tecnologia e bagni stile spa. Conta perché, per chi compra o ristruttura, benessere e meno schermi diventano criteri di valore della casa.",
-      "en": "According to ELLE, AI-powered appliances, fully colour-drenched rooms and outdoor spaces for cats are among 2027’s decor trends; Zillow’s report also highlights tech-free rooms and spa-style bathrooms. It matters because, for buyers and renovators, wellbeing and fewer screens become measures of a home’s value.",
-      "fr": "Selon ELLE, l’électroménager à intelligence artificielle, les pièces entièrement colorées (color drenching) et les espaces extérieurs pour chats comptent parmi les tendances déco de 2027 ; le rapport Zillow souligne aussi les pièces sans technologie et les salles de bains façon spa. Enjeu : pour qui achète ou rénove, bien-être et moins d’écrans deviennent des critères de valeur.",
-      "de": "Laut ELLE gehören KI-Haushaltsgeräte, komplett durchgefärbte Räume (Color Drenching) und Außenbereiche für Katzen zu den Einrichtungstrends 2027; der Zillow-Bericht hebt zudem technikfreie Räume und Spa-Bäder hervor. Das zählt, weil für Käufer und Renovierer Wohlbefinden und weniger Bildschirme zum Wertmaßstab werden.",
-      "es": "Según ELLE, los electrodomésticos con inteligencia artificial, los ambientes totalmente coloridos (color drenching) y los espacios exteriores para gatos están entre las tendencias de decoración de 2027; el informe de Zillow también destaca ambientes sin tecnología y baños estilo spa. Importa porque, para quien compra o reforma, el bienestar y menos pantallas pasan a ser criterio de valor de la casa."
+      "pt": "O estudo da National Kitchen & Bath Association (NKBA) aponta sete movimentos que transformam o banheiro em refúgio de bem-estar, com tecnologia discreta, acessibilidade e baixa manutenção; acabamentos simples, integração com a natureza, armários fechados e conforto definem o visual de 2027. Importa para quem planeja reforma ou quer valorizar o imóvel.",
+      "it": "Lo studio della National Kitchen & Bath Association (NKBA) indica sette movimenti che trasformano il bagno in un rifugio di benessere, con tecnologia discreta, accessibilità e bassa manutenzione; finiture semplici, integrazione con la natura, armadi chiusi e comfort definiscono lo stile 2027. Conta per chi pianifica una ristrutturazione o vuole valorizzare l’immobile.",
+      "en": "The National Kitchen & Bath Association (NKBA) study identifies seven shifts turning the bathroom into a wellness retreat, with discreet technology, accessibility and low maintenance; simple finishes, a link to nature, closed cabinets and comfort define the 2027 look. It matters for anyone planning a renovation or wanting to add value to a property.",
+      "fr": "L’étude de la National Kitchen & Bath Association (NKBA) identifie sept mouvements qui font de la salle de bains un refuge de bien-être, avec technologie discrète, accessibilité et faible entretien ; finitions simples, lien avec la nature, placards fermés et confort définissent le style 2027. Enjeu pour qui prévoit une rénovation ou veut valoriser son bien.",
+      "de": "Die Studie der National Kitchen & Bath Association (NKBA) nennt sieben Entwicklungen, die das Bad zum Wellness-Rückzugsort machen: dezente Technik, Barrierefreiheit und geringer Pflegeaufwand; schlichte Oberflächen, Naturbezug, geschlossene Schränke und Komfort prägen den Look 2027. Das zählt für alle, die eine Renovierung planen oder ihre Immobilie aufwerten wollen.",
+      "es": "El estudio de la National Kitchen & Bath Association (NKBA) señala siete movimientos que convierten el baño en un refugio de bienestar, con tecnología discreta, accesibilidad y bajo mantenimiento; acabados simples, conexión con la naturaleza, armarios cerrados y confort definen el estilo de 2027. Importa para quien planea una reforma o quiere revalorizar su inmueble."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.folhape.com.br/noticias/reveillon-do-rio-tera-zeca-pagodinho-djavan-e-drones-em-copacabana/531543/",
-     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "Folha PE",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/capri-hollywood-premia-il-cast-di-the-odyssey-e-de-lestranea_e7bebdd1-fa1f-4caf-be1e-4908c5ef9db2.html",
+     "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "Réveillon do Rio começa hoje: Zeca Pagodinho, Djavan e drones em Copacabana",
-      "it": "Il Capodanno di Rio inizia: Zeca Pagodinho, Djavan e droni a Copacabana",
-      "en": "Rio’s New Year programme begins: Zeca Pagodinho, Djavan and drones at Copacabana",
-      "fr": "Le réveillon de Rio démarre : Zeca Pagodinho, Djavan et drones à Copacabana",
-      "de": "Rios Silvesterprogramm beginnt: Zeca Pagodinho, Djavan und Drohnen in Copacabana",
-      "es": "El réveillon de Río arranca: Zeca Pagodinho, Djavan y drones en Copacabana"
+      "pt": "Capri, Hollywood: elenco de “The Odyssey”, de Nolan, leva o prêmio de melhor conjunto",
+      "it": "Capri, Hollywood: il cast di “The Odyssey” di Nolan vince il premio per il miglior ensemble",
+      "en": "Capri, Hollywood: the cast of Nolan’s “The Odyssey” wins the Best Ensemble award",
+      "fr": "Capri, Hollywood : le casting de « The Odyssey » de Nolan remporte le prix du meilleur ensemble",
+      "de": "Capri, Hollywood: Cast von Nolans „The Odyssey“ gewinnt den Preis für das beste Ensemble",
+      "es": "Capri, Hollywood: el reparto de “The Odyssey”, de Nolan, gana el premio al mejor conjunto"
      },
      "s": {
-      "pt": "A programação do Réveillon carioca começou no sábado (26) e terá Zeca Pagodinho, Djavan e um espetáculo de drones em Copacabana. Importa porque a virada do Rio, gratuita, é um dos maiores eventos de fim de ano do país e movimenta turismo e hotelaria até 31/12.",
-      "it": "La programmazione del Capodanno carioca è iniziata sabato 26 e porterà Zeca Pagodinho, Djavan e uno spettacolo di droni a Copacabana. Conta perché il Capodanno di Rio, gratuito, è uno dei maggiori eventi di fine anno del Paese e muove turismo e hotel fino al 31/12.",
-      "en": "Rio’s New Year programme began on Saturday (26) and will feature Zeca Pagodinho, Djavan and a drone show at Copacabana. It matters because Rio’s free celebration is one of the country’s biggest year-end events, driving tourism and hotels through 31/12.",
-      "fr": "La programmation du réveillon carioca a démarré samedi (26) et réunira Zeca Pagodinho, Djavan et un spectacle de drones à Copacabana. Enjeu : le réveillon gratuit de Rio est l’un des plus grands événements de fin d’année du pays et dynamise tourisme et hôtellerie jusqu’au 31/12.",
-      "de": "Das Silvesterprogramm von Rio begann am Samstag (26.) und bietet Zeca Pagodinho, Djavan und eine Drohnenshow in Copacabana. Das zählt, weil Rios kostenlose Feier eines der größten Jahresend-Events des Landes ist und Tourismus und Hotellerie bis 31.12. antreibt.",
-      "es": "La programación del réveillon carioca comenzó el sábado (26) y tendrá a Zeca Pagodinho, Djavan y un espectáculo de drones en Copacabana. Importa porque el réveillon gratuito de Río es uno de los mayores eventos de fin de año del país y mueve turismo y hotelería hasta el 31/12."
+      "pt": "Na 31ª edição do Capri, Hollywood – The International Film Festival, o “Capri Best Ensemble Cast Award 2026” foi para o elenco de “The Odyssey”, de Christopher Nolan, em vista do Oscar 2027; o prêmio duplo também reconheceu o elenco de “L’estranea”. Importa porque o festival da ilha italiana já funciona como termômetro da temporada de prêmios.",
+      "it": "Alla 31ª edizione di Capri, Hollywood – The International Film Festival, il «Capri Best Ensemble Cast Award 2026» è andato al cast di «The Odyssey» di Christopher Nolan, in vista degli Oscar 2027; il doppio riconoscimento ha premiato anche il cast de «L’estranea». Conta perché il festival dell’isola funziona già da termometro della stagione dei premi.",
+      "en": "At the 31st Capri, Hollywood – The International Film Festival, the “Capri Best Ensemble Cast Award 2026” went to the cast of Christopher Nolan’s “The Odyssey,” with the 2027 Oscars in view; the double honor also recognized the cast of “L’estranea.” It matters because the festival on the Italian island already works as a gauge of awards season.",
+      "fr": "À la 31e édition de Capri, Hollywood – The International Film Festival, le « Capri Best Ensemble Cast Award 2026 » est allé au casting de « The Odyssey » de Christopher Nolan, à l’approche des Oscars 2027 ; ce double hommage a aussi distingué le casting de « L’estranea ». Enjeu : le festival de l’île italienne sert déjà de baromètre de la saison des prix.",
+      "de": "Beim 31. Capri, Hollywood – The International Film Festival ging der „Capri Best Ensemble Cast Award 2026“ im Hinblick auf die Oscars 2027 an die Besetzung von Christopher Nolans „The Odyssey“; die Doppelehrung würdigte auch das Ensemble von „L’estranea“. Das zählt, weil das Festival auf der italienischen Insel schon als Stimmungsbarometer der Award-Saison gilt.",
+      "es": "En la 31.ª edición de Capri, Hollywood – The International Film Festival, el “Capri Best Ensemble Cast Award 2026” fue para el reparto de “The Odyssey”, de Christopher Nolan, de cara a los Óscar 2027; el doble reconocimiento también premió al reparto de “L’estranea”. Importa porque el festival de la isla italiana ya funciona como termómetro de la temporada de premios."
      }
     },
     {
-     "url": "https://www.ingresso.com/noticias/filme-vingadores-doutor-destino-lider-bilheteria-ingressocom-top-5-cinema-17-a-20-de-dezembro-2026",
-     "img": "https://images.unsplash.com/photo-1478720568477-152d9b164e26?w=600&q=70",
-     "src": "Ingresso.com",
+     "url": "https://www.ansa.it/sito/notizie/cultura/cinema/2026/12/27/bentornati-al-sud-supera-i-5-milioni-di-euro-di-incasso-in-due-giorni_da4645c8-0c74-4bdf-838d-ff71d3abe8f8.html",
+     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
+     "src": "ANSA",
      "t": {
-      "pt": "“Vingadores: Doutor Destino” lidera a bilheteria e “Duna: Parte Três” aparece no Top 5",
-      "it": "“Avengers: Doomsday” guida il box office e “Dune: Parte Tre” è nella Top 5",
-      "en": "“Avengers: Doomsday” tops the box office and “Dune: Part Three” makes the Top 5",
-      "fr": "« Avengers : Doomsday » en tête du box-office, « Dune : Troisième partie » dans le Top 5",
-      "de": "„Avengers: Doomsday“ führt die Kinocharts, „Dune: Teil drei“ in den Top 5",
-      "es": "“Avengers: Doomsday” lidera la taquilla y “Dune: Parte Tres” entra en el Top 5"
+      "pt": "“Bentornati al Sud” supera 5 milhões de euros de bilheteria em dois dias",
+      "it": "“Bentornati al Sud” supera i 5 milioni di euro di incasso in due giorni",
+      "en": "“Bentornati al Sud” tops €5 million at the box office in two days",
+      "fr": "« Bentornati al Sud » dépasse 5 millions d’euros de recettes en deux jours",
+      "de": "„Bentornati al Sud“ übertrifft in zwei Tagen 5 Millionen Euro Einspielergebnis",
+      "es": "“Bentornati al Sud” supera los 5 millones de euros de taquilla en dos días"
      },
      "s": {
-      "pt": "Entre 17 e 20/12, “Vingadores: Doutor Destino” liderou o ranking de vendas da Ingresso.com, com Robert Downey Jr. no papel do vilão; “Duna: Parte Três” também aparece no Top 5 do fim de semana. Importa porque os dois blockbusters sustentam as salas no feriado de fim de ano.",
-      "it": "Tra il 17 e il 20/12 “Avengers: Doomsday” ha guidato la classifica vendite di Ingresso.com, con Robert Downey Jr. nel ruolo del villain; “Dune: Parte Tre” compare anch’esso nella Top 5 del weekend. Conta perché i due blockbuster sostengono le sale nelle festività di fine anno.",
-      "en": "Between 17 and 20/12, “Avengers: Doomsday” topped Ingresso.com’s sales ranking, with Robert Downey Jr. as the villain; “Dune: Part Three” is also in the weekend’s Top 5. It matters because the two blockbusters sustain cinemas over the year-end holidays.",
-      "fr": "Entre le 17 et le 20/12, « Avengers : Doomsday » a dominé le classement des ventes d’Ingresso.com, avec Robert Downey Jr. dans le rôle du méchant ; « Dune : Troisième partie » figure aussi dans le Top 5 du week-end. Enjeu : ces deux blockbusters soutiennent les salles pendant les fêtes de fin d’année.",
-      "de": "Vom 17. bis 20.12. führte „Avengers: Doomsday“ die Verkaufscharts von Ingresso.com an, mit Robert Downey Jr. als Bösewicht; auch „Dune: Teil drei“ steht in den Top 5 des Wochenendes. Das zählt, weil die beiden Blockbuster die Kinos über die Feiertage tragen.",
-      "es": "Entre el 17 y el 20/12, “Avengers: Doomsday” lideró el ranking de ventas de Ingresso.com, con Robert Downey Jr. como villano; “Dune: Parte Tres” también aparece en el Top 5 del fin de semana. Importa porque los dos blockbusters sostienen las salas en las fiestas de fin de año."
+      "pt": "Segundo a ANSA, a comédia com Claudio Bisio e Alessandro Siani, dirigida por Luca Miniero e distribuída pela Medusa Film, registrou “números extraordinários” também no sábado (26), segundo dia em cartaz, e já passa de 5 milhões de euros. Importa porque o filme dá um impulso inicial ao cinema italiano na temporada de Natal.",
+      "it": "Secondo l’ANSA, la commedia con Claudio Bisio e Alessandro Siani, diretta da Luca Miniero e distribuita da Medusa Film, ha registrato «numeri straordinari» anche sabato 26, seconda giornata di programmazione, e supera ormai i 5 milioni di euro. Conta perché il film dà una spinta iniziale al cinema italiano nella stagione natalizia.",
+      "en": "According to ANSA, the comedy starring Claudio Bisio and Alessandro Siani, directed by Luca Miniero and distributed by Medusa Film, posted “extraordinary numbers” again on Saturday (26), its second day in theaters, and has now passed €5 million. It matters because the film gives Italian cinema a strong start in the Christmas season.",
+      "fr": "Selon l’ANSA, la comédie avec Claudio Bisio et Alessandro Siani, réalisée par Luca Miniero et distribuée par Medusa Film, a enregistré des « chiffres extraordinaires » samedi (26), deuxième jour d’exploitation, et dépasse désormais 5 millions d’euros. Enjeu : le film donne un bon départ au cinéma italien pendant la période de Noël.",
+      "de": "Laut ANSA verzeichnete die Komödie mit Claudio Bisio und Alessandro Siani, Regie Luca Miniero, Verleih Medusa Film, auch am Samstag (26.), dem zweiten Kinotag, „außergewöhnliche Zahlen“ und liegt nun über 5 Millionen Euro. Das zählt, weil der Film dem italienischen Kino einen starken Start in die Weihnachtszeit verschafft.",
+      "es": "Según ANSA, la comedia con Claudio Bisio y Alessandro Siani, dirigida por Luca Miniero y distribuida por Medusa Film, registró “números extraordinarios” también el sábado (26), su segundo día en cartelera, y ya supera los 5 millones de euros. Importa porque la película da un impulso inicial al cine italiano en la temporada navideña."
      }
     }
    ]
