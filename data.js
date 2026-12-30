@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "29/12/2026",
+ "date": "30/12/2026",
  "quote": {
-  "pt": "“Quem tem um porquê para viver pode suportar quase qualquer como.” — Friedrich Nietzsche",
-  "it": "«Chi ha un perché per vivere può sopportare quasi ogni come.» — Friedrich Nietzsche",
-  "en": "“He who has a why to live can bear almost any how.” — Friedrich Nietzsche",
-  "fr": "« Celui qui a un pourquoi de vivre peut supporter presque n’importe quel comment. » — Friedrich Nietzsche",
-  "de": "„Wer ein Warum zu leben hat, erträgt fast jedes Wie.“ — Friedrich Nietzsche",
-  "es": "“Quien tiene un porqué para vivir puede soportar casi cualquier cómo.” — Friedrich Nietzsche"
+  "pt": "“Comece onde você está. Use o que você tem. Faça o que você puder.” — Arthur Ashe",
+  "it": "«Comincia da dove sei. Usa ciò che hai. Fai ciò che puoi.» — Arthur Ashe",
+  "en": "“Start where you are. Use what you have. Do what you can.” — Arthur Ashe",
+  "fr": "« Commence là où tu es. Utilise ce que tu as. Fais ce que tu peux. » — Arthur Ashe",
+  "de": "„Beginne dort, wo du bist. Nutze, was du hast. Tu, was du kannst.“ — Arthur Ashe",
+  "es": "“Empieza donde estás. Usa lo que tienes. Haz lo que puedas.” — Arthur Ashe"
  },
  "hero": {
-  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/desemprego-cai-para-5-menor-taxa-desde-2012",
+  "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
   "img": "https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=1200&q=75",
   "src": "Agência Brasil",
   "t": {
-   "pt": "Desemprego cai para 5%, a menor taxa da série histórica do IBGE",
-   "it": "Disoccupazione al 5% in Brasile, il livello più basso della serie storica IBGE",
-   "en": "Unemployment falls to 5% in Brazil, the lowest rate in the IBGE series",
-   "fr": "Le chômage tombe à 5 % au Brésil, le taux le plus bas de la série de l’IBGE",
-   "de": "Arbeitslosigkeit in Brasilien sinkt auf 5 % – niedrigster Wert der IBGE-Reihe",
-   "es": "El desempleo cae al 5% en Brasil, la tasa más baja de la serie del IBGE"
+   "pt": "Brasil aciona a Lei da Reciprocidade contra a União Europeia por restrições à carne de aves e ao mel",
+   "it": "Il Brasile attiva la Legge di Reciprocità contro l’UE per le restrizioni a carne di pollame e miele",
+   "en": "Brazil triggers its Reciprocity Law against the EU over curbs on poultry and honey",
+   "fr": "Le Brésil active sa loi de réciprocité contre l’UE à cause des restrictions sur la volaille et le miel",
+   "de": "Brasilien setzt Gegenseitigkeitsgesetz gegen die EU wegen Beschränkungen für Geflügel und Honig in Gang",
+   "es": "Brasil activa la Ley de Reciprocidad contra la UE por las restricciones a la carne de ave y la miel"
   },
   "s": {
-   "pt": "Segundo a Pnad Contínua, divulgada nesta terça (29) pelo IBGE, a taxa de desocupação no trimestre encerrado em novembro foi de 5%, queda de 0,3 ponto em relação ao trimestre até agosto (5,3%). O país tem 5,5 milhões de desocupados, a população ocupada bateu recorde (103,8 milhões) e o rendimento médio real chegou a R$ 3.843, o maior da série. Importa porque o mercado de trabalho aquecido sustenta consumo e renda na virada do ano, ainda que o IBGE atribua parte da queda à sazonalidade do segundo semestre.",
-   "it": "Secondo la Pnad Contínua, diffusa martedì 29 dall’IBGE, il tasso di disoccupazione nel trimestre chiuso a novembre è stato del 5%, in calo di 0,3 punti rispetto al trimestre fino ad agosto (5,3%). Il Paese conta 5,5 milioni di disoccupati, gli occupati hanno toccato il record (103,8 milioni) e il reddito medio reale ha raggiunto 3.843 reais, il più alto della serie. Conta perché un mercato del lavoro caldo sostiene consumi e redditi a fine anno, anche se l’IBGE attribuisce parte del calo alla stagionalità del secondo semestre.",
-   "en": "According to the Pnad Contínua survey released on Tuesday (29) by IBGE, the unemployment rate in the quarter ended in November was 5%, down 0.3 point from the quarter to August (5.3%). Brazil has 5.5 million unemployed people, employment hit a record (103.8 million) and average real earnings reached R$ 3,843, the highest in the series. It matters because a tight labor market supports consumption and income at the turn of the year, although IBGE attributes part of the drop to second-half seasonality.",
-   "fr": "Selon la Pnad Contínua publiée mardi (29) par l’IBGE, le taux de chômage du trimestre clos en novembre est de 5 %, en baisse de 0,3 point par rapport au trimestre à août (5,3 %). Le pays compte 5,5 millions de chômeurs, l’emploi atteint un record (103,8 millions) et le revenu réel moyen arrive à 3 843 reais, le plus élevé de la série. Enjeu : un marché du travail tendu soutient consommation et revenus en fin d’année, même si l’IBGE attribue une partie de la baisse à la saisonnalité du second semestre.",
-   "de": "Laut der am Dienstag (29.) vom IBGE veröffentlichten Pnad Contínua lag die Arbeitslosenquote im Quartal bis November bei 5 %, 0,3 Punkte weniger als im Quartal bis August (5,3 %). Brasilien hat 5,5 Millionen Arbeitslose, die Zahl der Beschäftigten erreichte mit 103,8 Millionen einen Rekord und das durchschnittliche Realeinkommen stieg auf 3.843 Real, den höchsten Wert der Reihe. Das zählt, weil ein angespannter Arbeitsmarkt Konsum und Einkommen zum Jahreswechsel stützt, auch wenn der IBGE einen Teil des Rückgangs der Saisonalität im zweiten Halbjahr zuschreibt.",
-   "es": "Según la Pnad Contínua, divulgada este martes (29) por el IBGE, la tasa de desocupación del trimestre cerrado en noviembre fue del 5%, 0,3 punto menos que en el trimestre hasta agosto (5,3%). El país tiene 5,5 millones de desocupados, la población ocupada marcó un récord (103,8 millones) y el ingreso medio real llegó a 3.843 reales, el más alto de la serie. Importa porque un mercado laboral caliente sostiene consumo e ingresos en el cambio de año, aunque el IBGE atribuye parte de la caída a la estacionalidad del segundo semestre."
+   "pt": "Em nota conjunta dos ministérios das Relações Exteriores e da Agricultura, divulgada na terça (29), o governo diz que a União Europeia mantém de forma “injustificada” as restrições às exportações brasileiras de carne de aves e mel, apesar de uma auditoria da própria Comissão Europeia com resultados “amplamente favoráveis”. O Brasil pede contramedidas provisórias para responder com mais rapidez, evitar prejuízos ao setor produtivo e preservar o equilíbrio das concessões do acordo Mercosul-UE, mas segue aberto ao diálogo. Bruxelas alega suspeita de uso de antimicrobianos na pecuária. Importa porque o acordo Mercosul-UE entra em disputa comercial real.",
+   "it": "In una nota congiunta dei ministeri degli Esteri e dell’Agricoltura, diffusa martedì 29, il governo sostiene che l’Unione europea mantiene in modo «ingiustificato» le restrizioni all’export brasiliano di carne di pollame e miele, nonostante un audit della stessa Commissione europea con risultati «ampiamente favorevoli». Il Brasile chiede contromisure provvisorie per rispondere più in fretta, evitare danni al settore produttivo e preservare l’equilibrio delle concessioni dell’accordo Mercosur-UE, ma resta aperto al dialogo. Bruxelles invoca il sospetto di uso di antimicrobici negli allevamenti. Conta perché l’accordo Mercosur-UE entra in una vera disputa commerciale.",
+   "en": "In a joint note from the foreign affairs and agriculture ministries, released on Tuesday (29), the government says the European Union keeps “unjustified” restrictions on Brazilian poultry and honey exports despite an audit by the European Commission itself with “largely favorable” results. Brazil asks for provisional countermeasures to respond faster, avoid harm to producers and preserve the balance of concessions in the Mercosur-EU agreement, while staying open to dialogue. Brussels cites suspected antimicrobial use in livestock. It matters because the Mercosur-EU deal now faces a real trade dispute.",
+   "fr": "Dans une note conjointe des ministères des Affaires étrangères et de l’Agriculture, publiée mardi (29), le gouvernement affirme que l’Union européenne maintient de façon « injustifiée » ses restrictions sur les exportations brésiliennes de volaille et de miel, malgré un audit de la Commission européenne elle-même aux résultats « largement favorables ». Le Brésil demande des contre-mesures provisoires pour réagir plus vite, éviter des pertes aux producteurs et préserver l’équilibre des concessions de l’accord Mercosur-UE, tout en restant ouvert au dialogue. Bruxelles invoque un soupçon d’usage d’antimicrobiens dans l’élevage. Enjeu : l’accord Mercosur-UE entre dans un vrai différend commercial.",
+   "de": "In einer gemeinsamen Mitteilung von Außen- und Agrarministerium vom Dienstag (29.) erklärt die Regierung, die Europäische Union halte die Beschränkungen für brasilianische Geflügel- und Honigexporte „ungerechtfertigt“ aufrecht, obwohl ein Audit der EU-Kommission selbst „überwiegend günstig“ ausfiel. Brasilien verlangt vorläufige Gegenmaßnahmen, um schneller zu reagieren, Schäden für die Erzeuger zu vermeiden und das Gleichgewicht der Zugeständnisse im Mercosur-EU-Abkommen zu wahren, bleibt aber gesprächsbereit. Brüssel verweist auf den Verdacht von Antibiotikaeinsatz in der Tierhaltung. Das zählt, weil das Mercosur-EU-Abkommen nun in einen echten Handelsstreit gerät.",
+   "es": "En una nota conjunta de los ministerios de Relaciones Exteriores y Agricultura, divulgada el martes (29), el gobierno afirma que la Unión Europea mantiene de forma “injustificada” las restricciones a las exportaciones brasileñas de carne de ave y miel, pese a una auditoría de la propia Comisión Europea con resultados “ampliamente favorables”. Brasil pide contramedidas provisionales para responder con más rapidez, evitar perjuicios al sector productivo y preservar el equilibrio de las concesiones del acuerdo Mercosur-UE, aunque sigue abierto al diálogo. Bruselas alega sospecha de uso de antimicrobianos en la ganadería. Importa porque el acuerdo Mercosur-UE entra en una disputa comercial real."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/igp-m-desacelera-para-043-em-dezembro-e-fecha-o-ano-em-673",
-     "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+     "img": "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=600&q=70",
      "src": "Agência Brasil",
      "t": {
-      "pt": "IGP-M desacelera para 0,43% em dezembro e fecha 2026 em 6,73%",
-      "it": "L’IGP-M rallenta allo 0,43% a dicembre e chiude il 2026 al 6,73%",
-      "en": "IGP-M slows to 0.43% in December and ends 2026 at 6.73%",
-      "fr": "L’IGP-M ralentit à 0,43 % en décembre et clôt 2026 à 6,73 %",
-      "de": "IGP-M verlangsamt sich im Dezember auf 0,43 % und schließt 2026 bei 6,73 %",
-      "es": "El IGP-M se desacelera a 0,43% en diciembre y cierra 2026 en 6,73%"
+      "pt": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+      "it": "Secondo il Tesoro, i sussidi ai carburanti hanno impedito l’avanzo primario nel 2026",
+      "en": "Fuel subsidies kept Brazil from a 2026 surplus, Treasury says",
+      "fr": "Selon le Trésor, les subventions aux carburants ont empêché un excédent en 2026",
+      "de": "Treibstoffsubventionen verhinderten 2026 einen Überschuss, sagt das Finanzministerium",
+      "es": "Los subsidios a los combustibles impidieron el superávit en 2026, dice el Tesoro"
      },
      "s": {
-      "pt": "O indicador da FGV, usado para reajustar contratos de aluguel, subiu 0,43% em dezembro e acumulou 6,73% no ano; em 2025 houve deflação de 1,05%. Segundo o economista André Braz, do FGV Ibre, a queda das matérias-primas brutas (suínos, leite e laranja) aliviou o índice, mas bens intermediários e finais aceleraram. Importa porque o resultado define o reajuste de muitos aluguéis em 2027.",
-      "it": "L’indicatore della FGV, usato per adeguare i contratti d’affitto, è salito dello 0,43% a dicembre e dello 6,73% nell’anno; nel 2025 c’era stata una deflazione dell’1,05%. Secondo l’economista André Braz, del FGV Ibre, il calo delle materie prime grezze (suini, latte e arance) ha alleggerito l’indice, ma beni intermedi e finali sono accelerati. Conta perché il risultato determina l’adeguamento di molti affitti nel 2027.",
-      "en": "The FGV indicator, used to adjust rental contracts, rose 0.43% in December and 6.73% over the year; 2025 had seen deflation of 1.05%. According to economist André Braz of FGV Ibre, falling raw materials (hogs, milk and oranges) eased the index, but intermediate and final goods accelerated. It matters because the result sets the rent adjustment for many leases in 2027.",
-      "fr": "L’indicateur de la FGV, utilisé pour ajuster les loyers, a progressé de 0,43 % en décembre et de 6,73 % sur l’année ; 2025 avait connu une déflation de 1,05 %. Selon l’économiste André Braz (FGV Ibre), la baisse des matières premières brutes (porcs, lait, oranges) a allégé l’indice, mais les biens intermédiaires et finaux ont accéléré. Enjeu : ce résultat fixe la révision de nombreux loyers en 2027.",
-      "de": "Der FGV-Indikator, der zur Anpassung von Mietverträgen dient, stieg im Dezember um 0,43 % und im Jahr um 6,73 %; 2025 hatte es eine Deflation von 1,05 % gegeben. Laut dem Ökonomen André Braz vom FGV Ibre entlastete der Preisrückgang bei Rohstoffen (Schweine, Milch, Orangen) den Index, während Zwischen- und Endprodukte anzogen. Das zählt, weil das Ergebnis die Mietanpassung vieler Verträge 2027 bestimmt.",
-      "es": "El indicador de la FGV, usado para reajustar contratos de alquiler, subió 0,43% en diciembre y acumuló 6,73% en el año; en 2025 hubo deflación de 1,05%. Según el economista André Braz, del FGV Ibre, la caída de las materias primas brutas (cerdos, leche y naranja) alivió el índice, pero los bienes intermedios y finales se aceleraron. Importa porque el resultado define el reajuste de muchos alquileres en 2027."
+      "pt": "Em entrevista sobre as contas de novembro, o Tesouro afirmou que, sem as medidas de contenção do preço dos combustíveis, o ano teria superávit primário. De janeiro a novembro o Governo Central acumula déficit de R$ 47 bilhões; em 12 meses, R$ 23,8 bilhões (0,18% do PIB). As subvenções chegaram a R$ 52,1 bilhões até 27 de dezembro (89% da dotação), 93% delas para o diesel. Importa porque o governo admite que será preciso, em algum momento, retirar os subsídios.",
+      "it": "In conferenza stampa sui conti di novembre, il Tesoro ha detto che senza le misure per contenere il prezzo dei carburanti l’anno avrebbe chiuso con un avanzo primario. Da gennaio a novembre il Governo centrale accumula un deficit di 47 miliardi di reais; su 12 mesi, 23,8 miliardi (0,18% del PIL). Le sovvenzioni hanno raggiunto 52,1 miliardi al 27 dicembre (89% dello stanziamento), il 93% per il diesel. Conta perché il governo ammette che prima o poi i sussidi vanno ritirati.",
+      "en": "In a press briefing on November’s public accounts, the Treasury said that without the fuel-price containment measures the year would have shown a primary surplus. From January to November the central government has a R$ 47 billion deficit; over 12 months, R$ 23.8 billion (0.18% of GDP). Subsidy payments reached R$ 52.1 billion by December 27 (89% of the budget line), 93% of it for diesel. It matters because the government admits the subsidies will have to be withdrawn at some point.",
+      "fr": "Lors d’un point presse sur les comptes de novembre, le Trésor a indiqué que, sans les mesures de contention du prix des carburants, l’année afficherait un excédent primaire. De janvier à novembre, l’État central cumule un déficit de 47 milliards de reais ; sur 12 mois, 23,8 milliards (0,18 % du PIB). Les subventions ont atteint 52,1 milliards au 27 décembre (89 % de la dotation), dont 93 % pour le diesel. Enjeu : le gouvernement admet qu’il faudra, à un moment, retirer ces aides.",
+      "de": "Bei einer Pressekonferenz zu den November-Zahlen erklärte das Finanzministerium, ohne die Maßnahmen zur Dämpfung der Spritpreise hätte das Jahr einen Primärüberschuss gebracht. Von Januar bis November summiert sich das Defizit des Zentralstaats auf 47 Mrd. Real; auf 12 Monate gerechnet 23,8 Mrd. (0,18 % des BIP). Die Subventionen erreichten bis 27. Dezember 52,1 Mrd. (89 % des Budgetansatzes), 93 % davon für Diesel. Das zählt, weil die Regierung einräumt, dass die Hilfen irgendwann auslaufen müssen.",
+      "es": "En una rueda de prensa sobre las cuentas de noviembre, el Tesoro afirmó que, sin las medidas de contención del precio de los combustibles, el año tendría superávit primario. De enero a noviembre el Gobierno Central acumula un déficit de R$ 47.000 millones; en 12 meses, R$ 23.800 millones (0,18% del PIB). Las subvenciones llegaron a R$ 52.100 millones hasta el 27 de diciembre (89% de la dotación), 93% para el diésel. Importa porque el gobierno admite que en algún momento habrá que retirar los subsidios."
      }
     },
     {
-     "url": "https://www.infomoney.com.br/mercados/dolar-hoje-abre-estavel-ainda-refletindo-tensoes-entre-estados-unidos-e-cuba/",
-     "img": "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=600&q=70",
-     "src": "InfoMoney",
-     "t": {
-      "pt": "Dólar recua a R$ 5,67 em sessão de pouca liquidez, com Cuba no radar",
-      "it": "Il dollaro scende a 5,67 reais in una seduta con pochi scambi, con Cuba sotto i riflettori",
-      "en": "Dollar eases to R$ 5.67 in a thin session, with Cuba on the radar",
-      "fr": "Le dollar recule à 5,67 reais dans une séance peu animée, Cuba en toile de fond",
-      "de": "Dollar gibt auf 5,67 Real nach – dünner Handel, Kuba im Blick",
-      "es": "El dólar retrocede a 5,67 reales en una sesión de poca liquidez, con Cuba en el radar"
-     },
-     "s": {
-      "pt": "Segundo a InfoMoney, por volta das 13h o dólar à vista caía 0,18%, a R$ 5,6704, enquanto o contrato futuro de janeiro subia 0,02%, a R$ 5,6795. O mercado segue sob influência da instabilidade geopolítica após o ataque dos EUA a Cuba e, no Brasil, olhou para os dados de emprego do IBGE. Importa porque a liquidez deve ficar reduzida até o feriado de Ano Novo, o que amplia oscilações pontuais.",
-      "it": "Secondo InfoMoney, verso le 13 il dollaro spot calava dello 0,18% a 5,6704 reais, mentre il future di gennaio saliva dello 0,02% a 5,6795. Il mercato resta influenzato dall’instabilità geopolitica dopo l’attacco USA a Cuba e in Brasile ha guardato ai dati sull’occupazione dell’IBGE. Conta perché la liquidità dovrebbe restare ridotta fino alla festa di Capodanno, il che amplifica le oscillazioni.",
-      "en": "According to InfoMoney, around 1 p.m. the spot dollar was down 0.18% at R$ 5.6704, while the January future rose 0.02% to R$ 5.6795. The market remains driven by geopolitical instability after the US strike on Cuba and, in Brazil, by IBGE jobs data. It matters because liquidity is expected to stay thin until the New Year holiday, which magnifies one-off swings.",
-      "fr": "Selon InfoMoney, vers 13 h le dollar au comptant perdait 0,18 % à 5,6704 reais, tandis que le contrat de janvier gagnait 0,02 % à 5,6795. Le marché reste sous l’influence de l’instabilité géopolitique après la frappe américaine sur Cuba et, au Brésil, des chiffres de l’emploi de l’IBGE. Enjeu : la liquidité devrait rester faible jusqu’au congé du Nouvel An, ce qui amplifie les à-coups.",
-      "de": "Laut InfoMoney lag der Spot-Dollar gegen 13 Uhr mit 0,18 % im Minus bei 5,6704 Real, während der Januar-Future um 0,02 % auf 5,6795 stieg. Der Markt steht weiter unter dem Eindruck der geopolitischen Unsicherheit nach dem US-Angriff auf Kuba und blickte in Brasilien auf die IBGE-Arbeitsmarktdaten. Das zählt, weil die Liquidität bis zum Neujahrsfeiertag dünn bleiben dürfte, was einzelne Ausschläge verstärkt.",
-      "es": "Según InfoMoney, hacia las 13 h el dólar spot caía 0,18%, a 5,6704 reales, mientras el contrato de enero subía 0,02%, a 5,6795. El mercado sigue bajo la influencia de la inestabilidad geopolítica tras el ataque de EE. UU. a Cuba y, en Brasil, miró los datos de empleo del IBGE. Importa porque la liquidez seguirá reducida hasta el feriado de Año Nuevo, lo que amplifica los movimientos puntuales."
-     }
-    },
-    {
-     "url": "https://www.infomoney.com.br/mercados/banco-do-brasil-bbas3-desempenho-ceo/",
+     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-do-brasil-confirma-indicacao-de-rossano-maranhao-presidencia",
      "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-     "src": "InfoMoney",
+     "src": "Agência Brasil",
      "t": {
-      "pt": "Ações do Banco do Brasil sobem após notícia sobre novo CEO",
-      "it": "Le azioni di Banco do Brasil salgono dopo la notizia sul nuovo CEO",
-      "en": "Banco do Brasil shares rise on news of a new CEO",
-      "fr": "L’action Banco do Brasil grimpe après l’annonce d’un nouveau PDG",
-      "de": "Banco-do-Brasil-Aktie steigt nach Meldung über neuen CEO",
-      "es": "Las acciones del Banco do Brasil suben tras la noticia sobre el nuevo CEO"
+      "pt": "Banco do Brasil confirma indicação de Rossano Maranhão para a presidência",
+      "it": "Banco do Brasil conferma la nomina di Rossano Maranhão alla presidenza",
+      "en": "Banco do Brasil confirms Rossano Maranhão as its next president",
+      "fr": "Banco do Brasil confirme la nomination de Rossano Maranhão à la présidence",
+      "de": "Banco do Brasil bestätigt Rossano Maranhão als künftigen Präsidenten",
+      "es": "Banco do Brasil confirma la designación de Rossano Maranhão para la presidencia"
      },
      "s": {
-      "pt": "Os papéis BBAS3 avançavam cerca de 1,5%, a R$ 14,77, após a Folha de S.Paulo noticiar que o presidente Lula teria confirmado Rossano Maranhão para comandar o banco estatal no lugar de Tarciana Medeiros. A InfoMoney lembra que o lucro caiu de R$ 8,78 bilhões no 2º tri de 2023 para R$ 1,3 bilhão no 3º tri de 2026, pressionado pela carteira de crédito do agronegócio. Importa porque o mercado lê a troca como sinal de possível virada na gestão do banco estatal.",
-      "it": "I titoli BBAS3 salivano di circa l’1,5% a 14,77 reais dopo che la Folha de S.Paulo ha riferito che il presidente Lula avrebbe confermato Rossano Maranhão alla guida della banca statale al posto di Tarciana Medeiros. InfoMoney ricorda che l’utile è sceso da 8,78 miliardi di reais nel 2º trimestre 2023 a 1,3 miliardi nel 3º trimestre 2026, schiacciato dal portafoglio di credito agricolo. Conta perché il mercato legge il cambio come segnale di una possibile svolta nella gestione della banca statale.",
-      "en": "BBAS3 shares were up about 1.5% at R$ 14.77 after Folha de S.Paulo reported that President Lula had reportedly confirmed Rossano Maranhão to lead the state-owned bank in place of Tarciana Medeiros. InfoMoney notes that profit fell from R$ 8.78 billion in Q2 2023 to R$ 1.3 billion in Q3 2026, weighed down by agribusiness loans. It matters because the market reads the change as a sign of a possible management turnaround at the state-owned bank.",
-      "fr": "Le titre BBAS3 gagnait environ 1,5 % à 14,77 reais après que la Folha de S.Paulo a rapporté que le président Lula aurait confirmé Rossano Maranhão à la tête de la banque publique à la place de Tarciana Medeiros. InfoMoney rappelle que le bénéfice est passé de 8,78 milliards de reais au 2e trimestre 2023 à 1,3 milliard au 3e trimestre 2026, plombé par le crédit agricole. Enjeu : le marché y voit le signe d’un possible tournant de gestion à la banque publique.",
-      "de": "Die BBAS3-Aktie legte um rund 1,5 % auf 14,77 Real zu, nachdem die Folha de S.Paulo berichtet hatte, Präsident Lula habe Rossano Maranhão als Chef der Staatsbank anstelle von Tarciana Medeiros bestätigt. InfoMoney erinnert daran, dass der Gewinn von 8,78 Mrd. Real im 2. Quartal 2023 auf 1,3 Mrd. im 3. Quartal 2026 sank, belastet durch Agrarkredite. Das zählt, weil der Markt den Wechsel als Zeichen für eine mögliche Wende bei der Staatsbank liest.",
-      "es": "Los papeles BBAS3 avanzaban cerca de 1,5%, a 14,77 reales, tras la información de la Folha de S.Paulo de que el presidente Lula habría confirmado a Rossano Maranhão al frente del banco estatal en lugar de Tarciana Medeiros. InfoMoney recuerda que el beneficio cayó de 8.780 millones de reales en el 2.º trimestre de 2023 a 1.300 millones en el 3.º de 2026, presionado por la cartera de crédito del agronegocio. Importa porque el mercado lee el cambio como señal de un posible giro en la gestión del banco estatal."
+      "pt": "Em fato relevante ao mercado, o banco informou que o economista Rossano Maranhão, que já presidiu a instituição no primeiro mandato de Lula, vai suceder Tarciana Medeiros no novo mandato do presidente, a partir de janeiro de 2027. A indicação veio por ofício do Ministério da Fazenda e ainda será formalizada nos órgãos de governança; até lá, Tarciana segue no cargo. Importa porque o BB é o maior banco público do país e a troca de comando é acompanhada de perto pelos investidores.",
+      "it": "In un avviso al mercato, la banca ha comunicato che l’economista Rossano Maranhão, già presidente dell’istituto durante il primo mandato di Lula, succederà a Tarciana Medeiros nel nuovo mandato del presidente, da gennaio 2027. La nomina è arrivata con una lettera del ministero delle Finanze e dovrà ancora essere formalizzata negli organi di governance; fino ad allora Tarciana resta in carica. Conta perché il BB è la maggiore banca pubblica del Paese e il cambio al vertice è seguito da vicino dagli investitori.",
+      "en": "In a material-fact notice to the market, the bank said economist Rossano Maranhão, who already ran it during Lula’s first term, will succeed Tarciana Medeiros in the president’s new term, starting in January 2027. The nomination came by letter from the Finance Ministry and still has to be formalized by the bank’s governance bodies; until then Tarciana stays in office. It matters because BB is Brazil’s largest state-owned bank and investors are watching the leadership change closely.",
+      "fr": "Dans un avis au marché, la banque a indiqué que l’économiste Rossano Maranhão, qui l’avait déjà présidée lors du premier mandat de Lula, succédera à Tarciana Medeiros pendant le nouveau mandat du président, à partir de janvier 2027. La nomination est venue par un courrier du ministère des Finances et doit encore être formalisée par les organes de gouvernance ; d’ici là, Tarciana reste en poste. Enjeu : BB est la première banque publique du pays et les investisseurs suivent ce changement de direction de près.",
+      "de": "In einer Pflichtmitteilung an den Markt teilte die Bank mit, dass der Ökonom Rossano Maranhão, der sie bereits in Lulas erster Amtszeit leitete, in der neuen Amtszeit des Präsidenten ab Januar 2027 auf Tarciana Medeiros folgt. Die Nominierung kam per Schreiben des Finanzministeriums und muss noch von den Leitungsgremien formalisiert werden; bis dahin bleibt Tarciana im Amt. Das zählt, weil BB die größte staatliche Bank des Landes ist und Anleger den Führungswechsel genau verfolgen.",
+      "es": "En un hecho relevante al mercado, el banco informó que el economista Rossano Maranhão, que ya presidió la institución en el primer mandato de Lula, sucederá a Tarciana Medeiros en el nuevo mandato del presidente, a partir de enero de 2027. La designación llegó por oficio del Ministerio de Hacienda y aún será formalizada por los órganos de gobernanza; hasta entonces, Tarciana sigue en el cargo. Importa porque el BB es el mayor banco público del país y los inversores siguen de cerca el cambio de mando."
+     }
+    },
+    {
+     "url": "https://agorarn.com.br/economia/gasolina-pode-subir-1-janeiro-2027/",
+     "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
+     "src": "Agora RN",
+     "t": {
+      "pt": "Gasolina pode subir cerca de R$ 0,07 por litro em 1º de janeiro com a volta de parte dos impostos federais",
+      "it": "La benzina potrebbe salire di circa 0,07 reais al litro dal 1° gennaio con il ritorno di parte delle tasse federali",
+      "en": "Gasoline may rise about R$ 0.07 a liter on January 1 as part of the federal taxes returns",
+      "fr": "L’essence pourrait grimper d’environ 0,07 real le litre au 1er janvier avec le retour d’une partie des taxes fédérales",
+      "de": "Benzin könnte am 1. Januar um rund 0,07 Real je Liter teurer werden, weil ein Teil der Bundessteuern zurückkehrt",
+      "es": "La gasolina podría subir unos R$ 0,07 por litro el 1 de enero con el regreso de parte de los impuestos federales"
+     },
+     "s": {
+      "pt": "O decreto em vigor, de 9 de dezembro, zera PIS/Pasep, Cofins e Cide só até 31 de dezembro. O plano, relatado por integrantes da área econômica e ainda não oficial (depende de novo decreto), reduziria o desconto de R$ 0,89 para R$ 0,79 por litro até 31 de janeiro, com revisão mensal depois. Em Natal, o litro custa R$ 6 em média (ANP, semana de 13 a 19/12) e iria a cerca de R$ 6,07. Sem nenhum ato, a cobrança volta inteira e o impacto seria de cerca de R$ 0,61 por litro. Importa porque pesa no bolso na virada do ano.",
+      "it": "Il decreto in vigore, del 9 dicembre, azzera PIS/Pasep, Cofins e Cide solo fino al 31 dicembre. Il piano, riferito da membri dell’area economica e non ancora ufficiale (serve un nuovo decreto), ridurrebbe lo sconto da 0,89 a 0,79 reais al litro fino al 31 gennaio, con revisione mensile poi. A Natal il litro costa in media 6 reais (ANP, settimana 13-19/12) e salirebbe a circa 6,07. Senza alcun atto, l’imposta tornerebbe intera e l’impatto sarebbe di circa 0,61 reais al litro. Conta perché pesa sul portafoglio a cavallo d’anno.",
+      "en": "The decree in force, from December 9, waives PIS/Pasep, Cofins and Cide only until December 31. The plan, described by members of the economic team and not yet official (it needs a new decree), would cut the discount from R$ 0.89 to R$ 0.79 per liter until January 31, with monthly reviews afterward. In Natal a liter averages R$ 6 (ANP, week of Dec 13–19) and would go to about R$ 6.07. With no new act, the full tax returns and the impact would be about R$ 0.61 a liter. It matters because it hits wallets at the turn of the year.",
+      "fr": "Le décret en vigueur, du 9 décembre, supprime PIS/Pasep, Cofins et Cide seulement jusqu’au 31 décembre. Le plan, rapporté par des membres de l’équipe économique et pas encore officiel (il faut un nouveau décret), ramènerait la remise de 0,89 à 0,79 real le litre jusqu’au 31 janvier, avec révision mensuelle ensuite. À Natal, le litre coûte 6 reais en moyenne (ANP, semaine du 13 au 19/12) et passerait à environ 6,07. Sans nouvel acte, la taxe revient en entier et l’impact serait d’environ 0,61 real le litre. Enjeu : un coup sur le budget au passage de l’année.",
+      "de": "Das geltende Dekret vom 9. Dezember erlässt PIS/Pasep, Cofins und Cide nur bis zum 31. Dezember. Der Plan, den Mitglieder des Wirtschaftsteams schildern und der noch nicht offiziell ist (es braucht ein neues Dekret), würde den Nachlass bis 31. Januar von 0,89 auf 0,79 Real je Liter senken, danach monatlich überprüft. In Natal kostet der Liter im Schnitt 6 Real (ANP, Woche 13.–19.12.) und stiege auf rund 6,07. Ohne neuen Rechtsakt kehrt die volle Steuer zurück, die Wirkung läge bei etwa 0,61 Real je Liter. Das zählt, weil es zum Jahreswechsel das Portemonnaie trifft.",
+      "es": "El decreto vigente, del 9 de diciembre, elimina PIS/Pasep, Cofins y Cide solo hasta el 31 de diciembre. El plan, relatado por integrantes del área económica y todavía no oficial (depende de un nuevo decreto), reduciría el descuento de R$ 0,89 a R$ 0,79 por litro hasta el 31 de enero, con revisión mensual después. En Natal el litro cuesta R$ 6 en promedio (ANP, semana del 13 al 19/12) y pasaría a unos R$ 6,07. Sin ningún acto, el cobro vuelve entero y el impacto sería de unos R$ 0,61 por litro. Importa porque pesa en el bolsillo en el cambio de año."
      }
     }
    ]
@@ -125,62 +125,62 @@ window.ANT_DATA = {
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Réveillon do Gostoso chega à 8ª edição: Jorge & Mateus hoje, Thiaguinho amanhã",
-      "it": "Réveillon do Gostoso all’8ª edizione: Jorge & Mateus oggi, Thiaguinho domani",
-      "en": "Réveillon do Gostoso hits its 8th edition: Jorge & Mateus today, Thiaguinho tomorrow",
-      "fr": "Le Réveillon do Gostoso fête sa 8e édition : Jorge & Mateus aujourd’hui, Thiaguinho demain",
-      "de": "Réveillon do Gostoso in 8. Auflage: Jorge & Mateus heute, Thiaguinho morgen",
-      "es": "El Réveillon do Gostoso llega a su 8.ª edición: Jorge & Mateus hoy, Thiaguinho mañana"
+      "pt": "Réveillon do Gostoso: Thiaguinho hoje no “Raro de Verão”; a virada tem Arca de Noé e Greg & Gont",
+      "it": "Réveillon di Gostoso: Thiaguinho oggi al “Raro de Verão”; a Capodanno Arca de Noé e Greg & Gont",
+      "en": "Gostoso New Year: Thiaguinho plays today at “Raro de Verão”; the countdown night has Arca de Noé and Greg & Gont",
+      "fr": "Réveillon de Gostoso : Thiaguinho aujourd’hui au « Raro de Verão » ; la nuit de la Saint-Sylvestre avec Arca de Noé et Greg & Gont",
+      "de": "Silvester in Gostoso: Thiaguinho heute beim „Raro de Verão“; zum Jahreswechsel Arca de Noé und Greg & Gont",
+      "es": "Réveillon de Gostoso: Thiaguinho hoy en el “Raro de Verão”; la noche de fin de año con Arca de Noé y Greg & Gont"
      },
      "s": {
-      "pt": "Em São Miguel do Gostoso, a cerca de 100 km de Natal, o Agora RN descreve cinco noites de festa com open bar (26/12 a 1º/1) e seis eventos diurnos no Pénareia Beach Club (26/12 a 2/1). Em 29/12 tocam Dennis DJ de dia e a dupla Jorge & Mateus na festa Balbúrdia; em 30/12, Thiaguinho no “Raro de Verão”; na virada, Arca de Noé, Greg & Gont e uma atração surpresa. Importa porque o evento já faz parte do calendário turístico nacional e atrai visitantes, influenciadores e celebridades ao litoral potiguar.",
-      "it": "A São Miguel do Gostoso, a circa 100 km da capitale Natal, Agora RN descrive cinque notti di festa con open bar (dal 26/12 al 1º/1) e sei eventi diurni al Pénareia Beach Club (dal 26/12 al 2/1). Il 29/12 suonano Dennis DJ di giorno e il duo Jorge & Mateus alla festa Balbúrdia; il 30/12 Thiaguinho al “Raro de Verão”; a Capodanno Arca de Noé, Greg & Gont e un ospite a sorpresa. Conta perché l’evento è ormai nel calendario turistico nazionale e attira visitatori, influencer e celebrità sul litorale del Rio Grande do Norte.",
-      "en": "In São Miguel do Gostoso, about 100 km from Natal, Agora RN describes five open-bar party nights (Dec 26 to Jan 1) and six daytime events at Pénareia Beach Club (Dec 26 to Jan 2). On Dec 29 Dennis DJ plays by day and the duo Jorge & Mateus headline the Balbúrdia party; on Dec 30 Thiaguinho performs at “Raro de Verão”; on New Year’s Eve come Arca de Noé, Greg & Gont and a surprise act. It matters because the event is now on Brazil’s tourism calendar and draws visitors, influencers and celebrities to the Potiguar coast.",
-      "fr": "À São Miguel do Gostoso, à environ 100 km de Natal, Agora RN décrit cinq nuits de fête avec open bar (du 26/12 au 1er/1) et six événements de jour au Pénareia Beach Club (du 26/12 au 2/1). Le 29/12 jouent Dennis DJ le jour et le duo Jorge & Mateus à la soirée Balbúrdia ; le 30/12 Thiaguinho au « Raro de Verão » ; au réveillon, Arca de Noé, Greg & Gont et une surprise. Enjeu : l’événement est désormais au calendrier touristique national et attire visiteurs, influenceurs et célébrités sur le littoral potiguar.",
-      "de": "In São Miguel do Gostoso, rund 100 km von Natal entfernt, beschreibt Agora RN fünf Partynächte mit Open Bar (26.12. bis 1.1.) und sechs Tagesveranstaltungen im Pénareia Beach Club (26.12. bis 2.1.). Am 29.12. spielen tagsüber Dennis DJ und abends das Duo Jorge & Mateus auf der Balbúrdia-Party; am 30.12. tritt Thiaguinho bei „Raro de Verão“ auf; zu Silvester folgen Arca de Noé, Greg & Gont und ein Überraschungsact. Das zählt, weil das Event inzwischen im nationalen Tourismuskalender steht und Besucher, Influencer und Prominente an die Küste von Rio Grande do Norte lockt.",
-      "es": "En São Miguel do Gostoso, a unos 100 km de Natal, Agora RN describe cinco noches de fiesta con open bar (26/12 al 1/1) y seis eventos diurnos en el Pénareia Beach Club (26/12 al 2/1). El 29/12 tocan Dennis DJ de día y el dúo Jorge & Mateus en la fiesta Balbúrdia; el 30/12, Thiaguinho en “Raro de Verão”; en la Nochevieja, Arca de Noé, Greg & Gont y una atracción sorpresa. Importa porque el evento ya figura en el calendario turístico nacional y atrae visitantes, influencers y celebridades al litoral potiguar."
+      "pt": "São Miguel do Gostoso, a cerca de 100 km de Natal, vive a 8ª edição do Réveillon do Gostoso, com festas de 26/12 a 1º/1 e programação diurna até 2/1. Hoje (30/12) Thiaguinho se apresenta na festa “Raro de Verão”; na virada sobem ao palco Arca de Noé, Greg & Gont e uma atração surpresa. Importa porque o evento já faz parte do calendário turístico nacional e atrai visitantes e influenciadores ao litoral potiguar.",
+      "it": "São Miguel do Gostoso, a circa 100 km da Natal, vive l’8ª edizione del Réveillon do Gostoso, con feste dal 26/12 all’1/1 e programma diurno fino al 2/1. Oggi (30/12) si esibisce Thiaguinho alla festa “Raro de Verão”; a Capodanno salgono sul palco Arca de Noé, Greg & Gont e un’attrazione a sorpresa. Conta perché l’evento fa ormai parte del calendario turistico nazionale e attira visitatori e influencer sul litorale potiguar.",
+      "en": "São Miguel do Gostoso, about 100 km from Natal, is hosting the 8th Réveillon do Gostoso, with parties from Dec 26 to Jan 1 and daytime events until Jan 2. Today (Dec 30) Thiaguinho performs at the “Raro de Verão” party; on New Year’s Eve Arca de Noé, Greg & Gont and a surprise act take the stage. It matters because the event is now part of Brazil’s tourism calendar and draws visitors and influencers to the Potiguar coast.",
+      "fr": "São Miguel do Gostoso, à environ 100 km de Natal, accueille la 8e édition du Réveillon do Gostoso, avec des soirées du 26/12 au 1er/1 et une programmation de jour jusqu’au 2/1. Aujourd’hui (30/12), Thiaguinho se produit à la fête « Raro de Verão » ; au passage de l’an, Arca de Noé, Greg & Gont et une surprise montent sur scène. Enjeu : l’événement fait désormais partie du calendrier touristique national et attire visiteurs et influenceurs sur la côte potiguar.",
+      "de": "São Miguel do Gostoso, rund 100 km von Natal entfernt, feiert die 8. Ausgabe des Réveillon do Gostoso, mit Partys vom 26.12. bis 1.1. und Tagesprogramm bis 2.1. Heute (30.12.) tritt Thiaguinho bei der Party „Raro de Verão“ auf; zum Jahreswechsel stehen Arca de Noé, Greg & Gont und ein Überraschungsact auf der Bühne. Das zählt, weil das Event inzwischen zum nationalen Tourismuskalender gehört und Besucher und Influencer an die Küste von Rio Grande do Norte lockt.",
+      "es": "São Miguel do Gostoso, a unos 100 km de Natal, vive la 8.ª edición del Réveillon do Gostoso, con fiestas del 26/12 al 1/1 y programación diurna hasta el 2/1. Hoy (30/12) se presenta Thiaguinho en la fiesta “Raro de Verão”; en la noche de fin de año suben al escenario Arca de Noé, Greg & Gont y una atracción sorpresa. Importa porque el evento ya forma parte del calendario turístico nacional y atrae visitantes e influencers al litoral potiguar."
      }
     },
     {
-     "url": "https://ibandrn.com.br/reveillon-2027-veja-a-programacao-de-festas-e-shows-em-praias-e-municipios-do-rn/",
+     "url": "https://portaln10.com.br/cultura/reveillon-lets-pipa-2027-programacao-shows-ingressos-361585/",
      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
-     "src": "IBandRN",
+     "src": "Portal N10",
      "t": {
-      "pt": "Réveillon 2027 no RN: Gostoso tem show grátis na Praia da Xêpa e festas até 3 de janeiro",
-      "it": "Capodanno 2027 in RN: a Gostoso concerto gratuito sulla Praia da Xêpa e feste fino al 3 gennaio",
-      "en": "New Year 2027 in RN: Gostoso has a free show at Praia da Xêpa and parties through January 3",
-      "fr": "Nouvel An 2027 dans le RN : Gostoso offre un concert gratuit à Praia da Xêpa et des fêtes jusqu’au 3 janvier",
-      "de": "Silvester 2027 in RN: Gostoso bietet ein Gratiskonzert an der Praia da Xêpa und Partys bis 3. Januar",
-      "es": "Fin de año 2027 en el RN: Gostoso tiene show gratis en la Praia da Xêpa y fiestas hasta el 3 de enero"
+      "pt": "Let’s Pipa 10 anos: hoje Nattan e Zé Vaqueiro; Felipe Amorim fecha na virada",
+      "it": "Let’s Pipa compie 10 anni: oggi Nattan e Zé Vaqueiro; Felipe Amorim chiude a Capodanno",
+      "en": "Let’s Pipa turns 10: Nattan and Zé Vaqueiro today; Felipe Amorim closes on New Year’s Eve",
+      "fr": "Let’s Pipa a 10 ans : Nattan et Zé Vaqueiro aujourd’hui ; Felipe Amorim clôt la Saint-Sylvestre",
+      "de": "Let’s Pipa wird 10: heute Nattan und Zé Vaqueiro; Felipe Amorim beschließt die Silvesternacht",
+      "es": "Let’s Pipa cumple 10 años: hoy Nattan y Zé Vaqueiro; Felipe Amorim cierra en fin de año"
      },
      "s": {
-      "pt": "A IBandRN reúne a programação de Natal, Parnamirim, Touros, Tibau do Sul, Galinhos e outros destinos, do forró ao pagode, do axé à música eletrônica. Em São Miguel do Gostoso, a Praia da Xêpa recebe a festa gratuita com Walkyria Santos, Kelvy Pablo e Ryanzinho; entre as festas privadas estão o Réveillon da Praia (31/12, no Bar da Praia) e o Aqui Se Faz Gostoso (31/12 a 3/1, na Dune Beach & Ville). Importa porque há opções grátis e pagas para quem quer virar o ano no litoral potiguar.",
-      "it": "IBandRN riunisce il programma di Natal, Parnamirim, Touros, Tibau do Sul, Galinhos e altre mete, dal forró al pagode, dall’axé alla musica elettronica. A São Miguel do Gostoso la Praia da Xêpa ospita la festa gratuita con Walkyria Santos, Kelvy Pablo e Ryanzinho; tra le feste private il Réveillon da Praia (31/12, al Bar da Praia) e Aqui Se Faz Gostoso (dal 31/12 al 3/1, al Dune Beach & Ville). Conta perché ci sono opzioni gratuite e a pagamento per chi vuole salutare l’anno sul litorale potiguar.",
-      "en": "IBandRN rounds up the lineup for Natal, Parnamirim, Touros, Tibau do Sul, Galinhos and other destinations, from forró to pagode and axé to electronic music. In São Miguel do Gostoso, Praia da Xêpa hosts the free party with Walkyria Santos, Kelvy Pablo and Ryanzinho; private parties include Réveillon da Praia (Dec 31, at Bar da Praia) and Aqui Se Faz Gostoso (Dec 31 to Jan 3, at Dune Beach & Ville). It matters because there are free and paid options for ringing in the year on the Potiguar coast.",
-      "fr": "IBandRN réunit la programmation de Natal, Parnamirim, Touros, Tibau do Sul, Galinhos et d’autres destinations, du forró au pagode, de l’axé à l’électro. À São Miguel do Gostoso, la Praia da Xêpa accueille la fête gratuite avec Walkyria Santos, Kelvy Pablo et Ryanzinho ; parmi les fêtes privées, le Réveillon da Praia (31/12, au Bar da Praia) et Aqui Se Faz Gostoso (du 31/12 au 3/1, au Dune Beach & Ville). Enjeu : des options gratuites et payantes pour passer le cap sur le littoral potiguar.",
-      "de": "IBandRN fasst das Programm von Natal, Parnamirim, Touros, Tibau do Sul, Galinhos und weiteren Orten zusammen, von Forró über Pagode und Axé bis elektronischer Musik. In São Miguel do Gostoso richtet die Praia da Xêpa die kostenlose Party mit Walkyria Santos, Kelvy Pablo und Ryanzinho aus; zu den privaten Feiern zählen Réveillon da Praia (31.12., im Bar da Praia) und Aqui Se Faz Gostoso (31.12. bis 3.1., im Dune Beach & Ville). Das zählt, weil es kostenlose und kostenpflichtige Optionen für den Jahreswechsel an der Küste gibt.",
-      "es": "IBandRN reúne la programación de Natal, Parnamirim, Touros, Tibau do Sul, Galinhos y otros destinos, del forró al pagode y del axé a la música electrónica. En São Miguel do Gostoso, la Praia da Xêpa recibe la fiesta gratuita con Walkyria Santos, Kelvy Pablo y Ryanzinho; entre las fiestas privadas están el Réveillon da Praia (31/12, en el Bar da Praia) y Aqui Se Faz Gostoso (del 31/12 al 3/1, en el Dune Beach & Ville). Importa porque hay opciones gratis y de pago para despedir el año en el litoral potiguar."
+      "pt": "A 10ª edição do Réveillon Let’s Pipa acontece de 27 a 31 de dezembro em Tibau do Sul, com o conceito “Back to Essentials”. Nesta quarta (30) sobem ao palco Nattan e Zé Vaqueiro; Felipe Amorim é um dos destaques da virada. O festival é privado, para maiores de 18 anos, com passaporte de cinco noites, e o Solana Beach Club mantém programação à beira da Lagoa de Guaraíras até 2 de janeiro. Importa porque é um dos maiores polos de música do verão potiguar.",
+      "it": "La 10ª edizione del Réveillon Let’s Pipa si tiene dal 27 al 31 dicembre a Tibau do Sul, con il concept “Back to Essentials”. Questo mercoledì (30) salgono sul palco Nattan e Zé Vaqueiro; Felipe Amorim è tra i protagonisti di Capodanno. Il festival è privato, per maggiori di 18 anni, con passaporto di cinque notti, e il Solana Beach Club propone un programma sulla Lagoa de Guaraíras fino al 2 gennaio. Conta perché è uno dei maggiori poli musicali dell’estate potiguar.",
+      "en": "The 10th Réveillon Let’s Pipa runs from December 27 to 31 in Tibau do Sul, under the “Back to Essentials” concept. This Wednesday (30) Nattan and Zé Vaqueiro take the stage; Felipe Amorim is among the New Year’s Eve headliners. The festival is private, 18+, with a five-night pass, and the Solana Beach Club keeps a lakeside program on the Guaraíras Lagoon until January 2. It matters because it is one of the biggest music hubs of the Potiguar summer.",
+      "fr": "La 10e édition du Réveillon Let’s Pipa a lieu du 27 au 31 décembre à Tibau do Sul, sous le concept « Back to Essentials ». Ce mercredi (30), Nattan et Zé Vaqueiro montent sur scène ; Felipe Amorim est l’une des têtes d’affiche du réveillon. Le festival est privé, réservé aux plus de 18 ans, avec un pass de cinq nuits, et le Solana Beach Club propose une programmation au bord de la lagune de Guaraíras jusqu’au 2 janvier. Enjeu : l’un des grands pôles musicaux de l’été potiguar.",
+      "de": "Die 10. Ausgabe des Réveillon Let’s Pipa läuft vom 27. bis 31. Dezember in Tibau do Sul unter dem Motto „Back to Essentials“. An diesem Mittwoch (30.) stehen Nattan und Zé Vaqueiro auf der Bühne; Felipe Amorim gehört zu den Headlinern der Silvesternacht. Das Festival ist privat, ab 18 Jahren, mit Fünf-Nächte-Pass, und der Solana Beach Club bietet bis 2. Januar Programm an der Lagune von Guaraíras. Das zählt, weil es einer der größten Musik-Hotspots des potiguaren Sommers ist.",
+      "es": "La 10.ª edición del Réveillon Let’s Pipa se celebra del 27 al 31 de diciembre en Tibau do Sul, con el concepto “Back to Essentials”. Este miércoles (30) suben al escenario Nattan y Zé Vaqueiro; Felipe Amorim es uno de los destacados de la noche de fin de año. El festival es privado, para mayores de 18 años, con pase de cinco noches, y el Solana Beach Club mantiene programación a orillas de la Laguna de Guaraíras hasta el 2 de enero. Importa porque es uno de los mayores polos musicales del verano potiguar."
      }
     },
     {
-     "url": "https://agorarn.com.br/natal/ponte-newton-navarro-fecha-reveillon/",
+     "url": "https://portaln10.com.br/cidades/maxaranguape-reveillon-2027-horarios-restricoes-bebidas-pa",
      "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "Agora RN",
+     "src": "Portal N10",
      "t": {
-      "pt": "Natal: Ponte Newton Navarro fecha às 22h na virada; Pablo e Ricardo Chaves animam Ponta Negra",
-      "it": "Natal: il ponte Newton Navarro chiude alle 22 per Capodanno; Pablo e Ricardo Chaves a Ponta Negra",
-      "en": "Natal: Newton Navarro Bridge closes at 10 p.m. on New Year’s Eve; Pablo and Ricardo Chaves play Ponta Negra",
-      "fr": "Natal : le pont Newton Navarro ferme à 22 h le soir du réveillon ; Pablo et Ricardo Chaves à Ponta Negra",
-      "de": "Natal: Newton-Navarro-Brücke schließt an Silvester um 22 Uhr; Pablo und Ricardo Chaves in Ponta Negra",
-      "es": "Natal: el puente Newton Navarro cierra a las 22 h en Nochevieja; Pablo y Ricardo Chaves animan Ponta Negra"
+      "pt": "Maxaranguape limita festas de Réveillon até as 5h e proíbe venda de bebidas em vidro em áreas de aglomeração",
+      "it": "Maxaranguape limita le feste di Capodanno alle 5 e vieta la vendita di bevande in vetro nelle aree affollate",
+      "en": "Maxaranguape caps New Year parties at 5 a.m. and bans glass-bottled drinks in crowded areas",
+      "fr": "Maxaranguape limite les fêtes du réveillon à 5 h et interdit la vente de boissons en verre dans les zones de foule",
+      "de": "Maxaranguape begrenzt Silvesterpartys auf 5 Uhr und verbietet Getränke in Glas in überfüllten Bereichen",
+      "es": "Maxaranguape limita las fiestas de fin de año hasta las 5 h y prohíbe la venta de bebidas en vidrio en zonas de aglomeración"
      },
      "s": {
-      "pt": "Segundo o Agora RN, a ponte será fechada totalmente às 22h de 31/12 durante a queima de fogos e o tráfego volta ao normal às 2h de 1º de janeiro; o bloqueio parcial começa à 1h do dia 31, no sentido Redinha–Brasília Teimosa. A festa em Ponta Negra abre às 21h com DJ, seguida de GG Bismarck, Pablo e, no fim da noite, Ricardo Chaves, até o amanhecer; a Redinha é o segundo polo. Importa para quem vai ao Réveillon de Natal: planejar o deslocamento com antecedência.",
-      "it": "Secondo Agora RN, il ponte sarà chiuso del tutto alle 22 del 31/12 durante i fuochi d’artificio e il traffico tornerà normale alle 2 del 1º gennaio; il blocco parziale parte all’1 del giorno 31, in direzione Redinha–Brasília Teimosa. La festa a Ponta Negra apre alle 21 con un DJ, seguito da GG Bismarck, Pablo e, a fine serata, Ricardo Chaves fino all’alba; la Redinha è il secondo polo. Conta per chi va al Capodanno di Natal: meglio pianificare gli spostamenti in anticipo.",
-      "en": "According to Agora RN, the bridge will close completely at 10 p.m. on Dec 31 during the fireworks and traffic returns to normal at 2 a.m. on Jan 1; a partial closure starts at 1 a.m. on the 31st, in the Redinha–Brasília Teimosa direction. The Ponta Negra party opens at 9 p.m. with a DJ, followed by GG Bismarck, Pablo and, closing the night until dawn, Ricardo Chaves; Redinha is the second hub. It matters for anyone heading to Natal’s New Year party: plan the trip ahead.",
-      "fr": "Selon Agora RN, le pont sera totalement fermé à 22 h le 31/12 pendant le feu d’artifice et la circulation reprendra à 2 h le 1er janvier ; un blocage partiel commence à 1 h le 31, dans le sens Redinha–Brasília Teimosa. La fête de Ponta Negra ouvre à 21 h avec un DJ, puis GG Bismarck, Pablo et, pour clore la nuit jusqu’à l’aube, Ricardo Chaves ; Redinha est le second pôle. Enjeu : à anticiper pour qui se rend au réveillon de Natal.",
-      "de": "Laut Agora RN wird die Brücke am 31.12. um 22 Uhr während des Feuerwerks komplett gesperrt; ab 2 Uhr am 1. Januar rollt der Verkehr wieder normal. Eine Teilsperrung beginnt am 31. um 1 Uhr in Richtung Redinha–Brasília Teimosa. Die Party in Ponta Negra startet um 21 Uhr mit einem DJ, danach folgen GG Bismarck, Pablo und zum Abschluss bis zum Morgengrauen Ricardo Chaves; Redinha ist der zweite Schauplatz. Das zählt für alle, die zur Silvesterfeier nach Natal fahren: Anfahrt rechtzeitig planen.",
-      "es": "Según Agora RN, el puente se cerrará por completo a las 22 h del 31/12 durante los fuegos artificiales y el tráfico volverá a la normalidad a las 2 h del 1 de enero; el bloqueo parcial empieza a la 1 h del 31, en sentido Redinha–Brasília Teimosa. La fiesta de Ponta Negra abre a las 21 h con un DJ, seguido de GG Bismarck, Pablo y, para cerrar la noche hasta el amanecer, Ricardo Chaves; Redinha es el segundo polo. Importa para quien vaya a la Nochevieja de Natal: conviene planificar el traslado."
+      "pt": "Decreto municipal nº 086/2026 manda encerrar até as 5h de 1º de janeiro as festas iniciadas em 31/12, inclusive as particulares com som amplificado, paredões e barracas de ambulantes nas áreas dos eventos. A venda de bebidas em recipientes de vidro fica proibida nos espaços públicos com aglomeração; quem descumprir pode levar multa, apreensão e suspensão de alvará. A regra vale para todo o município, incluindo Maracajaú e a Barra de Maxaranguape. Importa para quem viaja ao litoral norte potiguar na virada do ano.",
+      "it": "Il decreto municipale n. 086/2026 impone di chiudere entro le 5 del 1° gennaio le feste iniziate il 31/12, comprese quelle private con musica amplificata, i “paredões” e le bancarelle ambulanti nelle aree degli eventi. È vietata la vendita di bevande in contenitori di vetro negli spazi pubblici affollati; chi non rispetta le regole rischia multe, sequestri e sospensione della licenza. La norma vale per tutto il comune, inclusi Maracajaú e Barra de Maxaranguape. Conta per chi viaggia sul litorale nord potiguar a Capodanno.",
+      "en": "Municipal Decree No. 086/2026 orders parties that start on December 31 to end by 5 a.m. on January 1, including private ones with amplified sound, sound-truck “paredões” and street-vendor stalls in the event areas. Selling drinks in glass containers is banned in crowded public spaces; violators face fines, seizures and suspension of permits. The rule covers the whole municipality, including Maracajaú and Barra de Maxaranguape. It matters for anyone traveling to the Potiguar north coast over New Year.",
+      "fr": "Le décret municipal n° 086/2026 impose de terminer avant 5 h le 1er janvier les fêtes commencées le 31/12, y compris les fêtes privées avec sonorisation, les « paredões » et les stands d’ambulants dans les zones d’événements. La vente de boissons en récipients en verre est interdite dans les espaces publics très fréquentés ; les contrevenants risquent amende, saisie et suspension d’autorisation. La règle couvre toute la commune, dont Maracajaú et Barra de Maxaranguape. Utile à ceux qui voyagent sur la côte nord potiguar pour le réveillon.",
+      "de": "Das Gemeindedekret Nr. 086/2026 ordnet an, dass am 31.12. beginnende Feiern bis 5 Uhr am 1. Januar enden, auch private mit verstärkter Musik, „Paredões“ (Soundwagen) und Straßenstände in den Veranstaltungsbereichen. Der Verkauf von Getränken in Glasbehältern ist in überfüllten öffentlichen Räumen verboten; Verstöße können Bußgelder, Beschlagnahme und den Entzug von Genehmigungen nach sich ziehen. Die Regel gilt für die ganze Gemeinde, auch Maracajaú und Barra de Maxaranguape. Wichtig für alle, die zum Jahreswechsel an die Nordküste von Rio Grande do Norte reisen.",
+      "es": "El decreto municipal n.º 086/2026 ordena terminar a las 5 h del 1 de enero las fiestas iniciadas el 31/12, incluidas las privadas con sonido amplificado, los “paredões” y los puestos ambulantes en las áreas de los eventos. Se prohíbe vender bebidas en envases de vidrio en espacios públicos con aglomeración; quien incumpla puede recibir multa, decomiso y suspensión de licencias. La norma rige en todo el municipio, incluidos Maracajaú y Barra de Maxaranguape. Importa para quien viaja al litoral norte potiguar en el cambio de año."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://portalleodias.com/famosos/nasce-mariah-terceira-filha-de-neymar-jr-com-bruna-biancardi",
-     "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
-     "src": "Portal LeoDias",
-     "t": {
-      "pt": "Nasce Mariah, terceira filha de Neymar Jr. e Bruna Biancardi",
-      "it": "È nata Mariah, la terza figlia di Neymar Jr. e Bruna Biancardi",
-      "en": "Mariah is born: third daughter for Neymar Jr. and Bruna Biancardi",
-      "fr": "Naissance de Mariah, troisième fille de Neymar Jr. et Bruna Biancardi",
-      "de": "Mariah ist da: dritte Tochter von Neymar Jr. und Bruna Biancardi",
-      "es": "Nace Mariah, tercera hija de Neymar Jr. y Bruna Biancardi"
-     },
-     "s": {
-      "pt": "Segundo o Portal LeoDias, o jogador e a influenciadora já eram pais de Mavie, de 3 anos, e Mel, de 1. A primogênita nasceu em 6 de outubro de 2023 e a segunda em 5 de julho de 2025; agora a família ganha a terceira menina.",
-      "it": "Secondo il Portal LeoDias, il calciatore e l’influencer erano già genitori di Mavie, 3 anni, e Mel, 1. La primogenita è nata il 6 ottobre 2023 e la seconda il 5 luglio 2025; ora la famiglia accoglie la terza bambina.",
-      "en": "According to Portal LeoDias, the footballer and the influencer were already parents to Mavie, 3, and Mel, 1. The firstborn arrived on October 6, 2023 and the second on July 5, 2025; now the family welcomes a third girl.",
-      "fr": "Selon Portal LeoDias, le footballeur et l’influenceuse étaient déjà parents de Mavie, 3 ans, et Mel, 1 an. L’aînée est née le 6 octobre 2023 et la deuxième le 5 juillet 2025 ; la famille accueille désormais une troisième fille.",
-      "de": "Laut Portal LeoDias waren der Fußballer und die Influencerin bereits Eltern von Mavie (3) und Mel (1). Die Erstgeborene kam am 6. Oktober 2023, die zweite am 5. Juli 2025 zur Welt; nun wächst die Familie um ein drittes Mädchen.",
-      "es": "Según Portal LeoDias, el futbolista y la influencer ya eran padres de Mavie, de 3 años, y Mel, de 1. La primogénita nació el 6 de octubre de 2023 y la segunda el 5 de julio de 2025; ahora la familia suma una tercera niña."
-     }
-    },
-    {
-     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/anitta-quebra-tradicao-de-reveillon-e-escolhe-tailandia-para-passar-a-virada-com-amigos.ghtml",
+     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/ana-castela-posa-com-jon-vlogs-e-aumenta-rumores-de-romance.ghtml",
      "img": "https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=600&q=70",
      "src": "Glamour",
      "t": {
-      "pt": "Anitta troca os palcos pela Tailândia e vira o ano sem trabalhar",
-      "it": "Anitta lascia i palchi per la Thailandia e passa Capodanno senza lavorare",
-      "en": "Anitta swaps the stage for Thailand and rings in the year without working",
-      "fr": "Anitta troque la scène contre la Thaïlande et passe le réveillon sans travailler",
-      "de": "Anitta tauscht die Bühne gegen Thailand und feiert Silvester ohne Arbeit",
-      "es": "Anitta cambia los escenarios por Tailandia y pasa el fin de año sin trabajar"
+      "pt": "Ana Castela posa com Jon Vlogs e aumenta rumores de romance",
+      "it": "Ana Castela posa con Jon Vlogs e alimenta le voci di una storia d’amore",
+      "en": "Ana Castela poses with Jon Vlogs and fuels romance rumors",
+      "fr": "Ana Castela pose avec Jon Vlogs et relance les rumeurs de romance",
+      "de": "Ana Castela posiert mit Jon Vlogs und heizt die Romanzen-Gerüchte an",
+      "es": "Ana Castela posa con Jon Vlogs y aviva los rumores de romance"
      },
      "s": {
-      "pt": "Nesta terça (29), a cantora mostrou um álbum de fotos da viagem e escreveu que não se lembra da última vez em que virou o ano sem trabalhar, depois de muitos anos com compromissos na data. Ao lado de Bruna Griphao e Bela Gil, visitou em Chiang Rai o Templo Branco (Wat Rong Khun) e o Templo Azul (Wat Rong Suea Ten). A Glamour destaca a escolha por tranquilidade e risadas em vez de show.",
-      "it": "Martedì 29 la cantante ha mostrato un album di foto del viaggio e ha scritto di non ricordare l’ultima volta in cui ha salutato l’anno senza lavorare, dopo molti anni con impegni in quella data. Con Bruna Griphao e Bela Gil ha visitato a Chiang Rai il Tempio Bianco (Wat Rong Khun) e il Tempio Blu (Wat Rong Suea Ten). Glamour sottolinea la scelta di tranquillità e risate al posto del concerto.",
-      "en": "On Tuesday (29) the singer shared a photo album from the trip and wrote that she cannot remember the last time she rang in the year without working, after many years of commitments on the date. With Bruna Griphao and Bela Gil, she visited the White Temple (Wat Rong Khun) and the Blue Temple (Wat Rong Suea Ten) in Chiang Rai. Glamour highlights her choice of calm and laughter over a gig.",
-      "fr": "Mardi (29), la chanteuse a partagé un album photo du voyage et écrit qu’elle ne se souvient pas de la dernière fois où elle a changé d’année sans travailler, après de longues années d’engagements à cette date. Avec Bruna Griphao et Bela Gil, elle a visité à Chiang Rai le Temple Blanc (Wat Rong Khun) et le Temple Bleu (Wat Rong Suea Ten). Glamour souligne son choix de la tranquillité et des fous rires plutôt que d’un concert.",
-      "de": "Am Dienstag (29.) zeigte die Sängerin ein Fotoalbum der Reise und schrieb, sie erinnere sich nicht, wann sie zuletzt ohne Arbeit ins neue Jahr gestartet sei – nach vielen Jahren mit Terminen an diesem Datum. Mit Bruna Griphao und Bela Gil besuchte sie in Chiang Rai den Weißen Tempel (Wat Rong Khun) und den Blauen Tempel (Wat Rong Suea Ten). Glamour hebt ihre Wahl von Ruhe und Lachen statt Auftritt hervor.",
-      "es": "Este martes (29), la cantante mostró un álbum de fotos del viaje y escribió que no recuerda la última vez que cambió de año sin trabajar, tras muchos años con compromisos en esa fecha. Junto a Bruna Griphao y Bela Gil, visitó en Chiang Rai el Templo Blanco (Wat Rong Khun) y el Templo Azul (Wat Rong Suea Ten). Glamour destaca su elección de tranquilidad y risas en lugar de un show."
+      "pt": "Na terça (29), a cantora publicou nos stories uma foto abraçada ao influenciador em Santa Catarina, uma das primeiras vezes em que mostra os dois juntos no próprio perfil. Os rumores circulam desde fevereiro; em outubro viajaram juntos aos EUA e, em dezembro, foram vistos aos beijos num casamento. O status não foi confirmado: no dia 20, Jon disse que não estava namorando e brincou: “Estou comportado”.",
+      "it": "Martedì 29 la cantante ha pubblicato nelle stories una foto abbracciata all’influencer a Santa Catarina, una delle prime volte in cui mostra i due insieme sul proprio profilo. Le voci girano da febbraio; a ottobre hanno viaggiato insieme negli USA e a dicembre sono stati visti baciarsi a un matrimonio. Lo status non è confermato: il 20 Jon ha detto di non essere fidanzato e ha scherzato: «Sto buono».",
+      "en": "On Tuesday (29) the singer posted a story of herself hugging the influencer in Santa Catarina, one of the first times she shows the two together on her own profile. Rumors have circulated since February; in October they traveled together to the US and in December they were seen kissing at a wedding. The status is unconfirmed: on the 20th Jon said he was not dating anyone and joked: “I’m behaving.”",
+      "fr": "Mardi (29), la chanteuse a publié en story une photo enlacée avec l’influenceur à Santa Catarina, l’une des premières fois qu’elle les montre ensemble sur son propre profil. Les rumeurs courent depuis février ; en octobre ils ont voyagé ensemble aux États-Unis et en décembre on les a vus s’embrasser lors d’un mariage. Rien n’est confirmé : le 20, Jon a dit ne pas être en couple et plaisanté : « Je suis sage. »",
+      "de": "Am Dienstag (29.) postete die Sängerin eine Story, in der sie den Influencer in Santa Catarina umarmt – eines der ersten Male, dass sie die beiden auf dem eigenen Profil zeigt. Die Gerüchte kursieren seit Februar; im Oktober reisten sie gemeinsam in die USA, im Dezember wurden sie küssend auf einer Hochzeit gesehen. Bestätigt ist nichts: Am 20. sagte Jon, er sei nicht vergeben, und scherzte: „Ich bin brav.“",
+      "es": "El martes (29), la cantante publicó en stories una foto abrazada al influencer en Santa Catarina, una de las primeras veces que muestra a los dos juntos en su propio perfil. Los rumores circulan desde febrero; en octubre viajaron juntos a EE. UU. y en diciembre fueron vistos besándose en una boda. El estado no está confirmado: el día 20, Jon dijo que no estaba de novio y bromeó: “Me estoy portando bien”."
      }
     },
     {
-     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/filhos-de-gwyneth-paltrow-e-chris-martin-impressionam-em-fotos-por-semelhanca-com-os-pais.ghtml",
+     "url": "https://glamour.globo.com/entretenimento/celebridades/noticia/2026/12/tata-werneck-reune-elenco-de-avenida-brasil-e-quem-ama-cuida-em-publicacao-nas-redes-sociais.ghtml",
+     "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
+     "src": "Glamour",
+     "t": {
+      "pt": "Tatá Werneck reúne elenco de “Avenida Brasil” e “Quem Ama Cuida” em meio a tensão nos bastidores da Globo",
+      "it": "Tatá Werneck riunisce il cast di “Avenida Brasil” e “Quem Ama Cuida” in mezzo alle tensioni dietro le quinte di Globo",
+      "en": "Tatá Werneck gathers “Avenida Brasil” and “Quem Ama Cuida” casts amid backstage tension at Globo",
+      "fr": "Tatá Werneck réunit les castings d’« Avenida Brasil » et « Quem Ama Cuida » dans un climat tendu en coulisses chez Globo",
+      "de": "Tatá Werneck versammelt die Casts von „Avenida Brasil“ und „Quem Ama Cuida“ inmitten von Spannungen hinter den Kulissen bei Globo",
+      "es": "Tatá Werneck reúne a los elencos de “Avenida Brasil” y “Quem Ama Cuida” en medio de tensión tras bambalinas en Globo"
+     },
+     "s": {
+      "pt": "A atriz postou fotos com Débora Falabella, Cauã Reymond, Maria Ribeiro e Eliane Giardini e a legenda “Avenida ama cuida”. Segundo a imprensa, a divulgação antecipada de “Avenida Brasil 2” teria incomodado a equipe de “Quem Ama Cuida”, mas não há indício de desentendimento entre os atores. A novela atual termina em 22 de janeiro de 2027 e a sequência estreia em 25 de janeiro, no horário das nove.",
+      "it": "L’attrice ha pubblicato foto con Débora Falabella, Cauã Reymond, Maria Ribeiro ed Eliane Giardini e la didascalia “Avenida ama cuida”. Secondo la stampa, la promozione anticipata di “Avenida Brasil 2” avrebbe infastidito la squadra di “Quem Ama Cuida”, ma non ci sono segnali di attriti tra gli attori. La telenovela attuale finisce il 22 gennaio 2027 e il sequel debutta il 25 gennaio, in fascia serale.",
+      "en": "The actress posted photos with Débora Falabella, Cauã Reymond, Maria Ribeiro and Eliane Giardini, captioned “Avenida ama cuida”. According to the press, the early promotion of “Avenida Brasil 2” reportedly bothered the “Quem Ama Cuida” team, but there is no sign of friction among the actors. The current soap ends on January 22, 2027 and the sequel premieres on January 25 in the primetime slot.",
+      "fr": "L’actrice a publié des photos avec Débora Falabella, Cauã Reymond, Maria Ribeiro et Eliane Giardini, légendées « Avenida ama cuida ». Selon la presse, la promotion anticipée d’« Avenida Brasil 2 » aurait gêné l’équipe de « Quem Ama Cuida », mais rien n’indique de friction entre les acteurs. Le feuilleton actuel s’achève le 22 janvier 2027 et la suite débute le 25 janvier, en soirée.",
+      "de": "Die Schauspielerin postete Fotos mit Débora Falabella, Cauã Reymond, Maria Ribeiro und Eliane Giardini und der Zeile „Avenida ama cuida“. Laut Presse soll die frühe Bewerbung von „Avenida Brasil 2“ das Team von „Quem Ama Cuida“ verärgert haben, es gibt aber keine Anzeichen für Streit unter den Schauspielern. Die laufende Telenovela endet am 22. Januar 2027, die Fortsetzung startet am 25. Januar im Hauptabendprogramm.",
+      "es": "La actriz publicó fotos con Débora Falabella, Cauã Reymond, Maria Ribeiro y Eliane Giardini con el texto “Avenida ama cuida”. Según la prensa, la divulgación anticipada de “Avenida Brasil 2” habría incomodado al equipo de “Quem Ama Cuida”, pero no hay indicios de desavenencias entre los actores. La telenovela actual termina el 22 de enero de 2027 y la secuela se estrena el 25 de enero, en el horario de las nueve."
+     }
+    },
+    {
+     "url": "https://vogue.globo.com/celebridades/noticia/2026/12/macaulay-culkin-lembra-reencontro-emocionante-com-catherine-ohara-em-cerimonia-na-calcada-da-fama.ghtml",
      "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=70",
      "src": "Vogue Brasil",
      "t": {
-      "pt": "Filhos de Gwyneth Paltrow e Chris Martin impressionam pela semelhança com os pais",
-      "it": "I figli di Gwyneth Paltrow e Chris Martin colpiscono per la somiglianza con i genitori",
-      "en": "Gwyneth Paltrow and Chris Martin’s kids stun with their resemblance to their parents",
-      "fr": "Les enfants de Gwyneth Paltrow et Chris Martin frappent par leur ressemblance avec leurs parents",
-      "de": "Kinder von Gwyneth Paltrow und Chris Martin verblüffen mit Ähnlichkeit zu den Eltern",
-      "es": "Los hijos de Gwyneth Paltrow y Chris Martin sorprenden por su parecido con sus padres"
+      "pt": "Macaulay Culkin lembra reencontro emocionante com Catherine O’Hara na Calçada da Fama",
+      "it": "Macaulay Culkin ricorda il commovente ritrovarsi con Catherine O’Hara sulla Walk of Fame",
+      "en": "Macaulay Culkin recalls an emotional reunion with Catherine O’Hara at his Walk of Fame ceremony",
+      "fr": "Macaulay Culkin se souvient de ses retrouvailles émouvantes avec Catherine O’Hara sur le Walk of Fame",
+      "de": "Macaulay Culkin erinnert sich an das bewegende Wiedersehen mit Catherine O’Hara auf dem Walk of Fame",
+      "es": "Macaulay Culkin recuerda el emotivo reencuentro con Catherine O’Hara en el Paseo de la Fama"
      },
      "s": {
-      "pt": "Apple Martin, de 22 anos, mostrou nas redes a reunião de fim de ano da família, de vestido vermelho com as costas abertas, ao lado do irmão Moses, de 20, de look preto básico. Segundo a Vogue Brasil, Moses segue o pai como vocalista da banda People I’ve Met e Apple trilha a carreira de modelo; Gwyneth e Chris foram casados de 2003 a 2016. A semelhança com os pais virou o assunto das fotos.",
-      "it": "Apple Martin, 22 anni, ha mostrato sui social la riunione di famiglia di fine anno, in abito rosso con la schiena scoperta, accanto al fratello Moses, 20, in nero essenziale. Secondo Vogue Brasil, Moses segue il padre come cantante della band People I’ve Met e Apple fa la modella; Gwyneth e Chris sono stati sposati dal 2003 al 2016. La somiglianza con i genitori è diventata il tema delle foto.",
-      "en": "Apple Martin, 22, shared the family’s year-end reunion on social media, in a red backless dress, next to her brother Moses, 20, in a simple black look. According to Vogue Brasil, Moses follows his father as lead singer of the band People I’ve Met and Apple pursues modeling; Gwyneth and Chris were married from 2003 to 2016. The resemblance to their parents became the talking point of the photos.",
-      "fr": "Apple Martin, 22 ans, a partagé sur les réseaux les retrouvailles de fin d’année de la famille, en robe rouge dos nu, aux côtés de son frère Moses, 20 ans, tout en noir. Selon Vogue Brasil, Moses suit son père comme chanteur du groupe People I’ve Met et Apple poursuit une carrière de mannequin ; Gwyneth et Chris ont été mariés de 2003 à 2016. La ressemblance avec leurs parents est devenue le sujet des photos.",
-      "de": "Apple Martin (22) zeigte in sozialen Netzwerken das Familientreffen zum Jahresende, in rotem rückenfreiem Kleid, neben ihrem Bruder Moses (20) in schlichtem Schwarz. Laut Vogue Brasil folgt Moses dem Vater als Sänger der Band People I’ve Met, Apple arbeitet als Model; Gwyneth und Chris waren von 2003 bis 2016 verheiratet. Die Ähnlichkeit mit den Eltern wurde zum Gesprächsthema der Fotos.",
-      "es": "Apple Martin, de 22 años, mostró en redes la reunión familiar de fin de año, con vestido rojo de espalda abierta, junto a su hermano Moses, de 20, con look negro básico. Según Vogue Brasil, Moses sigue a su padre como vocalista de la banda People I’ve Met y Apple avanza como modelo; Gwyneth y Chris estuvieron casados de 2003 a 2016. El parecido con sus padres se volvió el tema de las fotos."
+      "pt": "No podcast “Funny You Ask”, de Ike Barinholtz, Culkin contou que ele e a atriz, que fez sua mãe em “Esqueceram de Mim”, tinham perdido o contato até o dia em que ela discursou na cerimônia da sua estrela, em dezembro de 2023. Depois do reencontro, os dois falavam em fazer algum projeto juntos. Catherine O’Hara morreu aos 71 anos, em janeiro de 2026.",
+      "it": "Nel podcast “Funny You Ask” di Ike Barinholtz, Culkin ha raccontato che lui e l’attrice, che nei film “Mamma, ho perso l’aereo” interpretava sua madre, avevano perso i contatti fino al giorno in cui lei tenne il discorso alla cerimonia della sua stella, nel dicembre 2023. Dopo il ritrovarsi parlavano di fare un progetto insieme. Catherine O’Hara è morta a 71 anni, nel gennaio 2026.",
+      "en": "On Ike Barinholtz’s podcast “Funny You Ask”, Culkin said he and the actress, who played his mother in “Home Alone”, had lost touch until she gave a speech at his Walk of Fame ceremony in December 2023. After the reunion they talked about doing a project together. Catherine O’Hara died aged 71 in January 2026.",
+      "fr": "Dans le podcast « Funny You Ask » d’Ike Barinholtz, Culkin a raconté que lui et l’actrice, qui jouait sa mère dans « Maman, j’ai raté l’avion », avaient perdu contact jusqu’au jour où elle a prononcé un discours à la cérémonie de son étoile, en décembre 2023. Après ces retrouvailles, ils parlaient de faire un projet ensemble. Catherine O’Hara est morte à 71 ans, en janvier 2026.",
+      "de": "Im Podcast „Funny You Ask“ von Ike Barinholtz erzählte Culkin, dass er und die Schauspielerin, die in „Kevin – Allein zu Haus“ seine Mutter spielte, den Kontakt verloren hatten, bis sie im Dezember 2023 bei der Zeremonie für seinen Stern eine Rede hielt. Nach dem Wiedersehen sprachen sie über ein gemeinsames Projekt. Catherine O’Hara starb im Januar 2026 mit 71 Jahren.",
+      "es": "En el podcast “Funny You Ask”, de Ike Barinholtz, Culkin contó que él y la actriz, que interpretó a su madre en “Mi pobre angelito”, habían perdido el contacto hasta el día en que ella dio un discurso en la ceremonia de su estrella, en diciembre de 2023. Tras el reencuentro hablaban de hacer algún proyecto juntos. Catherine O’Hara murió a los 71 años, en enero de 2026."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/attacco-usa-a-cuba-pechino-a-rischio-la-pace-nei-caraibi-e-in-tutta-lamerica_7f63c098-bd66-4184-93f7-65ab48b68f13.html",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/trump-discussioni-con-cuba-vanno-bene-ma-un-altro-attacco-se-serve-il-liveblog_eda35ac6-2463-4754-b6a3-34d5d3a9cf49.html",
      "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Cuba: Guterres pede no Conselho de Segurança que a força do direito prevaleça sobre o direito da força",
-      "it": "Cuba: Guterres al Consiglio di Sicurezza: prevalga la forza del diritto sul diritto della forza",
-      "en": "Cuba: Guterres tells the Security Council that the force of law must prevail over the law of force",
-      "fr": "Cuba : Guterres demande au Conseil de sécurité que la force du droit l’emporte sur le droit de la force",
-      "de": "Kuba: Guterres mahnt im Sicherheitsrat, die Macht des Rechts müsse vor dem Recht des Stärkeren gelten",
-      "es": "Cuba: Guterres pide en el Consejo de Seguridad que prevalezca la fuerza del derecho sobre el derecho de la fuerza"
+      "pt": "Trump: conversas com Cuba vão bem, mas novo ataque se for preciso; Lula telefona a Díaz-Canel",
+      "it": "Trump: i colloqui con Cuba vanno bene, ma un altro attacco se serve; Lula telefona a Díaz-Canel",
+      "en": "Trump: talks with Cuba are going well, but another strike if needed; Lula calls Díaz-Canel",
+      "fr": "Trump : les discussions avec Cuba se passent bien, mais nouvelle frappe si nécessaire ; Lula appelle Díaz-Canel",
+      "de": "Trump: Gespräche mit Kuba laufen gut, aber bei Bedarf ein weiterer Angriff; Lula ruft Díaz-Canel an",
+      "es": "Trump: las conversaciones con Cuba van bien, pero otro ataque si hace falta; Lula llama a Díaz-Canel"
      },
      "s": {
-      "pt": "No liveblog da ANSA sobre o ataque dos EUA a Cuba, a ONU fala em “grave crise humanitária” com risco para saúde, água e alimentos. Moscou define o uso da força como injustificado e ilegal, e Pequim diz que a paz no Caribe e em toda a América Latina está em risco. Importa porque a reunião de emergência no Conselho de Segurança mostra a dimensão diplomática da crise e a pressão por uma saída negociada.",
-      "it": "Nel liveblog dell’ANSA sull’attacco USA a Cuba, l’Onu parla di «grave crisi umanitaria» con a rischio sanità, acqua e cibo. Mosca definisce l’uso della forza ingiustificato e illegale, e Pechino afferma che la pace nei Caraibi e in tutta l’America Latina è a rischio. Conta perché la riunione d’emergenza al Consiglio di Sicurezza mostra la portata diplomatica della crisi e la pressione per una soluzione negoziata.",
-      "en": "In ANSA’s liveblog on the US attack on Cuba, the UN speaks of a “grave humanitarian crisis” putting health, water and food at risk. Moscow calls the use of force unjustified and illegal, and Beijing says peace in the Caribbean and across Latin America is at risk. It matters because the emergency Security Council session shows the diplomatic scale of the crisis and the pressure for a negotiated way out.",
-      "fr": "Dans le liveblog de l’ANSA sur l’attaque américaine contre Cuba, l’ONU parle d’une « grave crise humanitaire » menaçant santé, eau et alimentation. Moscou juge le recours à la force injustifié et illégal, et Pékin affirme que la paix dans les Caraïbes et en Amérique latine est menacée. Enjeu : la réunion d’urgence du Conseil de sécurité montre l’ampleur diplomatique de la crise et la pression pour une issue négociée.",
-      "de": "Im ANSA-Liveblog zum US-Angriff auf Kuba spricht die UNO von einer „schweren humanitären Krise“ mit Gefahr für Gesundheitsversorgung, Wasser und Nahrung. Moskau nennt den Einsatz von Gewalt ungerechtfertigt und rechtswidrig, Peking sieht den Frieden in der Karibik und ganz Lateinamerika gefährdet. Das zählt, weil die Dringlichkeitssitzung des Sicherheitsrats die diplomatische Dimension der Krise und den Druck auf eine verhandelte Lösung zeigt.",
-      "es": "En el liveblog de ANSA sobre el ataque de EE. UU. a Cuba, la ONU habla de una “grave crisis humanitaria” que pone en riesgo salud, agua y alimentos. Moscú califica el uso de la fuerza de injustificado e ilegal, y Pekín dice que la paz en el Caribe y en toda América Latina está en riesgo. Importa porque la reunión de emergencia del Consejo de Seguridad muestra la dimensión diplomática de la crisis y la presión por una salida negociada."
+      "pt": "O presidente dos EUA disse que as conversas de Marco Rubio com Cuba “vão bem”, mas que os EUA estão prontos para outro ataque se necessário: “Faremos tudo o que for preciso”. Após o ataque americano a Havana, a ilha vive uma calma aparente, com lojas abertas e o dólar estável. O presidente Lula telefonou a Díaz-Canel para expressar solidariedade a Cuba, e o Brasil criticou o Conselho de Segurança da ONU e o uso da força. Importa porque a crise reposiciona as relações na América Latina.",
+      "it": "Il presidente Usa ha detto che i colloqui di Marco Rubio con Cuba «vanno bene», ma che gli Stati Uniti sono pronti a un altro attacco se necessario: «Faremo tutto quello che è necessario». Dopo il raid americano all’Avana l’isola vive una calma apparente, con i negozi aperti e il dollaro fermo. Il presidente Lula ha telefonato a Díaz-Canel per esprimere solidarietà a Cuba e il Brasile ha criticato il Consiglio di sicurezza Onu e l’uso della forza. Conta perché la crisi ridisegna i rapporti in America Latina.",
+      "en": "The US president said Marco Rubio’s talks with Cuba are “going well”, but that the US is ready for another strike if necessary: “We’ll do whatever is necessary.” After the American attack on Havana, the island is in an apparent calm, with shops open and the dollar steady. President Lula phoned Díaz-Canel to express solidarity with Cuba, and Brazil criticized the UN Security Council and the use of force. It matters because the crisis is reshaping relations across Latin America.",
+      "fr": "Le président américain a dit que les discussions de Marco Rubio avec Cuba « se passent bien », mais que les États-Unis sont prêts à une nouvelle frappe si nécessaire : « Nous ferons tout ce qu’il faut. » Après l’attaque américaine contre La Havane, l’île vit un calme apparent, boutiques ouvertes et dollar stable. Le président Lula a téléphoné à Díaz-Canel pour exprimer sa solidarité avec Cuba, et le Brésil a critiqué le Conseil de sécurité de l’ONU et le recours à la force. Enjeu : la crise redessine les relations en Amérique latine.",
+      "de": "Der US-Präsident sagte, die Gespräche von Marco Rubio mit Kuba „laufen gut“, die USA seien aber bei Bedarf zu einem weiteren Angriff bereit: „Wir werden tun, was nötig ist.“ Nach dem US-Angriff auf Havanna herrscht auf der Insel scheinbare Ruhe, Geschäfte sind offen, der Dollar stabil. Präsident Lula rief Díaz-Canel an, um Kuba Solidarität auszudrücken, und Brasilien kritisierte den UN-Sicherheitsrat und den Einsatz von Gewalt. Das zählt, weil die Krise die Beziehungen in Lateinamerika neu ordnet.",
+      "es": "El presidente de EE. UU. dijo que las conversaciones de Marco Rubio con Cuba “van bien”, pero que EE. UU. está listo para otro ataque si es necesario: “Haremos todo lo necesario”. Tras el ataque estadounidense a La Habana, la isla vive una calma aparente, con comercios abiertos y el dólar estable. El presidente Lula llamó por teléfono a Díaz-Canel para expresar solidaridad con Cuba, y Brasil criticó al Consejo de Seguridad de la ONU y el uso de la fuerza. Importa porque la crisis reordena las relaciones en América Latina."
      }
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-definitivo-del-senato-alla-manovra-e-legge-_418c238c-3917-4226-b0f5-fa4326e0ffeb.html",
+     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/29/via-libera-del-cdm-al-nuovo-decreto-legge-per-gli-aiuti_d8f5801b-2a6b-4101-b89e-b1634078d6ab.html",
      "img": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Itália: Senado dá aval definitivo à lei orçamentária; governo obtém confiança com 112 votos",
-      "it": "Italia: il Senato approva la manovra, è legge; il governo incassa la fiducia con 112 sì",
-      "en": "Italy: Senate gives final approval to the budget law; government wins confidence with 112 votes",
-      "fr": "Italie : le Sénat adopte définitivement le budget ; le gouvernement obtient la confiance avec 112 voix",
-      "de": "Italien: Senat verabschiedet den Haushalt endgültig; Regierung erhält Vertrauensvotum mit 112 Ja-Stimmen",
-      "es": "Italia: el Senado aprueba definitivamente la ley presupuestaria; el Gobierno logra la confianza con 112 votos"
+      "pt": "Itália: Conselho de Ministros aprova novo decreto de ajuda à Ucrânia",
+      "it": "Italia: via libera del Consiglio dei ministri al nuovo decreto per gli aiuti all’Ucraina",
+      "en": "Italy: cabinet approves new decree on aid to Ukraine",
+      "fr": "Italie : le Conseil des ministres adopte un nouveau décret d’aide à l’Ukraine",
+      "de": "Italien: Kabinett beschließt neues Dekret zur Ukraine-Hilfe",
+      "es": "Italia: el Consejo de Ministros aprueba un nuevo decreto de ayuda a Ucrania"
      },
      "s": {
-      "pt": "Segundo a ANSA, o Senado italiano aprovou em definitivo a “manovra”, a lei orçamentária, e o governo recebeu a confiança em Palazzo Madama com 112 votos favoráveis. A oposição comentou que, “por sorte”, é a última. Importa porque fecha o calendário orçamentário italiano antes do fim do ano.",
-      "it": "Secondo l’ANSA, il Senato ha approvato in via definitiva la manovra e il governo ha incassato la fiducia a Palazzo Madama con 112 sì. Le opposizioni hanno commentato che, «per fortuna», è l’ultima. Conta perché chiude il calendario di bilancio italiano prima della fine dell’anno.",
-      "en": "According to ANSA, the Italian Senate gave final approval to the “manovra”, the budget law, and the government won a confidence vote at Palazzo Madama with 112 votes in favor. The opposition remarked that, “fortunately”, it is the last one. It matters because it closes Italy’s budget calendar before year-end.",
-      "fr": "Selon l’ANSA, le Sénat italien a approuvé définitivement la « manovra », la loi de finances, et le gouvernement a obtenu la confiance au Palazzo Madama avec 112 voix pour. L’opposition a commenté que, « heureusement », c’est la dernière. Enjeu : le calendrier budgétaire italien est bouclé avant la fin de l’année.",
-      "de": "Laut ANSA hat der italienische Senat die „manovra“, das Haushaltsgesetz, endgültig verabschiedet; die Regierung erhielt im Palazzo Madama mit 112 Ja-Stimmen das Vertrauen. Die Opposition kommentierte, es sei „zum Glück“ die letzte. Das zählt, weil der italienische Haushaltskalender vor Jahresende abgeschlossen wird.",
-      "es": "Según ANSA, el Senado italiano aprobó de forma definitiva la “manovra”, la ley presupuestaria, y el Gobierno obtuvo la confianza en el Palazzo Madama con 112 votos a favor. La oposición comentó que, “por suerte”, es la última. Importa porque cierra el calendario presupuestario italiano antes de fin de año."
+      "pt": "O governo italiano aprovou na terça (29) um novo decreto-lei com ajuda a Kiev. Salvini destacou o “compromisso da premier: nenhuma arma até o voto” no Parlamento, enquanto Fazzolari, colaborador da presidente do Conselho, disse que o debate é “fisiológico”. Importa porque o texto mostra como a coalizão administra suas diferenças sobre o apoio militar à Ucrânia.",
+      "it": "Il governo italiano ha approvato martedì 29 un nuovo decreto legge con gli aiuti a Kiev. Salvini ha sottolineato «l’impegno della premier: niente armi fino al voto» in Parlamento, mentre Fazzolari, stretto collaboratore della presidente del Consiglio, ha definito il dibattito «fisiologico». Conta perché il testo mostra come la maggioranza gestisce le sue differenze sul sostegno militare all’Ucraina.",
+      "en": "Italy’s government approved a new decree-law on Tuesday (29) with aid for Kyiv. Salvini stressed “the premier’s commitment: no weapons until the vote” in Parliament, while Fazzolari, a close aide of the prime minister, called the debate “physiological”. It matters because the text shows how the coalition manages its differences over military support for Ukraine.",
+      "fr": "Le gouvernement italien a adopté mardi (29) un nouveau décret-loi d’aide à Kiev. Salvini a souligné « l’engagement de la Première ministre : pas d’armes jusqu’au vote » au Parlement, tandis que Fazzolari, proche collaborateur de la cheffe du gouvernement, a qualifié le débat de « physiologique ». Enjeu : le texte montre comment la coalition gère ses divergences sur le soutien militaire à l’Ukraine.",
+      "de": "Die italienische Regierung hat am Dienstag (29.) ein neues Gesetzesdekret mit Hilfen für Kiew beschlossen. Salvini betonte „die Zusage der Premierministerin: keine Waffen bis zur Abstimmung“ im Parlament, während Fazzolari, enger Mitarbeiter der Regierungschefin, die Debatte „physiologisch“ nannte. Das zählt, weil der Text zeigt, wie die Koalition mit ihren Differenzen über die Militärhilfe für die Ukraine umgeht.",
+      "es": "El gobierno italiano aprobó el martes (29) un nuevo decreto-ley con ayuda a Kiev. Salvini destacó “el compromiso de la premier: ningún arma hasta el voto” en el Parlamento, mientras Fazzolari, estrecho colaborador de la presidenta del Consejo, calificó el debate de “fisiológico”. Importa porque el texto muestra cómo la coalición gestiona sus diferencias sobre el apoyo militar a Ucrania."
      }
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/ucraina-e-russia-annunciano-uno-scambio-di-700-prigionieri-questa-settimana_fb4a7756-2f86-4c2e-bdc3-87de1b9b99d5.html",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/spagna-il-re-incarica-feijoo-ma-lintesa-con-vox-ancora-non-e-chiusa_db622c78-3fbe-4710-b5ec-0fcab95fec22.html",
      "img": "https://images.unsplash.com/photo-1559628233-100c798642d4?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Ucrânia e Rússia anunciam troca de 700 prisioneiros nesta semana",
-      "it": "Ucraina e Russia annunciano uno scambio di 700 prigionieri questa settimana",
-      "en": "Ukraine and Russia announce a 700-prisoner exchange this week",
-      "fr": "L’Ukraine et la Russie annoncent un échange de 700 prisonniers cette semaine",
-      "de": "Ukraine und Russland kündigen diese Woche Austausch von 700 Gefangenen an",
-      "es": "Ucrania y Rusia anuncian un intercambio de 700 prisioneros esta semana"
+      "pt": "Espanha: rei incumbe Feijóo de formar governo, mas o acordo com o Vox ainda não está fechado",
+      "it": "Spagna: il re incarica Feijóo, ma l’intesa con Vox non è ancora chiusa",
+      "en": "Spain: king tasks Feijóo with forming a government, but the deal with Vox is not yet closed",
+      "fr": "Espagne : le roi charge Feijóo de former le gouvernement, mais l’accord avec Vox n’est pas encore scellé",
+      "de": "Spanien: König beauftragt Feijóo mit der Regierungsbildung, doch die Einigung mit Vox steht noch aus",
+      "es": "España: el rey encarga a Feijóo formar gobierno, pero el acuerdo con Vox aún no está cerrado"
      },
      "s": {
-      "pt": "Segundo a ANSA, a troca está prevista entre quarta (30) e quinta-feira (31), e as duas partes já concordaram sobre a lista de nomes. Importa porque é um gesto humanitário concreto em meio à guerra.",
-      "it": "Secondo l’ANSA, lo scambio è previsto tra mercoledì 30 e giovedì 31 e le due parti hanno già concordato la lista. Conta perché è un gesto umanitario concreto in piena guerra.",
-      "en": "According to ANSA, the exchange is expected between Wednesday (30) and Thursday (31), and both sides have already agreed on the list. It matters because it is a concrete humanitarian gesture amid the war.",
-      "fr": "Selon l’ANSA, l’échange est prévu entre mercredi (30) et jeudi (31), et les deux parties se sont déjà accordées sur la liste. Enjeu : un geste humanitaire concret en pleine guerre.",
-      "de": "Laut ANSA ist der Austausch zwischen Mittwoch (30.) und Donnerstag (31.) vorgesehen; beide Seiten haben sich bereits auf die Liste geeinigt. Das zählt, weil es eine konkrete humanitäre Geste mitten im Krieg ist.",
-      "es": "Según ANSA, el intercambio está previsto entre el miércoles (30) y el jueves (31), y ambas partes ya acordaron la lista. Importa porque es un gesto humanitario concreto en plena guerra."
+      "pt": "O rei Felipe VI encarregou Alberto Núñez Feijóo de formar o novo governo, e a direita está pronta para voltar ao Palácio da Moncloa depois de oito anos de governo do PSOE. O nó é o papel de Santiago Abascal, líder do Vox, e o acordo ainda não está fechado. A votação de confiança no Parlamento foi marcada para 12 e 13 de janeiro. Importa porque pode mudar o rumo político da quarta maior economia da zona do euro.",
+      "it": "Re Felipe VI ha incaricato Alberto Núñez Feijóo di formare il nuovo governo e la destra è pronta a tornare alla Moncloa dopo otto anni di governo del PSOE. Il nodo è il ruolo di Santiago Abascal, leader di Vox, e l’intesa non è ancora chiusa. Il voto di fiducia in Parlamento è fissato per il 12 e 13 gennaio. Conta perché può cambiare la rotta politica della quarta economia dell’eurozona.",
+      "en": "King Felipe VI has tasked Alberto Núñez Feijóo with forming the new government, and the right is ready to return to the Moncloa after eight years of PSOE rule. The sticking point is the role of Vox leader Santiago Abascal, and the deal is not yet closed. The confidence vote in Parliament is set for January 12 and 13. It matters because it could change the political course of the eurozone’s fourth-largest economy.",
+      "fr": "Le roi Felipe VI a chargé Alberto Núñez Feijóo de former le nouveau gouvernement, et la droite est prête à revenir à la Moncloa après huit ans de gouvernement du PSOE. Le point de blocage est le rôle de Santiago Abascal, leader de Vox, et l’accord n’est pas encore scellé. Le vote de confiance au Parlement est fixé aux 12 et 13 janvier. Enjeu : cela peut changer le cap politique de la quatrième économie de la zone euro.",
+      "de": "König Felipe VI hat Alberto Núñez Feijóo mit der Bildung der neuen Regierung beauftragt, und die Rechte steht nach acht Jahren PSOE-Regierung vor der Rückkehr in den Moncloa-Palast. Knackpunkt ist die Rolle von Vox-Chef Santiago Abascal, die Einigung steht noch aus. Die Vertrauensabstimmung im Parlament ist für den 12. und 13. Januar angesetzt. Das zählt, weil sich der politische Kurs der viertgrößten Volkswirtschaft der Eurozone ändern könnte.",
+      "es": "El rey Felipe VI ha encargado a Alberto Núñez Feijóo formar el nuevo gobierno, y la derecha está lista para volver a La Moncloa tras ocho años de gobierno del PSOE. El nudo es el papel de Santiago Abascal, líder de Vox, y el acuerdo aún no está cerrado. La votación de confianza en el Parlamento está fijada para el 12 y 13 de enero. Importa porque puede cambiar el rumbo político de la cuarta economía de la eurozona."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://vogue.globo.com/moda/noticia/2026/12/kim-bekker-deixa-direcao-criativa-da-isabel-marant.ghtml",
+     "url": "https://vogue.globo.com/moda/noticia/2026/12/cores-para-o-ano-novo-significados-e-como-escolher-a-roupa-ideal.ghtml",
+     "img": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=70",
+     "src": "Vogue Brasil",
+     "t": {
+      "pt": "Cores para o Ano Novo: significados e como escolher a roupa ideal para a virada",
+      "it": "Colori per il Capodanno: significati e come scegliere l’abito giusto",
+      "en": "New Year colors: what they mean and how to choose the right outfit",
+      "fr": "Couleurs du Nouvel An : leur sens et comment choisir la tenue idéale",
+      "de": "Farben für Silvester: Bedeutung und wie man das passende Outfit wählt",
+      "es": "Colores para el Año Nuevo: significados y cómo elegir el atuendo ideal"
+     },
+     "s": {
+      "pt": "A Vogue lembra que o branco segue como clássico da virada brasileira, enquanto o amarelo é associado à prosperidade financeira, o vermelho à paixão e o verde à esperança. As passarelas de verão 2027 trazem roxo, laranja e verde chartreuse; o amarelo-manteiga em seda ou chiffon e a dupla vermelho com roxo intenso aparecem entre as apostas atuais. Importa para quem ainda não decidiu o look de quinta-feira.",
+      "it": "Vogue ricorda che il bianco resta il classico del Capodanno brasiliano, mentre il giallo è associato alla prosperità economica, il rosso alla passione e il verde alla speranza. Le passerelle dell’estate 2027 portano viola, arancione e verde chartreuse; il giallo burro in seta o chiffon e il duo rosso e viola intenso sono tra le scommesse del momento. Conta per chi non ha ancora deciso il look di giovedì.",
+      "en": "Vogue notes that white remains the Brazilian New Year classic, while yellow is linked to financial prosperity, red to passion and green to hope. The summer 2027 runways bring purple, orange and chartreuse green; butter yellow in silk or chiffon and the pairing of red with deep purple are among current bets. It matters for anyone who has not yet picked Thursday’s outfit.",
+      "fr": "Vogue rappelle que le blanc reste le classique du réveillon brésilien, tandis que le jaune est associé à la prospérité financière, le rouge à la passion et le vert à l’espoir. Les défilés été 2027 apportent violet, orange et vert chartreuse ; le jaune beurre en soie ou mousseline et l’association rouge et violet intense font partie des paris du moment. Utile à ceux qui n’ont pas encore choisi leur tenue de jeudi.",
+      "de": "Die Vogue erinnert daran, dass Weiß der brasilianische Silvesterklassiker bleibt, während Gelb mit finanziellem Wohlstand, Rot mit Leidenschaft und Grün mit Hoffnung verbunden wird. Die Sommer-2027-Schauen bringen Lila, Orange und Chartreuse-Grün; Buttergelb in Seide oder Chiffon und die Kombination aus Rot und tiefem Violett zählen zu den aktuellen Favoriten. Nützlich für alle, die sich noch nicht für das Outfit am Donnerstag entschieden haben.",
+      "es": "Vogue recuerda que el blanco sigue siendo el clásico del fin de año brasileño, mientras el amarillo se asocia a la prosperidad financiera, el rojo a la pasión y el verde a la esperanza. Las pasarelas de verano 2027 traen morado, naranja y verde chartreuse; el amarillo mantequilla en seda o chifón y la dupla rojo con morado intenso están entre las apuestas actuales. Importa para quien aún no decidió el look del jueves."
+     }
+    },
+    {
+     "url": "https://vogue.globo.com/wellness/noticia/2026/12/respiracao-linfatica-conheca-a-tecnica-que-promete-desinchar-e-melhorar-a-pele.ghtml",
      "img": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=70",
      "src": "Vogue Brasil",
      "t": {
-      "pt": "Kim Bekker deixa a direção criativa da Isabel Marant; fundadora reassume o comando",
-      "it": "Kim Bekker lascia la direzione creativa di Isabel Marant; la fondatrice riprende il timone",
-      "en": "Kim Bekker leaves Isabel Marant creative direction; the founder takes the helm again",
-      "fr": "Kim Bekker quitte la direction artistique d’Isabel Marant ; la fondatrice reprend les rênes",
-      "de": "Kim Bekker verlässt die Kreativleitung von Isabel Marant; die Gründerin übernimmt wieder",
-      "es": "Kim Bekker deja la dirección creativa de Isabel Marant; la fundadora retoma el mando"
+      "pt": "Respiração linfática: a técnica que promete desinchar e melhorar a pele",
+      "it": "Respirazione linfatica: la tecnica che promette di sgonfiare e migliorare la pelle",
+      "en": "Lymphatic breathing: the technique said to reduce puffiness and improve skin",
+      "fr": "Respiration lymphatique : la technique qui promet de dégonfler et d’améliorer la peau",
+      "de": "Lymphatmung: die Technik, die abschwellen und die Haut verbessern soll",
+      "es": "Respiración linfática: la técnica que promete desinflamar y mejorar la piel"
      },
      "s": {
-      "pt": "A maison anunciou nesta terça (29) a saída da designer holandesa, que trabalhou com Marant de 2008 a 2018, voltou em 2021 como co-diretora e assumiu sozinha a função a partir da coleção de verão 2026. A mudança ocorre em meio a novidades no fundo Montefiore Investment, dono de 51% desde 2016, que nomeou Catherine Jacquet como CEO em maio e Therese Lundström como diretora de marketing. Importa porque sinaliza um retorno às origens criativas da grife francesa.",
-      "it": "La maison ha annunciato martedì 29 l’uscita della designer olandese, che lavorò con Marant dal 2008 al 2018, tornò nel 2021 come co-direttrice e dalla collezione estate 2026 guidava da sola. Il cambio avviene in mezzo a novità nel fondo Montefiore Investment, che dal 2016 detiene il 51% e a maggio ha nominato Catherine Jacquet CEO e Therese Lundström direttrice marketing. Conta perché segnala un ritorno alle origini creative del marchio francese.",
-      "en": "The maison announced on Tuesday (29) the departure of the Dutch designer, who worked with Marant from 2008 to 2018, returned in 2021 as co-director and led alone from the summer 2026 collection. The change comes amid shake-ups at the Montefiore Investment fund, which has held 51% since 2016 and named Catherine Jacquet CEO in May and Therese Lundström marketing chief. It matters because it signals a return to the French label’s creative roots.",
-      "fr": "La maison a annoncé mardi (29) le départ de la designer néerlandaise, qui a travaillé avec Marant de 2008 à 2018, est revenue en 2021 comme co-directrice et dirigeait seule depuis la collection été 2026. Le changement intervient alors que le fonds Montefiore Investment, détenteur de 51 % depuis 2016, a nommé Catherine Jacquet PDG en mai et Therese Lundström directrice marketing. Enjeu : un retour aux sources créatives de la marque française.",
-      "de": "Das Haus gab am Dienstag (29.) den Abschied der niederländischen Designerin bekannt, die von 2008 bis 2018 mit Marant arbeitete, 2021 als Co-Direktorin zurückkehrte und seit der Sommerkollektion 2026 allein leitete. Der Wechsel erfolgt inmitten von Veränderungen beim Fonds Montefiore Investment, der seit 2016 51 % hält und im Mai Catherine Jacquet zur CEO und Therese Lundström zur Marketingchefin ernannte. Das zählt, weil es eine Rückkehr zu den kreativen Wurzeln der französischen Marke signalisiert.",
-      "es": "La maison anunció este martes (29) la salida de la diseñadora neerlandesa, que trabajó con Marant de 2008 a 2018, volvió en 2021 como codirectora y asumió sola el cargo desde la colección de verano 2026. El cambio ocurre en medio de novedades en el fondo Montefiore Investment, dueño del 51% desde 2016, que nombró a Catherine Jacquet como CEO en mayo y a Therese Lundström en marketing. Importa porque señala un regreso a los orígenes creativos de la marca francesa."
+      "pt": "A naturopata Claire Andreewitch explica que o diafragma é o motor mais potente da circulação da linfa: ao respirar fundo, ele cria uma pressão que ajuda a bombear os vasos linfáticos. Segundo ela, de três a cinco minutos por dia podem estimular o fluxo linfático, aliviar o estresse e contribuir para a saúde da pele. A matéria traz o passo a passo, com postura e respiração pelo nariz. Importa como hábito simples de bem-estar para começar o ano.",
+      "it": "La naturopata Claire Andreewitch spiega che il diaframma è il motore più potente della circolazione della linfa: respirando a fondo crea una pressione che aiuta a pompare i vasi linfatici. Secondo lei, da tre a cinque minuti al giorno possono stimolare il flusso linfatico, alleviare lo stress e contribuire alla salute della pelle. L’articolo propone il passo dopo passo, con postura e respirazione dal naso. Conta come semplice abitudine di benessere per iniziare l’anno.",
+      "en": "Naturopath Claire Andreewitch explains that the diaphragm is the most powerful engine of lymph circulation: deep breathing creates pressure that helps pump the lymphatic vessels. She says three to five minutes a day may stimulate lymph flow, ease stress and support skin health. The article gives a step-by-step guide, with posture and nose breathing. It matters as a simple wellness habit to start the year.",
+      "fr": "La naturopathe Claire Andreewitch explique que le diaphragme est le moteur le plus puissant de la circulation lymphatique : en respirant profondément, il crée une pression qui aide à pomper les vaisseaux lymphatiques. Selon elle, trois à cinq minutes par jour peuvent stimuler le flux lymphatique, apaiser le stress et soutenir la santé de la peau. L’article détaille la méthode pas à pas, avec posture et respiration par le nez. Enjeu : une habitude bien-être simple pour bien commencer l’année.",
+      "de": "Die Naturheilkundlerin Claire Andreewitch erklärt, das Zwerchfell sei der stärkste Motor des Lymphflusses: Tiefes Atmen erzeugt einen Druck, der die Lymphgefäße anpumpt. Laut ihr können drei bis fünf Minuten täglich den Lymphfluss anregen, Stress lindern und die Hautgesundheit unterstützen. Der Artikel liefert eine Schritt-für-Schritt-Anleitung mit Haltung und Nasenatmung. Das zählt als einfache Wellness-Gewohnheit für den Jahresbeginn.",
+      "es": "La naturópata Claire Andreewitch explica que el diafragma es el motor más potente de la circulación de la linfa: al respirar hondo crea una presión que ayuda a bombear los vasos linfáticos. Según ella, de tres a cinco minutos al día pueden estimular el flujo linfático, aliviar el estrés y contribuir a la salud de la piel. El artículo trae el paso a paso, con postura y respiración por la nariz. Importa como hábito sencillo de bienestar para empezar el año."
      }
     },
     {
-     "url": "https://glamour.globo.com/moda/noticia/2026/12/louis-vuitton-resgata-couro-iconico-epi-em-nova-colecao.ghtml",
-     "img": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=70",
-     "src": "Glamour",
-     "t": {
-      "pt": "Louis Vuitton resgata o couro icônico Epi em nova coleção em janeiro",
-      "it": "Louis Vuitton recupera la pelle iconica Epi in una nuova collezione a gennaio",
-      "en": "Louis Vuitton revives its iconic Epi leather in a new January collection",
-      "fr": "Louis Vuitton ressuscite le cuir emblématique Epi dans une nouvelle collection en janvier",
-      "de": "Louis Vuitton belebt das ikonische Epi-Leder in einer neuen Kollektion im Januar wieder",
-      "es": "Louis Vuitton recupera su icónico cuero Epi en una nueva colección en enero"
-     },
-     "s": {
-      "pt": "Apresentado em 1985 como a primeira linha permanente da maison totalmente em couro, o Epi volta em cinco modelos: Speedy, Alma, Noé, Neverfull e Papillon, com construção mais maleável e acabamento acetinado. A paleta mistura Noir, Quartz e Tan com dois tons históricos, Rouge Castillan (1987) e Jaune Ocre (1993). A grife celebra quatro décadas com vitrines inspiradas nos campos de trigo, pop-ups e ativações pelo mundo.",
-      "it": "Presentata nel 1985 come prima linea permanente della maison interamente in pelle, l’Epi torna in cinque modelli: Speedy, Alma, Noé, Neverfull e Papillon, con costruzione più morbida e finitura satinata. La palette unisce Noir, Quartz e Tan a due tonalità storiche, Rouge Castillan (1987) e Jaune Ocre (1993). Il marchio celebra quattro decenni con vetrine ispirate ai campi di grano, pop-up e attivazioni nel mondo.",
-      "en": "Introduced in 1985 as the maison’s first permanent line made entirely of leather, Epi returns in five models: Speedy, Alma, Noé, Neverfull and Papillon, with a softer build and a satiny finish. The palette pairs Noir, Quartz and Tan with two historic shades, Rouge Castillan (1987) and Jaune Ocre (1993). The brand marks four decades with wheat-field-inspired windows, pop-ups and activations worldwide.",
-      "fr": "Lancé en 1985 comme première ligne permanente de la maison entièrement en cuir, l’Epi revient sur cinq modèles : Speedy, Alma, Noé, Neverfull et Papillon, avec une construction plus souple et une finition satinée. La palette associe Noir, Quartz et Tan à deux teintes historiques, Rouge Castillan (1987) et Jaune Ocre (1993). La marque fête quatre décennies avec des vitrines inspirées des champs de blé, des pop-ups et des activations dans le monde.",
-      "de": "Der 1985 als erste dauerhafte Linie des Hauses komplett aus Leder vorgestellte Epi kehrt in fünf Modellen zurück: Speedy, Alma, Noé, Neverfull und Papillon, mit weicherer Verarbeitung und seidigem Finish. Die Palette verbindet Noir, Quartz und Tan mit zwei historischen Tönen, Rouge Castillan (1987) und Jaune Ocre (1993). Die Marke feiert vier Jahrzehnte mit von Weizenfeldern inspirierten Schaufenstern, Pop-ups und Aktionen weltweit.",
-      "es": "Presentado en 1985 como la primera línea permanente de la maison íntegramente en cuero, el Epi vuelve en cinco modelos: Speedy, Alma, Noé, Neverfull y Papillon, con una construcción más maleable y un acabado satinado. La paleta combina Noir, Quartz y Tan con dos tonos históricos, Rouge Castillan (1987) y Jaune Ocre (1993). La firma celebra cuatro décadas con escaparates inspirados en campos de trigo, pop-ups y activaciones por el mundo."
-     }
-    },
-    {
-     "url": "https://glamour.globo.com/beleza/noticia/2026/12/conheca-os-discovery-sets-perfumes-em-miniatura-que-vao-te-ajudar-a-descobrir-o-seu-proximo-cheiro-favorito.ghtml",
+     "url": "https://elle.com.br/lifestyle/sabores-que-valem-a-viagem-para-punta-del-este",
      "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
-     "src": "Glamour",
+     "src": "ELLE Brasil",
      "t": {
-      "pt": "Discovery sets: perfumes em miniatura viram a aposta da perfumaria",
-      "it": "Discovery set: i profumi in miniatura diventano la scommessa della profumeria",
-      "en": "Discovery sets: miniature perfumes become perfumery’s next bet",
-      "fr": "Discovery sets : les parfums miniatures, nouveau pari de la parfumerie",
-      "de": "Discovery Sets: Miniaturparfums werden zum nächsten Trend der Parfümerie",
-      "es": "Discovery sets: los perfumes en miniatura, la nueva apuesta de la perfumería"
+      "pt": "Muito além do assado: os sabores que valem a viagem a Punta del Este",
+      "it": "Ben oltre l’arrosto: i sapori che valgono il viaggio a Punta del Este",
+      "en": "Beyond the barbecue: the flavors that make Punta del Este worth the trip",
+      "fr": "Bien plus que le grillé : les saveurs qui valent le voyage à Punta del Este",
+      "de": "Weit mehr als Grillfleisch: die Aromen, die eine Reise nach Punta del Este lohnen",
+      "es": "Mucho más que el asado: los sabores que valen el viaje a Punta del Este"
      },
      "s": {
-      "pt": "Em vez de um único perfume de assinatura, os consumidores variam o aroma conforme humor, clima e mensagem, e os kits de miniaturas funcionam como uma “degustação” antes de migrar para o frasco grande. A Glamour cita o relatório Global Beauty Insights, da Spate, que apontou alta de 123% nas buscas por perfumes em miniatura em plataformas como Google e TikTok. Importa porque o formato ajuda a escolher fragrâncias nas compras on-line, onde não se pode sentir o cheiro.",
-      "it": "Invece di un unico profumo firma, i consumatori variano l’aroma in base a umore, clima e messaggio, e i kit di miniature funzionano come una «degustazione» prima di passare al flacone grande. Glamour cita il rapporto Global Beauty Insights di Spate, che ha indicato un +123% di ricerche di profumi in miniatura su piattaforme come Google e TikTok. Conta perché il formato aiuta a scegliere le fragranze negli acquisti online, dove non si può sentire l’odore.",
-      "en": "Instead of a single signature scent, consumers now vary fragrance by mood, weather and message, and miniature kits work like a “tasting” before moving to the full-size bottle. Glamour cites Spate’s Global Beauty Insights report, which showed a 123% rise in searches for miniature perfumes on platforms such as Google and TikTok. It matters because the format helps shoppers pick scents online, where you cannot smell the product.",
-      "fr": "Au lieu d’un unique parfum signature, les consommateurs varient selon l’humeur, la météo et le message, et les coffrets de miniatures font office de « dégustation » avant de passer au grand flacon. Glamour cite le rapport Global Beauty Insights de Spate, qui relevait une hausse de 123 % des recherches de parfums miniatures sur Google et TikTok. Enjeu : le format aide à choisir en ligne, où l’on ne peut pas sentir le produit.",
-      "de": "Statt eines einzigen Signature-Dufts wechseln Verbraucher je nach Stimmung, Wetter und Botschaft, und Miniatur-Sets wirken wie eine „Verkostung“ vor dem Umstieg auf die große Flasche. Glamour zitiert den Bericht Global Beauty Insights von Spate, der einen Anstieg der Suchanfragen nach Miniaturparfums um 123 % auf Plattformen wie Google und TikTok zeigte. Das zählt, weil das Format die Duftwahl im Onlinehandel erleichtert, wo man nicht riechen kann.",
-      "es": "En lugar de un único perfume de firma, los consumidores varían según el ánimo, el clima y el mensaje, y los kits de miniaturas funcionan como una “degustación” antes de pasar al frasco grande. Glamour cita el informe Global Beauty Insights, de Spate, que mostró un alza del 123% en las búsquedas de perfumes en miniatura en plataformas como Google y TikTok. Importa porque el formato ayuda a elegir fragancias en las compras en línea, donde no se puede oler."
+      "pt": "A ELLE Brasil destaca que a influência mediterrânea, a produção de vinhos e a variedade de ingredientes locais fazem da gastronomia uruguaia um dos grandes atrativos das férias de verão em Punta del Este. A matéria é uma sugestão de roteiro para quem planeja viajar no verão do Hemisfério Sul. Importa como inspiração de viagem para os dias de férias.",
+      "it": "ELLE Brasil sottolinea che l’influenza mediterranea, la produzione di vino e la varietà di ingredienti locali fanno della gastronomia uruguaiana uno dei grandi richiami delle vacanze estive a Punta del Este. L’articolo è un suggerimento di itinerario per chi pensa di viaggiare nell’estate dell’emisfero australe. Conta come ispirazione di viaggio per i giorni di vacanza.",
+      "en": "ELLE Brasil highlights that Mediterranean influence, wine production and the variety of local ingredients make Uruguayan cuisine one of the big draws of summer holidays in Punta del Este. The piece is a trip suggestion for those planning to travel in the Southern Hemisphere summer. It matters as travel inspiration for the holiday days.",
+      "fr": "ELLE Brasil souligne que l’influence méditerranéenne, la production de vin et la variété d’ingrédients locaux font de la gastronomie uruguayenne l’un des grands atouts des vacances d’été à Punta del Este. L’article propose un itinéraire pour ceux qui voyagent pendant l’été de l’hémisphère Sud. Enjeu : une source d’inspiration pour les jours de congé.",
+      "de": "ELLE Brasil hebt hervor, dass mediterraner Einfluss, Weinbau und die Vielfalt lokaler Zutaten die uruguayische Küche zu einem der großen Reize der Sommerferien in Punta del Este machen. Der Beitrag ist ein Reisevorschlag für alle, die im Sommer der Südhalbkugel verreisen. Das zählt als Reiseinspiration für die Urlaubstage.",
+      "es": "ELLE Brasil destaca que la influencia mediterránea, la producción de vino y la variedad de ingredientes locales hacen de la gastronomía uruguaya uno de los grandes atractivos de las vacaciones de verano en Punta del Este. La nota es una sugerencia de itinerario para quien planea viajar en el verano del Hemisferio Sur. Importa como inspiración de viaje para los días de vacaciones."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://olhardigital.com.br/2026/12/29/ciencia-e-espaco/como-a-ia-virou-cacadora-de-mundos-escondidos-no-sistema-solar/",
+     "url": "https://olhardigital.com.br/2026/12/29/pro/nvidia-enfrenta-concorrencia-maior-e-ve-clientes-buscarem-alternativas-aos-seus-chips-de-ia/",
+     "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
+     "src": "Olhar Digital",
+     "t": {
+      "pt": "Nvidia enfrenta concorrência maior e vê clientes buscarem alternativas aos chips de IA",
+      "it": "Nvidia affronta una concorrenza più forte e vede i clienti cercare alternative ai chip per l’IA",
+      "en": "Nvidia faces tougher competition as customers look for AI-chip alternatives",
+      "fr": "Nvidia fait face à une concurrence accrue alors que ses clients cherchent des alternatives aux puces d’IA",
+      "de": "Nvidia sieht sich stärkerer Konkurrenz gegenüber, Kunden suchen Alternativen zu KI-Chips",
+      "es": "Nvidia enfrenta más competencia y ve a sus clientes buscar alternativas a los chips de IA"
+     },
+     "s": {
+      "pt": "Grandes compradores de chips de IA estão mais dispostos a considerar alternativas. O Google passou a oferecer a outros clientes seus processadores TPU e, segundo fontes ouvidas pela Reuters, espera que a produção de TPUs no próximo ano se aproxime do volume previsto para os chips da Nvidia. A Meta teria fechado acordo para alugar a maior parte da capacidade de TPUs de 2027 reservada pela Crux AI. As empresas não confirmaram. Importa porque a Nvidia domina o mercado de chips de IA e sua liderança começa a ser testada.",
+      "it": "I grandi acquirenti di chip per l’IA sono più disposti a valutare alternative. Google ha iniziato a offrire ad altri clienti i suoi processori TPU e, secondo fonti sentite da Reuters, prevede che la produzione di TPU del prossimo anno si avvicini al volume previsto per i chip Nvidia. Meta avrebbe firmato un accordo per affittare gran parte della capacità TPU 2027 riservata da Crux AI. Le aziende non hanno confermato. Conta perché Nvidia domina il mercato dei chip per l’IA e la sua leadership comincia a essere messa alla prova.",
+      "en": "Big buyers of AI chips are more willing to consider alternatives. Google has begun offering its TPU processors to other customers and, according to sources cited by Reuters, expects next year’s TPU output to approach the volume planned for Nvidia chips. Meta reportedly struck a deal to rent most of the 2027 TPU capacity reserved by Crux AI. The companies did not confirm. It matters because Nvidia dominates the AI-chip market and its lead is starting to be tested.",
+      "fr": "Les grands acheteurs de puces d’IA sont plus enclins à envisager des alternatives. Google propose désormais ses processeurs TPU à d’autres clients et, selon des sources de Reuters, s’attend à ce que sa production de TPU de l’an prochain approche le volume prévu pour les puces Nvidia. Meta aurait conclu un accord pour louer l’essentiel de la capacité TPU 2027 réservée par Crux AI. Les entreprises n’ont pas confirmé. Enjeu : Nvidia domine le marché des puces d’IA et sa position commence à être testée.",
+      "de": "Große Käufer von KI-Chips erwägen eher Alternativen. Google bietet seine TPU-Prozessoren inzwischen auch anderen Kunden an und rechnet laut Reuters-Quellen damit, dass die TPU-Produktion im nächsten Jahr an das für Nvidia-Chips geplante Volumen heranreicht. Meta soll einen Vertrag über den Großteil der von Crux AI für 2027 reservierten TPU-Kapazität geschlossen haben. Die Unternehmen bestätigten das nicht. Das zählt, weil Nvidia den KI-Chip-Markt dominiert und seine Führungsrolle erstmals ernsthaft getestet wird.",
+      "es": "Los grandes compradores de chips de IA están más dispuestos a considerar alternativas. Google empezó a ofrecer a otros clientes sus procesadores TPU y, según fuentes citadas por Reuters, espera que la producción de TPU del próximo año se acerque al volumen previsto para los chips de Nvidia. Meta habría cerrado un acuerdo para alquilar la mayor parte de la capacidad de TPU de 2027 reservada por Crux AI. Las empresas no lo confirmaron. Importa porque Nvidia domina el mercado de chips de IA y su liderazgo empieza a ser puesto a prueba."
+     }
+    },
+    {
+     "url": "https://olhardigital.com.br/2026/12/29/inteligencia-artificial/chefe-de-ia-da-meta-diz-que-tecnologia-vai-tornar-humanos-obsoletos/",
      "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
      "src": "Olhar Digital",
      "t": {
-      "pt": "IA encontra três possíveis planetas anões escondidos em arquivos públicos de telescópios",
-      "it": "L’IA trova tre possibili pianeti nani nascosti negli archivi pubblici dei telescopi",
-      "en": "AI finds three possible dwarf planets hidden in public telescope archives",
-      "fr": "L’IA découvre trois planètes naines possibles cachées dans des archives publiques de télescopes",
-      "de": "KI entdeckt drei mögliche Zwergplaneten in öffentlichen Teleskoparchiven",
-      "es": "La IA encuentra tres posibles planetas enanos escondidos en archivos públicos de telescopios"
+      "pt": "Chefe de IA da Meta diz que a tecnologia será melhor que humanos em criar empresas",
+      "it": "Il capo dell’IA di Meta: la tecnologia sarà migliore degli umani nel costruire aziende",
+      "en": "Meta’s AI chief says the technology will beat humans at building companies",
+      "fr": "Le patron de l’IA de Meta affirme que la technologie fera mieux que les humains pour créer des entreprises",
+      "de": "Meta-KI-Chef sagt, die Technologie werde Menschen beim Aufbau von Unternehmen übertreffen",
+      "es": "El jefe de IA de Meta dice que la tecnología será mejor que los humanos para crear empresas"
      },
      "s": {
-      "pt": "Segundo o Olhar Digital, os três corpos ficam além da órbita de Netuno e já apareciam em imagens públicas de telescópios, mas passaram anos despercebidos. O maior, 2010 WD81, foi alcançado em novembro pelo doutorando Nolan Koblischke, da Universidade de Toronto, que pediu ao assistente de IA Claude para procurar o hipotético Planeta Nove ou ao menos um novo candidato a planeta anão. Importa porque mostra a IA vasculhando dados que já existiam, em vez de apontar novos telescópios.",
-      "it": "Secondo Olhar Digital, i tre corpi si trovano oltre l’orbita di Nettuno e comparivano già in immagini pubbliche di telescopi, ma sono rimasti inosservati per anni. Il più grande, 2010 WD81, è stato raggiunto a novembre dal dottorando Nolan Koblischke, dell’Università di Toronto, che ha chiesto all’assistente IA Claude di cercare l’ipotetico Pianeta Nove o almeno un nuovo candidato a pianeta nano. Conta perché mostra l’IA che setaccia dati già esistenti, invece di puntare nuovi telescopi.",
-      "en": "According to Olhar Digital, the three bodies lie beyond Neptune’s orbit and already appeared in public telescope images, yet went unnoticed for years. The largest, 2010 WD81, was reached in November by PhD student Nolan Koblischke of the University of Toronto, who asked the AI assistant Claude to look for the hypothetical Planet Nine or at least a new dwarf-planet candidate. It matters because it shows AI combing data that already existed instead of pointing new telescopes.",
-      "fr": "Selon Olhar Digital, les trois corps se trouvent au-delà de l’orbite de Neptune et figuraient déjà dans des images publiques de télescopes, mais sont restés inaperçus pendant des années. Le plus grand, 2010 WD81, a été atteint en novembre par le doctorant Nolan Koblischke, de l’Université de Toronto, qui a demandé à l’assistant d’IA Claude de chercher l’hypothétique Planète Neuf ou au moins un nouveau candidat à planète naine. Enjeu : l’IA fouille des données existantes au lieu de pointer de nouveaux télescopes.",
-      "de": "Laut Olhar Digital liegen die drei Körper jenseits der Neptunbahn und waren bereits auf öffentlichen Teleskopbildern zu sehen, blieben aber jahrelang unbemerkt. Der größte, 2010 WD81, wurde im November von dem Doktoranden Nolan Koblischke (Universität Toronto) gefunden, der den KI-Assistenten Claude bat, den hypothetischen Planeten Neun oder zumindest einen neuen Zwergplaneten-Kandidaten zu suchen. Das zählt, weil KI hier vorhandene Daten durchkämmt, statt neue Teleskope auszurichten.",
-      "es": "Según Olhar Digital, los tres cuerpos están más allá de la órbita de Neptuno y ya aparecían en imágenes públicas de telescopios, pero pasaron años inadvertidos. El mayor, 2010 WD81, fue alcanzado en noviembre por el doctorando Nolan Koblischke, de la Universidad de Toronto, que pidió al asistente de IA Claude buscar el hipotético Planeta Nueve o al menos un nuevo candidato a planeta enano. Importa porque muestra a la IA peinando datos ya existentes en lugar de apuntar nuevos telescopios."
+      "pt": "Segundo o New York Times, que obteve uma gravação de cerca de 45 minutos, Alexandr Wang, diretor de IA da Meta, disse a empreendedores que a IA será “definitivamente” melhor do que os humanos em construir empresas e questionou se o capitalismo seguirá como objetivo adequado para a sociedade. Wang diz que as falas foram tiradas de contexto, num debate provocativo, e se mantém otimista. Importa porque contrasta com a mensagem pública de Zuckerberg, de que a IA deve ampliar as possibilidades dos trabalhadores.",
+      "it": "Secondo il New York Times, che ha ottenuto una registrazione di circa 45 minuti, Alexandr Wang, responsabile IA di Meta, ha detto a imprenditori che l’IA sarà «sicuramente» migliore degli umani nel costruire aziende e ha messo in dubbio che il capitalismo resti l’obiettivo adatto alla società. Wang sostiene che le frasi sono state estrapolate dal contesto, in un dibattito provocatorio, e si dice ottimista. Conta perché contrasta con il messaggio pubblico di Zuckerberg, secondo cui l’IA deve ampliare le possibilità dei lavoratori.",
+      "en": "According to The New York Times, which obtained a recording of about 45 minutes, Alexandr Wang, Meta’s AI chief, told entrepreneurs that AI will “definitely” be better than humans at building companies and questioned whether capitalism will remain the right goal for society. Wang says the remarks were taken out of context, in a provocative debate, and that he remains optimistic. It matters because it contrasts with Zuckerberg’s public message that AI should expand what workers can do.",
+      "fr": "Selon le New York Times, qui a obtenu un enregistrement d’environ 45 minutes, Alexandr Wang, responsable de l’IA chez Meta, a dit à des entrepreneurs que l’IA sera « sans aucun doute » meilleure que les humains pour bâtir des entreprises et s’est demandé si le capitalisme restera l’objectif adéquat pour la société. Wang affirme que ses propos ont été sortis de leur contexte, lors d’un débat provocateur, et se dit optimiste. Enjeu : cela contraste avec le message public de Zuckerberg, selon lequel l’IA doit élargir les possibilités des travailleurs.",
+      "de": "Laut New York Times, die eine rund 45-minütige Aufnahme erhielt, sagte Alexandr Wang, KI-Chef von Meta, vor Unternehmern, KI werde beim Aufbau von Firmen „definitiv“ besser sein als Menschen, und stellte infrage, ob der Kapitalismus das richtige Ziel für die Gesellschaft bleibe. Wang sagt, die Aussagen seien aus dem Zusammenhang gerissen worden, in einer provokanten Debatte, und er bleibe optimistisch. Das zählt, weil es der öffentlichen Botschaft Zuckerbergs widerspricht, KI solle die Möglichkeiten der Beschäftigten erweitern.",
+      "es": "Según el New York Times, que obtuvo una grabación de unos 45 minutos, Alexandr Wang, jefe de IA de Meta, dijo a emprendedores que la IA será “definitivamente” mejor que los humanos para construir empresas y cuestionó si el capitalismo seguirá siendo el objetivo adecuado para la sociedad. Wang afirma que las frases fueron sacadas de contexto, en un debate provocador, y se mantiene optimista. Importa porque contrasta con el mensaje público de Zuckerberg, de que la IA debe ampliar las posibilidades de los trabajadores."
      }
     },
     {
-     "url": "https://www.ansa.it/canale_scienza/notizie/spazio_astronomia/2026/12/29/antenna-starlink-hackerata-per-la-prima-volta-da-remoto-da-2-studenti_36e60bfb-f1ce-4ef0-b654-029c501c69f2.html",
-     "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
+     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/29/sottratto-a-google-il-codice-di-due-modelli-di-ia-durante-un-attacco-hacker_bc817363-a86f-4ce0-93af-95a2118f1206.html",
+     "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Antena Starlink é hackeada à distância pela primeira vez, por dois estudantes",
-      "it": "Un’antenna Starlink hackerata per la prima volta da remoto da due studenti",
-      "en": "Starlink dish hacked remotely for the first time, by two students",
-      "fr": "Une antenne Starlink piratée à distance pour la première fois par deux étudiants",
-      "de": "Starlink-Antenne erstmals aus der Ferne von zwei Studenten gehackt",
-      "es": "Una antena Starlink es hackeada a distancia por primera vez por dos estudiantes"
+      "pt": "Hackers roubam o código de dois modelos de IA do Google; empresa cita credenciais de um funcionário",
+      "it": "Sottratto a Google il codice di due modelli di IA in un attacco hacker; l’azienda cita le credenziali di un dipendente",
+      "en": "Hackers steal the code of two Google AI models; the company points to an employee’s credentials",
+      "fr": "Le code de deux modèles d’IA de Google volé lors d’une cyberattaque ; l’entreprise évoque les identifiants d’un employé",
+      "de": "Hacker stehlen den Code zweier Google-KI-Modelle; das Unternehmen nennt die Zugangsdaten eines Mitarbeiters",
+      "es": "Hackers roban el código de dos modelos de IA de Google; la empresa cita credenciales de un empleado"
      },
      "s": {
-      "pt": "Segundo a ANSA, dois estudantes conseguiram invadir remotamente uma antena Starlink, algo inédito. A SpaceX corrigiu a falha em um dia e os convidou a apresentar a descoberta aos seus engenheiros. Importa porque mostra como a segurança da internet por satélite é testada, e reforçada, por pesquisadores independentes.",
-      "it": "Secondo l’ANSA, due studenti sono riusciti a violare da remoto un’antenna Starlink, un fatto inedito. SpaceX ha chiuso la falla in un giorno e li ha invitati a presentare la scoperta ai suoi ingegneri. Conta perché mostra come la sicurezza di internet via satellite venga messa alla prova, e rafforzata, da ricercatori indipendenti.",
-      "en": "According to ANSA, two students managed to break into a Starlink dish remotely, a first. SpaceX fixed the flaw within a day and invited them to present the finding to its engineers. It matters because it shows how satellite-internet security is tested, and strengthened, by independent researchers.",
-      "fr": "Selon l’ANSA, deux étudiants ont réussi à pirater à distance une antenne Starlink, une première. SpaceX a corrigé la faille en un jour et les a invités à présenter leur découverte à ses ingénieurs. Enjeu : la sécurité de l’internet par satellite est testée, et renforcée, par des chercheurs indépendants.",
-      "de": "Laut ANSA haben zwei Studenten erstmals eine Starlink-Antenne aus der Ferne gehackt. SpaceX schloss die Lücke binnen eines Tages und lud sie ein, ihren Fund den eigenen Ingenieuren vorzustellen. Das zählt, weil es zeigt, wie die Sicherheit von Satelliteninternet von unabhängigen Forschern getestet und gestärkt wird.",
-      "es": "Según ANSA, dos estudiantes lograron hackear a distancia una antena Starlink, algo inédito. SpaceX corrigió la falla en un día y los invitó a presentar el hallazgo a sus ingenieros. Importa porque muestra cómo la seguridad del internet por satélite es probada, y reforzada, por investigadores independientes."
-     }
-    },
-    {
-     "url": "https://olhardigital.com.br/2026/12/29/reviews/fone-sony-com-cancelamento-de-ruido/",
-     "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=70",
-     "src": "Olhar Digital",
-     "t": {
-      "pt": "Sony WF-1000XM6: silêncio de primeira linha e boas chamadas, mas fone cresceu e ficou mais caro",
-      "it": "Sony WF-1000XM6: silenzio al top e buone chiamate, ma l’auricolare è cresciuto ed è più caro",
-      "en": "Sony WF-1000XM6: top-tier silence and good calls, but the earbud grew and costs more",
-      "fr": "Sony WF-1000XM6 : silence haut de gamme et bons appels, mais l’écouteur a grossi et coûte plus cher",
-      "de": "Sony WF-1000XM6: erstklassige Ruhe und gute Anrufe, aber größer und teurer",
-      "es": "Sony WF-1000XM6: silencio de primera y buenas llamadas, pero el auricular creció y cuesta más"
-     },
-     "s": {
-      "pt": "A análise do Olhar Digital diz que o modelo, anunciado em fevereiro de 2026, chegou ao mercado americano por US$ 329,99, US$ 30 a mais que a geração anterior. O XM6 avança no cancelamento de ruído e na captação da voz, ganhou ventilação para reduzir o desconforto e tem resistência IPX4, mas o conforto divide opiniões e o estojo também cresceu. Importa para quem busca o fone sem fio mais completo da categoria e precisa pesar preço e ergonomia.",
-      "it": "L’analisi di Olhar Digital dice che il modello, annunciato a febbraio 2026, è arrivato sul mercato USA a 329,99 dollari, 30 in più della generazione precedente. L’XM6 migliora la cancellazione del rumore e la captazione della voce, ha una ventilazione per ridurre il fastidio e resistenza IPX4, ma il comfort divide e anche la custodia è cresciuta. Conta per chi cerca l’auricolare wireless più completo della categoria e deve pesare prezzo ed ergonomia.",
-      "en": "Olhar Digital’s review says the model, announced in February 2026, reached the US market at US$ 329.99, US$ 30 more than its predecessor. The XM6 improves noise cancelling and voice pickup, adds venting to cut discomfort and is IPX4-rated, but comfort divides opinion and the case also grew. It matters for shoppers eyeing the most complete wireless earbud in the category who must weigh price against ergonomics.",
-      "fr": "Le test d’Olhar Digital indique que le modèle, annoncé en février 2026, est arrivé sur le marché américain à 329,99 dollars, soit 30 de plus que la génération précédente. Le XM6 progresse sur la réduction de bruit et la captation de la voix, ajoute une ventilation pour limiter l’inconfort et affiche l’IPX4, mais le confort divise et le boîtier a aussi grossi. Enjeu : pour qui veut l’écouteur sans fil le plus complet, il faut peser prix et ergonomie.",
-      "de": "Der Test von Olhar Digital besagt, das im Februar 2026 vorgestellte Modell kam in den USA für 329,99 Dollar auf den Markt, 30 mehr als der Vorgänger. Der XM6 verbessert Geräuschunterdrückung und Sprachaufnahme, bekam eine Belüftung gegen Unbehagen und ist nach IPX4 geschützt, doch der Tragekomfort spaltet die Meinungen und auch das Case wurde größer. Das zählt für alle, die den umfassendsten Funk-Ohrhörer suchen und Preis gegen Ergonomie abwägen müssen.",
-      "es": "El análisis de Olhar Digital dice que el modelo, anunciado en febrero de 2026, llegó al mercado estadounidense por 329,99 dólares, 30 más que la generación anterior. El XM6 mejora la cancelación de ruido y la captación de voz, añade ventilación para reducir la incomodidad y tiene resistencia IPX4, pero la comodidad divide opiniones y el estuche también creció. Importa para quien busca el auricular inalámbrico más completo y debe sopesar precio y ergonomía."
+      "pt": "Segundo a ANSA, o código de dois modelos de inteligência artificial do Google foi subtraído durante um ataque hacker. A empresa afirmou que foram exploradas as credenciais de um funcionário. Importa porque mostra que o elo mais fraco da segurança de sistemas de IA continua sendo o acesso humano.",
+      "it": "Secondo l’ANSA, il codice di due modelli di intelligenza artificiale di Google è stato sottratto durante un attacco hacker. L’azienda ha dichiarato che sono state sfruttate le credenziali di un dipendente. Conta perché mostra che l’anello debole della sicurezza dei sistemi di IA resta l’accesso umano.",
+      "en": "According to ANSA, the code of two Google artificial-intelligence models was stolen during a hacker attack. The company said an employee’s credentials were exploited. It matters because it shows the weakest link in AI-system security is still human access.",
+      "fr": "Selon l’ANSA, le code de deux modèles d’intelligence artificielle de Google a été dérobé lors d’une cyberattaque. L’entreprise a déclaré que les identifiants d’un employé avaient été exploités. Enjeu : le maillon faible de la sécurité des systèmes d’IA reste l’accès humain.",
+      "de": "Laut ANSA wurde bei einem Hackerangriff der Code zweier KI-Modelle von Google gestohlen. Das Unternehmen erklärte, die Zugangsdaten eines Mitarbeiters seien ausgenutzt worden. Das zählt, weil es zeigt, dass das schwächste Glied in der Sicherheit von KI-Systemen weiterhin der menschliche Zugang ist.",
+      "es": "Según la ANSA, el código de dos modelos de inteligencia artificial de Google fue sustraído durante un ataque hacker. La empresa afirmó que se aprovecharon las credenciales de un empleado. Importa porque muestra que el eslabón más débil de la seguridad de los sistemas de IA sigue siendo el acceso humano."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/metro-quadrado-imoveis-alto-padrao/",
+     "url": "https://forbes.com.br/forbes-agro/2026/12/fazenda-de-328-mil-hectares-atrai-magnatas-da-tecnologia-a-argentinas/",
      "img": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=70",
      "src": "Forbes Brasil",
      "t": {
-      "pt": "Quantos metros quadrados US$ 1 milhão compram no mercado de luxo pelo mundo",
-      "it": "Quanti metri quadrati comprano 1 milione di dollari nel mercato del lusso nel mondo",
-      "en": "How many square meters US$ 1 million buys in the luxury market worldwide",
-      "fr": "Combien de mètres carrés 1 million de dollars achète dans le luxe à travers le monde",
-      "de": "Wie viele Quadratmeter 1 Million Dollar im Luxusmarkt weltweit kaufen",
-      "es": "Cuántos metros cuadrados compra 1 millón de dólares en el mercado de lujo del mundo"
+      "pt": "Fazenda de 328 mil hectares na Argentina muda de mãos e atrai magnatas da tecnologia",
+      "it": "Una tenuta di 328 mila ettari in Argentina cambia mano e attira i magnati della tecnologia",
+      "en": "A 328,000-hectare ranch in Argentina changes hands and draws tech tycoons",
+      "fr": "Un domaine de 328 000 hectares en Argentine change de mains et attire des magnats de la tech",
+      "de": "Eine Farm mit 328.000 Hektar in Argentinien wechselt den Besitzer und lockt Tech-Magnaten an",
+      "es": "Una estancia de 328 mil hectáreas en Argentina cambia de manos y atrae a magnates tecnológicos"
      },
      "s": {
-      "pt": "Com base no The Wealth Report 2026, da Knight Frank, a Forbes mostra que, em cinco anos, o mesmo US$ 1 milhão passou a render menos metros em 17 de 20 cidades pesquisadas. O levantamento trata do mercado “prime”, os 5% de maior valor de cada praça; Mônaco sai por cerca de US$ 62,5 mil por m², algo como R$ 353 mil. Importa porque dimensiona a pressão de preços no topo do mercado imobiliário global.",
-      "it": "Sulla base del The Wealth Report 2026 di Knight Frank, Forbes mostra che in cinque anni lo stesso milione di dollari compra meno metri in 17 delle 20 città analizzate. L’indagine riguarda il mercato «prime», il 5% di maggior valore di ogni piazza; Monaco costa circa 62,5 mila dollari al m², ossia circa 353 mila reais. Conta perché misura la pressione sui prezzi al vertice del mercato immobiliare globale.",
-      "en": "Drawing on Knight Frank’s The Wealth Report 2026, Forbes shows that over five years the same US$ 1 million buys fewer square meters in 17 of the 20 cities surveyed. The study covers the “prime” market, the top 5% by value in each city; Monaco works out to about US$ 62,500 per m², roughly R$ 353,000. It matters because it gauges price pressure at the top of the global property market.",
-      "fr": "S’appuyant sur The Wealth Report 2026 de Knight Frank, Forbes montre qu’en cinq ans le même million de dollars achète moins de mètres carrés dans 17 des 20 villes étudiées. L’étude porte sur le marché « prime », les 5 % les plus chers de chaque place ; Monaco ressort à environ 62 500 dollars le m², soit près de 353 000 reais. Enjeu : mesurer la pression sur les prix au sommet de l’immobilier mondial.",
-      "de": "Auf Basis von Knight Franks The Wealth Report 2026 zeigt Forbes, dass dieselbe Million Dollar in fünf Jahren in 17 von 20 untersuchten Städten weniger Quadratmeter kauft. Die Studie betrachtet den „Prime“-Markt, die teuersten 5 % jeder Stadt; Monaco kommt auf rund 62.500 Dollar pro m², etwa 353.000 Real. Das zählt, weil es den Preisdruck an der Spitze des weltweiten Immobilienmarkts misst.",
-      "es": "Con base en The Wealth Report 2026, de Knight Frank, Forbes muestra que en cinco años el mismo millón de dólares rinde menos metros en 17 de las 20 ciudades analizadas. El estudio trata el mercado “prime”, el 5% de mayor valor de cada plaza; Mónaco sale a unos 62.500 dólares por m², unos 353.000 reales. Importa porque dimensiona la presión de precios en la cima del mercado inmobiliario global."
+      "pt": "No fim de novembro, um grupo liderado pelo empresário Martín Varsavsky e pelos irmãos Joaquín e Santiago Barbera comprou o controle de El Sosneado, em Mendoza, uma propriedade de cerca de 328,4 mil hectares, mais de 16 vezes a área de Buenos Aires. O valor não foi divulgado, e a participação do bilionário Peter Thiel, sugerida pela presença de advogados ligados a ele, não foi confirmada. Importa porque mostra o apetite do capital de tecnologia por terra de grande escala.",
+      "it": "A fine novembre un gruppo guidato dall’imprenditore Martín Varsavsky e dai fratelli Joaquín e Santiago Barbera ha acquisito il controllo di El Sosneado, a Mendoza, una proprietà di circa 328,4 mila ettari, oltre 16 volte la superficie di Buenos Aires. Il prezzo non è stato reso noto e la partecipazione del miliardario Peter Thiel, suggerita dalla presenza di avvocati a lui legati, non è confermata. Conta perché mostra l’appetito del capitale tech per la terra su grande scala.",
+      "en": "In late November a group led by entrepreneur Martín Varsavsky and brothers Joaquín and Santiago Barbera bought control of El Sosneado, in Mendoza, a property of about 328,400 hectares, more than 16 times the area of Buenos Aires. The price was not disclosed, and the involvement of billionaire Peter Thiel, hinted at by lawyers linked to him, was not confirmed. It matters because it shows tech capital’s appetite for land at scale.",
+      "fr": "Fin novembre, un groupe mené par l’entrepreneur Martín Varsavsky et les frères Joaquín et Santiago Barbera a pris le contrôle d’El Sosneado, à Mendoza, une propriété d’environ 328 400 hectares, plus de 16 fois la superficie de Buenos Aires. Le prix n’a pas été divulgué et la participation du milliardaire Peter Thiel, suggérée par la présence d’avocats liés à lui, n’est pas confirmée. Enjeu : cela montre l’appétit du capital tech pour la terre à grande échelle.",
+      "de": "Ende November übernahm eine Gruppe um den Unternehmer Martín Varsavsky und die Brüder Joaquín und Santiago Barbera die Kontrolle über El Sosneado in Mendoza, ein Anwesen von rund 328.400 Hektar – mehr als das 16-Fache der Fläche von Buenos Aires. Der Preis wurde nicht genannt, eine Beteiligung des Milliardärs Peter Thiel, auf die mit ihm verbundene Anwälte hindeuten, ist nicht bestätigt. Das zählt, weil es den Appetit von Tech-Kapital auf Land im großen Maßstab zeigt.",
+      "es": "A fines de noviembre, un grupo liderado por el empresario Martín Varsavsky y los hermanos Joaquín y Santiago Barbera adquirió el control de El Sosneado, en Mendoza, una propiedad de unas 328.400 hectáreas, más de 16 veces la superficie de Buenos Aires. No se divulgó el valor y la participación del multimillonario Peter Thiel, sugerida por la presencia de abogados vinculados a él, no fue confirmada. Importa porque muestra el apetito del capital tecnológico por la tierra a gran escala."
      }
     },
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/cor-pantone-2027-valorizacao-imovel/",
+     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/tendencias-reforma-banheiros-2027/",
      "img": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",
      "src": "Forbes Brasil",
      "t": {
-      "pt": "Aqua Splash, cor Pantone de 2027, pode valorizar a revenda de um imóvel?",
-      "it": "Aqua Splash, il colore Pantone 2027, può far valere di più la rivendita di un immobile?",
-      "en": "Can Aqua Splash, Pantone’s 2027 color, add to a home’s resale value?",
-      "fr": "Aqua Splash, couleur Pantone 2027, peut-elle valoriser la revente d’un bien ?",
-      "de": "Kann Aqua Splash, Pantone-Farbe 2027, den Wiederverkaufswert einer Immobilie steigern?",
-      "es": "¿Puede Aqua Splash, el color Pantone de 2027, valorizar la reventa de un inmueble?"
+      "pt": "Banheiros em 2027: relatório aponta sete tendências de bem-estar para reformas",
+      "it": "Bagni nel 2027: il rapporto indica sette tendenze di benessere per le ristrutturazioni",
+      "en": "Bathrooms in 2027: report points to seven wellness trends for remodels",
+      "fr": "Salles de bains en 2027 : un rapport identifie sept tendances bien-être pour les rénovations",
+      "de": "Badezimmer 2027: Bericht nennt sieben Wellness-Trends für Umbauten",
+      "es": "Baños en 2027: un informe señala siete tendencias de bienestar para reformas"
      },
      "s": {
-      "pt": "Segundo a Forbes, pesquisa da Zillow aponta que a escolha certa na pintura pode elevar ofertas em até R$ 12,9 mil, mas o azul-turquesa exige estratégia em fachadas e ambientes amplos. A matéria ouve profissionais do mercado imobiliário e de jardinagem sobre como usar a cor para melhorar a primeira impressão nas visitas. Importa para quem pretende vender um imóvel nesta temporada e quer decorar com a tendência sem errar.",
-      "it": "Secondo Forbes, una ricerca di Zillow indica che la scelta giusta della tinteggiatura può far salire le offerte fino a 12,9 mila reais, ma il blu-turchese richiede strategia su facciate e ambienti ampi. L’articolo ascolta professionisti dell’immobiliare e del giardinaggio su come usare il colore per migliorare la prima impressione nelle visite. Conta per chi vuole vendere casa in questa stagione e decorare con la tendenza senza sbagliare.",
-      "en": "According to Forbes, Zillow research indicates that the right paint choice can lift offers by up to R$ 12,900, but turquoise-blue demands strategy on facades and large rooms. The piece hears real estate and gardening professionals on using the color to improve first impressions during viewings. It matters for anyone planning to sell a property this season who wants to decorate with the trend without missteps.",
-      "fr": "Selon Forbes, une étude de Zillow indique que le bon choix de peinture peut faire grimper les offres jusqu’à 12 900 reais, mais le bleu turquoise exige une stratégie sur les façades et les grandes pièces. L’article interroge des professionnels de l’immobilier et du jardinage sur l’usage de la couleur pour soigner la première impression lors des visites. Enjeu : pour qui vend un bien cette saison et veut suivre la tendance sans faux pas.",
-      "de": "Laut Forbes zeigt eine Zillow-Studie, dass die richtige Wandfarbe Angebote um bis zu 12.900 Real steigern kann, doch das Türkisblau verlangt Strategie bei Fassaden und großen Räumen. Der Beitrag befragt Immobilien- und Gartenprofis, wie die Farbe den ersten Eindruck bei Besichtigungen verbessert. Das zählt für alle, die in dieser Saison verkaufen und den Trend ohne Fehlgriff nutzen wollen.",
-      "es": "Según Forbes, una investigación de Zillow indica que acertar con la pintura puede elevar las ofertas hasta en 12.900 reales, pero el azul turquesa exige estrategia en fachadas y ambientes amplios. El texto escucha a profesionales inmobiliarios y de jardinería sobre cómo usar el color para mejorar la primera impresión en las visitas. Importa para quien piensa vender un inmueble esta temporada y quiere decorar con la tendencia sin errar."
+      "pt": "Estudo da National Kitchen & Bath Association (NKBA), com designers, empreiteiros e arquitetos, destaca sete tendências de bem-estar entre as dez principais do relatório de 124 páginas. Os clientes querem a sensação de estar de férias em casa, com pisos aquecidos, vasos inteligentes, toalheiros térmicos, chuveiros a vapor e acessibilidade. O relatório diz que a justificativa do custo é o benefício à saúde no longo prazo, mais que a valorização na revenda. Importa para quem planeja reformar em 2027.",
+      "it": "Uno studio della National Kitchen & Bath Association (NKBA), con designer, imprese e architetti, indica sette tendenze di benessere tra le dieci principali del rapporto di 124 pagine. I clienti vogliono la sensazione di essere in vacanza a casa, con pavimenti riscaldati, WC intelligenti, scaldasalviette, docce a vapore e accessibilità. Il rapporto dice che a giustificare il costo è il beneficio per la salute nel lungo periodo, più che la rivalutazione in caso di rivendita. Conta per chi pensa di ristrutturare nel 2027.",
+      "en": "A study by the National Kitchen & Bath Association (NKBA), based on designers, contractors and architects, highlights seven wellness trends among the top ten in its 124-page report. Clients want a vacation feel at home, with heated floors, smart toilets, heated towel racks, steam showers and accessibility. The report says long-term health benefits are the main reason to pay, more than resale value. It matters for anyone planning a remodel in 2027.",
+      "fr": "Une étude de la National Kitchen & Bath Association (NKBA), menée auprès de designers, entrepreneurs et architectes, met en avant sept tendances bien-être parmi les dix principales de son rapport de 124 pages. Les clients veulent une ambiance de vacances chez eux, avec sols chauffants, WC intelligents, sèche-serviettes, douches à vapeur et accessibilité. Le rapport indique que le bénéfice santé à long terme justifie le coût, plus que la valeur de revente. Enjeu : utile à qui prévoit des travaux en 2027.",
+      "de": "Eine Studie der National Kitchen & Bath Association (NKBA) unter Designern, Handwerkern und Architekten hebt sieben Wellness-Trends unter den zehn wichtigsten ihres 124-seitigen Berichts hervor. Kunden wollen Urlaubsgefühl zu Hause, mit Fußbodenheizung, smarten Toiletten, beheizten Handtuchhaltern, Dampfduschen und Barrierefreiheit. Laut Bericht rechtfertigt vor allem der langfristige Gesundheitsnutzen die Kosten, weniger der Wiederverkaufswert. Das zählt für alle, die 2027 umbauen wollen.",
+      "es": "Un estudio de la National Kitchen & Bath Association (NKBA), con diseñadores, contratistas y arquitectos, destaca siete tendencias de bienestar entre las diez principales de su informe de 124 páginas. Los clientes quieren sensación de vacaciones en casa, con pisos calefaccionados, inodoros inteligentes, toalleros térmicos, duchas de vapor y accesibilidad. El informe dice que el costo se justifica por el beneficio de salud a largo plazo, más que por la valorización en la reventa. Importa para quien planea reformar en 2027."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/cultura/tv/2026/12/29/debutto-boom-per-la-serie-hbo-su-harry-potter-lesordio-piu-alto_d0cd978f-40e1-4802-9959-01048318ff18.html",
+     "url": "https://agorarn.com.br/cultura/cine-panorama-rocas-reabertura-2027/",
      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "ANSA",
+     "src": "Agora RN",
      "t": {
-      "pt": "Série da HBO sobre Harry Potter estreia com recorde na HBO Max",
-      "it": "Debutto boom per la serie HBO su Harry Potter: l’esordio più alto di sempre",
-      "en": "HBO’s Harry Potter series debuts with a record on HBO Max",
-      "fr": "La série HBO sur Harry Potter démarre sur un record sur HBO Max",
-      "de": "HBO-Serie zu Harry Potter startet mit Rekord auf HBO Max",
-      "es": "La serie de HBO sobre Harry Potter debuta con récord en HBO Max"
+      "pt": "Cine Panorama, nas Rocas, deve reabrir no primeiro semestre de 2027, prevê o Governo do RN",
+      "it": "Il Cine Panorama, nelle Rocas, dovrebbe riaprire nel primo semestre 2027, prevede il governo del RN",
+      "en": "Cine Panorama in Natal’s Rocas district is due to reopen in the first half of 2027, state says",
+      "fr": "Le Cine Panorama, dans le quartier des Rocas, devrait rouvrir au premier semestre 2027, selon le gouvernement du RN",
+      "de": "Das Cine Panorama im Viertel Rocas soll im ersten Halbjahr 2027 wiedereröffnen, so die Landesregierung",
+      "es": "El Cine Panorama, en Rocas, debería reabrir en el primer semestre de 2027, prevé el Gobierno del RN"
      },
      "s": {
-      "pt": "Segundo a ANSA, a estreia dos dois primeiros episódios da série “Harry Potter e a Pedra Filosofal” registrou resultados recorde na HBO Max, o melhor início da plataforma. Importa porque confirma o apelo da marca Harry Potter no streaming.",
-      "it": "Secondo l’ANSA, la première dei primi due episodi della serie HBO Original «Harry Potter e la Pietra Filosofale» ha registrato risultati record su HBO Max, l’esordio più alto di sempre. Conta perché conferma il richiamo del marchio Harry Potter nello streaming.",
-      "en": "According to ANSA, the premiere of the first two episodes of the HBO Original series “Harry Potter and the Philosopher’s Stone” posted record results on HBO Max, the platform’s biggest debut ever. It matters because it confirms the Harry Potter brand’s pull in streaming.",
-      "fr": "Selon l’ANSA, la première des deux premiers épisodes de la série HBO « Harry Potter à l’école des sorciers » a enregistré des résultats records sur HBO Max, le meilleur démarrage de la plateforme. Enjeu : cela confirme l’attrait de la marque Harry Potter en streaming.",
-      "de": "Laut ANSA erzielte die Premiere der ersten beiden Folgen der HBO-Serie „Harry Potter und der Stein der Weisen“ Rekordwerte auf HBO Max, der bislang stärkste Start der Plattform. Das zählt, weil es die Zugkraft der Marke Harry Potter im Streaming bestätigt.",
-      "es": "Según ANSA, el estreno de los dos primeros episodios de la serie original de HBO “Harry Potter y la piedra filosofal” registró resultados récord en HBO Max, el mejor debut de la plataforma. Importa porque confirma el atractivo de la marca Harry Potter en el streaming."
+      "pt": "A secretária estadual de Cultura, Mary Land Brito, anunciou o novo prazo durante visita às obras: é a terceira data dada pelo governo, depois do primeiro semestre e do segundo semestre de 2026. A sala terá 352 lugares (276 no térreo e 76 no mezanino), recuperação das antigas poltronas e acessibilidade, com investimento total de R$ 6,6 milhões. Inaugurado em 29 de janeiro de 1967, o cinema fechou no início dos anos 1990. Importa porque devolve à capital uma sala pública de cinema.",
+      "it": "La segretaria di Stato alla Cultura, Mary Land Brito, ha annunciato il nuovo termine durante una visita al cantiere: è la terza data data dal governo, dopo il primo e il secondo semestre del 2026. La sala avrà 352 posti (276 a pianoterra e 76 in mezzanino), recupero delle vecchie poltrone e accessibilità, con un investimento totale di 6,6 milioni di reais. Inaugurato il 29 gennaio 1967, il cinema chiuse all’inizio degli anni Novanta. Conta perché restituisce alla capitale una sala cinematografica pubblica.",
+      "en": "State culture secretary Mary Land Brito announced the new deadline during a visit to the works: it is the third date given by the government, after the first and second halves of 2026. The theater will have 352 seats (276 on the ground floor and 76 on the mezzanine), restored original armchairs and accessibility, with a total investment of R$ 6.6 million. Opened on January 29, 1967, the cinema closed in the early 1990s. It matters because it gives the capital a public movie theater again.",
+      "fr": "La secrétaire d’État à la Culture, Mary Land Brito, a annoncé le nouveau délai lors d’une visite du chantier : c’est la troisième date donnée par le gouvernement, après les premier et second semestres 2026. La salle aura 352 places (276 au rez-de-chaussée et 76 en mezzanine), les anciens fauteuils restaurés et l’accessibilité, pour un investissement total de 6,6 millions de reais. Inauguré le 29 janvier 1967, le cinéma a fermé au début des années 1990. Enjeu : la capitale retrouve une salle de cinéma publique.",
+      "de": "Die Kulturstaatssekretärin Mary Land Brito gab den neuen Termin bei einem Baustellenbesuch bekannt: Es ist der dritte Termin der Regierung, nach dem ersten und dem zweiten Halbjahr 2026. Der Saal soll 352 Plätze haben (276 im Erdgeschoss, 76 auf der Empore), restaurierte alte Sessel und Barrierefreiheit, bei einer Gesamtinvestition von 6,6 Mio. Real. Das am 29. Januar 1967 eröffnete Kino schloss Anfang der 1990er. Das zählt, weil die Hauptstadt wieder ein öffentliches Kino bekommt.",
+      "es": "La secretaria estatal de Cultura, Mary Land Brito, anunció el nuevo plazo durante una visita a las obras: es la tercera fecha que da el gobierno, tras el primer y el segundo semestre de 2026. La sala tendrá 352 butacas (276 en la planta baja y 76 en el entrepiso), recuperación de las antiguas butacas y accesibilidad, con una inversión total de R$ 6,6 millones. Inaugurado el 29 de enero de 1967, el cine cerró a principios de los años 90. Importa porque devuelve a la capital una sala de cine pública."
      }
     },
     {
-     "url": "https://portaln10.com.br/esporte/automobilismo/lucas-moraes-aston-martin-dakar-2027-alonso-loeb-362276/",
+     "url": "https://agorarn.com.br/esporte/campeonato-potiguar-arena-das-dunas-patrocinio/",
      "img": "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=600&q=70",
-     "src": "Portal N10",
+     "src": "Agora RN",
      "t": {
-      "pt": "Brasileiro Lucas Moraes disputará o Dakar 2027 pela Aston Martin, ao lado de Alonso e Loeb",
-      "it": "Il brasiliano Lucas Moraes correrà la Dakar 2027 con Aston Martin, con Alonso e Loeb",
-      "en": "Brazil’s Lucas Moraes to race Dakar 2027 for Aston Martin alongside Alonso and Loeb",
-      "fr": "Le Brésilien Lucas Moraes disputera le Dakar 2027 avec Aston Martin, aux côtés d’Alonso et Loeb",
-      "de": "Brasilianer Lucas Moraes startet bei der Dakar 2027 für Aston Martin neben Alonso und Loeb",
-      "es": "El brasileño Lucas Moraes correrá el Dakar 2027 con Aston Martin, junto a Alonso y Loeb"
+      "pt": "Arena das Dunas será patrocinadora titular do Campeonato Potiguar 2027 e cria o “Minuto 13”",
+      "it": "L’Arena das Dunas sarà sponsor principale del Campeonato Potiguar 2027 e crea il “Minuto 13”",
+      "en": "Arena das Dunas becomes title sponsor of the 2027 Potiguar Championship and launches “Minute 13”",
+      "fr": "L’Arena das Dunas sera sponsor titre du Championnat potiguar 2027 et lance la « Minute 13 »",
+      "de": "Arena das Dunas wird Titelsponsor der Staatsmeisterschaft 2027 von Rio Grande do Norte und startet die „13. Minute“",
+      "es": "Arena das Dunas será patrocinadora titular del Campeonato Potiguar 2027 y crea el “Minuto 13”"
      },
      "s": {
-      "pt": "Segundo o Portal N10, Lucas Moraes integra a equipe de estreia da Aston Martin no Rally Dakar, com Fernando Alonso e Sébastien Loeb como companheiros. O carro, o AMR Dreadnought, foi desenvolvido pela Prodrive com motor V6 biturbo de três litros. A 49ª edição acontece de 9 a 23 de janeiro, entre Portugal e Marrocos, e coloca um brasileiro em destaque ao lado de duas lendas do automobilismo.",
-      "it": "Secondo Portal N10, Lucas Moraes fa parte della squadra d’esordio di Aston Martin alla Dakar, con Fernando Alonso e Sébastien Loeb come compagni. L’auto, l’AMR Dreadnought, è stata sviluppata da Prodrive con motore V6 biturbo da tre litri. La 49ª edizione si disputa dal 9 al 23 gennaio, tra Portogallo e Marocco, e mette un brasiliano in primo piano accanto a due leggende dell’automobilismo.",
-      "en": "According to Portal N10, Lucas Moraes is part of Aston Martin’s debut team at the Dakar Rally, with Fernando Alonso and Sébastien Loeb as teammates. The car, the AMR Dreadnought, was developed by Prodrive with a three-liter twin-turbo V6. The 49th edition runs January 9–23, between Portugal and Morocco, putting a Brazilian in the spotlight next to two motorsport legends.",
-      "fr": "Selon Portal N10, Lucas Moraes fait partie de l’équipe de débuts d’Aston Martin au Dakar, avec Fernando Alonso et Sébastien Loeb comme coéquipiers. La voiture, l’AMR Dreadnought, a été développée par Prodrive avec un V6 biturbo de trois litres. La 49e édition se tient du 9 au 23 janvier, entre le Portugal et le Maroc, et place un Brésilien en vitrine aux côtés de deux légendes du sport automobile.",
-      "de": "Laut Portal N10 gehört Lucas Moraes zum Debütteam von Aston Martin bei der Rallye Dakar, mit Fernando Alonso und Sébastien Loeb als Teamkollegen. Das Auto, der AMR Dreadnought, wurde von Prodrive mit einem Dreiliter-V6-Biturbo entwickelt. Die 49. Ausgabe findet vom 9. bis 23. Januar zwischen Portugal und Marokko statt und rückt einen Brasilianer neben zwei Motorsport-Legenden ins Rampenlicht.",
-      "es": "Según Portal N10, Lucas Moraes integra el equipo de estreno de Aston Martin en el Rally Dakar, con Fernando Alonso y Sébastien Loeb como compañeros. El coche, el AMR Dreadnought, fue desarrollado por Prodrive con un motor V6 biturbo de tres litros. La 49.ª edición se disputa del 9 al 23 de enero, entre Portugal y Marruecos, y pone a un brasileño en primer plano junto a dos leyendas del automovilismo."
+      "pt": "O anúncio faz parte das comemorações pelos 13 anos do estádio, construído para a Copa de 2014. A marca estará nos estádios e nas transmissões da TV FNF. A novidade é o “Minuto 13”: até o 13º minuto de cada tempo, o torcedor poderá se cadastrar por QR Code na tela para concorrer a ingressos VIP, camarotes em shows e visitas ao Arena Tour. Importa porque injeta patrocínio e interatividade no futebol estadual.",
+      "it": "L’annuncio fa parte dei festeggiamenti per i 13 anni dello stadio, costruito per i Mondiali del 2014. Il marchio sarà presente negli stadi e nelle trasmissioni della TV FNF. La novità è il “Minuto 13”: entro il 13º minuto di ogni tempo il tifoso potrà registrarsi con un QR Code sullo schermo per concorrere a biglietti VIP, palchi in concerti e visite all’Arena Tour. Conta perché porta sponsorizzazione e interattività nel calcio statale.",
+      "en": "The announcement is part of the celebrations of the stadium’s 13th anniversary; it was built for the 2014 World Cup. The brand will appear in the stadiums and on TV FNF broadcasts. The novelty is “Minute 13”: until the 13th minute of each half, fans can register through an on-screen QR code to win VIP tickets, box seats at concerts and Arena Tour visits. It matters because it brings sponsorship and interactivity to state-level football.",
+      "fr": "L’annonce s’inscrit dans les célébrations des 13 ans du stade, construit pour la Coupe du monde 2014. La marque sera présente dans les stades et sur les retransmissions de TV FNF. La nouveauté est la « Minute 13 » : jusqu’à la 13e minute de chaque mi-temps, le supporter pourra s’inscrire via un QR code à l’écran pour tenter de gagner des billets VIP, des loges lors de concerts et des visites de l’Arena Tour. Enjeu : sponsoring et interactivité arrivent dans le football régional.",
+      "de": "Die Ankündigung gehört zu den Feiern zum 13-jährigen Bestehen des für die WM 2014 gebauten Stadions. Die Marke wird in den Stadien und in den Übertragungen von TV FNF präsent sein. Neu ist die „13. Minute“: Bis zur 13. Minute jeder Halbzeit können sich Fans per QR-Code auf dem Bildschirm registrieren und VIP-Tickets, Logenplätze bei Konzerten und Arena-Tour-Besuche gewinnen. Das zählt, weil es Sponsoring und Interaktivität in den Landesfußball bringt.",
+      "es": "El anuncio forma parte de las celebraciones por los 13 años del estadio, construido para el Mundial de 2014. La marca estará en los estadios y en las transmisiones de TV FNF. La novedad es el “Minuto 13”: hasta el minuto 13 de cada tiempo, el hincha podrá registrarse con un código QR en pantalla para concursar por entradas VIP, palcos en shows y visitas al Arena Tour. Importa porque lleva patrocinio e interactividad al fútbol estadual."
      }
     }
    ]
