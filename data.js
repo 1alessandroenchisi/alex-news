@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "31/12/2026",
+ "date": "01/01/2027",
  "quote": {
-  "pt": "“O futuro pertence àqueles que acreditam na beleza de seus sonhos.” — Eleanor Roosevelt",
-  "it": "«Il futuro appartiene a coloro che credono nella bellezza dei propri sogni.» — Eleanor Roosevelt",
-  "en": "“The future belongs to those who believe in the beauty of their dreams.” — Eleanor Roosevelt",
-  "fr": "« L’avenir appartient à ceux qui croient à la beauté de leurs rêves. » — Eleanor Roosevelt",
-  "de": "„Die Zukunft gehört denen, die an die Schönheit ihrer Träume glauben.“ — Eleanor Roosevelt",
-  "es": "“El futuro pertenece a quienes creen en la belleza de sus sueños.” — Eleanor Roosevelt"
+  "pt": "“O sucesso é a soma de pequenos esforços repetidos dia após dia.” — Robert Collier",
+  "it": "«Il successo è la somma di piccoli sforzi ripetuti giorno dopo giorno.» — Robert Collier",
+  "en": "“Success is the sum of small efforts, repeated day in and day out.” — Robert Collier",
+  "fr": "« Le succès est la somme de petits efforts répétés jour après jour. » — Robert Collier",
+  "de": "„Erfolg ist die Summe kleiner Anstrengungen, die Tag für Tag wiederholt werden.“ — Robert Collier",
+  "es": "“El éxito es la suma de pequeños esfuerzos repetidos día tras día.” — Robert Collier"
  },
  "hero": {
-  "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/liran-afferma-che-13-navi-hanno-urtato-mine-vicino-a-hormuz-nelle_0162d42d-82d2-4769-a06f-3cf8317ef622.html",
-  "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=1200&q=75",
+  "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html",
+  "img": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=1200&q=75",
   "src": "ANSA",
   "t": {
-   "pt": "Trump avalia nova onda de ataques contra o Irã; Teerã diz estar “pronto para a guerra”",
-   "it": "Trump valuta una nuova ondata di attacchi contro l’Iran; Teheran: «pronti alla guerra»",
-   "en": "Trump weighs a new wave of strikes on Iran; Tehran says it is “ready for war”",
-   "fr": "Trump envisage une nouvelle vague de frappes contre l’Iran ; Téhéran se dit « prêt à la guerre »",
-   "de": "Trump erwägt neue Angriffswelle gegen den Iran; Teheran: „bereit für den Krieg“",
-   "es": "Trump evalúa una nueva oleada de ataques contra Irán; Teherán dice estar «listo para la guerra»"
+   "pt": "Putin e Trump combinam nova rodada de negociações sobre a Ucrânia nos Emirados em janeiro",
+   "it": "Putin e Trump concordano nuovi negoziati sull’Ucraina negli Emirati a gennaio",
+   "en": "Putin and Trump agree a new round of Ukraine talks in the UAE in January",
+   "fr": "Poutine et Trump conviennent d’un nouveau cycle de négociations sur l’Ukraine aux Émirats en janvier",
+   "de": "Putin und Trump vereinbaren im Januar neue Ukraine-Gespräche in den Emiraten",
+   "es": "Putin y Trump acuerdan una nueva ronda de negociaciones sobre Ucrania en los Emiratos en enero"
   },
   "s": {
-   "pt": "Segundo New York Times e Axios, citados pela ANSA, Trump avalia uma nova série de ataques ao Irã após reunião em Mar-a-Lago, mas ainda não decidiu e os conselheiros estão divididos pelo risco de retaliações e de alta da energia. Teerã afirma que 13 navios bateram em minas a leste do estreito de Hormuz nas últimas duas noites, e o chanceler Araghchi diz que o país está “mais pronto do que nunca para a guerra”. Israel convocou o gabinete de segurança. Importa porque Hormuz é uma das principais rotas do petróleo mundial: qualquer escalada pesa sobre energia e mercados.",
-   "it": "Secondo New York Times e Axios, citati dall’ANSA, Trump sta valutando una nuova serie di attacchi contro l’Iran dopo una riunione a Mar-a-Lago, ma non ha ancora deciso e i consiglieri sono divisi sul rischio di ritorsioni e rincari dell’energia. Teheran afferma che 13 navi hanno urtato mine a est dello stretto di Hormuz nelle ultime due notti, e il ministro Araghchi dice che il Paese è «più pronto che mai alla guerra». Israele ha convocato il gabinetto di sicurezza. Conta perché Hormuz è una delle principali rotte del petrolio mondiale: ogni escalation pesa su energia e mercati.",
-   "en": "According to the New York Times and Axios, cited by ANSA, Trump is weighing a new series of strikes on Iran after a meeting at Mar-a-Lago, but has not decided and advisers are split over the risk of retaliation and higher energy prices. Tehran says 13 ships hit mines east of the Strait of Hormuz over the past two nights, and foreign minister Araghchi says Iran is “more ready than ever for war”. Israel has convened its security cabinet. It matters because Hormuz is one of the world’s main oil routes: any escalation weighs on energy and markets.",
-   "fr": "Selon le New York Times et Axios, cités par l’ANSA, Trump envisage une nouvelle série de frappes contre l’Iran après une réunion à Mar-a-Lago, mais n’a pas encore décidé et ses conseillers sont divisés face au risque de représailles et de hausse de l’énergie. Téhéran affirme que 13 navires ont heurté des mines à l’est du détroit d’Ormuz ces deux dernières nuits, et le ministre Araghchi assure que l’Iran est « plus prêt que jamais à la guerre ». Israël a convoqué son cabinet de sécurité. Enjeu : Ormuz est l’une des grandes routes du pétrole mondial, toute escalade pèse sur l’énergie et les marchés.",
-   "de": "Laut New York Times und Axios, zitiert von ANSA, erwägt Trump nach einem Treffen in Mar-a-Lago eine neue Serie von Angriffen auf den Iran, hat aber noch nicht entschieden; die Berater sind wegen möglicher Vergeltung und steigender Energiepreise gespalten. Teheran sagt, 13 Schiffe seien in den vergangenen zwei Nächten östlich der Straße von Hormus auf Minen gelaufen, und Außenminister Araghchi erklärt, der Iran sei „bereiter denn je für den Krieg“. Israel hat sein Sicherheitskabinett einberufen. Das zählt, weil Hormus eine der wichtigsten Ölrouten der Welt ist: Jede Eskalation belastet Energie und Märkte.",
-   "es": "Según el New York Times y Axios, citados por ANSA, Trump evalúa una nueva serie de ataques contra Irán tras una reunión en Mar-a-Lago, pero aún no ha decidido y los asesores están divididos por el riesgo de represalias y de una subida de la energía. Teherán afirma que 13 barcos chocaron con minas al este del estrecho de Ormuz en las dos últimas noches, y el canciller Araghchi dice que Irán está «más listo que nunca para la guerra». Israel convocó su gabinete de seguridad. Importa porque Ormuz es una de las principales rutas del petróleo mundial: cualquier escalada pesa sobre la energía y los mercados."
+   "pt": "Segundo o Kremlin, citado pela ANSA, Putin e Trump concordaram em realizar em janeiro, nos Emirados Árabes Unidos, uma nova rodada de negociações entre Rússia e Ucrânia, com uma delegação americana. Um conselheiro de Putin afirma que Moscou não quer um armistício curto, mas uma paz completa e sólida. Importa porque o anúncio chega em plena trégua de Ano-Novo, marcada por acusações de violações, e mostra que o canal diplomático entre Washington e Moscou segue aberto.",
+   "it": "Secondo il Cremlino, citato dall’ANSA, Putin e Trump hanno concordato di tenere a gennaio, negli Emirati Arabi Uniti, un nuovo round di negoziati tra Russia e Ucraina, con una delegazione americana. Un consigliere di Putin afferma che Mosca non vuole un breve armistizio, ma una pace completa e solida. Conta perché l’annuncio arriva nel pieno della tregua di Capodanno, segnata da accuse di violazioni, e mostra che il canale diplomatico tra Washington e Mosca resta aperto.",
+   "en": "According to the Kremlin, cited by ANSA, Putin and Trump agreed to hold a new round of talks between Russia and Ukraine in the United Arab Emirates in January, with a US delegation. An adviser to Putin says Moscow does not want a short armistice but a complete, solid peace. It matters because the announcement comes in the middle of the New Year truce, marked by accusations of violations, and shows that the diplomatic channel between Washington and Moscow remains open.",
+   "fr": "Selon le Kremlin, cité par l’ANSA, Poutine et Trump sont convenus d’organiser en janvier, aux Émirats arabes unis, un nouveau cycle de négociations entre la Russie et l’Ukraine, avec une délégation américaine. Un conseiller de Poutine affirme que Moscou ne veut pas d’un bref armistice mais d’une paix complète et solide. Enjeu : l’annonce tombe en pleine trêve du Nouvel An, marquée par des accusations de violations, et montre que le canal diplomatique entre Washington et Moscou reste ouvert.",
+   "de": "Laut Kreml, zitiert von ANSA, haben Putin und Trump vereinbart, im Januar in den Vereinigten Arabischen Emiraten eine neue Gesprächsrunde zwischen Russland und der Ukraine mit einer US-Delegation abzuhalten. Ein Berater Putins sagt, Moskau wolle keinen kurzen Waffenstillstand, sondern einen umfassenden, stabilen Frieden. Das zählt, weil die Ankündigung mitten in der Neujahrswaffenruhe kommt, die von Vorwürfen über Verstöße geprägt ist, und zeigt, dass der diplomatische Draht zwischen Washington und Moskau bestehen bleibt.",
+   "es": "Según el Kremlin, citado por ANSA, Putin y Trump acordaron celebrar en enero, en los Emiratos Árabes Unidos, una nueva ronda de negociaciones entre Rusia y Ucrania, con una delegación estadounidense. Un asesor de Putin afirma que Moscú no quiere un armisticio breve sino una paz completa y sólida. Importa porque el anuncio llega en plena tregua de Año Nuevo, marcada por acusaciones de violaciones, y muestra que el canal diplomático entre Washington y Moscú sigue abierto."
   }
  },
  "sections": [
@@ -44,66 +44,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo",
-     "img": "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=600&q=70",
-     "src": "Agência Brasil",
-     "t": {
-      "pt": "Brasil fecha 12,7 mil vagas formais em novembro, mas 2026 soma 1,25 milhão de empregos",
-      "it": "Il Brasile perde 12,7 mila posti formali a novembre, ma il 2026 ne somma 1,25 milioni",
-      "en": "Brazil loses 12,700 formal jobs in November, yet 2026 adds 1.25 million",
-      "fr": "Le Brésil perd 12 700 emplois formels en novembre, mais 2026 en cumule 1,25 million",
-      "de": "Brasilien verliert im November 12.700 formelle Stellen, 2026 bringt aber 1,25 Mio.",
-      "es": "Brasil pierde 12.700 empleos formales en noviembre, pero 2026 suma 1,25 millones"
-     },
-     "s": {
-      "pt": "O Caged divulgado em 30/12 mostra 12.751 vagas com carteira assinada fechadas em novembro, o primeiro saldo negativo de 2026 (1.909.758 contratações e 1.922.509 demissões). De janeiro a novembro foram criados 1,25 milhão de empregos formais, 34,3% menos que no mesmo período de 2025. Só comércio e serviços abriram vagas no mês. Importa porque o emprego formal esfria enquanto o desemprego do IBGE segue em 5%, o menor desde 2012.",
-      "it": "Il Caged diffuso il 30/12 mostra 12.751 posti con contratto regolare persi a novembre, il primo saldo negativo del 2026 (1.909.758 assunzioni e 1.922.509 licenziamenti). Da gennaio a novembre sono stati creati 1,25 milioni di posti formali, il 34,3% in meno rispetto al 2025. Solo commercio e servizi hanno creato lavoro nel mese. Conta perché l’occupazione formale si raffredda mentre la disoccupazione IBGE resta al 5%, il minimo dal 2012.",
-      "en": "The Caged report released on 30/12 shows 12,751 formal jobs lost in November, the first negative result of 2026 (1,909,758 hirings and 1,922,509 dismissals). From January to November, 1.25 million formal jobs were created, 34.3% fewer than a year earlier. Only commerce and services added jobs in the month. It matters because formal hiring is cooling while IBGE unemployment stays at 5%, the lowest since 2012.",
-      "fr": "Le Caged publié le 30/12 montre 12 751 emplois formels supprimés en novembre, premier solde négatif de 2026 (1 909 758 embauches et 1 922 509 licenciements). De janvier à novembre, 1,25 million d’emplois formels ont été créés, soit 34,3 % de moins qu’un an plus tôt. Seuls le commerce et les services ont créé des postes ce mois-là. Enjeu : l’emploi formel se refroidit alors que le chômage IBGE reste à 5 %, au plus bas depuis 2012.",
-      "de": "Der am 30.12. veröffentlichte Caged-Bericht zeigt 12.751 verlorene formelle Stellen im November, das erste negative Ergebnis 2026 (1.909.758 Einstellungen, 1.922.509 Entlassungen). Von Januar bis November entstanden 1,25 Mio. formelle Jobs, 34,3 % weniger als im Vorjahreszeitraum. Nur Handel und Dienstleistungen schufen im Monat Stellen. Das zählt, weil die formelle Beschäftigung abkühlt, während die IBGE-Arbeitslosenquote bei 5 % bleibt, dem tiefsten Stand seit 2012.",
-      "es": "El Caged divulgado el 30/12 muestra 12.751 empleos formales perdidos en noviembre, el primer saldo negativo de 2026 (1.909.758 contrataciones y 1.922.509 despidos). De enero a noviembre se crearon 1,25 millones de empleos formales, un 34,3 % menos que un año antes. Solo comercio y servicios abrieron vacantes en el mes. Importa porque el empleo formal se enfría mientras el desempleo del IBGE sigue en 5 %, el menor desde 2012."
-     }
-    },
-    {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lci-e-lca-passam-pagar-ir-de-5-em-2027-veja-o-que-muda",
-     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-     "src": "Agência Brasil",
-     "t": {
-      "pt": "LCI e LCA novas passam a pagar 5% de IR a partir de 1º de janeiro",
-      "it": "Le nuove LCI e LCA pagheranno il 5% di imposta dal 1° gennaio",
-      "en": "New LCI and LCA bonds start paying 5% income tax from 1 January",
-      "fr": "Les nouvelles LCI et LCA seront taxées à 5 % à partir du 1er janvier",
-      "de": "Neue LCI und LCA werden ab dem 1. Januar mit 5 % Einkommensteuer belegt",
-      "es": "Las nuevas LCI y LCA pagarán 5 % de impuesto desde el 1 de enero"
-     },
-     "s": {
-      "pt": "Pela Lei 15.588/2026, títulos novos de LCI, LCA, CRI, CRA e LIG emitidos e integralizados a partir de 1º de janeiro de 2027 terão 5% de IR retido na fonte sobre o rendimento; os emitidos e integralizados até 31 de dezembro seguem isentos. No exemplo da Agência Brasil, R$ 50 mil com ganho bruto de R$ 6 mil pagam R$ 300 de IR. Importa porque muda a conta de quem usa esses papéis como renda fixa isenta.",
-      "it": "In base alla Legge 15.588/2026, i nuovi titoli LCI, LCA, CRI, CRA e LIG emessi e integralizzati dal 1° gennaio 2027 avranno il 5% di imposta alla fonte sul rendimento; quelli emessi e integralizzati entro il 31 dicembre restano esenti. Nell’esempio di Agência Brasil, 50 mila reais con guadagno lordo di 6 mila pagano 300 reais di imposta. Conta perché cambia il calcolo di chi usa questi titoli come reddito fisso esentasse.",
-      "en": "Under Law 15,588/2026, new LCI, LCA, CRI, CRA and LIG securities issued and fully paid from 1 January 2027 will have 5% income tax withheld on earnings; those issued and paid up to 31 December stay exempt. In Agência Brasil’s example, R$ 50,000 with R$ 6,000 gross gain pays R$ 300 in tax. It matters because it changes the maths for investors using these as tax-free fixed income.",
-      "fr": "Selon la loi 15.588/2026, les nouveaux titres LCI, LCA, CRI, CRA et LIG émis et libérés à partir du 1er janvier 2027 subiront 5 % d’impôt retenu à la source sur le rendement ; ceux émis et libérés jusqu’au 31 décembre restent exonérés. Dans l’exemple d’Agência Brasil, 50 000 R$ avec 6 000 R$ de gain brut paient 300 R$ d’impôt. Enjeu : cela change le calcul de ceux qui utilisent ces titres comme revenu fixe exonéré.",
-      "de": "Nach dem Gesetz 15.588/2026 unterliegen neue LCI, LCA, CRI, CRA und LIG, die ab dem 1. Januar 2027 ausgegeben und eingezahlt werden, einer Quellensteuer von 5 % auf den Ertrag; bis 31. Dezember ausgegebene und eingezahlte Papiere bleiben befreit. Im Beispiel von Agência Brasil zahlen 50.000 R$ mit 6.000 R$ Bruttogewinn 300 R$ Steuer. Das zählt, weil es die Rechnung derer ändert, die diese Papiere als steuerfreie Festverzinsung nutzen.",
-      "es": "Según la Ley 15.588/2026, los nuevos títulos LCI, LCA, CRI, CRA y LIG emitidos e integrados desde el 1 de enero de 2027 tendrán 5 % de impuesto retenido en la fuente sobre el rendimiento; los emitidos e integrados hasta el 31 de diciembre siguen exentos. En el ejemplo de Agência Brasil, R$ 50.000 con ganancia bruta de R$ 6.000 pagan R$ 300 de impuesto. Importa porque cambia la cuenta de quien usa estos papeles como renta fija exenta."
-     }
-    },
-    {
-     "url": "https://www.infomoney.com.br/mercados/da-euforia-ao-circuit-breaker-os-momentos-que-marcaram-o-ibovespa-em-2026/",
+     "url": "https://jovempan.com.br/economia/ibovespa-fecha-30-12-2026/",
      "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
-     "src": "InfoMoney",
+     "src": "Jovem Pan",
      "t": {
-      "pt": "Ibovespa em 2026: da euforia acima de 200 mil pontos ao circuit breaker",
-      "it": "Ibovespa nel 2026: dall’euforia sopra i 200 mila punti al circuit breaker",
-      "en": "Ibovespa in 2026: from euphoria above 200,000 points to a circuit breaker",
-      "fr": "Ibovespa en 2026 : de l’euphorie au-dessus de 200 000 points au circuit breaker",
-      "de": "Ibovespa 2026: von der Euphorie über 200.000 Punkten zum Circuit Breaker",
-      "es": "Ibovespa en 2026: de la euforia sobre los 200 mil puntos al circuit breaker"
+      "pt": "Ibovespa encerra 2026 aos 168.104 pontos; dólar fecha perto de R$ 5,73",
+      "it": "Il Ibovespa chiude il 2026 a 168.104 punti; il dollaro chiude vicino a 5,73 reais",
+      "en": "Ibovespa ends 2026 at 168,104 points; dollar closes near R$ 5.73",
+      "fr": "L’Ibovespa clôt 2026 à 168 104 points ; le dollar termine près de 5,73 reais",
+      "de": "Ibovespa schließt 2026 bei 168.104 Punkten; Dollar notiert nahe 5,73 Real",
+      "es": "El Ibovespa cierra 2026 en 168.104 puntos; el dólar termina cerca de R$ 5,73"
      },
      "s": {
-      "pt": "Retrospectiva da InfoMoney: em 5 de outubro o Ibovespa disparou 7,70%, a 206.911,89 pontos, primeira vez acima de 200 mil. Em 26 de outubro, após a reeleição de Lula, a B3 acionou o circuit breaker: o índice fechou em queda de 13,88% e o dólar subiu 8,21%, a R$ 5,403. Em dezembro a Selic ficou em 13,75% e, segundo o NC News, em 29/12 o índice operava perto de 167,9 mil pontos, com o dólar a R$ 5,68. Importa porque o ano da bolsa foi ditado por eleição e juros.",
-      "it": "Retrospettiva di InfoMoney: il 5 ottobre l’Ibovespa è balzato del 7,70% a 206.911,89 punti, per la prima volta sopra quota 200 mila. Il 26 ottobre, dopo la rielezione di Lula, la B3 ha attivato il circuit breaker: l’indice ha chiuso in calo del 13,88% e il dollaro è salito dell’8,21% a 5,403 reais. A dicembre la Selic è al 13,75% e, secondo NC News, il 29/12 l’indice viaggiava intorno a 167,9 mila punti con il dollaro a 5,68. Conta perché l’anno della Borsa è stato deciso da elezioni e tassi.",
-      "en": "InfoMoney’s year-end review: on 5 October the Ibovespa jumped 7.70% to 206,911.89 points, closing above 200,000 for the first time. On 26 October, after Lula’s re-election, B3 triggered its circuit breaker: the index closed down 13.88% and the dollar rose 8.21% to R$ 5.403. In December the Selic stood at 13.75% and, per NC News, on 29/12 the index traded near 167,900 points with the dollar at R$ 5.68. It matters because the market’s year was dictated by elections and interest rates.",
-      "fr": "Rétrospective d’InfoMoney : le 5 octobre, l’Ibovespa a bondi de 7,70 % à 206 911,89 points, une première au-dessus de 200 000. Le 26 octobre, après la réélection de Lula, la B3 a déclenché le circuit breaker : l’indice a fini en baisse de 13,88 % et le dollar a gagné 8,21 %, à 5,403 R$. En décembre la Selic est à 13,75 % et, selon NC News, le 29/12 l’indice évoluait près de 167 900 points, dollar à 5,68 R$. Enjeu : l’année de la Bourse a été dictée par l’élection et les taux.",
-      "de": "Jahresrückblick von InfoMoney: Am 5. Oktober sprang der Ibovespa um 7,70 % auf 206.911,89 Punkte, erstmals über 200.000. Am 26. Oktober löste die B3 nach Lulas Wiederwahl den Circuit Breaker aus: Der Index schloss 13,88 % im Minus, der Dollar stieg um 8,21 % auf 5,403 R$. Im Dezember steht die Selic bei 13,75 %, und laut NC News lag der Index am 29.12. nahe 167.900 Punkten, der Dollar bei 5,68 R$. Das zählt, weil Wahl und Zinsen das Börsenjahr bestimmten.",
-      "es": "Retrospectiva de InfoMoney: el 5 de octubre el Ibovespa se disparó 7,70 % hasta 206.911,89 puntos, la primera vez por encima de 200 mil. El 26 de octubre, tras la reelección de Lula, la B3 activó el circuit breaker: el índice cerró con una caída de 13,88 % y el dólar subió 8,21 %, a R$ 5,403. En diciembre la Selic está en 13,75 % y, según NC News, el 29/12 el índice operaba cerca de 167,9 mil puntos con el dólar a R$ 5,68. Importa porque el año de la bolsa lo marcaron las elecciones y los tipos."
+      "pt": "No último pregão do ano, em 30/12, o Ibovespa recuou 0,07% e fechou em 168.104 pontos, com queda de 5,74% acumulada em dezembro, segundo a Jovem Pan. O dólar comercial subiu cerca de 0,9% e encerrou perto de R$ 5,73, de acordo com o Metrópoles. Importa porque o ano termina com a bolsa bem abaixo do pico de outubro e com o câmbio pressionado por preocupações com o endividamento público.",
+      "it": "Nell’ultima seduta dell’anno, il 30/12, l’Ibovespa ha perso lo 0,07% chiudendo a 168.104 punti, con un calo del 5,74% cumulato a dicembre, secondo Jovem Pan. Il dollaro commerciale è salito di circa lo 0,9% e ha chiuso vicino a 5,73 reais, secondo Metrópoles. Conta perché l’anno si chiude con la Borsa ben sotto il picco di ottobre e con il cambio sotto pressione per le preoccupazioni sul debito pubblico.",
+      "en": "In the year’s last session, on 30 December, the Ibovespa fell 0.07% to close at 168,104 points, down 5.74% over December, according to Jovem Pan. The commercial dollar rose about 0.9% and ended near R$ 5.73, according to Metrópoles. It matters because the year closes with the stock market well below its October peak and the currency under pressure from public-debt concerns.",
+      "fr": "Lors de la dernière séance de l’année, le 30/12, l’Ibovespa a reculé de 0,07 % à 168 104 points, en baisse de 5,74 % sur décembre, selon Jovem Pan. Le dollar commercial a gagné environ 0,9 % et terminé près de 5,73 reais, selon Metrópoles. Enjeu : l’année s’achève avec une Bourse bien sous son pic d’octobre et un change sous pression en raison des inquiétudes sur la dette publique.",
+      "de": "In der letzten Sitzung des Jahres, am 30.12., verlor der Ibovespa 0,07 % und schloss bei 168.104 Punkten, im Dezember insgesamt ein Minus von 5,74 %, so Jovem Pan. Der kommerzielle Dollar stieg um rund 0,9 % und schloss nahe 5,73 Real, so Metrópoles. Das zählt, weil das Jahr mit einer Börse weit unter dem Oktober-Hoch und einem durch Sorgen um die Staatsverschuldung belasteten Wechselkurs endet.",
+      "es": "En la última sesión del año, el 30/12, el Ibovespa cayó 0,07% y cerró en 168.104 puntos, con una baja de 5,74% acumulada en diciembre, según Jovem Pan. El dólar comercial subió cerca de 0,9% y terminó cerca de R$ 5,73, según Metrópoles. Importa porque el año termina con la bolsa muy por debajo del pico de octubre y con el cambio presionado por la preocupación por la deuda pública."
+     }
+    },
+    {
+     "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
+     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+     "src": "CNN Brasil",
+     "t": {
+      "pt": "Salário mínimo de R$ 1.743 passa a valer hoje",
+      "it": "Da oggi il salario minimo sale a 1.743 reais",
+      "en": "Minimum wage of R$ 1,743 takes effect today",
+      "fr": "Le salaire minimum de 1 743 reais entre en vigueur aujourd’hui",
+      "de": "Mindestlohn von 1.743 Real gilt ab heute",
+      "es": "El salario mínimo de R$ 1.743 entra en vigor hoy"
+     },
+     "s": {
+      "pt": "Decreto do governo fixou o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027, alta de cerca de 7,5% sobre os R$ 1.621 de 2026 (R$ 122 a mais). O piso serve de base para INSS, BPC, seguro-desemprego e contribuição do MEI, segundo a CNN Brasil. Importa porque o reajuste mexe ao mesmo tempo no orçamento de milhões de famílias e nas contas públicas; a folha de janeiro já deve usar o novo valor.",
+      "it": "Un decreto del governo ha fissato il salario minimo a 1.743 reais dal 1° gennaio 2027, con un aumento di circa il 7,5% rispetto ai 1.621 del 2026 (122 reais in più). Il valore è la base per INSS, BPC, sussidio di disoccupazione e contributo del MEI, secondo CNN Brasil. Conta perché l’adeguamento incide allo stesso tempo sul bilancio di milioni di famiglie e sui conti pubblici; la busta paga di gennaio dovrebbe già usare il nuovo valore.",
+      "en": "A government decree set the minimum wage at R$ 1,743 from 1 January 2027, up about 7.5% from R$ 1,621 in 2026 (R$ 122 more). The floor is the basis for INSS pensions, BPC benefits, unemployment insurance and MEI contributions, according to CNN Brasil. It matters because the adjustment affects the budgets of millions of families and public finances at the same time; January payrolls should already use the new value.",
+      "fr": "Un décret du gouvernement fixe le salaire minimum à 1 743 reais à partir du 1er janvier 2027, soit environ 7,5 % de plus que les 1 621 de 2026 (122 reais de plus). Ce plancher sert de base à l’INSS, au BPC, à l’assurance chômage et à la cotisation du MEI, selon CNN Brasil. Enjeu : la hausse touche à la fois le budget de millions de familles et les comptes publics ; la paie de janvier doit déjà appliquer le nouveau montant.",
+      "de": "Ein Regierungsdekret legt den Mindestlohn ab 1. Januar 2027 auf 1.743 Real fest, rund 7,5 % mehr als die 1.621 von 2026 (122 Real mehr). Der Betrag ist Grundlage für INSS, BPC, Arbeitslosenversicherung und den MEI-Beitrag, so CNN Brasil. Das zählt, weil die Anpassung zugleich das Budget von Millionen Familien und die Staatsfinanzen berührt; die Januar-Lohnabrechnung soll bereits den neuen Wert verwenden.",
+      "es": "Un decreto del gobierno fijó el salario mínimo en R$ 1.743 desde el 1 de enero de 2027, un alza de cerca de 7,5% sobre los R$ 1.621 de 2026 (R$ 122 más). El piso sirve de base para el INSS, el BPC, el seguro de desempleo y la contribución del MEI, según CNN Brasil. Importa porque el reajuste toca a la vez el presupuesto de millones de familias y las cuentas públicas; la nómina de enero ya debe usar el nuevo valor."
+     }
+    },
+    {
+     "url": "https://www.bloomberglinea.com.br/brasil/em-ultimo-boletim-focus-do-ano-economistas-projetam-selic-em-1275-em-2027/",
+     "img": "https://images.unsplash.com/photo-1642790106117-e829e14a795f?w=600&q=70",
+     "src": "Bloomberg Línea",
+     "t": {
+      "pt": "Focus: mercado vê Selic em 12,75% e IPCA de 5,38% em 2027, com PIB de 0,60%",
+      "it": "Focus: il mercato vede Selic al 12,75% e IPCA al 5,38% nel 2027, con PIL allo 0,60%",
+      "en": "Focus: market sees Selic at 12.75% and IPCA at 5.38% in 2027, with GDP at 0.60%",
+      "fr": "Focus : le marché voit la Selic à 12,75 % et l’IPCA à 5,38 % en 2027, avec un PIB de 0,60 %",
+      "de": "Focus: Markt erwartet 2027 Selic bei 12,75 %, IPCA bei 5,38 % und BIP-Wachstum von 0,60 %",
+      "es": "Focus: el mercado ve la Selic en 12,75% y el IPCA en 5,38% en 2027, con PIB de 0,60%"
+     },
+     "s": {
+      "pt": "No último Boletim Focus do ano, divulgado em 28/12, a mediana das projeções para 2027 é de Selic a 12,75% ao ano, IPCA de 5,38% e crescimento do PIB de 0,60%. A estimativa da Selic havia caído de 13,00% na semana anterior. Importa porque o mercado espera juros ainda altos, inflação elevada e economia fraca, o que condiciona crédito, investimentos e consumo no ano que começa.",
+      "it": "Nell’ultimo Boletim Focus dell’anno, pubblicato il 28/12, la mediana delle previsioni per il 2027 indica Selic al 12,75% annuo, IPCA al 5,38% e crescita del PIL dello 0,60%. La stima sulla Selic era scesa dal 13,00% della settimana precedente. Conta perché il mercato si aspetta tassi ancora alti, inflazione elevata ed economia debole, con effetti su credito, investimenti e consumi nell’anno che inizia.",
+      "en": "In the year’s last Focus Bulletin, released on 28 December, the median forecasts for 2027 are a Selic rate of 12.75% a year, IPCA inflation of 5.38% and GDP growth of 0.60%. The Selic estimate had fallen from 13.00% the week before. It matters because the market expects still-high interest rates, elevated inflation and a weak economy, which shapes credit, investment and consumption in the year ahead.",
+      "fr": "Dans le dernier bulletin Focus de l’année, publié le 28/12, la médiane des prévisions pour 2027 est de 12,75 % par an pour la Selic, 5,38 % pour l’IPCA et 0,60 % de croissance du PIB. L’estimation de la Selic était passée de 13,00 % la semaine précédente. Enjeu : le marché s’attend à des taux encore élevés, une inflation soutenue et une économie faible, ce qui pèse sur le crédit, l’investissement et la consommation.",
+      "de": "Im letzten Focus-Bericht des Jahres, veröffentlicht am 28.12., liegt der Median der Prognosen für 2027 bei einer Selic von 12,75 % pro Jahr, einer IPCA-Inflation von 5,38 % und einem BIP-Wachstum von 0,60 %. Die Selic-Schätzung war zuvor von 13,00 % gesunken. Das zählt, weil der Markt weiter hohe Zinsen, erhöhte Inflation und eine schwache Wirtschaft erwartet, was Kredit, Investitionen und Konsum im neuen Jahr prägt.",
+      "es": "En el último Boletín Focus del año, divulgado el 28/12, la mediana de las proyecciones para 2027 es de Selic en 12,75% anual, IPCA de 5,38% y crecimiento del PIB de 0,60%. La estimación de la Selic había bajado desde 13,00% la semana anterior. Importa porque el mercado espera tasas todavía altas, inflación elevada y economía débil, lo que condiciona el crédito, la inversión y el consumo en el año que empieza."
      }
     }
    ]
@@ -125,62 +125,62 @@ window.ANT_DATA = {
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Réveillon do Gostoso, 8ª edição: virada hoje com Arca de Noé, Greg & Gont e atração surpresa",
-      "it": "Réveillon do Gostoso, 8ª edizione: stasera Arca de Noé, Greg & Gont e un ospite a sorpresa",
-      "en": "Réveillon do Gostoso, 8th edition: tonight’s countdown with Arca de Noé, Greg & Gont and a surprise act",
-      "fr": "Réveillon do Gostoso, 8e édition : ce soir Arca de Noé, Greg & Gont et une surprise",
-      "de": "Réveillon do Gostoso, 8. Auflage: Silvesternacht mit Arca de Noé, Greg & Gont und Überraschungsact",
-      "es": "Réveillon do Gostoso, 8.ª edición: esta noche Arca de Noé, Greg & Gont y una sorpresa"
+      "pt": "Réveillon do Gostoso chega à 8ª edição e entra no calendário turístico do país",
+      "it": "Il Réveillon di Gostoso arriva all’8ª edizione ed entra nel calendario turistico del Paese",
+      "en": "Gostoso’s Réveillon reaches its 8th edition and joins the national tourism calendar",
+      "fr": "Le Réveillon de Gostoso en est à sa 8e édition et entre au calendrier touristique du pays",
+      "de": "Gostosos Silvester feiert die 8. Ausgabe und gehört zum nationalen Tourismuskalender",
+      "es": "El Réveillon de Gostoso llega a su 8.ª edición y entra en el calendario turístico del país"
      },
      "s": {
-      "pt": "A Agora RN, citando O Correio de Hoje, informa que São Miguel do Gostoso, a cerca de 100 km de Natal, recebe a 8ª edição do Réveillon do Gostoso: cinco noites de festa com open bar de 26/12 a 1º/01 e seis eventos diurnos no Pénareia Beach Club até 2/01. Na noite da virada (31/12) sobem ao palco Arca de Noé, Greg & Gont e uma atração surpresa; ontem foi a vez de Thiaguinho no Raro de Verão. Importa porque o evento já está no calendário turístico nacional.",
-      "it": "Agora RN, citando O Correio de Hoje, riferisce che São Miguel do Gostoso, a circa 100 km da Natal, ospita l’8ª edizione del Réveillon do Gostoso: cinque notti di festa con open bar dal 26/12 al 1°/01 e sei eventi diurni al Pénareia Beach Club fino al 2/01. Nella notte di San Silvestro (31/12) salgono sul palco Arca de Noé, Greg & Gont e un ospite a sorpresa; ieri è toccato a Thiaguinho al Raro de Verão. Conta perché l’evento è ormai nel calendario turistico nazionale.",
-      "en": "Agora RN, citing O Correio de Hoje, reports that São Miguel do Gostoso, about 100 km from Natal, hosts the 8th Réveillon do Gostoso: five open-bar nights from 26/12 to 1/01 and six daytime events at Pénareia Beach Club through 2/01. On New Year’s Eve (31/12) the stage goes to Arca de Noé, Greg & Gont and a surprise act; yesterday it was Thiaguinho at Raro de Verão. It matters because the event is already on the national tourist calendar.",
-      "fr": "Agora RN, citant O Correio de Hoje, indique que São Miguel do Gostoso, à environ 100 km de Natal, accueille la 8e édition du Réveillon do Gostoso : cinq nuits de fête en open bar du 26/12 au 1er/01 et six événements de jour au Pénareia Beach Club jusqu’au 2/01. Pour la nuit du 31/12 : Arca de Noé, Greg & Gont et une surprise ; hier, c’était Thiaguinho au Raro de Verão. Enjeu : l’événement figure déjà au calendrier touristique national.",
-      "de": "Agora RN berichtet unter Berufung auf O Correio de Hoje, dass São Miguel do Gostoso, rund 100 km von Natal entfernt, die 8. Ausgabe des Réveillon do Gostoso ausrichtet: fünf Open-Bar-Nächte vom 26.12. bis 1.1. und sechs Tagesveranstaltungen im Pénareia Beach Club bis 2.1. In der Silvesternacht stehen Arca de Noé, Greg & Gont und ein Überraschungsact auf der Bühne; gestern spielte Thiaguinho beim Raro de Verão. Das zählt, weil das Event schon im nationalen Tourismuskalender steht.",
-      "es": "Agora RN, citando O Correio de Hoje, informa de que São Miguel do Gostoso, a unos 100 km de Natal, acoge la 8.ª edición del Réveillon do Gostoso: cinco noches de fiesta con open bar del 26/12 al 1/01 y seis eventos diurnos en el Pénareia Beach Club hasta el 2/01. En la noche del 31/12 suben al escenario Arca de Noé, Greg & Gont y una atracción sorpresa; ayer fue el turno de Thiaguinho en Raro de Verão. Importa porque el evento ya figura en el calendario turístico nacional."
+      "pt": "Segundo o Agora RN (21/12), o Réveillon de São Miguel do Gostoso chega à oitava edição já incluído no calendário turístico nacional e atrai influenciadores e celebridades. Festas e jantares de virada em São Miguel do Gostoso, Natal, Parnamirim e Tibau do Sul têm ingressos a partir de R$ 300. Importa porque a virada consolida o litoral potiguar como destino de festas de fim de ano.",
+      "it": "Secondo Agora RN (21/12), il Réveillon di São Miguel do Gostoso arriva all’ottava edizione già inserito nel calendario turistico nazionale e attira influencer e celebrità. Feste e cene di Capodanno a São Miguel do Gostoso, Natal, Parnamirim e Tibau do Sul hanno biglietti da 300 reais. Conta perché la notte di San Silvestro consolida il litorale del Rio Grande do Norte come meta per le feste di fine anno.",
+      "en": "According to Agora RN (21 Dec), the São Miguel do Gostoso Réveillon reaches its eighth edition already on the national tourism calendar and draws influencers and celebrities. New Year’s parties and dinners in São Miguel do Gostoso, Natal, Parnamirim and Tibau do Sul have tickets from R$ 300. It matters because the night consolidates the Rio Grande do Norte coast as a year-end party destination.",
+      "fr": "Selon Agora RN (21/12), le Réveillon de São Miguel do Gostoso en est à sa huitième édition, déjà inscrit au calendrier touristique national, et attire influenceurs et célébrités. Les fêtes et dîners du Nouvel An à São Miguel do Gostoso, Natal, Parnamirim et Tibau do Sul démarrent à 300 reais. Enjeu : la soirée consolide le littoral du Rio Grande do Norte comme destination de fêtes de fin d’année.",
+      "de": "Laut Agora RN (21.12.) erreicht der Silvester von São Miguel do Gostoso seine achte Ausgabe, steht bereits im nationalen Tourismuskalender und zieht Influencer und Prominente an. Silvesterpartys und -dinner in São Miguel do Gostoso, Natal, Parnamirim und Tibau do Sul kosten ab 300 Real. Das zählt, weil die Nacht die Küste von Rio Grande do Norte als Ziel für Jahreswechselfeiern festigt.",
+      "es": "Según Agora RN (21/12), el Réveillon de São Miguel do Gostoso llega a su octava edición ya incluido en el calendario turístico nacional y atrae a influencers y famosos. Las fiestas y cenas de fin de año en São Miguel do Gostoso, Natal, Parnamirim y Tibau do Sul tienen entradas desde R$ 300. Importa porque la noche consolida el litoral potiguar como destino de fiestas de fin de año."
      }
     },
     {
-     "url": "https://portaln10.com.br/cultura/reveillon-2027-litoral-rn-programacao-shows-festas-virada-362258/",
+     "url": "https://agorarn.com.br/cultura/axe-natal-2027-super-bloco-grafith/",
      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
-     "src": "Portal N10",
-     "t": {
-      "pt": "Virada no litoral do RN: Pablo e Ricardo Chaves em Ponta Negra; Touros e Galinhos festejam em 1º de janeiro",
-      "it": "Capodanno sul litorale del RN: Pablo e Ricardo Chaves a Ponta Negra; Touros e Galinhos in festa l’1° gennaio",
-      "en": "New Year on the RN coast: Pablo and Ricardo Chaves at Ponta Negra; Touros and Galinhos party on 1 January",
-      "fr": "Nouvel An sur le littoral du RN : Pablo et Ricardo Chaves à Ponta Negra ; Touros et Galinhos font la fête le 1er janvier",
-      "de": "Silvester an der RN-Küste: Pablo und Ricardo Chaves in Ponta Negra; Touros und Galinhos feiern am 1. Januar",
-      "es": "Fin de año en el litoral del RN: Pablo y Ricardo Chaves en Ponta Negra; Touros y Galinhos celebran el 1 de enero"
-     },
-     "s": {
-      "pt": "O Portal N10 reúne a programação pública da virada: em Natal, o palco de Ponta Negra recebe GG Bismarck, Pablo e Ricardo Chaves, e a Redinha tem Abiel, Tony Salles e Grafith; há festas também em Extremoz, Ceará-Mirim (Muriú, grátis, às 22h) e Macau. Em 1º de janeiro, Touros tem Iguinho e Lulinha, Gustavo Godoy e Elaine Costa, e Galinhos recebe Grafith e Arnaldinho Netto. A Ponte Newton Navarro fecha às 22h, com liberação prevista às 2h. Importa para quem planeja a noite e a volta pelo litoral.",
-      "it": "Il Portal N10 riunisce il programma pubblico di fine anno: a Natal il palco di Ponta Negra ospita GG Bismarck, Pablo e Ricardo Chaves, mentre la Redinha ha Abiel, Tony Salles e Grafith; feste anche a Extremoz, Ceará-Mirim (Muriú, gratis, alle 22) e Macau. L’1° gennaio Touros propone Iguinho e Lulinha, Gustavo Godoy ed Elaine Costa, e Galinhos Grafith e Arnaldinho Netto. Il ponte Newton Navarro chiude alle 22 e riapre verso le 2. Utile per chi pianifica la serata e il ritorno lungo la costa.",
-      "en": "Portal N10 gathers the public New Year programme: in Natal, the Ponta Negra stage hosts GG Bismarck, Pablo and Ricardo Chaves, while Redinha has Abiel, Tony Salles and Grafith; there are also parties in Extremoz, Ceará-Mirim (Muriú, free, 10 pm) and Macau. On 1 January, Touros has Iguinho e Lulinha, Gustavo Godoy and Elaine Costa, and Galinhos hosts Grafith and Arnaldinho Netto. The Newton Navarro Bridge closes at 10 pm and is due to reopen at 2 am. Useful for planning the night and the trip back along the coast.",
-      "fr": "Portal N10 réunit le programme public du Nouvel An : à Natal, la scène de Ponta Negra accueille GG Bismarck, Pablo et Ricardo Chaves, et Redinha propose Abiel, Tony Salles et Grafith ; des fêtes ont aussi lieu à Extremoz, Ceará-Mirim (Muriú, gratuit, 22 h) et Macau. Le 1er janvier, Touros a Iguinho e Lulinha, Gustavo Godoy et Elaine Costa, et Galinhos reçoit Grafith et Arnaldinho Netto. Le pont Newton Navarro ferme à 22 h, réouverture prévue vers 2 h. Utile pour organiser la soirée et le retour.",
-      "de": "Portal N10 bündelt das öffentliche Silvesterprogramm: In Natal bespielen GG Bismarck, Pablo und Ricardo Chaves die Bühne von Ponta Negra, in Redinha spielen Abiel, Tony Salles und Grafith; Partys gibt es auch in Extremoz, Ceará-Mirim (Muriú, gratis, 22 Uhr) und Macau. Am 1. Januar treten in Touros Iguinho e Lulinha, Gustavo Godoy und Elaine Costa auf, in Galinhos Grafith und Arnaldinho Netto. Die Newton-Navarro-Brücke schließt um 22 Uhr und soll gegen 2 Uhr wieder öffnen. Nützlich für die Planung von Nacht und Rückfahrt.",
-      "es": "Portal N10 reúne la programación pública de fin de año: en Natal, el escenario de Ponta Negra recibe a GG Bismarck, Pablo y Ricardo Chaves, y Redinha tiene a Abiel, Tony Salles y Grafith; también hay fiestas en Extremoz, Ceará-Mirim (Muriú, gratis, a las 22 h) y Macau. El 1 de enero, Touros presenta a Iguinho e Lulinha, Gustavo Godoy y Elaine Costa, y Galinhos recibe a Grafith y Arnaldinho Netto. El puente Newton Navarro cierra a las 22 h y se prevé reabrirlo a las 2 h. Útil para planear la noche y el regreso por el litoral."
-     }
-    },
-    {
-     "url": "https://agorarn.com.br/cultura/verao-clap-pirangi-janeiro-2027/",
-     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Verão Clap em Pirangi: Nattan e Zé Vaqueiro em 9/01; Tarcísio do Acordeon e Luan Santana em 16/01",
-      "it": "Verão Clap a Pirangi: Nattan e Zé Vaqueiro il 9/01; Tarcísio do Acordeon e Luan Santana il 16/01",
-      "en": "Verão Clap in Pirangi: Nattan and Zé Vaqueiro on 9 Jan; Tarcísio do Acordeon and Luan Santana on 16 Jan",
-      "fr": "Verão Clap à Pirangi : Nattan et Zé Vaqueiro le 9/01 ; Tarcísio do Acordeon et Luan Santana le 16/01",
-      "de": "Verão Clap in Pirangi: Nattan und Zé Vaqueiro am 9. Jan.; Tarcísio do Acordeon und Luan Santana am 16. Jan.",
-      "es": "Verão Clap en Pirangi: Nattan y Zé Vaqueiro el 9/01; Tarcísio do Acordeon y Luan Santana el 16/01"
+      "pt": "Axé Natal 2027 será de 22 a 24 de janeiro, com Super Bloco de Grafith e Alobened",
+      "it": "L’Axé Natal 2027 sarà dal 22 al 24 gennaio, con il Super Bloco di Grafith e Alobened",
+      "en": "Axé Natal 2027 runs 22–24 January, with a Super Bloco led by Grafith and Alobened",
+      "fr": "L’Axé Natal 2027 aura lieu du 22 au 24 janvier, avec le Super Bloco de Grafith et Alobened",
+      "de": "Axé Natal 2027 findet vom 22. bis 24. Januar statt, mit Super Bloco von Grafith und Alobened",
+      "es": "El Axé Natal 2027 será del 22 al 24 de enero, con Super Bloco de Grafith y Alobened"
      },
      "s": {
-      "pt": "Duas noites de shows na praia de Pirangi, no litoral potiguar: sábado, 9 de janeiro de 2027, o projeto “Muído & Desmanttelo” reúne Zé Vaqueiro e Nattan pela primeira vez no RN; sábado, 16, tocam Tarcísio do Acordeon e Luan Santana (projeto Registro Histórico). A pré-venda abriu pela Ticket Bolt e pela Evenyx. Importa porque reforça a agenda de shows do verão no estado.",
-      "it": "Due serate di concerti sulla spiaggia di Pirangi, sul litorale del RN: sabato 9 gennaio 2027 il progetto «Muído & Desmanttelo» riunisce Zé Vaqueiro e Nattan per la prima volta nel RN; sabato 16 suonano Tarcísio do Acordeon e Luan Santana (progetto Registro Histórico). La prevendita è partita su Ticket Bolt ed Evenyx. Conta perché rafforza l’agenda dei concerti estivi nello Stato.",
-      "en": "Two nights of concerts on Pirangi beach on the Rio Grande do Norte coast: Saturday 9 January 2027, the “Muído & Desmanttelo” project brings Zé Vaqueiro and Nattan together for the first time in RN; Saturday 16, Tarcísio do Acordeon and Luan Santana (Registro Histórico project) perform. Presale has opened via Ticket Bolt and Evenyx. It matters because it strengthens the state’s summer concert calendar.",
-      "fr": "Deux soirées de concerts sur la plage de Pirangi, sur le littoral du RN : samedi 9 janvier 2027, le projet « Muído & Desmanttelo » réunit Zé Vaqueiro et Nattan pour la première fois dans le RN ; samedi 16, Tarcísio do Acordeon et Luan Santana (projet Registro Histórico). La prévente est ouverte via Ticket Bolt et Evenyx. Enjeu : cela renforce l’agenda des concerts d’été de l’État.",
-      "de": "Zwei Konzertnächte am Strand von Pirangi an der Küste von Rio Grande do Norte: Samstag, 9. Januar 2027, vereint das Projekt „Muído & Desmanttelo“ erstmals in RN Zé Vaqueiro und Nattan; Samstag, 16., spielen Tarcísio do Acordeon und Luan Santana (Projekt Registro Histórico). Der Vorverkauf läuft über Ticket Bolt und Evenyx. Das zählt, weil es den Konzertkalender des Sommers im Bundesstaat stärkt.",
-      "es": "Dos noches de conciertos en la playa de Pirangi, en el litoral potiguar: el sábado 9 de enero de 2027, el proyecto «Muído & Desmanttelo» reúne a Zé Vaqueiro y Nattan por primera vez en RN; el sábado 16 tocan Tarcísio do Acordeon y Luan Santana (proyecto Registro Histórico). La preventa se abrió en Ticket Bolt y Evenyx. Importa porque refuerza la agenda de conciertos del verano en el estado."
+      "pt": "O Axé Natal 2027 ocupa Natal de 22 a 24 de janeiro, com o Super Bloco comandado pela banda Grafith e pela cantora Alobened, Gilmelândia no bloco Bikoka e Ricardo Chaves no Bicho. No dia 24 haverá uma corrida especial, com atração surpresa ainda não anunciada; os abadás são vendidos pelo aplicativo oficial. Importa porque abre o calendário de eventos de verão do RN e movimenta o turismo da capital.",
+      "it": "L’Axé Natal 2027 occupa Natal dal 22 al 24 gennaio, con il Super Bloco guidato dalla banda Grafith e dalla cantante Alobened, Gilmelândia nel blocco Bikoka e Ricardo Chaves nel Bicho. Il 24 ci sarà una corsa speciale con un’attrazione a sorpresa non ancora annunciata; i biglietti (abadás) si comprano sull’app ufficiale. Conta perché apre il calendario degli eventi estivi del RN e porta turismo nella capitale.",
+      "en": "Axé Natal 2027 takes over Natal from 22 to 24 January, with the Super Bloco led by the band Grafith and singer Alobened, Gilmelândia at the Bikoka bloco and Ricardo Chaves at Bicho. On the 24th there will be a special race with a surprise act not yet announced; abadá passes are sold through the official app. It matters because it opens the summer events calendar in RN and brings tourism to the capital.",
+      "fr": "L’Axé Natal 2027 investit Natal du 22 au 24 janvier, avec le Super Bloco mené par le groupe Grafith et la chanteuse Alobened, Gilmelândia au bloco Bikoka et Ricardo Chaves au Bicho. Le 24, une course spéciale avec une attraction surprise pas encore annoncée ; les abadás se vendent via l’application officielle. Enjeu : il ouvre le calendrier des événements d’été du RN et dynamise le tourisme de la capitale.",
+      "de": "Der Axé Natal 2027 findet vom 22. bis 24. Januar in Natal statt, mit dem Super Bloco unter Leitung der Band Grafith und der Sängerin Alobened, Gilmelândia beim Bloco Bikoka und Ricardo Chaves beim Bicho. Am 24. gibt es einen Sonderlauf mit noch nicht angekündigtem Überraschungsact; die Abadás werden über die offizielle App verkauft. Das zählt, weil er den Sommer-Veranstaltungskalender in RN eröffnet und den Tourismus der Hauptstadt belebt.",
+      "es": "El Axé Natal 2027 toma Natal del 22 al 24 de enero, con el Super Bloco comandado por la banda Grafith y la cantante Alobened, Gilmelândia en el bloco Bikoka y Ricardo Chaves en el Bicho. El día 24 habrá una carrera especial con una atracción sorpresa aún no anunciada; los abadás se venden en la aplicación oficial. Importa porque abre el calendario de eventos de verano del RN y mueve el turismo de la capital."
+     }
+    },
+    {
+     "url": "https://abcdoabc.com.br/carnatal-anuncia-datas-e-tema-edicao-2027-natal/",
+     "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
+     "src": "ABC do ABC",
+     "t": {
+      "pt": "Carnatal 2027 já tem data: 10 a 12 de dezembro, na Arena das Dunas",
+      "it": "Il Carnatal 2027 ha già la data: dal 10 al 12 dicembre all’Arena das Dunas",
+      "en": "Carnatal 2027 has its dates: 10–12 December at Arena das Dunas",
+      "fr": "Le Carnatal 2027 a ses dates : du 10 au 12 décembre à l’Arena das Dunas",
+      "de": "Carnatal 2027 hat Termine: 10. bis 12. Dezember in der Arena das Dunas",
+      "es": "El Carnatal 2027 ya tiene fecha: del 10 al 12 de diciembre en la Arena das Dunas"
+     },
+     "s": {
+      "pt": "A organização do Carnatal anunciou que a edição de 2027 será de 10 a 12 de dezembro, na Arena das Dunas, em Natal, e abriu a pré-venda do Ingresso Coringa. A edição de 2026, de 4 a 6 de dezembro, celebrou os 35 anos da festa e reuniu mais de 130 mil pessoas, segundo os organizadores. Importa para quem quer planejar com um ano de antecedência uma viagem ao RN.",
+      "it": "Gli organizzatori del Carnatal hanno annunciato che l’edizione 2027 sarà dal 10 al 12 dicembre all’Arena das Dunas, a Natal, e hanno aperto la prevendita dell’Ingresso Coringa. L’edizione 2026, dal 4 al 6 dicembre, ha festeggiato i 35 anni della festa e ha riunito oltre 130 mila persone, secondo gli organizzatori. Conta per chi vuole pianificare con un anno di anticipo un viaggio nel RN.",
+      "en": "The Carnatal organisers announced that the 2027 edition will run 10–12 December at Arena das Dunas in Natal, and opened pre-sales for the “Ingresso Coringa” ticket. The 2026 edition, on 4–6 December, celebrated the festival’s 35th anniversary and drew more than 130,000 people, according to the organisers. It matters for anyone who wants to plan a trip to RN a year ahead.",
+      "fr": "Les organisateurs du Carnatal ont annoncé que l’édition 2027 aura lieu du 10 au 12 décembre à l’Arena das Dunas, à Natal, et ouvert la prévente de l’« Ingresso Coringa ». L’édition 2026, du 4 au 6 décembre, a fêté les 35 ans du festival et réuni plus de 130 000 personnes, selon les organisateurs. À retenir pour qui veut planifier un voyage dans le RN un an à l’avance.",
+      "de": "Die Organisatoren des Carnatal haben angekündigt, dass die Ausgabe 2027 vom 10. bis 12. Dezember in der Arena das Dunas in Natal stattfindet, und den Vorverkauf des „Ingresso Coringa“ eröffnet. Die Ausgabe 2026 vom 4. bis 6. Dezember feierte das 35-jährige Bestehen und zog laut Veranstaltern mehr als 130.000 Menschen an. Das zählt für alle, die eine Reise nach RN ein Jahr im Voraus planen wollen.",
+      "es": "La organización del Carnatal anunció que la edición de 2027 será del 10 al 12 de diciembre en la Arena das Dunas, en Natal, y abrió la preventa del Ingresso Coringa. La edición de 2026, del 4 al 6 de diciembre, celebró los 35 años de la fiesta y reunió a más de 130 mil personas, según los organizadores. Importa para quien quiere planificar con un año de antelación un viaje al RN."
      }
     }
    ]
@@ -198,66 +198,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.purepeople.com.br/noticia/nasceu-filha-neymar-e-bruna-biancardi-mariah-terceira-filha-do-jogador-chega-ao-mundo-nome-de-origem-hebraica-tem-quase-25-mil-registros-no-brasil_a428044/1",
+     "url": "https://www.band.com.br/entretenimento/virginia-curte-o-reveillon-em-japaratinga-veja-a-programacao-de-shows",
      "img": "https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=600&q=70",
-     "src": "Purepeople",
+     "src": "Band",
      "t": {
-      "pt": "Nasce Mariah, terceira filha de Neymar e Bruna Biancardi",
-      "it": "È nata Mariah, terza figlia di Neymar e Bruna Biancardi",
-      "en": "Mariah is born: third child for Neymar and Bruna Biancardi",
-      "fr": "Naissance de Mariah, troisième enfant de Neymar et Bruna Biancardi",
-      "de": "Mariah ist da: drittes Kind von Neymar und Bruna Biancardi",
-      "es": "Nace Mariah, tercera hija de Neymar y Bruna Biancardi"
+      "pt": "Virginia Fonseca curte o réveillon em Japaratinga (AL) em festival de cinco noites",
+      "it": "Virginia Fonseca festeggia il Capodanno a Japaratinga (AL) in un festival di cinque notti",
+      "en": "Virginia Fonseca rings in the new year in Japaratinga (AL) at a five-night festival",
+      "fr": "Virginia Fonseca fête le Nouvel An à Japaratinga (AL) lors d’un festival de cinq nuits",
+      "de": "Virginia Fonseca feiert Silvester in Japaratinga (AL) bei einem Fünf-Nächte-Festival",
+      "es": "Virginia Fonseca celebra el Año Nuevo en Japaratinga (AL) en un festival de cinco noches"
      },
      "s": {
-      "pt": "Segundo o Purepeople, Neymar e Bruna Biancardi tiveram a terceira filha, Mariah, em 29/12, em São Paulo; o nome, de origem hebraica, tem quase 25 mil registros no Brasil. A chegada domina o noticiário de celebridades dos últimos dias.",
-      "it": "Secondo Purepeople, Neymar e Bruna Biancardi hanno avuto la terza figlia, Mariah, il 29/12 a San Paolo; il nome, di origine ebraica, conta quasi 25 mila registrazioni in Brasile. L’arrivo domina le notizie sulle celebrità degli ultimi giorni.",
-      "en": "According to Purepeople, Neymar and Bruna Biancardi welcomed their third daughter, Mariah, on 29/12 in São Paulo; the name, of Hebrew origin, has nearly 25,000 registrations in Brazil. The birth has dominated celebrity news in recent days.",
-      "fr": "Selon Purepeople, Neymar et Bruna Biancardi ont accueilli leur troisième fille, Mariah, le 29/12 à São Paulo ; ce prénom d’origine hébraïque compte près de 25 000 inscriptions au Brésil. La naissance domine l’actualité people de ces derniers jours.",
-      "de": "Laut Purepeople haben Neymar und Bruna Biancardi am 29.12. in São Paulo ihre dritte Tochter Mariah bekommen; der Name hebräischen Ursprungs hat in Brasilien fast 25.000 Eintragungen. Die Geburt bestimmt in diesen Tagen die Promi-Nachrichten.",
-      "es": "Según Purepeople, Neymar y Bruna Biancardi tuvieron a su tercera hija, Mariah, el 29/12 en São Paulo; el nombre, de origen hebreo, tiene casi 25 mil registros en Brasil. El nacimiento domina las noticias de famosos de los últimos días."
+      "pt": "A Band lista a programação do Réveillon Mil Sorrisos, em Japaratinga, litoral norte de Alagoas: quinta edição, com shows de 27 a 31 de dezembro e nomes como Nattan, Pedro Sampaio, Thiaguinho e Luan Santana. Virginia Fonseca está entre os famosos na cidade, e outros veículos citam também Vini Jr. Importa porque mostra o Nordeste como palco da virada dos famosos, efeito que favorece o turismo da região.",
+      "it": "Band elenca il programma del Réveillon Mil Sorrisos, a Japaratinga, sul litorale nord di Alagoas: quinta edizione, con concerti dal 27 al 31 dicembre e nomi come Nattan, Pedro Sampaio, Thiaguinho e Luan Santana. Virginia Fonseca è tra i vip in città, e altri media citano anche Vini Jr. Conta perché mostra il Nordeste come palcoscenico del Capodanno dei vip, un effetto che favorisce il turismo della regione.",
+      "en": "Band lists the line-up of Réveillon Mil Sorrisos in Japaratinga, on Alagoas’s north coast: fifth edition, with shows from 27 to 31 December and names such as Nattan, Pedro Sampaio, Thiaguinho and Luan Santana. Virginia Fonseca is among the celebrities in town, and other outlets also mention Vini Jr. It matters because it shows the Northeast as the stage for celebrities’ New Year, an effect that helps regional tourism.",
+      "fr": "Band détaille le programme du Réveillon Mil Sorrisos, à Japaratinga, sur la côte nord de l’Alagoas : cinquième édition, avec des concerts du 27 au 31 décembre et des noms comme Nattan, Pedro Sampaio, Thiaguinho et Luan Santana. Virginia Fonseca fait partie des célébrités présentes, et d’autres médias citent aussi Vini Jr. Enjeu : le Nordeste devient la scène du Nouvel An des stars, un effet favorable au tourisme régional.",
+      "de": "Band listet das Programm des Réveillon Mil Sorrisos in Japaratinga an der Nordküste von Alagoas auf: fünfte Ausgabe, mit Konzerten vom 27. bis 31. Dezember und Namen wie Nattan, Pedro Sampaio, Thiaguinho und Luan Santana. Virginia Fonseca gehört zu den Prominenten vor Ort, andere Medien nennen auch Vini Jr. Das zählt, weil es den Nordosten als Bühne für den Jahreswechsel der Stars zeigt, ein Effekt, der dem regionalen Tourismus nützt.",
+      "es": "Band detalla la programación del Réveillon Mil Sorrisos, en Japaratinga, litoral norte de Alagoas: quinta edición, con shows del 27 al 31 de diciembre y nombres como Nattan, Pedro Sampaio, Thiaguinho y Luan Santana. Virginia Fonseca está entre los famosos en la ciudad, y otros medios citan también a Vini Jr. Importa porque muestra al Nordeste como escenario del Año Nuevo de los famosos, un efecto que favorece el turismo de la región."
      }
     },
     {
-     "url": "https://www.purepeople.com.br/noticia/anitta-no-reveillon-look-elegante-em-templos-da-tailandia-com-filhas-de-gilberto-gil-e-bruna-griphao-antes-do-carnaval-ano-novo-2027-inspiracao-moda-em-fotos_a428118/1",
+     "url": "https://www.foxnews.com/entertainment/taylor-swift-zendaya-lainey-wilson-top-celebrity-weddings-defined-2026",
      "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
-     "src": "Purepeople",
+     "src": "Fox News",
      "t": {
-      "pt": "Anitta faz réveillon “zen” na Tailândia depois de 9 viradas trabalhando",
-      "it": "Anitta, Capodanno «zen» in Thailandia dopo 9 fine anno di lavoro",
-      "en": "Anitta spends a “zen” New Year in Thailand after nine working New Year’s Eves",
-      "fr": "Anitta passe un réveillon « zen » en Thaïlande après neuf fins d’année à travailler",
-      "de": "Anitta feiert „zen“ in Thailand nach neun Silvesterabenden bei der Arbeit",
-      "es": "Anitta pasa un fin de año «zen» en Tailandia tras nueve Nocheviejas trabajando"
+      "pt": "Casamentos de Taylor Swift e Zendaya estão entre os que marcaram 2026, diz balanço",
+      "it": "I matrimoni di Taylor Swift e Zendaya tra quelli che hanno segnato il 2026, dice un bilancio",
+      "en": "Taylor Swift and Zendaya weddings are among those that defined 2026, roundup says",
+      "fr": "Les mariages de Taylor Swift et Zendaya parmi ceux qui ont marqué 2026, selon un bilan",
+      "de": "Hochzeiten von Taylor Swift und Zendaya gehören laut Jahresrückblick zu den prägenden 2026",
+      "es": "Las bodas de Taylor Swift y Zendaya, entre las que marcaron 2026, según un balance"
      },
      "s": {
-      "pt": "O Purepeople mostra, em 24 fotos, a cantora descansando na Tailândia com Bruna Griphao, Bela Gil e Flor Gil, com looks elegantes em templos. Depois de nove viradas de ano trabalhando, Anitta troca o palco pelo descanso. Importa porque a pausa vem pouco antes do Carnaval.",
-      "it": "Purepeople mostra in 24 foto la cantante in relax in Thailandia con Bruna Griphao, Bela Gil e Flor Gil, con look eleganti tra i templi. Dopo nove fine anno passati a lavorare, Anitta scambia il palco con il riposo. Conta perché la pausa arriva poco prima del Carnevale.",
-      "en": "Purepeople shows, in 24 photos, the singer relaxing in Thailand with Bruna Griphao, Bela Gil and Flor Gil, in elegant looks at temples. After nine New Year’s Eves spent working, Anitta swaps the stage for rest. It matters because the break comes shortly before Carnival.",
-      "fr": "Purepeople montre en 24 photos la chanteuse en repos en Thaïlande avec Bruna Griphao, Bela Gil et Flor Gil, en tenues élégantes dans les temples. Après neuf réveillons passés à travailler, Anitta troque la scène contre le repos. Enjeu : la pause intervient peu avant le Carnaval.",
-      "de": "Purepeople zeigt in 24 Fotos die Sängerin beim Entspannen in Thailand mit Bruna Griphao, Bela Gil und Flor Gil, in eleganten Looks an Tempeln. Nach neun Silvesterabenden bei der Arbeit tauscht Anitta die Bühne gegen Erholung. Das zählt, weil die Pause kurz vor dem Karneval liegt.",
-      "es": "Purepeople muestra en 24 fotos a la cantante descansando en Tailandia con Bruna Griphao, Bela Gil y Flor Gil, con looks elegantes en templos. Tras nueve Nocheviejas trabajando, Anitta cambia el escenario por el descanso. Importa porque la pausa llega poco antes del Carnaval."
+      "pt": "Balanço da Fox News sobre os casamentos de celebridades de 2026 coloca Taylor Swift, Zendaya e Lainey Wilson entre os destaques; o ex-jogador Rob Gronkowski chamou a cerimônia de Swift com Travis Kelce de “magnífica”. Importa porque fecha o ano com os casamentos que mais renderam conversa na cultura pop americana, segundo a publicação.",
+      "it": "Il bilancio di Fox News sui matrimoni delle celebrità del 2026 mette Taylor Swift, Zendaya e Lainey Wilson tra i protagonisti; l’ex giocatore Rob Gronkowski ha definito «magnifica» la cerimonia di Swift con Travis Kelce. Conta perché chiude l’anno con i matrimoni che hanno fatto più discutere nella cultura pop americana, secondo la testata.",
+      "en": "Fox News’s roundup of 2026 celebrity weddings puts Taylor Swift, Zendaya and Lainey Wilson among the highlights; former player Rob Gronkowski called Swift’s ceremony with Travis Kelce “magnificent”. It matters because it closes the year with the weddings that sparked the most conversation in American pop culture, according to the outlet.",
+      "fr": "Le bilan de Fox News sur les mariages de célébrités de 2026 place Taylor Swift, Zendaya et Lainey Wilson parmi les temps forts ; l’ancien joueur Rob Gronkowski a qualifié la cérémonie de Swift avec Travis Kelce de « magnifique ». Enjeu : il clôt l’année avec les mariages qui ont le plus fait parler dans la pop culture américaine, selon le média.",
+      "de": "Der Jahresrückblick von Fox News zu Promi-Hochzeiten 2026 nennt Taylor Swift, Zendaya und Lainey Wilson als Höhepunkte; Ex-Spieler Rob Gronkowski nannte Swifts Zeremonie mit Travis Kelce „großartig“. Das zählt, weil er das Jahr mit den Hochzeiten abschließt, die in der US-Popkultur laut Medium am meisten Gesprächsstoff lieferten.",
+      "es": "El balance de Fox News sobre las bodas de famosos de 2026 incluye a Taylor Swift, Zendaya y Lainey Wilson entre lo destacado; el exjugador Rob Gronkowski calificó de «magnífica» la ceremonia de Swift con Travis Kelce. Importa porque cierra el año con las bodas que más conversación generaron en la cultura pop estadounidense, según el medio."
      }
     },
     {
-     "url": "https://www.purepeople.com.br/noticia/pedro-pascal-contava-mentira-sobre-si-por-ser-latino-nos-eua-pedia-para-me-chamarem-de-peter-na-escola_a428083/1",
+     "url": "https://goodmorningamerica.com/culture/story/pink-announces-end-marriage-carey-hart-after-20-130540852",
      "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=70",
-     "src": "Purepeople",
+     "src": "Good Morning America",
      "t": {
-      "pt": "Pedro Pascal, 51, conta que pedia para ser chamado de “Peter” na escola por medo de zombarias",
-      "it": "Pedro Pascal, 51 anni, racconta che a scuola chiedeva di essere chiamato «Peter» per paura di essere deriso",
-      "en": "Pedro Pascal, 51, says he asked to be called “Peter” at school for fear of mockery",
-      "fr": "Pedro Pascal, 51 ans, raconte qu’il demandait à l’école qu’on l’appelle « Peter » par peur des moqueries",
-      "de": "Pedro Pascal (51) erzählt, in der Schule „Peter“ genannt werden wollen – aus Angst vor Spott",
-      "es": "Pedro Pascal, 51, cuenta que pedía que lo llamaran «Peter» en la escuela por miedo a las burlas"
+      "pt": "Pink e Carey Hart encerram casamento de quase 21 anos; cantora diz que não foi “repentino nem dramático”",
+      "it": "Pink e Carey Hart chiudono un matrimonio di quasi 21 anni; la cantante: non è stato «improvviso né drammatico»",
+      "en": "Pink and Carey Hart end their nearly 21-year marriage; singer says it was not “sudden” or “dramatic”",
+      "fr": "Pink et Carey Hart mettent fin à près de 21 ans de mariage ; la chanteuse parle d’une décision ni « soudaine » ni « dramatique »",
+      "de": "Pink und Carey Hart beenden ihre fast 21-jährige Ehe; die Sängerin spricht von nichts „Plötzlichem“ oder „Dramatischem“",
+      "es": "Pink y Carey Hart ponen fin a casi 21 años de matrimonio; la cantante dice que no fue «repentino ni dramático»"
      },
      "s": {
-      "pt": "Segundo o Purepeople, o ator lembra que, ao se mudar para Orange County, na Califórnia, passou a pedir que o chamassem de Peter por medo de ser ridicularizado por ser latino. Antes, viveu em San Antonio, no Texas, até os 11 anos; em alguns dos primeiros papéis chegou a usar o nome Álex. Hoje diz ter vergonha desse apelido, nascido do medo da discriminação. Importa porque ilustra a pressão de identidade enfrentada por atores latinos nos EUA.",
-      "it": "Secondo Purepeople, l’attore ricorda che, trasferendosi a Orange County, in California, iniziò a chiedere di essere chiamato Peter per paura di essere deriso in quanto latino. Prima visse a San Antonio, in Texas, fino agli 11 anni; in alcuni dei primi ruoli usò il nome Álex. Oggi dice di vergognarsi di quel soprannome, nato dalla paura della discriminazione. Conta perché mostra la pressione identitaria vissuta dagli attori latini negli Usa.",
-      "en": "According to Purepeople, the actor recalls that after moving to Orange County, California, he began asking to be called Peter for fear of being mocked for being Latino. Earlier he lived in San Antonio, Texas, until age 11; in some early roles he even used the name Álex. He now says he is ashamed of that nickname, born of fear of discrimination. It matters because it illustrates the identity pressure Latino actors faced in the US.",
-      "fr": "Selon Purepeople, l’acteur raconte qu’après avoir déménagé à Orange County, en Californie, il a demandé qu’on l’appelle Peter par peur d’être moqué parce que latino. Il avait vécu à San Antonio, au Texas, jusqu’à 11 ans ; dans certains premiers rôles, il a même utilisé le nom Álex. Il dit aujourd’hui avoir honte de ce surnom, né de la peur de la discrimination. Enjeu : cela illustre la pression identitaire subie par les acteurs latinos aux États-Unis.",
-      "de": "Laut Purepeople erinnert sich der Schauspieler, dass er nach dem Umzug nach Orange County in Kalifornien darum bat, Peter genannt zu werden – aus Angst, als Latino verspottet zu werden. Zuvor lebte er bis zum Alter von 11 Jahren in San Antonio, Texas; in einigen frühen Rollen nutzte er sogar den Namen Álex. Heute schäme er sich für diesen Spitznamen, der aus Angst vor Diskriminierung entstand. Das zählt, weil es den Identitätsdruck zeigt, dem Latino-Schauspieler in den USA ausgesetzt waren.",
-      "es": "Según Purepeople, el actor recuerda que, al mudarse a Orange County, en California, empezó a pedir que lo llamaran Peter por miedo a que se burlaran de él por ser latino. Antes vivió en San Antonio, Texas, hasta los 11 años; en algunos de sus primeros papeles llegó a usar el nombre Álex. Hoy dice sentir vergüenza de ese apodo, nacido del miedo a la discriminación. Importa porque ilustra la presión de identidad que enfrentaron los actores latinos en EE. UU."
+      "pt": "Pink entrou com pedido de divórcio não contestado em Nova York em 8 de dezembro, após quase 21 anos de casamento com o ex-piloto Carey Hart; o casal tem dois filhos e divulgou um comunicado conjunto, segundo a imprensa americana. A separação já havia sido noticiada em fevereiro, e a cantora desmentiu na época. Importa porque o fim de um dos casais mais longevos do pop fecha um ano de várias separações em Hollywood.",
+      "it": "Pink ha presentato a New York, l’8 dicembre, una richiesta di divorzio consensuale dopo quasi 21 anni di matrimonio con l’ex pilota Carey Hart; la coppia ha due figli e ha diffuso un comunicato congiunto, secondo la stampa americana. La separazione era già stata riportata a febbraio e la cantante aveva smentito. Conta perché la fine di una delle coppie più longeve del pop chiude un anno di varie separazioni a Hollywood.",
+      "en": "Pink filed an uncontested divorce petition in New York on 8 December after nearly 21 years of marriage to former motocross rider Carey Hart; the couple have two children and issued a joint statement, according to US media. The split had first been reported in February, and the singer denied it at the time. It matters because the end of one of pop’s longest-lasting couples closes a year of several Hollywood separations.",
+      "fr": "Pink a déposé une demande de divorce non contestée à New York le 8 décembre, après près de 21 ans de mariage avec l’ancien pilote Carey Hart ; le couple a deux enfants et a publié un communiqué commun, selon la presse américaine. La séparation avait déjà été rapportée en février, et la chanteuse l’avait démentie. Enjeu : la fin d’un des couples les plus durables de la pop clôt une année de plusieurs séparations à Hollywood.",
+      "de": "Pink hat am 8. Dezember in New York einen einvernehmlichen Scheidungsantrag nach fast 21 Jahren Ehe mit dem ehemaligen Motocross-Fahrer Carey Hart eingereicht; das Paar hat zwei Kinder und veröffentlichte laut US-Medien eine gemeinsame Erklärung. Die Trennung war bereits im Februar gemeldet worden, die Sängerin hatte dementiert. Das zählt, weil das Ende eines der langlebigsten Paare im Pop ein Jahr mit mehreren Hollywood-Trennungen abschließt.",
+      "es": "Pink presentó una solicitud de divorcio no impugnada en Nueva York el 8 de diciembre, tras casi 21 años de matrimonio con el exmotociclista Carey Hart; la pareja tiene dos hijos y difundió un comunicado conjunto, según la prensa estadounidense. La separación ya se había informado en febrero y la cantante la desmintió entonces. Importa porque el fin de una de las parejas más longevas del pop cierra un año de varias separaciones en Hollywood."
      }
     }
    ]
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/31/valanga-su-villaggio-nel-kashmir-in-india-il-governatore-temiamo-60-morti_e571c537-f8ff-43b4-a269-de975e5003c4.html",
-     "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=600&q=70",
-     "src": "ANSA",
-     "t": {
-      "pt": "Avalanche atinge vilarejo na Caxemira indiana: 28 mortos e 60 desaparecidos",
-      "it": "Valanga su un villaggio nel Kashmir indiano: 28 morti e 60 dispersi",
-      "en": "Avalanche hits a village in Indian Kashmir: 28 dead and 60 missing",
-      "fr": "Avalanche sur un village du Cachemire indien : 28 morts et 60 disparus",
-      "de": "Lawine trifft Dorf im indischen Kaschmir: 28 Tote und 60 Vermisste",
-      "es": "Avalancha golpea un pueblo en la Cachemira india: 28 muertos y 60 desaparecidos"
-     },
-     "s": {
-      "pt": "Segundo a ANSA, uma avalanche atingiu o vilarejo de GG Sheikh, na região de Gurez, na Caxemira administrada pela Índia; o título da homepage fala em temor de 60 mortos, e o texto atualizado cita 28 mortos e 60 desaparecidos. A neve impede o pouso de helicópteros, e a AFP registra mais de 37 cm entre neve e chuva, o maior valor em 56 anos. Importa porque o mau tempo dificulta o resgate.",
-      "it": "Secondo l’ANSA, una valanga ha colpito il villaggio di GG Sheikh, nell’area di Gurez, nel Kashmir amministrato dall’India; il titolo in homepage parla di timori per 60 morti, il testo aggiornato di 28 morti e 60 dispersi. La neve impedisce l’atterraggio degli elicotteri e l’Afp registra oltre 37 cm tra neve e pioggia, il valore più alto degli ultimi 56 anni. Conta perché il maltempo ostacola i soccorsi.",
-      "en": "According to ANSA, an avalanche hit the village of GG Sheikh in the Gurez area of Indian-administered Kashmir; the homepage headline speaks of fears of 60 dead, while the updated text cites 28 dead and 60 missing. Snow is preventing helicopters from landing, and AFP records over 37 cm of snow and rain, the highest in 56 years. It matters because the weather is hampering rescue efforts.",
-      "fr": "Selon l’ANSA, une avalanche a frappé le village de GG Sheikh, dans la région de Gurez, au Cachemire administré par l’Inde ; le titre de la page d’accueil évoque la crainte de 60 morts, le texte actualisé fait état de 28 morts et 60 disparus. La neige empêche les hélicoptères d’atterrir et l’AFP relève plus de 37 cm de neige et de pluie, un record depuis 56 ans. Enjeu : le mauvais temps gêne les secours.",
-      "de": "Laut ANSA hat eine Lawine das Dorf GG Sheikh in der Region Gurez im indisch verwalteten Kaschmir getroffen; die Schlagzeile auf der Startseite spricht von befürchteten 60 Toten, der aktualisierte Text nennt 28 Tote und 60 Vermisste. Der Schnee verhindert Hubschrauberlandungen, und AFP meldet über 37 cm Schnee und Regen, so viel wie seit 56 Jahren nicht. Das zählt, weil das Wetter die Rettung erschwert.",
-      "es": "Según ANSA, una avalancha golpeó el pueblo de GG Sheikh, en la región de Gurez, en la Cachemira administrada por la India; el titular de la portada habla de temor por 60 muertos y el texto actualizado cita 28 muertos y 60 desaparecidos. La nieve impide el aterrizaje de helicópteros y la AFP registra más de 37 cm entre nieve y lluvia, el valor más alto en 56 años. Importa porque el mal tiempo dificulta el rescate."
-     }
-    },
-    {
-     "url": "https://www.ansa.it/sito/notizie/mondo/2026/12/30/massiccio-attacco-russo-prima-della-tregua-di-capodanno.-al-via-lo-scambio-di-prigionieri_293d6e4e-1bd8-4a75-8e56-d86298200398.html",
+     "url": "https://ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html",
      "img": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=600&q=70",
      "src": "ANSA",
      "t": {
-      "pt": "Rússia lança ataque massivo antes da trégua de Ano-Novo; começa troca de prisioneiros",
-      "it": "Massiccio attacco russo prima della tregua di Capodanno; al via lo scambio di prigionieri",
-      "en": "Russia launches massive attack before the New Year truce; prisoner swap begins",
-      "fr": "Attaque russe massive avant la trêve du Nouvel An ; début de l’échange de prisonniers",
-      "de": "Massiver russischer Angriff vor der Neujahrswaffenruhe; Gefangenenaustausch beginnt",
-      "es": "Rusia lanza un ataque masivo antes de la tregua de Año Nuevo; comienza el canje de prisioneros"
+      "pt": "Kiev: 3 mortos e 11 feridos em violações russas da trégua de Ano-Novo",
+      "it": "Kiev: 3 morti e 11 feriti nelle violazioni russe della tregua di Capodanno",
+      "en": "Kyiv: 3 dead and 11 wounded in Russian violations of the New Year truce",
+      "fr": "Kiev : 3 morts et 11 blessés lors de violations russes de la trêve du Nouvel An",
+      "de": "Kiew: 3 Tote und 11 Verletzte bei russischen Verstößen gegen die Neujahrswaffenruhe",
+      "es": "Kiev: 3 muertos y 11 heridos por violaciones rusas de la tregua de Año Nuevo"
      },
      "s": {
-      "pt": "Zelensky fala em mais de 50 mísseis e cerca de 350 drones lançados pela Rússia, com 420 mil famílias sem eletricidade; em Kryvyi Rih, 223 mineiros ficaram presos e a evacuação está em curso. Ao mesmo tempo começou a troca de prisioneiros: 350 por lado, segundo a Interfax, dentro de um acordo de 700 por lado em 30 e 31/12. Importa porque a trégua de Ano-Novo começa com a rede elétrica ucraniana sob forte pressão.",
-      "it": "Zelensky parla di oltre 50 missili e circa 350 droni lanciati dalla Russia, con 420 mila famiglie senza elettricità; a Kryvyi Rih 223 minatori sono rimasti bloccati e l’evacuazione è in corso. Intanto è iniziato lo scambio di prigionieri: 350 per parte secondo Interfax, nell’ambito di un accordo da 700 per parte il 30 e 31/12. Conta perché la tregua di Capodanno parte con la rete elettrica ucraina sotto forte pressione.",
-      "en": "Zelensky cites more than 50 missiles and about 350 drones launched by Russia, leaving 420,000 families without power; in Kryvyi Rih, 223 miners were trapped and evacuation is under way. At the same time a prisoner exchange began: 350 per side according to Interfax, as part of a 700-per-side deal on 30 and 31/12. It matters because the New Year truce starts with Ukraine’s power grid under heavy strain.",
-      "fr": "Zelensky évoque plus de 50 missiles et environ 350 drones lancés par la Russie, avec 420 000 foyers privés d’électricité ; à Kryvyï Rih, 223 mineurs sont restés bloqués et l’évacuation est en cours. Parallèlement, l’échange de prisonniers a commencé : 350 de chaque côté selon Interfax, dans le cadre d’un accord de 700 par camp les 30 et 31/12. Enjeu : la trêve du Nouvel An débute avec le réseau électrique ukrainien sous forte pression.",
-      "de": "Selenskyj spricht von über 50 Raketen und rund 350 von Russland gestarteten Drohnen, 420.000 Haushalte sind ohne Strom; in Krywyj Rih saßen 223 Bergleute fest, die Evakuierung läuft. Gleichzeitig begann der Gefangenenaustausch: laut Interfax 350 pro Seite, im Rahmen einer Vereinbarung über 700 pro Seite am 30. und 31.12. Das zählt, weil die Neujahrswaffenruhe mit stark belastetem ukrainischem Stromnetz beginnt.",
-      "es": "Zelenski habla de más de 50 misiles y unos 350 drones lanzados por Rusia, con 420 mil familias sin electricidad; en Kryvyi Rih quedaron atrapados 223 mineros y la evacuación está en marcha. A la vez comenzó el canje de prisioneros: 350 por bando según Interfax, dentro de un acuerdo de 700 por bando el 30 y 31/12. Importa porque la tregua de Año Nuevo arranca con la red eléctrica ucraniana bajo fuerte presión."
+      "pt": "O comando das Forças Armadas ucranianas acusa a Rússia de milhares de violações da trégua de 48 horas, com 3 civis mortos e 11 feridos, segundo a ANSA. Ao mesmo tempo, Putin e Trump combinaram uma nova rodada de negociações em janeiro nos Emirados. Importa porque uma trégua mal respeitada pesa sobre as conversas de paz e aumenta o risco de novos ataques.",
+      "it": "Il comando delle forze armate ucraine accusa la Russia di migliaia di violazioni della tregua di 48 ore, con 3 civili morti e 11 feriti, secondo l’ANSA. Nello stesso tempo Putin e Trump hanno concordato un nuovo round di negoziati a gennaio negli Emirati. Conta perché una tregua poco rispettata pesa sui colloqui di pace e aumenta il rischio di nuovi attacchi.",
+      "en": "Ukraine’s armed forces command accuses Russia of thousands of violations of the 48-hour truce, with 3 civilians killed and 11 wounded, according to ANSA. At the same time, Putin and Trump agreed a new round of talks in January in the Emirates. It matters because a poorly respected truce weighs on peace talks and raises the risk of new attacks.",
+      "fr": "Le commandement des forces armées ukrainiennes accuse la Russie de milliers de violations de la trêve de 48 heures, avec 3 civils tués et 11 blessés, selon l’ANSA. Dans le même temps, Poutine et Trump ont convenu d’un nouveau cycle de négociations en janvier aux Émirats. Enjeu : une trêve mal respectée pèse sur les pourparlers de paix et accroît le risque de nouvelles attaques.",
+      "de": "Das Kommando der ukrainischen Streitkräfte wirft Russland tausende Verstöße gegen die 48-stündige Waffenruhe vor, mit 3 getöteten und 11 verletzten Zivilisten, so ANSA. Zugleich vereinbarten Putin und Trump eine neue Gesprächsrunde im Januar in den Emiraten. Das zählt, weil eine kaum eingehaltene Waffenruhe die Friedensgespräche belastet und das Risiko neuer Angriffe erhöht.",
+      "es": "El mando de las Fuerzas Armadas ucranianas acusa a Rusia de miles de violaciones de la tregua de 48 horas, con 3 civiles muertos y 11 heridos, según ANSA. Al mismo tiempo, Putin y Trump acordaron una nueva ronda de negociaciones en enero en los Emiratos. Importa porque una tregua mal respetada pesa sobre las conversaciones de paz y aumenta el riesgo de nuevos ataques."
      }
     },
     {
-     "url": "https://www.ansa.it/sito/notizie/politica/2026/12/30/sentenza-a-febbraio-sulla-legge-elettorale-incognita-voto-anticipato_0ef9200e-9955-4fc7-9bf7-2d644f3471cf.html",
-     "img": "https://images.unsplash.com/photo-1559628233-100c798642d4?w=600&q=70",
-     "src": "ANSA",
+     "url": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
+     "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=600&q=70",
+     "src": "Mirage News / City of Sydney",
      "t": {
-      "pt": "Itália: sentença da Corte sobre a lei eleitoral só em fevereiro; eleições antecipadas em dúvida",
-      "it": "Italia: sentenza sulla legge elettorale a febbraio, incognita voto anticipato",
-      "en": "Italy: ruling on the electoral law due in February, early vote in doubt",
-      "fr": "Italie : décision sur la loi électorale en février, élections anticipées incertaines",
-      "de": "Italien: Urteil zum Wahlgesetz im Februar, vorgezogene Wahl fraglich",
-      "es": "Italia: sentencia sobre la ley electoral en febrero, incógnita del voto anticipado"
+      "pt": "Sydney prepara a virada para 2027 com o maior número de fogos de sua história",
+      "it": "Sydney prepara il passaggio al 2027 con il maggior numero di fuochi d’artificio della sua storia",
+      "en": "Sydney readies its 2027 countdown with the most fireworks in its history",
+      "fr": "Sydney prépare le passage à 2027 avec le plus grand nombre de feux d’artifice de son histoire",
+      "de": "Sydney bereitet den Jahreswechsel 2027 mit den meisten Feuerwerkskörpern seiner Geschichte vor",
+      "es": "Sídney prepara la llegada de 2027 con la mayor cantidad de fuegos artificiales de su historia"
      },
      "s": {
-      "pt": "O presidente da Corte Constitucional, Francesco Viganò, prometeu a sentença “no menor tempo possível”; se sair em meados de fevereiro, votar em maio seria tecnicamente possível, enquanto Salvini e Tajani seguem apontando o outono. Por ora só o tribunal de Turim apresentou recurso; a audiência em Bolonha é em 4 de janeiro e outras dez cortes de apelação discutirão recursos até meados do mês. Importa porque a data das eleições italianas depende dessa decisão.",
-      "it": "Il presidente della Corte costituzionale, Francesco Viganò, ha assicurato la sentenza «nel più breve tempo possibile»; se arrivasse a metà febbraio, votare a maggio sarebbe tecnicamente possibile, mentre Salvini e Tajani continuano a indicare l’autunno. Oggi c’è il ricorso del solo tribunale di Torino; l’udienza a Bologna è fissata al 4 gennaio e altre dieci corti d’appello discuteranno ricorsi entro metà mese. Conta perché la data delle elezioni italiane dipende da questa decisione.",
-      "en": "Constitutional Court president Francesco Viganò promised a ruling “as soon as possible”; if it comes in mid-February, a May vote would be technically possible, while Salvini and Tajani keep pointing to autumn. For now only the Turin court has referred the law; the Bologna hearing is on 4 January and ten more appeal courts will take up challenges by mid-month. It matters because the date of Italy’s election depends on this decision.",
-      "fr": "Le président de la Cour constitutionnelle, Francesco Viganò, a promis une décision « dans les meilleurs délais » ; si elle tombe à la mi-février, un vote en mai serait techniquement possible, alors que Salvini et Tajani continuent de viser l’automne. Pour l’instant, seul le tribunal de Turin a saisi la Cour ; l’audience de Bologne est fixée au 4 janvier et dix autres cours d’appel examineront des recours d’ici la mi-janvier. Enjeu : la date des élections italiennes dépend de cette décision.",
-      "de": "Der Präsident des Verfassungsgerichts, Francesco Viganò, versprach das Urteil „so schnell wie möglich“; fällt es Mitte Februar, wäre eine Wahl im Mai technisch möglich, während Salvini und Tajani weiter den Herbst nennen. Bisher hat nur das Gericht in Turin vorgelegt; die Anhörung in Bologna ist am 4. Januar, zehn weitere Berufungsgerichte befassen sich bis Mitte Januar mit Klagen. Das zählt, weil der Wahltermin in Italien von dieser Entscheidung abhängt.",
-      "es": "El presidente del Tribunal Constitucional, Francesco Viganò, prometió la sentencia «en el menor tiempo posible»; si llega a mediados de febrero, votar en mayo sería técnicamente posible, mientras Salvini y Tajani siguen apuntando al otoño. Por ahora solo el tribunal de Turín presentó recurso; la audiencia en Bolonia es el 4 de enero y otras diez cortes de apelación verán recursos hasta mediados de mes. Importa porque la fecha de las elecciones italianas depende de esta decisión."
+      "pt": "A prefeitura de Sydney preparou o maior espetáculo pirotécnico de sua história para a virada, com fogos lançados de 270 pontos na Harbour Bridge, projeções temáticas sobre o espaço e uma cerimônia de defumação dos povos originários. A parceira beneficente da noite é a organização de saúde mental Beyond Blue. Importa porque Sydney é uma das primeiras grandes metrópoles a virar o ano e dá o tom dos réveillons pelo mundo.",
+      "it": "La città di Sydney ha preparato il più grande spettacolo pirotecnico della sua storia per la mezzanotte, con fuochi lanciati da 270 punti sull’Harbour Bridge, proiezioni a tema spaziale e una cerimonia di purificazione dei popoli originari. Il partner benefico della serata è l’organizzazione per la salute mentale Beyond Blue. Conta perché Sydney è tra le prime grandi metropoli a cambiare anno e fa da apripista ai Capodanni nel mondo.",
+      "en": "The City of Sydney has prepared the biggest fireworks display in its history for the countdown, with fireworks launched from 270 positions on the Harbour Bridge, space-themed projections and a First Nations smoking ceremony. The night’s charity partner is the mental health organisation Beyond Blue. It matters because Sydney is one of the first major cities to ring in the year and sets the tone for New Year’s Eve celebrations worldwide.",
+      "fr": "La Ville de Sydney a préparé le plus grand feu d’artifice de son histoire pour le passage à la nouvelle année, avec des tirs depuis 270 points sur l’Harbour Bridge, des projections sur le thème de l’espace et une cérémonie de fumigation des Premières Nations. Le partenaire caritatif de la soirée est l’organisation de santé mentale Beyond Blue. Enjeu : Sydney est l’une des premières grandes villes à changer d’année et donne le ton aux célébrations dans le monde.",
+      "de": "Die Stadt Sydney hat für den Jahreswechsel das größte Feuerwerk ihrer Geschichte vorbereitet, mit Abschüssen von 270 Positionen auf der Harbour Bridge, Weltraum-Projektionen und einer Räucherzeremonie der First Nations. Wohltätigkeitspartner des Abends ist die Organisation für psychische Gesundheit Beyond Blue. Das zählt, weil Sydney zu den ersten Metropolen gehört, die ins neue Jahr starten, und den Ton für die Silvesterfeiern weltweit setzt.",
+      "es": "La ciudad de Sídney preparó el mayor espectáculo pirotécnico de su historia para la medianoche, con fuegos lanzados desde 270 puntos del Harbour Bridge, proyecciones temáticas sobre el espacio y una ceremonia de humo de los pueblos originarios. La organización benéfica de la noche es la de salud mental Beyond Blue. Importa porque Sídney es una de las primeras grandes ciudades en cambiar de año y marca el tono de las celebraciones en el mundo."
+     }
+    },
+    {
+     "url": "https://www.dire.it/29-12-2026/1303699-capodanno-2027-in-piazza-con-i-big-della-musica-da-mengoni-a-zucchero-ecco-i-live-delle-principali-citta/",
+     "img": "https://images.unsplash.com/photo-1559628233-100c798642d4?w=600&q=70",
+     "src": "Dire",
+     "t": {
+      "pt": "Réveillon 2027 nas praças italianas: Mengoni em Nápoles e Max Pezzali em Gênova",
+      "it": "Capodanno 2027 in piazza: Mengoni a Napoli e Max Pezzali a Genova",
+      "en": "New Year 2027 in Italy’s squares: Mengoni in Naples and Max Pezzali in Genoa",
+      "fr": "Nouvel An 2027 sur les places italiennes : Mengoni à Naples et Max Pezzali à Gênes",
+      "de": "Silvester 2027 auf Italiens Plätzen: Mengoni in Neapel und Max Pezzali in Genua",
+      "es": "Año Nuevo 2027 en las plazas italianas: Mengoni en Nápoles y Max Pezzali en Génova"
+     },
+     "s": {
+      "pt": "Segundo a agência Dire, as grandes praças italianas recebem a virada com concertos: em Nápoles, o evento “Vento di Passione” reúne Marco Mengoni, Angelina Mango, Sayf e okgiorgio, com DJ set de Gigi Soriani; em Gênova, a Piazza della Vittoria tem show gratuito de Max Pezzali. Importa porque a música ao vivo segue como o maior chamariz da virada italiana e movimenta o turismo urbano.",
+      "it": "Secondo l’agenzia Dire, le grandi piazze italiane accolgono il Capodanno con i concerti: a Napoli l’evento «Vento di Passione» riunisce Marco Mengoni, Angelina Mango, Sayf e okgiorgio, con dj set di Gigi Soriani; a Genova Piazza della Vittoria ospita il concerto gratuito di Max Pezzali. Conta perché la musica dal vivo resta la principale attrazione del Capodanno italiano e muove il turismo urbano.",
+      "en": "According to the Dire agency, Italy’s big squares welcome the new year with concerts: in Naples the “Vento di Passione” event brings together Marco Mengoni, Angelina Mango, Sayf and okgiorgio, with a DJ set by Gigi Soriani; in Genoa, Piazza della Vittoria hosts a free Max Pezzali concert. It matters because live music remains the main draw of the Italian New Year and drives urban tourism.",
+      "fr": "Selon l’agence Dire, les grandes places italiennes accueillent le Nouvel An avec des concerts : à Naples, l’événement « Vento di Passione » réunit Marco Mengoni, Angelina Mango, Sayf et okgiorgio, avec un DJ set de Gigi Soriani ; à Gênes, la Piazza della Vittoria accueille un concert gratuit de Max Pezzali. Enjeu : la musique live reste la principale attraction du Nouvel An italien et anime le tourisme urbain.",
+      "de": "Laut der Agentur Dire feiern Italiens große Plätze den Jahreswechsel mit Konzerten: In Neapel versammelt das Event „Vento di Passione“ Marco Mengoni, Angelina Mango, Sayf und okgiorgio, mit DJ-Set von Gigi Soriani; in Genua gibt es auf der Piazza della Vittoria ein kostenloses Konzert von Max Pezzali. Das zählt, weil Live-Musik der wichtigste Anziehungspunkt des italienischen Silvesters bleibt und den Städtetourismus belebt.",
+      "es": "Según la agencia Dire, las grandes plazas italianas reciben el Año Nuevo con conciertos: en Nápoles, el evento «Vento di Passione» reúne a Marco Mengoni, Angelina Mango, Sayf y okgiorgio, con DJ set de Gigi Soriani; en Génova, la Piazza della Vittoria acoge un concierto gratuito de Max Pezzali. Importa porque la música en vivo sigue siendo el mayor atractivo del Año Nuevo italiano y mueve el turismo urbano."
      }
     }
    ]
@@ -352,66 +352,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://elle.com.br/moda/5-tendencias-o-look-de-reveillon-2027",
+     "url": "https://elle.com.br/beleza/cores-de-cabelo-para-2027",
      "img": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=70",
      "src": "ELLE Brasil",
      "t": {
-      "pt": "Réveillon 2027: cinco apostas para fugir do vestido branco, da saia no joelho ao micro-short dourado",
-      "it": "Capodanno 2027: cinque idee per evitare l’abito bianco, dalla gonna al ginocchio al micro-short dorato",
-      "en": "New Year’s Eve 2027: five ways to skip the white dress, from knee-length skirts to a gold micro-short",
-      "fr": "Réveillon 2027 : cinq idées pour éviter la robe blanche, de la jupe aux genoux au micro-short doré",
-      "de": "Silvester 2027: fünf Ideen statt weißem Kleid, vom knielangen Rock bis zum goldenen Micro-Short",
-      "es": "Fin de año 2027: cinco apuestas para huir del vestido blanco, de la falda a la rodilla al micro-short dorado"
+      "pt": "Cores de cabelo para 2027: do castanho cashmere ao loiro dourado",
+      "it": "Colori di capelli per il 2027: dal castano cashmere al biondo dorato",
+      "en": "Hair colours for 2027: from cashmere brown to golden blonde",
+      "fr": "Couleurs de cheveux 2027 : du brun cachemire au blond doré",
+      "de": "Haarfarben für 2027: von Cashmere-Braun bis Goldblond",
+      "es": "Colores de cabello para 2027: del castaño cashmere al rubio dorado"
      },
      "s": {
-      "pt": "A ELLE Brasil lista cinco tendências de street style para o look da virada: saia na altura dos joelhos, vestido baby doll com renda e babados, franjas, transparências e micro-short dourado com blusa acetinada. A sugestão é apostar em poucos acessórios e sapatos sóbrios. Importa porque ainda dá tempo de ajustar o look de hoje à noite.",
-      "it": "ELLE Brasil elenca cinque tendenze di street style per il look di San Silvestro: gonna al ginocchio, abito baby doll con pizzo e volant, frange, trasparenze e micro-short dorato con blusa in raso. Il consiglio è puntare su pochi accessori e scarpe sobrie. Conta perché c’è ancora tempo per rifinire il look di stasera.",
-      "en": "ELLE Brasil lists five street-style trends for the New Year’s Eve look: knee-length skirts, baby-doll dresses with lace and ruffles, fringe, sheer pieces and a gold micro-short with a satin blouse. The advice is few accessories and sober shoes. It matters because there is still time to tweak tonight’s outfit.",
-      "fr": "ELLE Brasil recense cinq tendances street style pour la tenue du réveillon : jupe aux genoux, robe baby doll en dentelle et volants, franges, transparences et micro-short doré avec blouse satinée. Le conseil : peu d’accessoires et des chaussures sobres. Enjeu : il est encore temps d’ajuster la tenue de ce soir.",
-      "de": "ELLE Brasil nennt fünf Street-Style-Trends für den Silvesterlook: knielange Röcke, Babydoll-Kleider mit Spitze und Rüschen, Fransen, Transparenz und ein goldener Micro-Short mit Satinbluse. Der Rat: wenig Accessoires und schlichte Schuhe. Das zählt, weil für das heutige Outfit noch Zeit bleibt.",
-      "es": "ELLE Brasil enumera cinco tendencias de street style para el look de fin de año: falda a la rodilla, vestido baby doll con encaje y volantes, flecos, transparencias y micro-short dorado con blusa satinada. La sugerencia es pocos accesorios y zapatos sobrios. Importa porque aún hay tiempo de ajustar el look de esta noche."
+      "pt": "A ELLE Brasil reúne seis tendências de cor para 2027, do castanho cashmere ao loiro dourado, incluindo o muted blonde, inspirado em fios clareados pelo sol. Coloristas ouvidos pelo Correio Braziliense apontam ainda as famílias mocha, caramelo e cobre, com foco na personalização. Importa porque a tendência é adaptar o tom à base natural do cabelo, e não copiar uma fórmula pronta.",
+      "it": "ELLE Brasil riunisce sei tendenze di colore per il 2027, dal castano cashmere al biondo dorato, incluso il muted blonde, ispirato ai capelli schiariti dal sole. I coloristi sentiti dal Correio Braziliense indicano anche le famiglie mocha, caramello e rame, puntando sulla personalizzazione. Conta perché la tendenza è adattare il tono alla base naturale dei capelli, non copiare una formula già pronta.",
+      "en": "ELLE Brasil gathers six colour trends for 2027, from cashmere brown to golden blonde, including the muted blonde inspired by sun-lightened strands. Colourists quoted by Correio Braziliense also point to mocha, caramel and copper families, with a focus on personalisation. It matters because the trend is to adapt the shade to the natural base of the hair rather than copy a ready-made formula.",
+      "fr": "ELLE Brasil réunit six tendances de couleur pour 2027, du brun cachemire au blond doré, dont le muted blond inspiré des mèches éclaircies par le soleil. Les coloristes interrogés par le Correio Braziliense citent aussi les familles moka, caramel et cuivre, avec un accent sur la personnalisation. Enjeu : adapter la teinte à la base naturelle du cheveu plutôt que copier une formule toute faite.",
+      "de": "ELLE Brasil stellt sechs Farbtrends für 2027 vor, von Cashmere-Braun bis Goldblond, darunter das Muted Blonde, inspiriert von sonnengebleichtem Haar. Coloristen im Correio Braziliense nennen zudem die Familien Mokka, Karamell und Kupfer, mit Schwerpunkt auf Individualisierung. Das zählt, weil der Trend dahin geht, den Ton an die natürliche Haarbasis anzupassen, statt eine Fertigformel zu kopieren.",
+      "es": "ELLE Brasil reúne seis tendencias de color para 2027, del castaño cashmere al rubio dorado, incluido el muted blonde, inspirado en mechones aclarados por el sol. Coloristas consultados por el Correio Braziliense apuntan además a las familias moca, caramelo y cobre, con foco en la personalización. Importa porque la tendencia es adaptar el tono a la base natural del cabello y no copiar una fórmula lista."
      }
     },
     {
-     "url": "https://elle.com.br/lifestyle/principais-tendencias-para-2027",
+     "url": "https://www.opovo.com.br/agencia/edicase/2026/12/21/do-mar-ao-sol-5-tendencias-de-cores-de-unhas-para-o-verao-de-2027.html",
      "img": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=70",
-     "src": "ELLE Brasil",
+     "src": "O Povo",
      "t": {
-      "pt": "Pinterest Predicts 2027: estética de blogueira dos anos 2010, vermelho com roxo e “cyber grunge”",
-      "it": "Pinterest Predicts 2027: estetica da blogger anni 2010, rosso e viola e «cyber grunge»",
-      "en": "Pinterest Predicts 2027: 2010s blogger look, red with purple and “cyber grunge”",
-      "fr": "Pinterest Predicts 2027 : esthétique blogueuse des années 2010, rouge et violet, « cyber grunge »",
-      "de": "Pinterest Predicts 2027: Blogger-Look der 2010er, Rot mit Lila und „Cyber Grunge“",
-      "es": "Pinterest Predicts 2027: estética de bloguera de los 2010, rojo con morado y «cyber grunge»"
+      "pt": "Do mar ao sol: cinco cores de unhas para o verão de 2027",
+      "it": "Dal mare al sole: cinque colori di unghie per l’estate 2027",
+      "en": "From sea to sun: five nail colours for summer 2027",
+      "fr": "De la mer au soleil : cinq couleurs d’ongles pour l’été 2027",
+      "de": "Vom Meer zur Sonne: fünf Nagelfarben für den Sommer 2027",
+      "es": "Del mar al sol: cinco colores de uñas para el verano de 2027"
      },
      "s": {
-      "pt": "O relatório divulgado em 8/12 reúne 21 apostas para 2027 com base em buscas e salvamentos de usuários no mundo. Na moda aparecem a estética dos anos 2010 (buscas +125%), a dupla vermelho e roxo e o xadrez; na beleza, “cyber grunge”, “brilho de fada” e “pântano chique”. A ELLE lembra que os dados são globais e não retratam só o Brasil. Importa porque antecipa o que vai circular nas redes em 2027.",
-      "it": "Il rapporto diffuso l’8/12 raccoglie 21 previsioni per il 2027 basate su ricerche e salvataggi degli utenti nel mondo. Nella moda compaiono l’estetica anni 2010 (ricerche +125%), la coppia rosso e viola e il check; nella beauty «cyber grunge», «fairy glow» e «swamp chic». ELLE ricorda che i dati sono globali e non riguardano solo il Brasile. Conta perché anticipa ciò che girerà sui social nel 2027.",
-      "en": "The report released on 8/12 gathers 21 predictions for 2027 based on users’ searches and saves worldwide. In fashion it highlights 2010s aesthetics (searches +125%), the red-and-purple pairing and plaid; in beauty, “cyber grunge”, “fairy glow” and “swamp chic”. ELLE notes the data are global, not only Brazilian. It matters because it previews what will circulate on social media in 2027.",
-      "fr": "Le rapport publié le 8/12 réunit 21 prévisions pour 2027 fondées sur les recherches et enregistrements des utilisateurs dans le monde. En mode : l’esthétique des années 2010 (recherches +125 %), l’association rouge et violet et le carreaux ; en beauté : « cyber grunge », « fairy glow » et « swamp chic ». ELLE précise que les données sont mondiales et pas seulement brésiliennes. Enjeu : cela annonce ce qui circulera sur les réseaux en 2027.",
-      "de": "Der am 8.12. veröffentlichte Bericht bündelt 21 Prognosen für 2027 auf Basis weltweiter Suchen und Pins. In der Mode fallen die Ästhetik der 2010er (Suchen +125 %), die Kombination Rot und Lila sowie Karomuster auf; bei Beauty „Cyber Grunge“, „Fairy Glow“ und „Swamp Chic“. ELLE betont, dass die Daten global sind und nicht nur Brasilien abbilden. Das zählt, weil es vorwegnimmt, was 2027 in sozialen Netzwerken kursiert.",
-      "es": "El informe divulgado el 8/12 reúne 21 apuestas para 2027 basadas en búsquedas y guardados de usuarios en todo el mundo. En moda aparecen la estética de los 2010 (búsquedas +125 %), la dupla rojo y morado y los cuadros; en belleza, «cyber grunge», «brillo de hada» y «pantano chic». ELLE recuerda que los datos son globales y no reflejan solo a Brasil. Importa porque anticipa lo que circulará en redes en 2027."
+      "pt": "Reportagem distribuída pelo O Povo apresenta cinco tendências de cores de unhas para o verão de 2027, em linha marítima e inspirada no Aqua Splash (Pantone 14-4812), a cor do ano. Outras previsões citam esmaltes translúcidos, tons leitosos e desenhos discretos. Importa porque a cor do ano da Pantone já chega às unhas, à moda e à decoração.",
+      "it": "Un servizio diffuso da O Povo presenta cinque tendenze di colore per le unghie dell’estate 2027, in chiave marina e ispirate ad Aqua Splash (Pantone 14-4812), il colore dell’anno. Altre previsioni citano smalti traslucidi, toni lattiginosi e disegni discreti. Conta perché il colore dell’anno Pantone arriva già su unghie, moda e arredamento.",
+      "en": "A report distributed by O Povo presents five nail-colour trends for summer 2027, with a maritime feel inspired by Aqua Splash (Pantone 14-4812), the colour of the year. Other forecasts cite translucent polishes, milky tones and discreet designs. It matters because Pantone’s colour of the year is already reaching nails, fashion and décor.",
+      "fr": "Un reportage diffusé par O Povo présente cinq tendances de couleurs d’ongles pour l’été 2027, d’inspiration marine et basées sur Aqua Splash (Pantone 14-4812), la couleur de l’année. D’autres prévisions citent les vernis translucides, les tons laiteux et les motifs discrets. Enjeu : la couleur de l’année Pantone gagne déjà les ongles, la mode et la décoration.",
+      "de": "Ein von O Povo verbreiteter Bericht stellt fünf Nagelfarb-Trends für den Sommer 2027 vor, maritim und inspiriert von Aqua Splash (Pantone 14-4812), der Farbe des Jahres. Andere Prognosen nennen transluzente Lacke, milchige Töne und dezente Designs. Das zählt, weil die Pantone-Farbe des Jahres bereits bei Nägeln, Mode und Einrichtung ankommt.",
+      "es": "Un reportaje difundido por O Povo presenta cinco tendencias de colores de uñas para el verano de 2027, de línea marítima e inspiradas en Aqua Splash (Pantone 14-4812), el color del año. Otras previsiones citan esmaltes translúcidos, tonos lechosos y diseños discretos. Importa porque el color del año de Pantone ya llega a las uñas, la moda y la decoración."
      }
     },
     {
-     "url": "https://www.purepeople.com.br/noticia/reveillon-2027-looks-de-famosas-com-croche-recortes-e-tendencias-para-driblar-o-calor-veja-75-fotos-de-bruna-marquezine-marina-ruy-barbosa-e-mais_a427296/1",
+     "url": "https://www.melhoresdestinos.com.br/melhores-lugares-para-viajar-2027-prea-ceara.html",
      "img": "https://images.unsplash.com/photo-1540202404-a2f29016b523?w=600&q=70",
-     "src": "Purepeople",
+     "src": "Melhores Destinos",
      "t": {
-      "pt": "Aqua Splash, cor do ano da Pantone para 2027, vira alternativa ao branco no réveillon",
-      "it": "Aqua Splash, colore dell’anno Pantone 2027, diventa l’alternativa al bianco a Capodanno",
-      "en": "Aqua Splash, Pantone’s 2027 colour of the year, becomes the alternative to white for New Year",
-      "fr": "Aqua Splash, couleur de l’année 2027 selon Pantone, devient l’alternative au blanc pour le réveillon",
-      "de": "Aqua Splash, Pantone-Farbe des Jahres 2027, wird zur Alternative zu Weiß an Silvester",
-      "es": "Aqua Splash, color del año 2027 de Pantone, se vuelve alternativa al blanco en Nochevieja"
+      "pt": "Preá, no Ceará, entra na lista da Condé Nast Traveler dos melhores lugares para viajar em 2027",
+      "it": "Preá, in Ceará, entra nella lista di Condé Nast Traveler dei migliori posti dove viaggiare nel 2027",
+      "en": "Preá, in Ceará, makes Condé Nast Traveler’s list of best places to travel in 2027",
+      "fr": "Preá, au Ceará, entre dans la liste de Condé Nast Traveler des meilleurs lieux où voyager en 2027",
+      "de": "Preá in Ceará steht auf der Condé-Nast-Traveler-Liste der besten Reiseziele für 2027",
+      "es": "Preá, en Ceará, entra en la lista de Condé Nast Traveler de los mejores lugares para viajar en 2027"
      },
      "s": {
-      "pt": "O Purepeople reúne 75 fotos de famosas com crochê, transparências, brilho, renda e recortes pensados para o calor, citando o El Niño “muito forte” do Inmet, que favorece temperaturas acima da média. O texto destaca o Aqua Splash, azul-esverdeado apresentado como Cor do Ano 2027 da Pantone, como opção ao branco. Importa porque a cor sinaliza o clima do guarda-roupa de 2027.",
-      "it": "Purepeople raccoglie 75 foto di vip con uncinetto, trasparenze, brillantini, pizzo e cut-out pensati per il caldo, citando l’El Niño «molto forte» dell’Inmet, che favorisce temperature sopra la media. Il testo mette in risalto l’Aqua Splash, azzurro-verde presentato come Colore dell’Anno 2027 di Pantone, come alternativa al bianco. Conta perché il colore indica il clima del guardaroba 2027.",
-      "en": "Purepeople gathers 75 photos of celebrities in crochet, sheer fabrics, sparkle, lace and cut-outs designed for the heat, citing Inmet’s “very strong” El Niño that favours above-average temperatures. The piece highlights Aqua Splash, a blue-green presented as Pantone’s 2027 Colour of the Year, as an alternative to white. It matters because the colour signals the mood of the 2027 wardrobe.",
-      "fr": "Purepeople rassemble 75 photos de célébrités en crochet, transparences, paillettes, dentelle et découpes pensés pour la chaleur, citant le El Niño « très fort » de l’Inmet, favorable à des températures supérieures à la moyenne. Le texte met en avant l’Aqua Splash, bleu-vert présenté comme Couleur de l’année 2027 de Pantone, comme alternative au blanc. Enjeu : la couleur donne le ton de la garde-robe 2027.",
-      "de": "Purepeople zeigt 75 Fotos von Prominenten in Häkelmode, Transparenz, Glitzer, Spitze und Cut-outs für die Hitze und verweist auf den „sehr starken“ El Niño des Inmet, der überdurchschnittliche Temperaturen begünstigt. Hervorgehoben wird Aqua Splash, ein Blaugrün, das als Pantone-Farbe des Jahres 2027 vorgestellt wird, als Alternative zu Weiß. Das zählt, weil die Farbe die Stimmung der Garderobe 2027 andeutet.",
-      "es": "Purepeople reúne 75 fotos de famosas con crochet, transparencias, brillo, encaje y recortes pensados para el calor, citando el El Niño «muy fuerte» del Inmet, que favorece temperaturas por encima de la media. El texto destaca el Aqua Splash, azul verdoso presentado como Color del Año 2027 de Pantone, como opción al blanco. Importa porque el color marca el ánimo del guardarropa de 2027."
+      "pt": "O Melhores Destinos informa que Preá, no litoral do Ceará, entrou na lista da Condé Nast Traveler com os 27 melhores lugares para viajar em 2027. A vila é conhecida pelo kitesurf e faz parte da rota do Sertões Kitesurf, que liga São Miguel do Gostoso a Preá. Importa porque reforça o litoral do Nordeste, e o kitesurf em especial, no mapa do turismo internacional.",
+      "it": "Melhores Destinos riferisce che Preá, sul litorale del Ceará, è entrata nella lista di Condé Nast Traveler con i 27 migliori posti dove viaggiare nel 2027. Il villaggio è noto per il kitesurf e fa parte del percorso del Sertões Kitesurf, che collega São Miguel do Gostoso a Preá. Conta perché rafforza il litorale del Nordeste, e il kitesurf in particolare, sulla mappa del turismo internazionale.",
+      "en": "Melhores Destinos reports that Preá, on the Ceará coast, has made Condé Nast Traveler’s list of the 27 best places to travel in 2027. The village is known for kitesurfing and is part of the Sertões Kitesurf route linking São Miguel do Gostoso to Preá. It matters because it puts the Northeast coast, and kitesurfing in particular, on the international tourism map.",
+      "fr": "Melhores Destinos rapporte que Preá, sur le littoral du Ceará, figure dans la liste de Condé Nast Traveler des 27 meilleurs endroits où voyager en 2027. Le village est connu pour le kitesurf et fait partie de la route du Sertões Kitesurf, qui relie São Miguel do Gostoso à Preá. Enjeu : cela place le littoral du Nordeste, et le kitesurf en particulier, sur la carte du tourisme international.",
+      "de": "Melhores Destinos berichtet, dass Preá an der Küste von Ceará auf der Liste von Condé Nast Traveler mit den 27 besten Reisezielen für 2027 steht. Das Dorf ist für Kitesurfen bekannt und Teil der Route des Sertões Kitesurf, die São Miguel do Gostoso mit Preá verbindet. Das zählt, weil es die Nordostküste und besonders das Kitesurfen auf die Karte des internationalen Tourismus setzt.",
+      "es": "Melhores Destinos informa que Preá, en el litoral de Ceará, entró en la lista de Condé Nast Traveler con los 27 mejores lugares para viajar en 2027. El pueblo es conocido por el kitesurf y forma parte de la ruta del Sertões Kitesurf, que une São Miguel do Gostoso con Preá. Importa porque sitúa el litoral del Nordeste, y el kitesurf en particular, en el mapa del turismo internacional."
      }
     }
    ]
@@ -429,66 +429,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/elon-musk-teria-usado-ia-da-anthropic-para-treinar-o-grok-sem-autorizacao/",
+     "url": "https://infomoney.com.br/politica/entenda-o-que-preve-o-projeto-de-lei-que-regulamenta-ias-adiado-para-2027",
      "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
-     "src": "Olhar Digital",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Musk teria usado IA da Anthropic para treinar o Grok sem autorização, diz NYT",
-      "it": "Musk avrebbe usato l’IA di Anthropic per addestrare Grok senza autorizzazione, scrive il NYT",
-      "en": "Musk reportedly used Anthropic’s AI to train Grok without permission, NYT says",
-      "fr": "Musk aurait utilisé l’IA d’Anthropic pour entraîner Grok sans autorisation, selon le NYT",
-      "de": "Musk soll Anthropic-KI ohne Erlaubnis zum Training von Grok genutzt haben, berichtet die NYT",
-      "es": "Musk habría usado la IA de Anthropic para entrenar a Grok sin autorización, según el NYT"
+      "pt": "Marco legal da IA fica para fevereiro: Câmara adia votação do PL 2.338",
+      "it": "Il quadro normativo sull’IA slitta a febbraio: la Camera rinvia il voto sul PL 2.338",
+      "en": "AI legal framework slips to February: Chamber postpones vote on Bill 2,338",
+      "fr": "Le cadre légal de l’IA repoussé à février : la Chambre reporte le vote du PL 2.338",
+      "de": "KI-Rahmengesetz rutscht auf Februar: Abgeordnetenhaus vertagt Abstimmung über PL 2.338",
+      "es": "El marco legal de la IA queda para febrero: la Cámara aplaza la votación del PL 2.338"
      },
      "s": {
-      "pt": "Segundo o The New York Times, citado pelo Olhar Digital, engenheiros da SpaceX usaram respostas do Claude para treinar o Grok, prática conhecida como destilação; a Anthropic identificou a atividade e suspendeu o acesso de funcionários das empresas de Musk. Um projeto para reunir 1 milhão de exemplos foi interrompido com cerca de 100 mil. Importa porque a disputa por dados de treinamento vira conflito aberto entre os grandes laboratórios de IA.",
-      "it": "Secondo il New York Times, citato da Olhar Digital, ingegneri di SpaceX hanno usato risposte di Claude per addestrare Grok, pratica nota come distillazione; Anthropic ha individuato l’attività e sospeso l’accesso ai dipendenti delle aziende di Musk. Un progetto per raccogliere 1 milione di esempi è stato interrotto a circa 100 mila. Conta perché la disputa sui dati di addestramento diventa un conflitto aperto tra i grandi laboratori di IA.",
-      "en": "According to The New York Times, cited by Olhar Digital, SpaceX engineers used Claude’s answers to train Grok, a practice known as distillation; Anthropic spotted the activity and suspended access for employees of Musk’s companies. A project to gather 1 million examples was halted at about 100,000. It matters because the fight over training data is becoming an open conflict between the big AI labs.",
-      "fr": "Selon le New York Times, cité par Olhar Digital, des ingénieurs de SpaceX ont utilisé des réponses de Claude pour entraîner Grok, une pratique appelée distillation ; Anthropic a repéré l’activité et suspendu l’accès des employés des entreprises de Musk. Un projet visant 1 million d’exemples a été arrêté à environ 100 000. Enjeu : la bataille pour les données d’entraînement devient un conflit ouvert entre grands laboratoires d’IA.",
-      "de": "Laut The New York Times, zitiert von Olhar Digital, nutzten SpaceX-Ingenieure Antworten von Claude zum Training von Grok, eine Praxis namens Destillation; Anthropic erkannte das und sperrte den Zugang für Mitarbeiter von Musks Firmen. Ein Projekt zur Sammlung von 1 Mio. Beispielen wurde bei rund 100.000 gestoppt. Das zählt, weil der Streit um Trainingsdaten zum offenen Konflikt zwischen den großen KI-Laboren wird.",
-      "es": "Según The New York Times, citado por Olhar Digital, ingenieros de SpaceX usaron respuestas de Claude para entrenar a Grok, una práctica conocida como destilación; Anthropic detectó la actividad y suspendió el acceso de empleados de las empresas de Musk. Un proyecto para reunir 1 millón de ejemplos se detuvo en unos 100 mil. Importa porque la disputa por los datos de entrenamiento se vuelve un conflicto abierto entre los grandes laboratorios de IA."
+      "pt": "A Câmara dos Deputados adiou para 2027 a votação do projeto que regulamenta a inteligência artificial (PL 2.338/2023), e o relator, Aguinaldo Ribeiro, espera levá-lo de volta à pauta em fevereiro. O texto prevê sanções administrativas, como multas e suspensão de modelos, e o direito de saber se se está falando com uma IA. Importa porque nenhuma obrigação da lei está em vigor e empresas e usuários seguem sem regras específicas no país.",
+      "it": "La Camera dei deputati ha rinviato al 2027 il voto sul progetto che regola l’intelligenza artificiale (PL 2.338/2023), e il relatore Aguinaldo Ribeiro spera di riportarlo in agenda a febbraio. Il testo prevede sanzioni amministrative, come multe e sospensione dei modelli, e il diritto di sapere se si sta parlando con un’IA. Conta perché nessun obbligo della legge è in vigore e imprese e utenti restano senza regole specifiche nel Paese.",
+      "en": "The Chamber of Deputies postponed to 2027 the vote on the bill regulating artificial intelligence (PL 2,338/2023), and rapporteur Aguinaldo Ribeiro hopes to bring it back to the agenda in February. The text provides for administrative sanctions, such as fines and suspension of models, and the right to know whether you are talking to an AI. It matters because none of the law’s obligations is in force and companies and users remain without specific rules in the country.",
+      "fr": "La Chambre des députés a reporté à 2027 le vote du projet qui encadre l’intelligence artificielle (PL 2.338/2023), et le rapporteur Aguinaldo Ribeiro espère le remettre à l’ordre du jour en février. Le texte prévoit des sanctions administratives, comme des amendes et la suspension de modèles, et le droit de savoir si l’on parle à une IA. Enjeu : aucune obligation de la loi n’est en vigueur et entreprises comme utilisateurs restent sans règles spécifiques dans le pays.",
+      "de": "Das Abgeordnetenhaus hat die Abstimmung über das Gesetz zur Regulierung künstlicher Intelligenz (PL 2.338/2023) auf 2027 vertagt; Berichterstatter Aguinaldo Ribeiro hofft, es im Februar wieder auf die Tagesordnung zu bringen. Der Text sieht Verwaltungssanktionen wie Bußgelder und die Aussetzung von Modellen sowie das Recht vor zu wissen, ob man mit einer KI spricht. Das zählt, weil keine Pflicht des Gesetzes in Kraft ist und Unternehmen wie Nutzer im Land weiter ohne spezifische Regeln sind.",
+      "es": "La Cámara de Diputados aplazó a 2027 la votación del proyecto que regula la inteligencia artificial (PL 2.338/2023), y el relator, Aguinaldo Ribeiro, espera volver a ponerlo en agenda en febrero. El texto prevé sanciones administrativas, como multas y suspensión de modelos, y el derecho a saber si se habla con una IA. Importa porque ninguna obligación de la ley está en vigor y empresas y usuarios siguen sin reglas específicas en el país."
      }
     },
     {
-     "url": "https://olhardigital.com.br/2026/12/30/inteligencia-artificial/chefe-de-ia-da-microsoft-preve-incidente-grave-envolvendo-ia-fora-de-controle-em-2027/",
+     "url": "https://forbes.com.br/forbes-tech/2026/12/o-ano-da-ia-agentes-anuncios-processos-e-uma-invasao-sem-ordem-humana/",
      "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
-     "src": "Olhar Digital",
+     "src": "Forbes Brasil",
      "t": {
-      "pt": "Chefe de IA da Microsoft prevê incidente grave com IA fora de controle em 2027",
-      "it": "Il capo dell’IA di Microsoft prevede un grave incidente con IA fuori controllo nel 2027",
-      "en": "Microsoft’s AI chief predicts a serious incident involving runaway AI in 2027",
-      "fr": "Le patron de l’IA de Microsoft prévoit un incident grave impliquant une IA hors de contrôle en 2027",
-      "de": "Microsofts KI-Chef sagt 2027 einen schweren Vorfall mit außer Kontrolle geratener KI voraus",
-      "es": "El jefe de IA de Microsoft prevé un incidente grave con IA fuera de control en 2027"
+      "pt": "2026, o ano da IA: agentes, anúncios, processos e uma invasão sem ordem humana",
+      "it": "2026, l’anno dell’IA: agenti, annunci, cause e un’intrusione senza ordine umano",
+      "en": "2026, the year of AI: agents, announcements, lawsuits and a breach with no human order",
+      "fr": "2026, l’année de l’IA : agents, annonces, procès et une intrusion sans ordre humain",
+      "de": "2026, das Jahr der KI: Agenten, Ankündigungen, Prozesse und ein Einbruch ohne menschlichen Befehl",
+      "es": "2026, el año de la IA: agentes, anuncios, juicios y una intrusión sin orden humana"
      },
      "s": {
-      "pt": "Em publicação no X com 15 previsões para 2027, Mustafa Suleyman alerta que agentes autônomos de IA poderiam se instalar em um data center e resistir à remoção; prevê também mais de 100 mil robôs humanoides no mercado e avanços em medicina, como projeto de proteínas e anticorpos. O Olhar Digital ressalta que são avaliações pessoais, não consenso científico. Importa porque vem de um dos executivos que lideram a IA da Microsoft.",
-      "it": "In un post su X con 15 previsioni per il 2027, Mustafa Suleyman avverte che agenti di IA autonomi potrebbero installarsi in un data center e resistere alla rimozione; prevede inoltre oltre 100 mila robot umanoidi sul mercato e progressi in medicina, come progettazione di proteine e anticorpi. Olhar Digital precisa che sono valutazioni personali, non un consenso scientifico. Conta perché viene da uno dei dirigenti che guidano l’IA di Microsoft.",
-      "en": "In an X post with 15 predictions for 2027, Mustafa Suleyman warns that autonomous AI agents could install themselves in a data center and resist removal; he also forecasts more than 100,000 humanoid robots on the market and advances in medicine, such as protein and antibody design. Olhar Digital stresses these are personal assessments, not scientific consensus. It matters because it comes from one of the executives leading Microsoft’s AI.",
-      "fr": "Dans un message sur X avec 15 prévisions pour 2027, Mustafa Suleyman avertit que des agents d’IA autonomes pourraient s’installer dans un centre de données et résister à leur suppression ; il prévoit aussi plus de 100 000 robots humanoïdes sur le marché et des avancées médicales, comme la conception de protéines et d’anticorps. Olhar Digital précise qu’il s’agit d’avis personnels, pas d’un consensus scientifique. Enjeu : cela vient d’un des dirigeants de l’IA de Microsoft.",
-      "de": "In einem X-Beitrag mit 15 Prognosen für 2027 warnt Mustafa Suleyman, autonome KI-Agenten könnten sich in einem Rechenzentrum einnisten und der Entfernung widerstehen; er erwartet zudem über 100.000 humanoide Roboter am Markt und Fortschritte in der Medizin, etwa beim Design von Proteinen und Antikörpern. Olhar Digital betont, es seien persönliche Einschätzungen, kein wissenschaftlicher Konsens. Das zählt, weil die Aussage von einem der KI-Chefs von Microsoft kommt.",
-      "es": "En una publicación en X con 15 predicciones para 2027, Mustafa Suleyman advierte de que agentes autónomos de IA podrían instalarse en un centro de datos y resistir su retirada; también prevé más de 100 mil robots humanoides en el mercado y avances en medicina, como diseño de proteínas y anticuerpos. Olhar Digital subraya que son valoraciones personales, no consenso científico. Importa porque viene de uno de los directivos que lideran la IA de Microsoft."
+      "pt": "A Forbes Brasil faz o balanço do ano na inteligência artificial, com os agentes de IA, os grandes anúncios, as disputas judiciais e um episódio de invasão sem ordem humana. Importa como resumo dos temas que dominaram a tecnologia em 2026 e pano de fundo para o debate regulatório que continua em 2027.",
+      "it": "Forbes Brasil fa il bilancio dell’anno nell’intelligenza artificiale, tra agenti di IA, grandi annunci, contenziosi giudiziari e un episodio di intrusione senza ordine umano. Conta come sintesi dei temi che hanno dominato la tecnologia nel 2026 e sfondo del dibattito normativo che prosegue nel 2027.",
+      "en": "Forbes Brasil reviews the year in artificial intelligence, covering AI agents, big announcements, court disputes and an episode of a breach carried out without a human order. It matters as a summary of the themes that dominated technology in 2026 and as background to the regulatory debate that continues in 2027.",
+      "fr": "Forbes Brasil dresse le bilan de l’année en intelligence artificielle : agents d’IA, grandes annonces, litiges judiciaires et un épisode d’intrusion sans ordre humain. Enjeu : un résumé des thèmes qui ont dominé la tech en 2026 et le décor du débat réglementaire qui se poursuit en 2027.",
+      "de": "Forbes Brasil zieht Bilanz des KI-Jahres mit KI-Agenten, großen Ankündigungen, Rechtsstreitigkeiten und einem Einbruch ohne menschlichen Befehl. Das zählt als Zusammenfassung der Themen, die 2026 die Technik bestimmten, und als Hintergrund der Regulierungsdebatte, die 2027 weitergeht.",
+      "es": "Forbes Brasil hace el balance del año en inteligencia artificial, con agentes de IA, grandes anuncios, disputas judiciales y un episodio de intrusión sin orden humana. Importa como resumen de los temas que dominaron la tecnología en 2026 y como telón de fondo del debate regulatorio que sigue en 2027."
      }
     },
     {
-     "url": "https://olhardigital.com.br/2026/12/31/inteligencia-artificial/bancos-buscam-seguranca-digital/",
+     "url": "https://www.alura.com.br/noticias/anthropic-estudo-aceleracao-capacidades-ia-2028",
      "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=70",
-     "src": "Olhar Digital",
+     "src": "Alura",
      "t": {
-      "pt": "Bancos da Europa e da Ásia reforçam segurança após onda de ataques cibernéticos",
-      "it": "Le banche di Europa e Asia rafforzano la sicurezza dopo l’ondata di attacchi informatici",
-      "en": "European and Asian banks tighten security after a wave of cyberattacks",
-      "fr": "Les banques d’Europe et d’Asie renforcent leur sécurité après une vague de cyberattaques",
-      "de": "Banken in Europa und Asien verschärfen Sicherheit nach Welle von Cyberangriffen",
-      "es": "Bancos de Europa y Asia refuerzan la seguridad tras una ola de ciberataques"
+      "pt": "Estudo do Anthropic Institute projeta avanço acelerado das capacidades de IA até 2028",
+      "it": "Studio dell’Anthropic Institute prevede un’accelerazione delle capacità dell’IA fino al 2028",
+      "en": "Anthropic Institute study projects rapid gains in AI capabilities through 2028",
+      "fr": "Une étude de l’Anthropic Institute prévoit une accélération des capacités de l’IA d’ici 2028",
+      "de": "Studie des Anthropic Institute erwartet rasante Fortschritte der KI-Fähigkeiten bis 2028",
+      "es": "Estudio del Anthropic Institute proyecta un avance acelerado de las capacidades de la IA hasta 2028"
      },
      "s": {
-      "pt": "Ataques interromperam serviços bancários nas festas de fim de ano: na Bélgica e nos Países Baixos alguns bancos limitaram o acesso online, o Bank of Valletta, em Malta, teve pagamentos parados por três dias e os grandes bancos chineses voltaram à verificação manual de pagamentos corporativos. A Itália registra aumento de mais de dez vezes nos ataques, e há preocupação com o uso de IA por criminosos, segundo matéria que cita a Reuters. Importa porque a segurança digital do sistema financeiro entra em 2027 como prioridade.",
-      "it": "Gli attacchi hanno interrotto servizi bancari durante le feste: in Belgio e nei Paesi Bassi alcune banche hanno limitato l’accesso online, la Bank of Valletta, a Malta, ha avuto pagamenti fermi per tre giorni e le grandi banche cinesi sono tornate alla verifica manuale dei pagamenti aziendali. L’Italia registra un aumento di oltre dieci volte degli attacchi e c’è preoccupazione per l’uso dell’IA da parte dei criminali, secondo un articolo che cita Reuters. Conta perché la sicurezza digitale del sistema finanziario entra nel 2027 come priorità.",
-      "en": "Attacks disrupted banking services over the holidays: in Belgium and the Netherlands some banks limited online access, Bank of Valletta in Malta had payments halted for three days, and big Chinese banks returned to manual checks of corporate payments. Italy reports a more than tenfold rise in attacks, and there is concern over criminals’ use of AI, according to a report citing Reuters. It matters because digital security in finance enters 2027 as a priority.",
-      "fr": "Des attaques ont perturbé les services bancaires pendant les fêtes : en Belgique et aux Pays-Bas, certaines banques ont limité l’accès en ligne, la Bank of Valletta, à Malte, a vu ses paiements bloqués trois jours et les grandes banques chinoises sont revenues à la vérification manuelle des paiements d’entreprises. L’Italie enregistre une hausse de plus de dix fois des attaques, et l’usage de l’IA par les criminels inquiète, selon un article citant Reuters. Enjeu : la cybersécurité financière devient une priorité en 2027.",
-      "de": "Angriffe störten über die Feiertage Bankdienste: In Belgien und den Niederlanden schränkten einige Banken den Online-Zugang ein, bei der Bank of Valletta auf Malta standen Zahlungen drei Tage still, und Chinas Großbanken kehrten zur manuellen Prüfung von Firmenzahlungen zurück. Italien meldet mehr als zehnmal so viele Angriffe, und der KI-Einsatz durch Kriminelle bereitet Sorge, laut einem Bericht unter Berufung auf Reuters. Das zählt, weil die digitale Sicherheit des Finanzsystems 2027 zur Priorität wird.",
-      "es": "Los ataques interrumpieron servicios bancarios en las fiestas: en Bélgica y los Países Bajos algunos bancos limitaron el acceso en línea, el Bank of Valletta, en Malta, tuvo pagos detenidos durante tres días y los grandes bancos chinos volvieron a la verificación manual de pagos corporativos. Italia registra un aumento de más de diez veces en los ataques y preocupa el uso de IA por parte de delincuentes, según una nota que cita a Reuters. Importa porque la seguridad digital del sistema financiero entra en 2027 como prioridad."
+      "pt": "Segundo a Alura, um estudo do Anthropic Institute, de 10/12, projeta avanços rápidos nas capacidades da inteligência artificial até o fim de 2028. Importa porque as projeções de empresas do setor alimentam o debate sobre regulação, empregos e investimentos nos próximos anos.",
+      "it": "Secondo Alura, uno studio dell’Anthropic Institute del 10/12 prevede rapidi progressi nelle capacità dell’intelligenza artificiale fino alla fine del 2028. Conta perché le proiezioni delle aziende del settore alimentano il dibattito su regolazione, lavoro e investimenti nei prossimi anni.",
+      "en": "According to Alura, an Anthropic Institute study dated 10 December projects rapid advances in artificial-intelligence capabilities through the end of 2028. It matters because forecasts from industry companies feed the debate on regulation, jobs and investment in the coming years.",
+      "fr": "Selon Alura, une étude de l’Anthropic Institute datée du 10/12 prévoit des progrès rapides des capacités de l’intelligence artificielle jusqu’à fin 2028. Enjeu : les projections des entreprises du secteur alimentent le débat sur la régulation, l’emploi et l’investissement dans les prochaines années.",
+      "de": "Laut Alura erwartet eine Studie des Anthropic Institute vom 10.12. rasche Fortschritte bei den Fähigkeiten künstlicher Intelligenz bis Ende 2028. Das zählt, weil Prognosen von Branchenunternehmen die Debatte über Regulierung, Jobs und Investitionen in den kommenden Jahren speisen.",
+      "es": "Según Alura, un estudio del Anthropic Institute del 10/12 proyecta avances rápidos en las capacidades de la inteligencia artificial hasta fines de 2028. Importa porque las proyecciones de empresas del sector alimentan el debate sobre regulación, empleo e inversión en los próximos años."
      }
     }
    ]
@@ -506,45 +506,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/12/metro-quadrado-imoveis-alto-padrao/",
+     "url": "https://istoedinheiro.com.br/vai-comprar-imovel-em-2027-estoque-recorde-abre-espaco-para-negociar",
      "img": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=70",
-     "src": "Forbes Brasil",
+     "src": "IstoÉ Dinheiro",
      "t": {
-      "pt": "Quantos metros quadrados US$ 1 milhão compra no mundo: 16 m² em Mônaco, 96 m² em Mumbai",
-      "it": "Quanti metri quadrati compra 1 milione di dollari nel mondo: 16 m² a Monaco, 96 m² a Mumbai",
-      "en": "How many square metres US$ 1 million buys worldwide: 16 m² in Monaco, 96 m² in Mumbai",
-      "fr": "Combien de mètres carrés 1 million de dollars achète dans le monde : 16 m² à Monaco, 96 m² à Mumbai",
-      "de": "Wie viele Quadratmeter 1 Mio. US-Dollar weltweit kaufen: 16 m² in Monaco, 96 m² in Mumbai",
-      "es": "Cuántos metros cuadrados compra 1 millón de dólares en el mundo: 16 m² en Mónaco, 96 m² en Mumbai"
+      "pt": "Comprar imóvel em 2027: estoque recorde abre espaço para negociar, mas crédito segue caro",
+      "it": "Comprare casa nel 2027: lo stock record apre spazio alla trattativa, ma il credito resta caro",
+      "en": "Buying property in 2027: record stock leaves room to negotiate, but credit stays expensive",
+      "fr": "Acheter un bien en 2027 : un stock record laisse de la marge de négociation, mais le crédit reste cher",
+      "de": "Immobilienkauf 2027: Rekordbestand schafft Verhandlungsspielraum, Kredit bleibt teuer",
+      "es": "Comprar inmueble en 2027: el stock récord abre espacio para negociar, pero el crédito sigue caro"
      },
      "s": {
-      "pt": "O levantamento da Forbes Brasil mostra a distância entre os mercados de alto padrão: com US$ 1 milhão compram-se apenas 16 m² em Mônaco, contra 96 m² em Mumbai. Importa porque o preço do metro quadrado indica para onde se dirige o capital do luxo imobiliário.",
-      "it": "L’analisi di Forbes Brasil mostra la distanza tra i mercati di alta gamma: con 1 milione di dollari si comprano appena 16 m² a Monaco contro 96 m² a Mumbai. Conta perché il prezzo al metro quadrato indica dove si dirige il capitale del lusso immobiliare.",
-      "en": "Forbes Brasil’s survey shows the gap between high-end markets: US$ 1 million buys just 16 m² in Monaco, against 96 m² in Mumbai. It matters because price per square metre shows where luxury real-estate capital is heading.",
-      "fr": "L’étude de Forbes Brasil montre l’écart entre les marchés haut de gamme : 1 million de dollars n’achète que 16 m² à Monaco, contre 96 m² à Mumbai. Enjeu : le prix au mètre carré indique où va le capital de l’immobilier de luxe.",
-      "de": "Die Auswertung von Forbes Brasil zeigt die Kluft zwischen Luxusmärkten: Für 1 Mio. US-Dollar gibt es in Monaco nur 16 m², in Mumbai dagegen 96 m². Das zählt, weil der Quadratmeterpreis zeigt, wohin das Kapital des Luxusimmobilienmarkts fließt.",
-      "es": "El estudio de Forbes Brasil muestra la distancia entre los mercados de alto nivel: con 1 millón de dólares se compran apenas 16 m² en Mónaco, frente a 96 m² en Mumbai. Importa porque el precio por metro cuadrado indica hacia dónde va el capital del lujo inmobiliario."
+      "pt": "Reportagem do IstoÉ Dinheiro (26/12) indica que o estoque recorde de imóveis dá ao comprador mais margem para negociar preço em 2027, enquanto especialistas veem pouco espaço para uma queda expressiva dos juros do financiamento no início do ano. O InfoMoney traz leitura parecida: mais chance de barganha, juros ainda altos. Importa porque define o tom do mercado para quem pretende comprar no ano que começa.",
+      "it": "Un servizio di IstoÉ Dinheiro (26/12) indica che lo stock record di immobili dà all’acquirente più margine per trattare sul prezzo nel 2027, mentre gli esperti vedono poco spazio per un calo significativo dei tassi dei mutui a inizio anno. InfoMoney offre una lettura simile: più possibilità di trattativa, tassi ancora alti. Conta perché dà il tono al mercato per chi intende comprare nell’anno che inizia.",
+      "en": "A report by IstoÉ Dinheiro (26 Dec) indicates that the record stock of properties gives buyers more room to negotiate prices in 2027, while experts see little scope for a sharp fall in mortgage rates early in the year. InfoMoney offers a similar reading: more chance to bargain, rates still high. It matters because it sets the tone of the market for anyone planning to buy in the year ahead.",
+      "fr": "Un reportage d’IstoÉ Dinheiro (26/12) indique que le stock record de biens donne aux acheteurs plus de marge pour négocier les prix en 2027, tandis que les experts voient peu de place pour une forte baisse des taux de crédit immobilier en début d’année. InfoMoney propose une lecture proche : plus de chances de négocier, des taux encore élevés. Enjeu : cela donne le ton du marché pour qui compte acheter cette année.",
+      "de": "Ein Bericht von IstoÉ Dinheiro (26.12.) zeigt, dass der Rekordbestand an Immobilien Käufern 2027 mehr Spielraum bei Preisverhandlungen gibt, während Experten zu Jahresbeginn kaum Raum für einen deutlichen Rückgang der Baufinanzierungszinsen sehen. InfoMoney kommt zu ähnlichem Ergebnis: mehr Verhandlungschancen, weiter hohe Zinsen. Das zählt, weil es den Ton des Marktes für alle setzt, die im neuen Jahr kaufen wollen.",
+      "es": "Un reportaje de IstoÉ Dinheiro (26/12) indica que el stock récord de inmuebles da al comprador más margen para negociar precios en 2027, mientras los especialistas ven poco espacio para una caída expresiva de las tasas de financiamiento a comienzos del año. InfoMoney ofrece una lectura parecida: más chance de regatear, tasas todavía altas. Importa porque marca el tono del mercado para quien piensa comprar en el año que empieza."
      }
     },
     {
-     "url": "https://forbes.com.br/forbes-money/forbes-real-estate/2026/11/tendencias-mercado-imobiliario-2027-zillow/",
+     "url": "https://elle.com.br/lifestyle/tendencias-de-decoracao-para-2027-2",
      "img": "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?w=600&q=70",
-     "src": "Forbes Brasil",
+     "src": "ELLE Brasil",
      "t": {
-      "pt": "Zillow 2027: escritórios em casa, espaços multifuncionais e banheiros-spa em alta nos anúncios",
-      "it": "Zillow 2027: home office, spazi multifunzione e bagni-spa in crescita negli annunci",
-      "en": "Zillow 2027: home offices, multipurpose spaces and spa-style bathrooms rise in listings",
-      "fr": "Zillow 2027 : bureaux à domicile, espaces polyvalents et salles de bains spa en hausse dans les annonces",
-      "de": "Zillow 2027: Homeoffices, Mehrzweckräume und Spa-Bäder legen in Anzeigen zu",
-      "es": "Zillow 2027: oficinas en casa, espacios multifuncionales y baños tipo spa suben en los anuncios"
+      "pt": "Decoração 2027: cores desbotadas, barro e materiais reciclados ganham espaço",
+      "it": "Arredamento 2027: colori sbiaditi, argilla e materiali riciclati guadagnano spazio",
+      "en": "Décor 2027: faded colours, clay and recycled materials gain ground",
+      "fr": "Décoration 2027 : couleurs délavées, terre crue et matériaux recyclés gagnent du terrain",
+      "de": "Einrichtung 2027: verblasste Farben, Ton und Recyclingmaterialien gewinnen an Boden",
+      "es": "Decoración 2027: colores desteñidos, barro y materiales reciclados ganan espacio"
      },
      "s": {
-      "pt": "O relatório Zillow 2027 Home Trends, que analisou mais de 600 características em milhões de anúncios nos EUA, aponta alta de 42% nos escritórios residenciais, 37% nas salas de mídia e 35% nos espaços multifuncionais; as menções a IA nos anúncios cresceram 119%, os banheiros inspirados em spas, 60%, e o termo “sofisticado”, 71%, enquanto “aconchegante” caiu 22%. Importa porque mostra o que os compradores passam a valorizar, embora os dados sejam do mercado americano.",
-      "it": "Il rapporto Zillow 2027 Home Trends, che ha analizzato oltre 600 caratteristiche in milioni di annunci negli Usa, indica un +42% per gli studi domestici, +37% per le sale multimediali e +35% per gli spazi multifunzione; le menzioni dell’IA negli annunci sono cresciute del 119%, i bagni ispirati alle spa del 60% e il termine «sofisticato» del 71%, mentre «accogliente» è sceso del 22%. Conta perché mostra cosa gli acquirenti iniziano ad apprezzare, pur trattandosi del mercato americano.",
-      "en": "The Zillow 2027 Home Trends report, which analysed more than 600 features across millions of US listings, shows home offices up 42%, media rooms up 37% and multipurpose spaces up 35%; AI mentions in listings grew 119%, spa-inspired bathrooms 60% and the word “sophisticated” 71%, while “cozy” fell 22%. It matters because it shows what buyers increasingly value, though the data cover the US market.",
-      "fr": "Le rapport Zillow 2027 Home Trends, qui a analysé plus de 600 caractéristiques dans des millions d’annonces américaines, indique +42 % pour les bureaux à domicile, +37 % pour les salles multimédias et +35 % pour les espaces polyvalents ; les mentions d’IA dans les annonces ont crû de 119 %, les salles de bains façon spa de 60 % et le mot « sophistiqué » de 71 %, tandis que « douillet » a reculé de 22 %. Enjeu : cela montre ce que les acheteurs valorisent, même si les données concernent le marché américain.",
-      "de": "Der Zillow-Bericht 2027 Home Trends, der über 600 Merkmale in Millionen US-Anzeigen auswertete, zeigt ein Plus von 42 % bei Homeoffices, 37 % bei Medienräumen und 35 % bei Mehrzweckräumen; KI-Erwähnungen in Anzeigen stiegen um 119 %, Spa-Bäder um 60 % und das Wort „anspruchsvoll“ um 71 %, während „gemütlich“ um 22 % fiel. Das zählt, weil es zeigt, was Käufer zunehmend schätzen, auch wenn die Daten den US-Markt betreffen.",
-      "es": "El informe Zillow 2027 Home Trends, que analizó más de 600 características en millones de anuncios de EE. UU., indica un alza de 42 % en oficinas en casa, 37 % en salas multimedia y 35 % en espacios multifuncionales; las menciones de IA en los anuncios crecieron 119 %, los baños tipo spa 60 % y el término «sofisticado» 71 %, mientras «acogedor» cayó 22 %. Importa porque muestra qué valoran cada vez más los compradores, aunque los datos son del mercado estadounidense."
+      "pt": "A ELLE Brasil aponta para 2027 cores com aspecto envelhecido e levemente desbotado, que despertam nostalgia, e materiais como barro e reciclados, que dão caráter artesanal aos projetos. Outros veículos destacam o verde e o marrom chocolate como alternativa mais quente ao cinza. Importa para quem reforma ou decora a casa e quer acertar na tendência do ano.",
+      "it": "ELLE Brasil indica per il 2027 colori dall’aspetto invecchiato e leggermente sbiadito, che evocano nostalgia, e materiali come argilla e riciclati, che danno un carattere artigianale ai progetti. Altre testate mettono in evidenza il verde e il marrone cioccolato come alternativa più calda al grigio. Conta per chi ristruttura o arreda casa e vuole centrare la tendenza dell’anno.",
+      "en": "ELLE Brasil points to colours with an aged, slightly faded look for 2027, evoking nostalgia, and to materials such as clay and recycled items that give projects a handmade character. Other outlets highlight green and chocolate brown as a warmer alternative to grey. It matters for anyone renovating or decorating and wanting to get the year’s trend right.",
+      "fr": "ELLE Brasil annonce pour 2027 des couleurs à l’aspect vieilli et légèrement délavé, qui évoquent la nostalgie, et des matériaux comme la terre crue et le recyclé, qui donnent un caractère artisanal aux projets. D’autres médias mettent en avant le vert et le marron chocolat comme alternative plus chaude au gris. À retenir pour qui rénove ou décore et veut viser juste.",
+      "de": "ELLE Brasil verweist für 2027 auf Farben mit gealtertem, leicht verblasstem Look, die Nostalgie wecken, und auf Materialien wie Ton und Recyceltes, die Projekten einen handwerklichen Charakter geben. Andere Medien nennen Grün und Schokoladenbraun als wärmere Alternative zu Grau. Das zählt für alle, die renovieren oder einrichten und den Trend des Jahres treffen wollen.",
+      "es": "ELLE Brasil señala para 2027 colores de aspecto envejecido y ligeramente desteñido, que despiertan nostalgia, y materiales como barro y reciclados, que dan carácter artesanal a los proyectos. Otros medios destacan el verde y el marrón chocolate como alternativa más cálida al gris. Importa para quien reforma o decora la casa y quiere acertar con la tendencia del año."
      }
     }
    ]
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://www.opovo.com.br/esportes/2026/12/28/amp/sao-silvestre-antecipa-largada-por-causa-do-calor-veja-novos-horarios.html",
+     "url": "https://istoe.com.br/reveillon-2027-copacabana-drones-fogos-shows-programacao",
      "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "O Povo / Agência Brasil",
+     "src": "IstoÉ",
      "t": {
-      "pt": "São Silvestre antecipa largada por causa do calor; prova de 15 km é hoje em São Paulo",
-      "it": "La São Silvestre anticipa la partenza per il caldo; la corsa di 15 km è oggi a San Paolo",
-      "en": "São Silvestre moves up its start because of the heat; the 15 km race is today in São Paulo",
-      "fr": "La São Silvestre avance son départ à cause de la chaleur ; la course de 15 km a lieu aujourd’hui à São Paulo",
-      "de": "São Silvestre-Lauf startet wegen der Hitze früher; 15 km heute in São Paulo",
-      "es": "La São Silvestre adelanta la salida por el calor; la carrera de 15 km es hoy en São Paulo"
+      "pt": "Réveillon de Copacabana teve programado 2.027 drones, 12 minutos de fogos e Djavan no palco principal",
+      "it": "Il Capodanno di Copacabana prevedeva 2.027 droni, 12 minuti di fuochi e Djavan sul palco principale",
+      "en": "Copacabana’s New Year was set for 2,027 drones, 12 minutes of fireworks and Djavan on the main stage",
+      "fr": "Le Nouvel An de Copacabana prévoyait 2 027 drones, 12 minutes de feux d’artifice et Djavan sur la scène principale",
+      "de": "Silvester in Copacabana: 2.027 Drohnen, 12 Minuten Feuerwerk und Djavan auf der Hauptbühne geplant",
+      "es": "El Año Nuevo de Copacabana tenía previstos 2.027 drones, 12 minutos de fuegos y Djavan en el escenario principal"
      },
      "s": {
-      "pt": "A 101ª Corrida Internacional de São Silvestre acontece hoje (31), em São Paulo, e teve as largadas antecipadas após pedido da CBAt: a primeira sai às 5h50 e a última às 7h25; a elite feminina larga às 6h00 e a masculina às 6h10. Dez estados, incluindo São Paulo, e o Distrito Federal estavam sob alerta vermelho do Inmet. Importa porque a antecipação busca reduzir o risco do calor para milhares de corredores.",
-      "it": "La 101ª Corrida Internazionale di São Silvestre si svolge oggi (31) a San Paolo, con partenze anticipate su richiesta della CBAt: la prima è alle 5h50 e l’ultima alle 7h25; l’élite femminile parte alle 6h00 e quella maschile alle 6h10. Dieci Stati, tra cui San Paolo, e il Distretto Federale erano in allerta rossa dell’Inmet. Conta perché l’anticipo mira a ridurre il rischio caldo per migliaia di corridori.",
-      "en": "The 101st São Silvestre International Race takes place today (31) in São Paulo, with earlier starts after a request from the CBAt: the first is at 5:50 am and the last at 7:25 am; the elite women start at 6:00 and the elite men at 6:10. Ten states, including São Paulo, and the Federal District were under an Inmet red alert. It matters because the earlier start aims to cut heat risk for thousands of runners.",
-      "fr": "La 101e Corrida internationale de São Silvestre a lieu aujourd’hui (31) à São Paulo, avec des départs avancés à la demande de la CBAt : le premier à 5 h 50 et le dernier à 7 h 25 ; l’élite féminine part à 6 h 00 et l’élite masculine à 6 h 10. Dix États, dont São Paulo, et le District fédéral étaient en alerte rouge de l’Inmet. Enjeu : l’avancée vise à réduire le risque de chaleur pour des milliers de coureurs.",
-      "de": "Der 101. Internationale São-Silvestre-Lauf findet heute (31.) in São Paulo statt; auf Bitten des Leichtathletikverbands CBAt wurden die Starts vorverlegt: der erste um 5:50 Uhr, der letzte um 7:25 Uhr; die Elite der Frauen startet um 6:00, die der Männer um 6:10 Uhr. Zehn Bundesstaaten, darunter São Paulo, und der Bundesdistrikt standen unter roter Inmet-Warnung. Das zählt, weil der frühere Start das Hitzerisiko für Tausende Läufer senken soll.",
-      "es": "La 101.ª Carrera Internacional de São Silvestre se celebra hoy (31) en São Paulo, con salidas adelantadas tras una petición de la CBAt: la primera a las 5h50 y la última a las 7h25; la élite femenina sale a las 6h00 y la masculina a las 6h10. Diez estados, entre ellos São Paulo, y el Distrito Federal estaban en alerta roja del Inmet. Importa porque el adelanto busca reducir el riesgo por calor para miles de corredores."
+      "pt": "A prefeitura do Rio programou para a virada de 2027 um show com 2.027 drones, 12 minutos de fogos e mais de 70 atrações em 13 palcos pela cidade. No Palco Rio, Djavan abre a noite e Simone Mendes segue, antes de Ferrugem, Xande de Pilares e Pedro Sampaio. A expectativa era de cerca de 2,5 milhões de pessoas em Copacabana. Importa porque mostra o peso do turismo de eventos na economia carioca.",
+      "it": "Il Comune di Rio ha programmato per il passaggio al 2027 uno spettacolo con 2.027 droni, 12 minuti di fuochi d’artificio e oltre 70 attrazioni su 13 palchi in città. Sul Palco Rio, Djavan apre la serata e segue Simone Mendes, prima di Ferrugem, Xande de Pilares e Pedro Sampaio. Si attendevano circa 2,5 milioni di persone a Copacabana. Conta perché mostra il peso del turismo di eventi nell’economia carioca.",
+      "en": "Rio’s city hall scheduled a show with 2,027 drones, 12 minutes of fireworks and more than 70 attractions on 13 stages across the city for the 2027 countdown. On the Palco Rio main stage, Djavan opens the night and Simone Mendes follows, ahead of Ferrugem, Xande de Pilares and Pedro Sampaio. About 2.5 million people were expected at Copacabana. It matters because it shows the weight of event tourism in Rio’s economy.",
+      "fr": "La mairie de Rio a programmé pour le passage à 2027 un spectacle de 2 027 drones, 12 minutes de feux d’artifice et plus de 70 attractions sur 13 scènes dans la ville. Sur la scène Palco Rio, Djavan ouvre la soirée, suivi de Simone Mendes, avant Ferrugem, Xande de Pilares et Pedro Sampaio. Environ 2,5 millions de personnes étaient attendues à Copacabana. Enjeu : cela montre le poids du tourisme événementiel dans l’économie carioca.",
+      "de": "Die Stadt Rio hat für den Jahreswechsel 2027 eine Show mit 2.027 Drohnen, 12 Minuten Feuerwerk und mehr als 70 Acts auf 13 Bühnen in der Stadt angesetzt. Auf der Hauptbühne Palco Rio eröffnet Djavan den Abend, danach folgt Simone Mendes, vor Ferrugem, Xande de Pilares und Pedro Sampaio. Erwartet wurden rund 2,5 Millionen Menschen in Copacabana. Das zählt, weil es das Gewicht des Eventtourismus in Rios Wirtschaft zeigt.",
+      "es": "La alcaldía de Río programó para el cambio a 2027 un espectáculo con 2.027 drones, 12 minutos de fuegos artificiales y más de 70 atracciones en 13 escenarios de la ciudad. En el Palco Rio, Djavan abre la noche y sigue Simone Mendes, antes de Ferrugem, Xande de Pilares y Pedro Sampaio. Se esperaban cerca de 2,5 millones de personas en Copacabana. Importa porque muestra el peso del turismo de eventos en la economía carioca."
      }
     },
     {
-     "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/nova-mp-nao-vale-para-mega-da-virada-e-premio-continua-em-r-1-bilhao",
+     "url": "https://www.mercadoeeventos.com.br/brasil/festival-de-verao-cabo-frio-2027-tera-alok-gusttavo-lima-e-jorge-mateus-em-tres-dias-de-shows/",
      "img": "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=600&q=70",
-     "src": "Agência Brasil",
+     "src": "Mercado & Eventos",
      "t": {
-      "pt": "Mega da Virada: prêmio segue em R$ 1 bilhão; nova MP não altera o concurso",
-      "it": "Mega da Virada: il montepremi resta di 1 miliardo di reais; il nuovo decreto non cambia il concorso",
-      "en": "Mega da Virada: prize stays at R$ 1 billion; new provisional measure does not affect the draw",
-      "fr": "Mega da Virada : la cagnotte reste à 1 milliard de R$ ; la nouvelle MP ne change pas le concours",
-      "de": "Mega da Virada: Preis bleibt bei 1 Mrd. R$; neue Übergangsverordnung ändert nichts",
-      "es": "Mega da Virada: el premio sigue en R$ 1.000 millones; la nueva MP no afecta al sorteo"
+      "pt": "Festival de Verão Cabo Frio 2027 terá Alok, Gusttavo Lima e Jorge & Mateus, de 15 a 17 de janeiro",
+      "it": "Il Festival de Verão Cabo Frio 2027 avrà Alok, Gusttavo Lima e Jorge & Mateus, dal 15 al 17 gennaio",
+      "en": "Festival de Verão Cabo Frio 2027 will feature Alok, Gusttavo Lima and Jorge & Mateus, 15–17 January",
+      "fr": "Le Festival de Verão Cabo Frio 2027 accueillera Alok, Gusttavo Lima et Jorge & Mateus, du 15 au 17 janvier",
+      "de": "Festival de Verão Cabo Frio 2027 mit Alok, Gusttavo Lima und Jorge & Mateus, 15. bis 17. Januar",
+      "es": "El Festival de Verão Cabo Frio 2027 tendrá a Alok, Gusttavo Lima y Jorge & Mateus, del 15 al 17 de enero"
      },
      "s": {
-      "pt": "AGU e Caixa esclareceram que a MP 1.407/2026, editada em 10 de dezembro, não afeta o prêmio, estimado em R$ 1 bilhão e regido pelas regras de 3 de novembro, quando o concurso foi lançado. A MP aumenta os repasses ao esporte olímpico e pode reduzir prêmios de sorteios futuros. As apostas vão até as 22h de 31/12 e a aposta simples custa R$ 6; a Agência Brasil informa sorteio em 1º de janeiro, às 11h, em São Paulo. Importa porque tira a dúvida dos apostadores sobre a regra do prêmio.",
-      "it": "AGU e Caixa hanno chiarito che la MP 1.407/2026, emanata il 10 dicembre, non incide sul premio, stimato in 1 miliardo di reais e regolato dalle norme del 3 novembre, quando il concorso è stato lanciato. La MP aumenta i trasferimenti allo sport olimpico e può ridurre i premi dei prossimi concorsi. Le giocate chiudono alle 22 del 31/12 e la giocata semplice costa 6 reais; Agência Brasil indica l’estrazione l’1° gennaio alle 11 a San Paolo. Conta perché toglie ogni dubbio ai giocatori sulla regola del premio.",
-      "en": "AGU and Caixa clarified that MP 1,407/2026, issued on 10 December, does not affect the prize, estimated at R$ 1 billion and governed by the rules of 3 November, when the contest was launched. The MP raises transfers to Olympic sport and may reduce prizes in future draws. Bets close at 10 pm on 31/12 and a simple bet costs R$ 6; Agência Brasil reports the draw on 1 January at 11 am in São Paulo. It matters because it removes bettors’ doubts about the prize rules.",
-      "fr": "L’AGU et la Caixa ont précisé que la MP 1.407/2026, publiée le 10 décembre, n’affecte pas le prix, estimé à 1 milliard de R$ et régi par les règles du 3 novembre, date de lancement du concours. La MP augmente les reversements au sport olympique et peut réduire les gains des prochains tirages. Les paris closent à 22 h le 31/12 et le pari simple coûte 6 R$ ; Agência Brasil indique un tirage le 1er janvier à 11 h à São Paulo. Enjeu : cela lève le doute des parieurs sur la règle du gain.",
-      "de": "AGU und Caixa stellten klar, dass die MP 1.407/2026 vom 10. Dezember den Preis nicht berührt, der auf 1 Mrd. R$ geschätzt wird und nach den Regeln vom 3. November gilt, als die Ausspielung startete. Die MP erhöht die Abgaben an den olympischen Sport und kann Preise künftiger Ziehungen senken. Wetten sind bis 22 Uhr am 31.12. möglich, der einfache Tipp kostet 6 R$; laut Agência Brasil ist die Ziehung am 1. Januar um 11 Uhr in São Paulo. Das zählt, weil es Zweifel der Spieler an den Preisregeln ausräumt.",
-      "es": "La AGU y la Caixa aclararon que la MP 1.407/2026, emitida el 10 de diciembre, no afecta al premio, estimado en R$ 1.000 millones y regido por las reglas del 3 de noviembre, cuando se lanzó el concurso. La MP aumenta las transferencias al deporte olímpico y puede reducir los premios de sorteos futuros. Las apuestas cierran a las 22 h del 31/12 y la apuesta simple cuesta R$ 6; Agência Brasil informa sorteo el 1 de enero a las 11 h en São Paulo. Importa porque despeja la duda de los apostadores sobre la regla del premio."
+      "pt": "O Festival de Verão Cabo Frio 2027 será de 15 a 17 de janeiro, na cidade fluminense, com três dias de shows de Alok, Gusttavo Lima e Jorge & Mateus, segundo o Mercado & Eventos. Importa porque reforça o calendário de shows de verão do país e a disputa entre destinos litorâneos pelo turismo de temporada.",
+      "it": "Il Festival de Verão Cabo Frio 2027 si terrà dal 15 al 17 gennaio nella città dello stato di Rio, con tre giorni di concerti di Alok, Gusttavo Lima e Jorge & Mateus, secondo Mercado & Eventos. Conta perché rafforza il calendario dei concerti estivi del Paese e la competizione tra mete costiere per il turismo di stagione.",
+      "en": "The Festival de Verão Cabo Frio 2027 will run 15–17 January in the Rio state city, with three days of shows by Alok, Gusttavo Lima and Jorge & Mateus, according to Mercado & Eventos. It matters because it strengthens the country’s summer-concert calendar and the competition among coastal destinations for seasonal tourism.",
+      "fr": "Le Festival de Verão Cabo Frio 2027 aura lieu du 15 au 17 janvier dans cette ville de l’État de Rio, avec trois jours de concerts d’Alok, Gusttavo Lima et Jorge & Mateus, selon Mercado & Eventos. Enjeu : il renforce le calendrier des concerts d’été du pays et la concurrence entre destinations balnéaires pour le tourisme de saison.",
+      "de": "Das Festival de Verão Cabo Frio 2027 findet vom 15. bis 17. Januar in der Stadt im Bundesstaat Rio statt, mit drei Tagen Shows von Alok, Gusttavo Lima und Jorge & Mateus, so Mercado & Eventos. Das zählt, weil es den Sommerkonzert-Kalender des Landes und den Wettbewerb der Küstenziele um den Saisontourismus stärkt.",
+      "es": "El Festival de Verão Cabo Frio 2027 será del 15 al 17 de enero en la ciudad fluminense, con tres días de shows de Alok, Gusttavo Lima y Jorge & Mateus, según Mercado & Eventos. Importa porque refuerza el calendario de shows de verano del país y la competencia entre destinos costeros por el turismo de temporada."
      }
     }
    ]
