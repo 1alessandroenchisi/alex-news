@@ -1,33 +1,33 @@
 /* ALEX NEWS TODAY — dados do dia. Este é o ÚNICO arquivo que a tarefa diária reescreve. */
 window.ANT_DATA = {
- "date": "01/01/2027",
+ "date": "02/01/2027",
  "quote": {
-  "pt": "“O sucesso é a soma de pequenos esforços repetidos dia após dia.” — Robert Collier",
-  "it": "«Il successo è la somma di piccoli sforzi ripetuti giorno dopo giorno.» — Robert Collier",
-  "en": "“Success is the sum of small efforts, repeated day in and day out.” — Robert Collier",
-  "fr": "« Le succès est la somme de petits efforts répétés jour après jour. » — Robert Collier",
-  "de": "„Erfolg ist die Summe kleiner Anstrengungen, die Tag für Tag wiederholt werden.“ — Robert Collier",
-  "es": "“El éxito es la suma de pequeños esfuerzos repetidos día tras día.” — Robert Collier"
+  "pt": "“Comece onde você está. Use o que você tem. Faça o que você puder.” — Arthur Ashe",
+  "it": "«Comincia da dove sei. Usa ciò che hai. Fai ciò che puoi.» — Arthur Ashe",
+  "en": "“Start where you are. Use what you have. Do what you can.” — Arthur Ashe",
+  "fr": "« Commence là où tu es. Utilise ce que tu as. Fais ce que tu peux. » — Arthur Ashe",
+  "de": "„Fang da an, wo du bist. Nutze, was du hast. Tu, was du kannst.“ — Arthur Ashe",
+  "es": "“Empieza donde estás. Usa lo que tienes. Haz lo que puedas.” — Arthur Ashe"
  },
  "hero": {
-  "url": "https://www.ansa.it/sito/notizie/mondo/europa/2026/12/30/cremlino-putin-e-trump-hanno-concordato-nuovi-negoziati-negli-emirati-in-gennaio_4ac0a6af-15d1-452c-b7fc-115dacc06772.html",
+  "url": "https://www.laregione.ch/svizzera/svizzera/1971179/crans-montana-gennaio-primo-cerimonia-incendio-passaggio-vittime-grone-crans",
   "img": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=1200&q=75",
-  "src": "ANSA",
+  "src": "laRegione (ATS)",
   "t": {
-   "pt": "Putin e Trump combinam nova rodada de negociações sobre a Ucrânia nos Emirados em janeiro",
-   "it": "Putin e Trump concordano nuovi negoziati sull’Ucraina negli Emirati a gennaio",
-   "en": "Putin and Trump agree a new round of Ukraine talks in the UAE in January",
-   "fr": "Poutine et Trump conviennent d’un nouveau cycle de négociations sur l’Ukraine aux Émirats en janvier",
-   "de": "Putin und Trump vereinbaren im Januar neue Ukraine-Gespräche in den Emiraten",
-   "es": "Putin y Trump acuerdan una nueva ronda de negociaciones sobre Ucrania en los Emiratos en enero"
+   "pt": "Um ano depois do incêndio de Crans-Montana, Suíça lembra as 41 vítimas em cerimônia em Grône",
+   "it": "A un anno dall’incendio di Crans-Montana, la Svizzera ricorda le 41 vittime con una cerimonia a Grône",
+   "en": "One year after the Crans-Montana fire, Switzerland remembers the 41 victims at a ceremony in Grône",
+   "fr": "Un an après l’incendie de Crans-Montana, la Suisse honore les 41 victimes lors d’une cérémonie à Grône",
+   "de": "Ein Jahr nach dem Brand von Crans-Montana gedenkt die Schweiz der 41 Opfer bei einer Feier in Grône",
+   "es": "Un año después del incendio de Crans-Montana, Suiza recuerda a las 41 víctimas en una ceremonia en Grône"
   },
   "s": {
-   "pt": "Segundo o Kremlin, citado pela ANSA, Putin e Trump concordaram em realizar em janeiro, nos Emirados Árabes Unidos, uma nova rodada de negociações entre Rússia e Ucrânia, com uma delegação americana. Um conselheiro de Putin afirma que Moscou não quer um armistício curto, mas uma paz completa e sólida. Importa porque o anúncio chega em plena trégua de Ano-Novo, marcada por acusações de violações, e mostra que o canal diplomático entre Washington e Moscou segue aberto.",
-   "it": "Secondo il Cremlino, citato dall’ANSA, Putin e Trump hanno concordato di tenere a gennaio, negli Emirati Arabi Uniti, un nuovo round di negoziati tra Russia e Ucraina, con una delegazione americana. Un consigliere di Putin afferma che Mosca non vuole un breve armistizio, ma una pace completa e solida. Conta perché l’annuncio arriva nel pieno della tregua di Capodanno, segnata da accuse di violazioni, e mostra che il canale diplomatico tra Washington e Mosca resta aperto.",
-   "en": "According to the Kremlin, cited by ANSA, Putin and Trump agreed to hold a new round of talks between Russia and Ukraine in the United Arab Emirates in January, with a US delegation. An adviser to Putin says Moscow does not want a short armistice but a complete, solid peace. It matters because the announcement comes in the middle of the New Year truce, marked by accusations of violations, and shows that the diplomatic channel between Washington and Moscow remains open.",
-   "fr": "Selon le Kremlin, cité par l’ANSA, Poutine et Trump sont convenus d’organiser en janvier, aux Émirats arabes unis, un nouveau cycle de négociations entre la Russie et l’Ukraine, avec une délégation américaine. Un conseiller de Poutine affirme que Moscou ne veut pas d’un bref armistice mais d’une paix complète et solide. Enjeu : l’annonce tombe en pleine trêve du Nouvel An, marquée par des accusations de violations, et montre que le canal diplomatique entre Washington et Moscou reste ouvert.",
-   "de": "Laut Kreml, zitiert von ANSA, haben Putin und Trump vereinbart, im Januar in den Vereinigten Arabischen Emiraten eine neue Gesprächsrunde zwischen Russland und der Ukraine mit einer US-Delegation abzuhalten. Ein Berater Putins sagt, Moskau wolle keinen kurzen Waffenstillstand, sondern einen umfassenden, stabilen Frieden. Das zählt, weil die Ankündigung mitten in der Neujahrswaffenruhe kommt, die von Vorwürfen über Verstöße geprägt ist, und zeigt, dass der diplomatische Draht zwischen Washington und Moskau bestehen bleibt.",
-   "es": "Según el Kremlin, citado por ANSA, Putin y Trump acordaron celebrar en enero, en los Emiratos Árabes Unidos, una nueva ronda de negociaciones entre Rusia y Ucrania, con una delegación estadounidense. Un asesor de Putin afirma que Moscú no quiere un armisticio breve sino una paz completa y sólida. Importa porque el anuncio llega en plena tregua de Año Nuevo, marcada por acusaciones de violaciones, y muestra que el canal diplomático entre Washington y Moscú sigue abierto."
+   "pt": "Segundo a agência suíça ATS, publicada pelo laRegione, o incêndio no bar “Le Constellation” na noite de Ano-Novo de 2026 deixou 41 mortos e 115 feridos. A cerimônia prevista para 1º de janeiro, às 10h, foi levada de Crans-Montana para Grône a pedido de várias famílias, com cerca de 700 convidados, o presidente da Confederação, Ignazio Cassis, e embaixadores da França e da Itália. Importa porque a Suíça trata a data com recolhimento: o Lago Grenon foi iluminado sem música e o concerto de gala de Ano-Novo foi cancelado.",
+   "it": "Secondo l’agenzia svizzera ATS, ripresa da laRegione, l’incendio del bar “Le Constellation” nella notte di Capodanno 2026 ha causato 41 morti e 115 feriti. La cerimonia prevista il 1° gennaio alle 10:00 è stata spostata da Crans-Montana a Grône su richiesta di diverse famiglie, con circa 700 ospiti, il presidente della Confederazione Ignazio Cassis e gli ambasciatori di Francia e Italia. Conta perché la Svizzera vive la data con raccoglimento: il Lago Grenon è stato illuminato senza musica e il tradizionale concerto di gala di Capodanno è stato annullato.",
+   "en": "According to the Swiss agency ATS, carried by laRegione, the fire at the “Le Constellation” bar on New Year’s night 2026 left 41 dead and 115 injured. The ceremony planned for 1 January at 10:00 was moved from Crans-Montana to Grône at the request of several families, with about 700 guests, Swiss Confederation President Ignazio Cassis and the ambassadors of France and Italy. It matters because Switzerland is marking the date with restraint: Lake Grenon was lit without music and the traditional New Year gala concert was cancelled.",
+   "fr": "Selon l’agence suisse ATS, reprise par laRegione, l’incendie du bar « Le Constellation » dans la nuit du Nouvel An 2026 a fait 41 morts et 115 blessés. La cérémonie prévue le 1er janvier à 10 h a été déplacée de Crans-Montana à Grône à la demande de plusieurs familles, avec environ 700 invités, le président de la Confédération Ignazio Cassis et les ambassadeurs de France et d’Italie. Enjeu : la Suisse vit cette date dans le recueillement — le lac Grenon a été éclairé sans musique et le concert de gala du Nouvel An a été annulé.",
+   "de": "Laut der Schweizer Agentur ATS, verbreitet von laRegione, forderte der Brand in der Bar „Le Constellation“ in der Neujahrsnacht 2026 41 Tote und 115 Verletzte. Die für den 1. Januar um 10 Uhr geplante Gedenkfeier wurde auf Wunsch mehrerer Familien von Crans-Montana nach Grône verlegt, mit rund 700 Gästen, Bundespräsident Ignazio Cassis und den Botschaftern Frankreichs und Italiens. Das zählt, weil die Schweiz den Tag still begeht: Der Lac Grenon wurde ohne Musik beleuchtet, das traditionelle Neujahrs-Galakonzert wurde abgesagt.",
+   "es": "Según la agencia suiza ATS, recogida por laRegione, el incendio del bar “Le Constellation” en la noche de Año Nuevo de 2026 dejó 41 muertos y 115 heridos. La ceremonia prevista para el 1 de enero a las 10:00 se trasladó de Crans-Montana a Grône a petición de varias familias, con unos 700 invitados, el presidente de la Confederación, Ignazio Cassis, y los embajadores de Francia e Italia. Importa porque Suiza vive la fecha con recogimiento: el lago Grenon se iluminó sin música y se canceló el tradicional concierto de gala de Año Nuevo."
   }
  },
  "sections": [
@@ -44,45 +44,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://jovempan.com.br/economia/ibovespa-fecha-30-12-2026/",
-     "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
-     "src": "Jovem Pan",
+     "url": "https://www.congressoemfoco.com.br/noticia/132826/licenca-paternidade-mei-e-mais-veja-o-que-passa-a-valer-em-2027",
+     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
+     "src": "Congresso em Foco",
      "t": {
-      "pt": "Ibovespa encerra 2026 aos 168.104 pontos; dólar fecha perto de R$ 5,73",
-      "it": "Il Ibovespa chiude il 2026 a 168.104 punti; il dollaro chiude vicino a 5,73 reais",
-      "en": "Ibovespa ends 2026 at 168,104 points; dollar closes near R$ 5.73",
-      "fr": "L’Ibovespa clôt 2026 à 168 104 points ; le dollar termine près de 5,73 reais",
-      "de": "Ibovespa schließt 2026 bei 168.104 Punkten; Dollar notiert nahe 5,73 Real",
-      "es": "El Ibovespa cierra 2026 en 168.104 puntos; el dólar termina cerca de R$ 5,73"
+      "pt": "Licença-paternidade de 10 dias e MEI com teto de R$ 110 mil: o que passa a valer em 2027",
+      "it": "Congedo di paternità di 10 giorni e tetto di 110 mila reais per i MEI: cosa cambia nel 2027",
+      "en": "10-day paternity leave and a R$ 110,000 cap for MEI micro-entrepreneurs: what changes in 2027",
+      "fr": "Congé de paternité de 10 jours et plafond de 110 000 reais pour les MEI : ce qui change en 2027",
+      "de": "Zehn Tage Vaterschaftsurlaub und 110.000 Real Umsatzgrenze für MEI: Das ändert sich 2027",
+      "es": "Licencia de paternidad de 10 días y tope de R$ 110 mil para los MEI: qué cambia en 2027"
      },
      "s": {
-      "pt": "No último pregão do ano, em 30/12, o Ibovespa recuou 0,07% e fechou em 168.104 pontos, com queda de 5,74% acumulada em dezembro, segundo a Jovem Pan. O dólar comercial subiu cerca de 0,9% e encerrou perto de R$ 5,73, de acordo com o Metrópoles. Importa porque o ano termina com a bolsa bem abaixo do pico de outubro e com o câmbio pressionado por preocupações com o endividamento público.",
-      "it": "Nell’ultima seduta dell’anno, il 30/12, l’Ibovespa ha perso lo 0,07% chiudendo a 168.104 punti, con un calo del 5,74% cumulato a dicembre, secondo Jovem Pan. Il dollaro commerciale è salito di circa lo 0,9% e ha chiuso vicino a 5,73 reais, secondo Metrópoles. Conta perché l’anno si chiude con la Borsa ben sotto il picco di ottobre e con il cambio sotto pressione per le preoccupazioni sul debito pubblico.",
-      "en": "In the year’s last session, on 30 December, the Ibovespa fell 0.07% to close at 168,104 points, down 5.74% over December, according to Jovem Pan. The commercial dollar rose about 0.9% and ended near R$ 5.73, according to Metrópoles. It matters because the year closes with the stock market well below its October peak and the currency under pressure from public-debt concerns.",
-      "fr": "Lors de la dernière séance de l’année, le 30/12, l’Ibovespa a reculé de 0,07 % à 168 104 points, en baisse de 5,74 % sur décembre, selon Jovem Pan. Le dollar commercial a gagné environ 0,9 % et terminé près de 5,73 reais, selon Metrópoles. Enjeu : l’année s’achève avec une Bourse bien sous son pic d’octobre et un change sous pression en raison des inquiétudes sur la dette publique.",
-      "de": "In der letzten Sitzung des Jahres, am 30.12., verlor der Ibovespa 0,07 % und schloss bei 168.104 Punkten, im Dezember insgesamt ein Minus von 5,74 %, so Jovem Pan. Der kommerzielle Dollar stieg um rund 0,9 % und schloss nahe 5,73 Real, so Metrópoles. Das zählt, weil das Jahr mit einer Börse weit unter dem Oktober-Hoch und einem durch Sorgen um die Staatsverschuldung belasteten Wechselkurs endet.",
-      "es": "En la última sesión del año, el 30/12, el Ibovespa cayó 0,07% y cerró en 168.104 puntos, con una baja de 5,74% acumulada en diciembre, según Jovem Pan. El dólar comercial subió cerca de 0,9% y terminó cerca de R$ 5,73, según Metrópoles. Importa porque el año termina con la bolsa muy por debajo del pico de octubre y con el cambio presionado por la preocupación por la deuda pública."
+      "pt": "A licença-paternidade passa de 5 para 10 dias (Lei 15.371/2026), chegando a 15 em 2028 e 20 em 2029, condicionada à meta fiscal. O limite anual de faturamento do MEI sobe de R$ 81 mil para R$ 110 mil, com até dois funcionários. Também mudam a idade mínima progressiva para se aposentar e, em 20 de janeiro, passa a valer a proibição do foie gras. Importa porque as regras mexem no bolso de trabalhadores e pequenos empresários já neste primeiro mês do ano.",
+      "it": "Il congedo di paternità passa da 5 a 10 giorni (Legge 15.371/2026), per arrivare a 15 nel 2028 e 20 nel 2029, subordinato al rispetto dell’obiettivo fiscale. Il limite annuo di fatturato del MEI sale da 81 mila a 110 mila reais, con fino a due dipendenti. Cambia anche l’età minima progressiva per la pensione e dal 20 gennaio scatta il divieto del foie gras. Conta perché le regole incidono subito sulle tasche di lavoratori e piccoli imprenditori.",
+      "en": "Paternity leave rises from 5 to 10 days (Law 15,371/2026), reaching 15 in 2028 and 20 in 2029, subject to meeting the fiscal target. The annual revenue cap for MEI micro-entrepreneurs goes from R$ 81,000 to R$ 110,000, with up to two employees. The progressive minimum retirement age also changes, and from 20 January foie gras is banned. It matters because the rules hit workers’ and small business owners’ wallets right in the first month of the year.",
+      "fr": "Le congé de paternité passe de 5 à 10 jours (loi 15.371/2026), pour atteindre 15 en 2028 et 20 en 2029, sous réserve de l’objectif budgétaire. Le plafond annuel de chiffre d’affaires du MEI passe de 81 000 à 110 000 reais, avec jusqu’à deux salariés. L’âge minimal progressif de départ à la retraite change aussi et, le 20 janvier, le foie gras est interdit. Enjeu : ces règles touchent dès le premier mois de l’année le portefeuille des salariés et des petits entrepreneurs.",
+      "de": "Der Vaterschaftsurlaub steigt von 5 auf 10 Tage (Gesetz 15.371/2026), 2028 auf 15 und 2029 auf 20, vorbehaltlich des Haushaltsziels. Die jährliche Umsatzgrenze für MEI-Kleinstunternehmer wächst von 81.000 auf 110.000 Real, mit bis zu zwei Angestellten. Auch das progressive Mindestrentenalter ändert sich, und ab dem 20. Januar ist Foie gras verboten. Das zählt, weil die Regeln schon im ersten Monat des Jahres den Geldbeutel von Beschäftigten und Kleinunternehmern treffen.",
+      "es": "La licencia de paternidad pasa de 5 a 10 días (Ley 15.371/2026), llegando a 15 en 2028 y 20 en 2029, sujeta a la meta fiscal. El límite anual de facturación del MEI sube de R$ 81 mil a R$ 110 mil, con hasta dos empleados. También cambia la edad mínima progresiva para jubilarse y, desde el 20 de enero, queda prohibido el foie gras. Importa porque las reglas tocan el bolsillo de trabajadores y pequeños empresarios ya en el primer mes del año."
      }
     },
     {
-     "url": "https://www.cnnbrasil.com.br/economia/governo-publica-decreto-e-novo-salario-minimo-passara-a-valer-a-partir-de-1o-de-janeiro-de-2027/",
-     "img": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=70",
-     "src": "CNN Brasil",
+     "url": "https://www.suno.com.br/noticias/ibovespa-hoje-30-dezembro-2026-fechamento-vale/",
+     "img": "https://images.unsplash.com/photo-1518186285589-2f7649de83e0?w=600&q=70",
+     "src": "Suno Notícias",
      "t": {
-      "pt": "Salário mínimo de R$ 1.743 passa a valer hoje",
-      "it": "Da oggi il salario minimo sale a 1.743 reais",
-      "en": "Minimum wage of R$ 1,743 takes effect today",
-      "fr": "Le salaire minimum de 1 743 reais entre en vigueur aujourd’hui",
-      "de": "Mindestlohn von 1.743 Real gilt ab heute",
-      "es": "El salario mínimo de R$ 1.743 entra en vigor hoy"
+      "pt": "Ibovespa fecha 2026 com alta de 4,33%; petróleo em queda e dívida pública a 83,6% do PIB pesaram",
+      "it": "L’Ibovespa chiude il 2026 in rialzo del 4,33%; pesano il petrolio in calo e il debito pubblico all’83,6% del PIL",
+      "en": "Ibovespa ends 2026 up 4.33%; falling oil and public debt at 83.6% of GDP weighed",
+      "fr": "L’Ibovespa termine 2026 en hausse de 4,33 % ; pétrole en baisse et dette publique à 83,6 % du PIB pèsent",
+      "de": "Ibovespa beendet 2026 mit plus 4,33 %; fallender Ölpreis und Staatsschuld bei 83,6 % des BIP belasten",
+      "es": "El Ibovespa cierra 2026 con alza de 4,33 %; pesan el petróleo a la baja y la deuda pública en 83,6 % del PIB"
      },
      "s": {
-      "pt": "Decreto do governo fixou o salário mínimo em R$ 1.743 a partir de 1º de janeiro de 2027, alta de cerca de 7,5% sobre os R$ 1.621 de 2026 (R$ 122 a mais). O piso serve de base para INSS, BPC, seguro-desemprego e contribuição do MEI, segundo a CNN Brasil. Importa porque o reajuste mexe ao mesmo tempo no orçamento de milhões de famílias e nas contas públicas; a folha de janeiro já deve usar o novo valor.",
-      "it": "Un decreto del governo ha fissato il salario minimo a 1.743 reais dal 1° gennaio 2027, con un aumento di circa il 7,5% rispetto ai 1.621 del 2026 (122 reais in più). Il valore è la base per INSS, BPC, sussidio di disoccupazione e contributo del MEI, secondo CNN Brasil. Conta perché l’adeguamento incide allo stesso tempo sul bilancio di milioni di famiglie e sui conti pubblici; la busta paga di gennaio dovrebbe già usare il nuovo valore.",
-      "en": "A government decree set the minimum wage at R$ 1,743 from 1 January 2027, up about 7.5% from R$ 1,621 in 2026 (R$ 122 more). The floor is the basis for INSS pensions, BPC benefits, unemployment insurance and MEI contributions, according to CNN Brasil. It matters because the adjustment affects the budgets of millions of families and public finances at the same time; January payrolls should already use the new value.",
-      "fr": "Un décret du gouvernement fixe le salaire minimum à 1 743 reais à partir du 1er janvier 2027, soit environ 7,5 % de plus que les 1 621 de 2026 (122 reais de plus). Ce plancher sert de base à l’INSS, au BPC, à l’assurance chômage et à la cotisation du MEI, selon CNN Brasil. Enjeu : la hausse touche à la fois le budget de millions de familles et les comptes publics ; la paie de janvier doit déjà appliquer le nouveau montant.",
-      "de": "Ein Regierungsdekret legt den Mindestlohn ab 1. Januar 2027 auf 1.743 Real fest, rund 7,5 % mehr als die 1.621 von 2026 (122 Real mehr). Der Betrag ist Grundlage für INSS, BPC, Arbeitslosenversicherung und den MEI-Beitrag, so CNN Brasil. Das zählt, weil die Anpassung zugleich das Budget von Millionen Familien und die Staatsfinanzen berührt; die Januar-Lohnabrechnung soll bereits den neuen Wert verwenden.",
-      "es": "Un decreto del gobierno fijó el salario mínimo en R$ 1.743 desde el 1 de enero de 2027, un alza de cerca de 7,5% sobre los R$ 1.621 de 2026 (R$ 122 más). El piso sirve de base para el INSS, el BPC, el seguro de desempleo y la contribución del MEI, según CNN Brasil. Importa porque el reajuste toca a la vez el presupuesto de millones de familias y las cuentas públicas; la nómina de enero ya debe usar el nuevo valor."
+      "pt": "No último pregão de 2026, em 30/12, o Ibovespa recuou 0,07%, aos 168.104 pontos, e fechou o ano com alta de 4,33%, embora tenha perdido 5,74% em dezembro. O Brent caiu 3,28%, a US$ 84,32, e a dívida bruta do governo subiu de 83,3% para 83,6% do PIB em novembro, com déficit primário de R$ 12,4 bilhões no mês, segundo a Suno. Importa porque petróleo e fiscal são os fatores que devem guiar a bolsa quando a B3 reabrir, na segunda-feira, 4 de janeiro.",
+      "it": "Nell’ultima seduta del 2026, il 30/12, l’Ibovespa ha perso lo 0,07% a 168.104 punti, chiudendo l’anno in rialzo del 4,33%, pur avendo lasciato il 5,74% a dicembre. Il Brent è sceso del 3,28% a 84,32 dollari e il debito lordo del governo è salito dall’83,3% all’83,6% del PIL a novembre, con un deficit primario di 12,4 miliardi di reais nel mese, secondo Suno. Conta perché petrolio e conti pubblici guideranno la Borsa quando la B3 riaprirà lunedì 4 gennaio.",
+      "en": "In the last session of 2026, on 30 December, the Ibovespa slipped 0.07% to 168,104 points and closed the year up 4.33%, although it lost 5.74% in December. Brent fell 3.28% to US$ 84.32, and gross government debt rose from 83.3% to 83.6% of GDP in November, with a primary deficit of R$ 12.4 billion for the month, according to Suno. It matters because oil and the fiscal picture are set to steer the market when the B3 reopens on Monday, 4 January.",
+      "fr": "Lors de la dernière séance de 2026, le 30/12, l’Ibovespa a reculé de 0,07 % à 168 104 points et clôture l’année en hausse de 4,33 %, malgré une baisse de 5,74 % en décembre. Le Brent a perdu 3,28 % à 84,32 dollars et la dette brute du gouvernement est passée de 83,3 % à 83,6 % du PIB en novembre, avec un déficit primaire de 12,4 milliards de reais sur le mois, selon Suno. Enjeu : pétrole et situation budgétaire guideront la Bourse à la réouverture de la B3, lundi 4 janvier.",
+      "de": "In der letzten Sitzung 2026, am 30.12., gab der Ibovespa um 0,07 % auf 168.104 Punkte nach und schloss das Jahr mit einem Plus von 4,33 %, obwohl er im Dezember 5,74 % verlor. Brent fiel um 3,28 % auf 84,32 US-Dollar, und die Bruttoschuld der Regierung stieg im November von 83,3 % auf 83,6 % des BIP, bei einem Primärdefizit von 12,4 Milliarden Real im Monat, so Suno. Das zählt, weil Öl und Staatsfinanzen den Markt lenken dürften, wenn die B3 am Montag, dem 4. Januar, wieder öffnet.",
+      "es": "En la última sesión de 2026, el 30/12, el Ibovespa retrocedió 0,07 % hasta los 168.104 puntos y cerró el año con alza de 4,33 %, aunque perdió 5,74 % en diciembre. El Brent cayó 3,28 % a US$ 84,32 y la deuda bruta del gobierno subió de 83,3 % a 83,6 % del PIB en noviembre, con un déficit primario de R$ 12,4 mil millones en el mes, según Suno. Importa porque el petróleo y lo fiscal marcarán el rumbo cuando la B3 reabra el lunes 4 de enero."
      }
     },
     {
@@ -121,66 +121,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://agorarn.com.br/cultura/reveillon-2027-rn-festas-quatro-cidades/",
+     "url": "https://agorarn.com.br/rn/reveillon-gostoso-shows-fogos/",
      "img": "https://images.unsplash.com/photo-1459749411175-04bf5292ceea?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Réveillon do Gostoso chega à 8ª edição e entra no calendário turístico do país",
-      "it": "Il Réveillon di Gostoso arriva all’8ª edizione ed entra nel calendario turistico del Paese",
-      "en": "Gostoso’s Réveillon reaches its 8th edition and joins the national tourism calendar",
-      "fr": "Le Réveillon de Gostoso en est à sa 8e édition et entre au calendrier touristique du pays",
-      "de": "Gostosos Silvester feiert die 8. Ausgabe und gehört zum nationalen Tourismuskalender",
-      "es": "El Réveillon de Gostoso llega a su 8.ª edición y entra en el calendario turístico del país"
+      "pt": "São Miguel do Gostoso virou o ano com shows gratuitos e dez minutos de fogos",
+      "it": "São Miguel do Gostoso ha salutato il nuovo anno con concerti gratuiti e dieci minuti di fuochi d’artificio",
+      "en": "São Miguel do Gostoso rang in the new year with free shows and ten minutes of fireworks",
+      "fr": "São Miguel do Gostoso a fêté le Nouvel An avec des concerts gratuits et dix minutes de feux d’artifice",
+      "de": "São Miguel do Gostoso feierte den Jahreswechsel mit kostenlosen Shows und zehn Minuten Feuerwerk",
+      "es": "São Miguel do Gostoso recibió el año con shows gratuitos y diez minutos de fuegos artificiales"
      },
      "s": {
-      "pt": "Segundo o Agora RN (21/12), o Réveillon de São Miguel do Gostoso chega à oitava edição já incluído no calendário turístico nacional e atrai influenciadores e celebridades. Festas e jantares de virada em São Miguel do Gostoso, Natal, Parnamirim e Tibau do Sul têm ingressos a partir de R$ 300. Importa porque a virada consolida o litoral potiguar como destino de festas de fim de ano.",
-      "it": "Secondo Agora RN (21/12), il Réveillon di São Miguel do Gostoso arriva all’ottava edizione già inserito nel calendario turistico nazionale e attira influencer e celebrità. Feste e cene di Capodanno a São Miguel do Gostoso, Natal, Parnamirim e Tibau do Sul hanno biglietti da 300 reais. Conta perché la notte di San Silvestro consolida il litorale del Rio Grande do Norte come meta per le feste di fine anno.",
-      "en": "According to Agora RN (21 Dec), the São Miguel do Gostoso Réveillon reaches its eighth edition already on the national tourism calendar and draws influencers and celebrities. New Year’s parties and dinners in São Miguel do Gostoso, Natal, Parnamirim and Tibau do Sul have tickets from R$ 300. It matters because the night consolidates the Rio Grande do Norte coast as a year-end party destination.",
-      "fr": "Selon Agora RN (21/12), le Réveillon de São Miguel do Gostoso en est à sa huitième édition, déjà inscrit au calendrier touristique national, et attire influenceurs et célébrités. Les fêtes et dîners du Nouvel An à São Miguel do Gostoso, Natal, Parnamirim et Tibau do Sul démarrent à 300 reais. Enjeu : la soirée consolide le littoral du Rio Grande do Norte comme destination de fêtes de fin d’année.",
-      "de": "Laut Agora RN (21.12.) erreicht der Silvester von São Miguel do Gostoso seine achte Ausgabe, steht bereits im nationalen Tourismuskalender und zieht Influencer und Prominente an. Silvesterpartys und -dinner in São Miguel do Gostoso, Natal, Parnamirim und Tibau do Sul kosten ab 300 Real. Das zählt, weil die Nacht die Küste von Rio Grande do Norte als Ziel für Jahreswechselfeiern festigt.",
-      "es": "Según Agora RN (21/12), el Réveillon de São Miguel do Gostoso llega a su octava edición ya incluido en el calendario turístico nacional y atrae a influencers y famosos. Las fiestas y cenas de fin de año en São Miguel do Gostoso, Natal, Parnamirim y Tibau do Sul tienen entradas desde R$ 300. Importa porque la noche consolida el litoral potiguar como destino de fiestas de fin de año."
+      "pt": "No Réveillon Mais Gostoso, Ryanzinho, Walkyria Santos e Kelvy Pablo se apresentaram a partir das 21h na Arena Praia da Xêpa, e à meia-noite três pontos da cidade tiveram dez minutos de fogos, segundo o Agora RN. Importa porque, de acordo com a ABIH-RN, o município está entre os destinos do Rio Grande do Norte mais procurados para a virada, o que mostra a força do turismo de fim de ano na região.",
+      "it": "Al Réveillon Mais Gostoso, Ryanzinho, Walkyria Santos e Kelvy Pablo si sono esibiti dalle 21 alla Arena Praia da Xêpa e a mezzanotte tre punti della città hanno avuto dieci minuti di fuochi d’artificio, secondo Agora RN. Conta perché, secondo l’ABIH-RN, il comune è tra le mete del Rio Grande do Norte più cercate per il Capodanno: segno della forza del turismo di fine anno nella regione.",
+      "en": "At the Réveillon Mais Gostoso, Ryanzinho, Walkyria Santos and Kelvy Pablo performed from 9 pm at Arena Praia da Xêpa, and at midnight three spots in town had ten minutes of fireworks, according to Agora RN. It matters because, per ABIH-RN, the municipality is among the Rio Grande do Norte destinations most sought after for New Year’s Eve, showing the strength of year-end tourism in the region.",
+      "fr": "Lors du Réveillon Mais Gostoso, Ryanzinho, Walkyria Santos et Kelvy Pablo se sont produits dès 21 h à l’Arena Praia da Xêpa et, à minuit, trois points de la ville ont offert dix minutes de feux d’artifice, selon Agora RN. Enjeu : d’après l’ABIH-RN, la commune figure parmi les destinations du Rio Grande do Norte les plus recherchées pour le réveillon, signe de la force du tourisme de fin d’année.",
+      "de": "Beim Réveillon Mais Gostoso traten Ryanzinho, Walkyria Santos und Kelvy Pablo ab 21 Uhr in der Arena Praia da Xêpa auf, und um Mitternacht gab es an drei Orten der Stadt zehn Minuten Feuerwerk, so Agora RN. Das zählt, weil die Gemeinde laut ABIH-RN zu den meistgesuchten Zielen in Rio Grande do Norte für Silvester gehört – ein Zeichen für die Stärke des Jahresend-Tourismus in der Region.",
+      "es": "En el Réveillon Mais Gostoso, Ryanzinho, Walkyria Santos y Kelvy Pablo actuaron desde las 21 h en la Arena Praia da Xêpa y a medianoche tres puntos de la ciudad tuvieron diez minutos de fuegos artificiales, según Agora RN. Importa porque, según la ABIH-RN, el municipio está entre los destinos de Rio Grande do Norte más buscados para el fin de año, señal de la fuerza del turismo de temporada en la región."
      }
     },
     {
-     "url": "https://agorarn.com.br/cultura/axe-natal-2027-super-bloco-grafith/",
+     "url": "https://agorarn.com.br/cultura/verao-clap-pirangi-janeiro-2027/",
      "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
      "src": "Agora RN",
      "t": {
-      "pt": "Axé Natal 2027 será de 22 a 24 de janeiro, com Super Bloco de Grafith e Alobened",
-      "it": "L’Axé Natal 2027 sarà dal 22 al 24 gennaio, con il Super Bloco di Grafith e Alobened",
-      "en": "Axé Natal 2027 runs 22–24 January, with a Super Bloco led by Grafith and Alobened",
-      "fr": "L’Axé Natal 2027 aura lieu du 22 au 24 janvier, avec le Super Bloco de Grafith et Alobened",
-      "de": "Axé Natal 2027 findet vom 22. bis 24. Januar statt, mit Super Bloco von Grafith und Alobened",
-      "es": "El Axé Natal 2027 será del 22 al 24 de enero, con Super Bloco de Grafith y Alobened"
+      "pt": "Verão Clap leva Nattan, Zé Vaqueiro e Luan Santana a Pirangi nos sábados 9 e 16 de janeiro",
+      "it": "Il Verão Clap porta Nattan, Zé Vaqueiro e Luan Santana a Pirangi sabato 9 e 16 gennaio",
+      "en": "Verão Clap brings Nattan, Zé Vaqueiro and Luan Santana to Pirangi on Saturdays 9 and 16 January",
+      "fr": "Le Verão Clap amène Nattan, Zé Vaqueiro et Luan Santana à Pirangi les samedis 9 et 16 janvier",
+      "de": "Verão Clap bringt Nattan, Zé Vaqueiro und Luan Santana am 9. und 16. Januar nach Pirangi",
+      "es": "Verão Clap lleva a Nattan, Zé Vaqueiro y Luan Santana a Pirangi los sábados 9 y 16 de enero"
      },
      "s": {
-      "pt": "O Axé Natal 2027 ocupa Natal de 22 a 24 de janeiro, com o Super Bloco comandado pela banda Grafith e pela cantora Alobened, Gilmelândia no bloco Bikoka e Ricardo Chaves no Bicho. No dia 24 haverá uma corrida especial, com atração surpresa ainda não anunciada; os abadás são vendidos pelo aplicativo oficial. Importa porque abre o calendário de eventos de verão do RN e movimenta o turismo da capital.",
-      "it": "L’Axé Natal 2027 occupa Natal dal 22 al 24 gennaio, con il Super Bloco guidato dalla banda Grafith e dalla cantante Alobened, Gilmelândia nel blocco Bikoka e Ricardo Chaves nel Bicho. Il 24 ci sarà una corsa speciale con un’attrazione a sorpresa non ancora annunciata; i biglietti (abadás) si comprano sull’app ufficiale. Conta perché apre il calendario degli eventi estivi del RN e porta turismo nella capitale.",
-      "en": "Axé Natal 2027 takes over Natal from 22 to 24 January, with the Super Bloco led by the band Grafith and singer Alobened, Gilmelândia at the Bikoka bloco and Ricardo Chaves at Bicho. On the 24th there will be a special race with a surprise act not yet announced; abadá passes are sold through the official app. It matters because it opens the summer events calendar in RN and brings tourism to the capital.",
-      "fr": "L’Axé Natal 2027 investit Natal du 22 au 24 janvier, avec le Super Bloco mené par le groupe Grafith et la chanteuse Alobened, Gilmelândia au bloco Bikoka et Ricardo Chaves au Bicho. Le 24, une course spéciale avec une attraction surprise pas encore annoncée ; les abadás se vendent via l’application officielle. Enjeu : il ouvre le calendrier des événements d’été du RN et dynamise le tourisme de la capitale.",
-      "de": "Der Axé Natal 2027 findet vom 22. bis 24. Januar in Natal statt, mit dem Super Bloco unter Leitung der Band Grafith und der Sängerin Alobened, Gilmelândia beim Bloco Bikoka und Ricardo Chaves beim Bicho. Am 24. gibt es einen Sonderlauf mit noch nicht angekündigtem Überraschungsact; die Abadás werden über die offizielle App verkauft. Das zählt, weil er den Sommer-Veranstaltungskalender in RN eröffnet und den Tourismus der Hauptstadt belebt.",
-      "es": "El Axé Natal 2027 toma Natal del 22 al 24 de enero, con el Super Bloco comandado por la banda Grafith y la cantante Alobened, Gilmelândia en el bloco Bikoka y Ricardo Chaves en el Bicho. El día 24 habrá una carrera especial con una atracción sorpresa aún no anunciada; los abadás se venden en la aplicación oficial. Importa porque abre el calendario de eventos de verano del RN y mueve el turismo de la capital."
+      "pt": "O Verão Clap terá duas noites de forró e sertanejo na praia de Pirangi, no litoral potiguar: sábado, 9 de janeiro, com Nattan e Zé Vaqueiro, e sábado, 16, com Luan Santana e Tarcísio do Acordeon. Os ingressos são vendidos pela Ticket Bolt e pela Evenyx. Importa porque os shows abrem a temporada de veraneio de 2027 no Rio Grande do Norte, a poucas horas de São Miguel do Gostoso.",
+      "it": "Il Verão Clap avrà due serate di forró e sertanejo sulla spiaggia di Pirangi, sul litorale potiguar: sabato 9 gennaio con Nattan e Zé Vaqueiro, sabato 16 con Luan Santana e Tarcísio do Acordeon. I biglietti sono in vendita su Ticket Bolt ed Evenyx. Conta perché i concerti aprono la stagione estiva 2027 nel Rio Grande do Norte, a poche ore da São Miguel do Gostoso.",
+      "en": "Verão Clap will have two nights of forró and sertanejo on Pirangi beach, on the Rio Grande do Norte coast: Saturday 9 January with Nattan and Zé Vaqueiro, and Saturday 16 with Luan Santana and Tarcísio do Acordeon. Tickets are sold through Ticket Bolt and Evenyx. It matters because the shows open the 2027 summer season in Rio Grande do Norte, a few hours from São Miguel do Gostoso.",
+      "fr": "Le Verão Clap proposera deux soirées de forró et de sertanejo sur la plage de Pirangi, sur le littoral du Rio Grande do Norte : samedi 9 janvier avec Nattan et Zé Vaqueiro, samedi 16 avec Luan Santana et Tarcísio do Acordeon. Les billets sont vendus via Ticket Bolt et Evenyx. Enjeu : ces concerts ouvrent la saison estivale 2027 dans le Rio Grande do Norte, à quelques heures de São Miguel do Gostoso.",
+      "de": "Das Verão Clap bietet zwei Abende mit Forró und Sertanejo am Strand von Pirangi an der Küste von Rio Grande do Norte: Samstag, 9. Januar, mit Nattan und Zé Vaqueiro, Samstag, 16., mit Luan Santana und Tarcísio do Acordeon. Tickets gibt es bei Ticket Bolt und Evenyx. Das zählt, weil die Konzerte die Sommersaison 2027 in Rio Grande do Norte eröffnen, wenige Stunden von São Miguel do Gostoso entfernt.",
+      "es": "El Verão Clap tendrá dos noches de forró y sertanejo en la playa de Pirangi, en el litoral de Rio Grande do Norte: sábado 9 de enero con Nattan y Zé Vaqueiro, y sábado 16 con Luan Santana y Tarcísio do Acordeon. Las entradas se venden en Ticket Bolt y Evenyx. Importa porque los shows abren la temporada de verano 2027 en Rio Grande do Norte, a pocas horas de São Miguel do Gostoso."
      }
     },
     {
-     "url": "https://abcdoabc.com.br/carnatal-anuncia-datas-e-tema-edicao-2027-natal/",
+     "url": "https://agorarn.com.br/cultura/cave-summer-atracoes-pirangi-janeiro/",
      "img": "https://images.unsplash.com/photo-1469334031218-e382a71b716b?w=600&q=70",
-     "src": "ABC do ABC",
+     "src": "Agora RN",
      "t": {
-      "pt": "Carnatal 2027 já tem data: 10 a 12 de dezembro, na Arena das Dunas",
-      "it": "Il Carnatal 2027 ha già la data: dal 10 al 12 dicembre all’Arena das Dunas",
-      "en": "Carnatal 2027 has its dates: 10–12 December at Arena das Dunas",
-      "fr": "Le Carnatal 2027 a ses dates : du 10 au 12 décembre à l’Arena das Dunas",
-      "de": "Carnatal 2027 hat Termine: 10. bis 12. Dezember in der Arena das Dunas",
-      "es": "El Carnatal 2027 ya tiene fecha: del 10 al 12 de diciembre en la Arena das Dunas"
+      "pt": "CAVE Summer: Lu & Robertinho, DJ Porps e Zé Gotinha em Pirangi no dia 5 de janeiro",
+      "it": "CAVE Summer: Lu & Robertinho, DJ Porps e Zé Gotinha a Pirangi il 5 gennaio",
+      "en": "CAVE Summer: Lu & Robertinho, DJ Porps and Zé Gotinha in Pirangi on 5 January",
+      "fr": "CAVE Summer : Lu & Robertinho, DJ Porps et Zé Gotinha à Pirangi le 5 janvier",
+      "de": "CAVE Summer: Lu & Robertinho, DJ Porps und Zé Gotinha am 5. Januar in Pirangi",
+      "es": "CAVE Summer: Lu & Robertinho, DJ Porps y Zé Gotinha en Pirangi el 5 de enero"
      },
      "s": {
-      "pt": "A organização do Carnatal anunciou que a edição de 2027 será de 10 a 12 de dezembro, na Arena das Dunas, em Natal, e abriu a pré-venda do Ingresso Coringa. A edição de 2026, de 4 a 6 de dezembro, celebrou os 35 anos da festa e reuniu mais de 130 mil pessoas, segundo os organizadores. Importa para quem quer planejar com um ano de antecedência uma viagem ao RN.",
-      "it": "Gli organizzatori del Carnatal hanno annunciato che l’edizione 2027 sarà dal 10 al 12 dicembre all’Arena das Dunas, a Natal, e hanno aperto la prevendita dell’Ingresso Coringa. L’edizione 2026, dal 4 al 6 dicembre, ha festeggiato i 35 anni della festa e ha riunito oltre 130 mila persone, secondo gli organizzatori. Conta per chi vuole pianificare con un anno di anticipo un viaggio nel RN.",
-      "en": "The Carnatal organisers announced that the 2027 edition will run 10–12 December at Arena das Dunas in Natal, and opened pre-sales for the “Ingresso Coringa” ticket. The 2026 edition, on 4–6 December, celebrated the festival’s 35th anniversary and drew more than 130,000 people, according to the organisers. It matters for anyone who wants to plan a trip to RN a year ahead.",
-      "fr": "Les organisateurs du Carnatal ont annoncé que l’édition 2027 aura lieu du 10 au 12 décembre à l’Arena das Dunas, à Natal, et ouvert la prévente de l’« Ingresso Coringa ». L’édition 2026, du 4 au 6 décembre, a fêté les 35 ans du festival et réuni plus de 130 000 personnes, selon les organisateurs. À retenir pour qui veut planifier un voyage dans le RN un an à l’avance.",
-      "de": "Die Organisatoren des Carnatal haben angekündigt, dass die Ausgabe 2027 vom 10. bis 12. Dezember in der Arena das Dunas in Natal stattfindet, und den Vorverkauf des „Ingresso Coringa“ eröffnet. Die Ausgabe 2026 vom 4. bis 6. Dezember feierte das 35-jährige Bestehen und zog laut Veranstaltern mehr als 130.000 Menschen an. Das zählt für alle, die eine Reise nach RN ein Jahr im Voraus planen wollen.",
-      "es": "La organización del Carnatal anunció que la edición de 2027 será del 10 al 12 de diciembre en la Arena das Dunas, en Natal, y abrió la preventa del Ingresso Coringa. La edición de 2026, del 4 al 6 de diciembre, celebró los 35 años de la fiesta y reunió a más de 130 mil personas, según los organizadores. Importa para quien quiere planificar con un año de antelación un viaje al RN."
+      "pt": "A festa de 5 de janeiro, véspera de feriado, acontece na Casa Jardim, em Pirangi, com a dupla paulista Lu & Robertinho, o DJ Porps e Zé Gotinha (projeto Gota Elétrica), além de open wine e open food com restaurantes de Natal. Importa porque o evento reforça o calendário de verão do litoral potiguar, com programação para além do Réveillon.",
+      "it": "La festa del 5 gennaio, vigilia di festivo, si tiene alla Casa Jardim, a Pirangi, con il duo paulista Lu & Robertinho, il DJ Porps e Zé Gotinha (progetto Gota Elétrica), più open wine e open food con ristoranti di Natal. Conta perché l’evento rafforza il calendario estivo del litorale potiguar, con una programmazione che va oltre il Capodanno.",
+      "en": "The 5 January party, the eve of a holiday, takes place at Casa Jardim in Pirangi, with the São Paulo duo Lu & Robertinho, DJ Porps and Zé Gotinha (Gota Elétrica project), plus open wine and open food with restaurants from Natal. It matters because the event strengthens the summer calendar on the Rio Grande do Norte coast, with a line-up that goes beyond New Year’s Eve.",
+      "fr": "La fête du 5 janvier, veille de jour férié, se tient à la Casa Jardim, à Pirangi, avec le duo de São Paulo Lu & Robertinho, le DJ Porps et Zé Gotinha (projet Gota Elétrica), plus open wine et open food avec des restaurants de Natal. Enjeu : l’événement renforce le calendrier estival du littoral du Rio Grande do Norte, au-delà du réveillon.",
+      "de": "Die Party am 5. Januar, dem Vorabend eines Feiertags, findet im Casa Jardim in Pirangi statt, mit dem Duo Lu & Robertinho aus São Paulo, DJ Porps und Zé Gotinha (Projekt Gota Elétrica) sowie Open Wine und Open Food mit Restaurants aus Natal. Das zählt, weil die Veranstaltung den Sommerkalender an der Küste von Rio Grande do Norte über Silvester hinaus stärkt.",
+      "es": "La fiesta del 5 de enero, víspera de feriado, se celebra en la Casa Jardim, en Pirangi, con el dúo paulista Lu & Robertinho, el DJ Porps y Zé Gotinha (proyecto Gota Elétrica), además de open wine y open food con restaurantes de Natal. Importa porque el evento refuerza el calendario de verano del litoral potiguar, con programación más allá del Réveillon."
      }
     }
    ]
@@ -197,6 +197,48 @@ window.ANT_DATA = {
     "es": "Gossip"
    },
    "items": [
+    {
+     "url": "https://www.purepeople.com.br/noticia/vestido-branco-de-bruna-marquezine-para-o-reveillon-2027-veja-os-detalhes-e-inspire-se_a427722/1",
+     "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
+     "src": "Purepeople",
+     "t": {
+      "pt": "Bruna Marquezine brilha de vestido branco de costas nuas e flores bordadas em show de Katy Perry",
+      "it": "Bruna Marquezine brilla in un abito bianco a schiena nuda con fiori ricamati al concerto di Katy Perry",
+      "en": "Bruna Marquezine shines in a white open-back dress with embroidered flowers at a Katy Perry show",
+      "fr": "Bruna Marquezine brille dans une robe blanche dos nu aux fleurs brodées lors d’un concert de Katy Perry",
+      "de": "Bruna Marquezine glänzt in weißem, rückenfreiem Kleid mit gestickten Blumen bei Katy-Perry-Show",
+      "es": "Bruna Marquezine brilla con un vestido blanco de espalda descubierta y flores bordadas en un show de Katy Perry"
+     },
+     "s": {
+      "pt": "A atriz foi a um evento fechado na Marina da Glória, no Rio, com show exclusivo de Katy Perry, de vestido longo branco do estilista Conner Ives, com costas nuas, flores bordadas e franjas, vendido por mais de R$ 39 mil e hoje esgotado, segundo o Purepeople. Importa porque a revista usa o look como inspiração para o Réveillon 2027: o branco segue como aposta da virada.",
+      "it": "L’attrice è andata a un evento privato alla Marina da Glória, a Rio, con concerto esclusivo di Katy Perry, con un lungo abito bianco dello stilista Conner Ives, schiena nuda, fiori ricamati e frange, venduto a oltre 39 mila reais e oggi esaurito, secondo Purepeople. Conta perché la rivista lo propone come ispirazione per il Capodanno 2027: il bianco resta la scommessa della notte di San Silvestro.",
+      "en": "The actress attended a private event at Marina da Glória in Rio with an exclusive Katy Perry show, wearing a long white dress by designer Conner Ives with an open back, embroidered flowers and fringes, sold for over R$ 39,000 and now sold out, according to Purepeople. It matters because the magazine presents the look as inspiration for New Year’s Eve 2027: white remains the bet for the countdown night.",
+      "fr": "L’actrice s’est rendue à un événement privé à la Marina da Glória, à Rio, avec un concert exclusif de Katy Perry, dans une robe longue blanche du créateur Conner Ives, dos nu, fleurs brodées et franges, vendue plus de 39 000 reais et aujourd’hui épuisée, selon Purepeople. Enjeu : le magazine en fait une inspiration pour le réveillon 2027 : le blanc reste le pari de la Saint-Sylvestre.",
+      "de": "Die Schauspielerin besuchte ein privates Event in der Marina da Glória in Rio mit exklusiver Katy-Perry-Show, im langen weißen Kleid von Designer Conner Ives mit offenem Rücken, gestickten Blumen und Fransen, für über 39.000 Real verkauft und inzwischen ausverkauft, so Purepeople. Das zählt, weil das Magazin den Look als Inspiration für Silvester 2027 präsentiert: Weiß bleibt die Wette für die Jahreswechselnacht.",
+      "es": "La actriz asistió a un evento privado en la Marina da Glória, en Río, con un show exclusivo de Katy Perry, con un vestido largo blanco del diseñador Conner Ives, de espalda descubierta, flores bordadas y flecos, vendido por más de R$ 39 mil y hoy agotado, según Purepeople. Importa porque la revista lo propone como inspiración para el Réveillon 2027: el blanco sigue siendo la apuesta de la noche de fin de año."
+     }
+    },
+    {
+     "url": "https://abcnews.com/culture/story/artists-performing-dick-clarks-new-years-rockin-eve-138559146",
+     "img": "https://images.unsplash.com/photo-1559628233-100c798642d4?w=600&q=70",
+     "src": "ABC News",
+     "t": {
+      "pt": "Lainey Wilson e Bebe Rexha animam a virada em Times Square no “New Year’s Rockin’ Eve”",
+      "it": "Lainey Wilson e Bebe Rexha animano il Capodanno a Times Square al “New Year’s Rockin’ Eve”",
+      "en": "Lainey Wilson and Bebe Rexha light up Times Square at “New Year’s Rockin’ Eve”",
+      "fr": "Lainey Wilson et Bebe Rexha enflamment Times Square au « New Year’s Rockin’ Eve »",
+      "de": "Lainey Wilson und Bebe Rexha heizen am Times Square bei „New Year’s Rockin’ Eve“ ein",
+      "es": "Lainey Wilson y Bebe Rexha animan la Nochevieja en Times Square en “New Year’s Rockin’ Eve”"
+     },
+     "s": {
+      "pt": "A cantora country Lainey Wilson foi a atração principal de Times Square, com show logo antes da meia-noite, vestindo um look sob medida preto e dourado da Zhivago, e Bebe Rexha, quatro vezes indicada ao Grammy, também subiu ao palco, segundo a ABC News. A transmissão, com Ryan Seacrest, também cobriu Chicago e Las Vegas. Importa porque é a maior vitrine de TV da virada nos EUA e mostra quem dá o tom da música pop em 2027.",
+      "it": "La cantante country Lainey Wilson è stata l’headliner di Times Square, con un’esibizione poco prima di mezzanotte in un look su misura nero e oro di Zhivago, e anche Bebe Rexha, quattro volte candidata ai Grammy, è salita sul palco, secondo ABC News. La diretta, con Ryan Seacrest, ha coperto anche Chicago e Las Vegas. Conta perché è la maggiore vetrina tv del Capodanno negli Usa e indica chi dà il tono al pop del 2027.",
+      "en": "Country star Lainey Wilson headlined Times Square, performing just before midnight in a custom black-and-gold Zhivago look, and four-time Grammy nominee Bebe Rexha also took the stage, according to ABC News. The broadcast, with Ryan Seacrest, also covered Chicago and Las Vegas. It matters because it is the biggest US TV showcase of the countdown and shows who sets the tone for pop in 2027.",
+      "fr": "La chanteuse country Lainey Wilson était la tête d’affiche de Times Square, avec un show juste avant minuit dans une tenue sur mesure noir et or signée Zhivago, et Bebe Rexha, quatre fois nommée aux Grammy, est aussi montée sur scène, selon ABC News. La retransmission, avec Ryan Seacrest, couvrait aussi Chicago et Las Vegas. Enjeu : c’est la plus grande vitrine télé du réveillon aux États-Unis et elle montre qui donne le ton de la pop en 2027.",
+      "de": "Countrystar Lainey Wilson war der Headliner am Times Square und trat kurz vor Mitternacht in einem maßgefertigten Schwarz-Gold-Look von Zhivago auf; auch die vierfach Grammy-nominierte Bebe Rexha stand auf der Bühne, so ABC News. Die Übertragung mit Ryan Seacrest deckte auch Chicago und Las Vegas ab. Das zählt, weil es die größte US-Fernsehbühne der Silvesternacht ist und zeigt, wer 2027 den Ton im Pop angibt.",
+      "es": "La cantante country Lainey Wilson fue la estrella principal de Times Square, con un show justo antes de la medianoche y un look a medida en negro y dorado de Zhivago, y Bebe Rexha, cuatro veces nominada al Grammy, también subió al escenario, según ABC News. La transmisión, con Ryan Seacrest, cubrió además Chicago y Las Vegas. Importa porque es el mayor escaparate televisivo de la Nochevieja en EE. UU. y muestra quién marca el tono del pop en 2027."
+     }
+    },
     {
      "url": "https://www.band.com.br/entretenimento/virginia-curte-o-reveillon-em-japaratinga-veja-a-programacao-de-shows",
      "img": "https://images.unsplash.com/photo-1492447166138-50c3889fccb1?w=600&q=70",
@@ -217,48 +259,6 @@ window.ANT_DATA = {
       "de": "Band listet das Programm des Réveillon Mil Sorrisos in Japaratinga an der Nordküste von Alagoas auf: fünfte Ausgabe, mit Konzerten vom 27. bis 31. Dezember und Namen wie Nattan, Pedro Sampaio, Thiaguinho und Luan Santana. Virginia Fonseca gehört zu den Prominenten vor Ort, andere Medien nennen auch Vini Jr. Das zählt, weil es den Nordosten als Bühne für den Jahreswechsel der Stars zeigt, ein Effekt, der dem regionalen Tourismus nützt.",
       "es": "Band detalla la programación del Réveillon Mil Sorrisos, en Japaratinga, litoral norte de Alagoas: quinta edición, con shows del 27 al 31 de diciembre y nombres como Nattan, Pedro Sampaio, Thiaguinho y Luan Santana. Virginia Fonseca está entre los famosos en la ciudad, y otros medios citan también a Vini Jr. Importa porque muestra al Nordeste como escenario del Año Nuevo de los famosos, un efecto que favorece el turismo de la región."
      }
-    },
-    {
-     "url": "https://www.foxnews.com/entertainment/taylor-swift-zendaya-lainey-wilson-top-celebrity-weddings-defined-2026",
-     "img": "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600&q=70",
-     "src": "Fox News",
-     "t": {
-      "pt": "Casamentos de Taylor Swift e Zendaya estão entre os que marcaram 2026, diz balanço",
-      "it": "I matrimoni di Taylor Swift e Zendaya tra quelli che hanno segnato il 2026, dice un bilancio",
-      "en": "Taylor Swift and Zendaya weddings are among those that defined 2026, roundup says",
-      "fr": "Les mariages de Taylor Swift et Zendaya parmi ceux qui ont marqué 2026, selon un bilan",
-      "de": "Hochzeiten von Taylor Swift und Zendaya gehören laut Jahresrückblick zu den prägenden 2026",
-      "es": "Las bodas de Taylor Swift y Zendaya, entre las que marcaron 2026, según un balance"
-     },
-     "s": {
-      "pt": "Balanço da Fox News sobre os casamentos de celebridades de 2026 coloca Taylor Swift, Zendaya e Lainey Wilson entre os destaques; o ex-jogador Rob Gronkowski chamou a cerimônia de Swift com Travis Kelce de “magnífica”. Importa porque fecha o ano com os casamentos que mais renderam conversa na cultura pop americana, segundo a publicação.",
-      "it": "Il bilancio di Fox News sui matrimoni delle celebrità del 2026 mette Taylor Swift, Zendaya e Lainey Wilson tra i protagonisti; l’ex giocatore Rob Gronkowski ha definito «magnifica» la cerimonia di Swift con Travis Kelce. Conta perché chiude l’anno con i matrimoni che hanno fatto più discutere nella cultura pop americana, secondo la testata.",
-      "en": "Fox News’s roundup of 2026 celebrity weddings puts Taylor Swift, Zendaya and Lainey Wilson among the highlights; former player Rob Gronkowski called Swift’s ceremony with Travis Kelce “magnificent”. It matters because it closes the year with the weddings that sparked the most conversation in American pop culture, according to the outlet.",
-      "fr": "Le bilan de Fox News sur les mariages de célébrités de 2026 place Taylor Swift, Zendaya et Lainey Wilson parmi les temps forts ; l’ancien joueur Rob Gronkowski a qualifié la cérémonie de Swift avec Travis Kelce de « magnifique ». Enjeu : il clôt l’année avec les mariages qui ont le plus fait parler dans la pop culture américaine, selon le média.",
-      "de": "Der Jahresrückblick von Fox News zu Promi-Hochzeiten 2026 nennt Taylor Swift, Zendaya und Lainey Wilson als Höhepunkte; Ex-Spieler Rob Gronkowski nannte Swifts Zeremonie mit Travis Kelce „großartig“. Das zählt, weil er das Jahr mit den Hochzeiten abschließt, die in der US-Popkultur laut Medium am meisten Gesprächsstoff lieferten.",
-      "es": "El balance de Fox News sobre las bodas de famosos de 2026 incluye a Taylor Swift, Zendaya y Lainey Wilson entre lo destacado; el exjugador Rob Gronkowski calificó de «magnífica» la ceremonia de Swift con Travis Kelce. Importa porque cierra el año con las bodas que más conversación generaron en la cultura pop estadounidense, según el medio."
-     }
-    },
-    {
-     "url": "https://goodmorningamerica.com/culture/story/pink-announces-end-marriage-carey-hart-after-20-130540852",
-     "img": "https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600&q=70",
-     "src": "Good Morning America",
-     "t": {
-      "pt": "Pink e Carey Hart encerram casamento de quase 21 anos; cantora diz que não foi “repentino nem dramático”",
-      "it": "Pink e Carey Hart chiudono un matrimonio di quasi 21 anni; la cantante: non è stato «improvviso né drammatico»",
-      "en": "Pink and Carey Hart end their nearly 21-year marriage; singer says it was not “sudden” or “dramatic”",
-      "fr": "Pink et Carey Hart mettent fin à près de 21 ans de mariage ; la chanteuse parle d’une décision ni « soudaine » ni « dramatique »",
-      "de": "Pink und Carey Hart beenden ihre fast 21-jährige Ehe; die Sängerin spricht von nichts „Plötzlichem“ oder „Dramatischem“",
-      "es": "Pink y Carey Hart ponen fin a casi 21 años de matrimonio; la cantante dice que no fue «repentino ni dramático»"
-     },
-     "s": {
-      "pt": "Pink entrou com pedido de divórcio não contestado em Nova York em 8 de dezembro, após quase 21 anos de casamento com o ex-piloto Carey Hart; o casal tem dois filhos e divulgou um comunicado conjunto, segundo a imprensa americana. A separação já havia sido noticiada em fevereiro, e a cantora desmentiu na época. Importa porque o fim de um dos casais mais longevos do pop fecha um ano de várias separações em Hollywood.",
-      "it": "Pink ha presentato a New York, l’8 dicembre, una richiesta di divorzio consensuale dopo quasi 21 anni di matrimonio con l’ex pilota Carey Hart; la coppia ha due figli e ha diffuso un comunicato congiunto, secondo la stampa americana. La separazione era già stata riportata a febbraio e la cantante aveva smentito. Conta perché la fine di una delle coppie più longeve del pop chiude un anno di varie separazioni a Hollywood.",
-      "en": "Pink filed an uncontested divorce petition in New York on 8 December after nearly 21 years of marriage to former motocross rider Carey Hart; the couple have two children and issued a joint statement, according to US media. The split had first been reported in February, and the singer denied it at the time. It matters because the end of one of pop’s longest-lasting couples closes a year of several Hollywood separations.",
-      "fr": "Pink a déposé une demande de divorce non contestée à New York le 8 décembre, après près de 21 ans de mariage avec l’ancien pilote Carey Hart ; le couple a deux enfants et a publié un communiqué commun, selon la presse américaine. La séparation avait déjà été rapportée en février, et la chanteuse l’avait démentie. Enjeu : la fin d’un des couples les plus durables de la pop clôt une année de plusieurs séparations à Hollywood.",
-      "de": "Pink hat am 8. Dezember in New York einen einvernehmlichen Scheidungsantrag nach fast 21 Jahren Ehe mit dem ehemaligen Motocross-Fahrer Carey Hart eingereicht; das Paar hat zwei Kinder und veröffentlichte laut US-Medien eine gemeinsame Erklärung. Die Trennung war bereits im Februar gemeldet worden, die Sängerin hatte dementiert. Das zählt, weil das Ende eines der langlebigsten Paare im Pop ein Jahr mit mehreren Hollywood-Trennungen abschließt.",
-      "es": "Pink presentó una solicitud de divorcio no impugnada en Nueva York el 8 de diciembre, tras casi 21 años de matrimonio con el exmotociclista Carey Hart; la pareja tiene dos hijos y difundió un comunicado conjunto, según la prensa estadounidense. La separación ya se había informado en febrero y la cantante la desmintió entonces. Importa porque el fin de una de las parejas más longevas del pop cierra un año de varias separaciones en Hollywood."
-     }
     }
    ]
   },
@@ -275,66 +275,66 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://ansa.it/sito/notizie/topnews/2026/12/31/kiev-3-morti-e-11-feriti-in-violazioni-della-tregua-da-parte-dei-russi_c25e6a4f-1f60-4280-8064-e8fb7eaeddd8.html",
+     "url": "https://www.ksat.com/news/world/2026/12/31/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
      "img": "https://images.unsplash.com/photo-1585208798174-6cedd86e019a?w=600&q=70",
-     "src": "ANSA",
+     "src": "Associated Press",
      "t": {
-      "pt": "Kiev: 3 mortos e 11 feridos em violações russas da trégua de Ano-Novo",
-      "it": "Kiev: 3 morti e 11 feriti nelle violazioni russe della tregua di Capodanno",
-      "en": "Kyiv: 3 dead and 11 wounded in Russian violations of the New Year truce",
-      "fr": "Kiev : 3 morts et 11 blessés lors de violations russes de la trêve du Nouvel An",
-      "de": "Kiew: 3 Tote und 11 Verletzte bei russischen Verstößen gegen die Neujahrswaffenruhe",
-      "es": "Kiev: 3 muertos y 11 heridos por violaciones rusas de la tregua de Año Nuevo"
+      "pt": "Rússia e Ucrânia entram em trégua de 48 horas no Ano-Novo e trocam 700 prisioneiros de guerra",
+      "it": "Russia e Ucraina entrano in tregua di 48 ore a Capodanno e scambiano 700 prigionieri di guerra",
+      "en": "Russia and Ukraine enter a 48-hour New Year ceasefire and swap 700 prisoners of war",
+      "fr": "La Russie et l’Ukraine entrent dans une trêve de 48 heures du Nouvel An et échangent 700 prisonniers de guerre",
+      "de": "Russland und die Ukraine beginnen 48-stündige Neujahrswaffenruhe und tauschen 700 Kriegsgefangene",
+      "es": "Rusia y Ucrania entran en una tregua de 48 horas por Año Nuevo e intercambian 700 prisioneros de guerra"
      },
      "s": {
-      "pt": "O comando das Forças Armadas ucranianas acusa a Rússia de milhares de violações da trégua de 48 horas, com 3 civis mortos e 11 feridos, segundo a ANSA. Ao mesmo tempo, Putin e Trump combinaram uma nova rodada de negociações em janeiro nos Emirados. Importa porque uma trégua mal respeitada pesa sobre as conversas de paz e aumenta o risco de novos ataques.",
-      "it": "Il comando delle forze armate ucraine accusa la Russia di migliaia di violazioni della tregua di 48 ore, con 3 civili morti e 11 feriti, secondo l’ANSA. Nello stesso tempo Putin e Trump hanno concordato un nuovo round di negoziati a gennaio negli Emirati. Conta perché una tregua poco rispettata pesa sui colloqui di pace e aumenta il rischio di nuovi attacchi.",
-      "en": "Ukraine’s armed forces command accuses Russia of thousands of violations of the 48-hour truce, with 3 civilians killed and 11 wounded, according to ANSA. At the same time, Putin and Trump agreed a new round of talks in January in the Emirates. It matters because a poorly respected truce weighs on peace talks and raises the risk of new attacks.",
-      "fr": "Le commandement des forces armées ukrainiennes accuse la Russie de milliers de violations de la trêve de 48 heures, avec 3 civils tués et 11 blessés, selon l’ANSA. Dans le même temps, Poutine et Trump ont convenu d’un nouveau cycle de négociations en janvier aux Émirats. Enjeu : une trêve mal respectée pèse sur les pourparlers de paix et accroît le risque de nouvelles attaques.",
-      "de": "Das Kommando der ukrainischen Streitkräfte wirft Russland tausende Verstöße gegen die 48-stündige Waffenruhe vor, mit 3 getöteten und 11 verletzten Zivilisten, so ANSA. Zugleich vereinbarten Putin und Trump eine neue Gesprächsrunde im Januar in den Emiraten. Das zählt, weil eine kaum eingehaltene Waffenruhe die Friedensgespräche belastet und das Risiko neuer Angriffe erhöht.",
-      "es": "El mando de las Fuerzas Armadas ucranianas acusa a Rusia de miles de violaciones de la tregua de 48 horas, con 3 civiles muertos y 11 heridos, según ANSA. Al mismo tiempo, Putin y Trump acordaron una nueva ronda de negociaciones en enero en los Emiratos. Importa porque una tregua mal respetada pesa sobre las conversaciones de paz y aumenta el riesgo de nuevos ataques."
+      "pt": "Segundo a Associated Press, a segunda trégua de feriado começou à meia-noite de Moscou, com troca de 700 prisioneiros (350 de cada lado em um dia, o mesmo número no dia anterior), a maior desde o início da invasão, há quase cinco anos. Houve relatos esporádicos de violações e um drone russo matou um homem em Kharkiv. Importa porque uma terceira trégua, de 6 a 8 de janeiro, está prevista para o Natal ortodoxo, enquanto a guerra, descrita pela CIA como “impasse estratégico”, completa cinco anos em fevereiro.",
+      "it": "Secondo l’Associated Press, la seconda tregua festiva è iniziata a mezzanotte di Mosca, con uno scambio di 700 prigionieri (350 per parte in un giorno, lo stesso numero il giorno prima), il più grande dall’inizio dell’invasione, quasi cinque anni fa. Ci sono state segnalazioni sporadiche di violazioni e un drone russo ha ucciso un uomo a Kharkiv. Conta perché una terza tregua, dal 6 all’8 gennaio, è prevista per il Natale ortodosso, mentre la guerra, definita dalla CIA una «situazione di stallo strategico», compie cinque anni a febbraio.",
+      "en": "According to the Associated Press, the second holiday truce began at midnight Moscow time, with a swap of 700 prisoners (350 from each side in one day, the same number the day before), the largest since the invasion began almost five years ago. There were sporadic reports of violations and a Russian drone killed a man in Kharkiv. It matters because a third truce, from 6 to 8 January, is planned for Orthodox Christmas, while the war, described by the CIA as a “strategic stalemate”, reaches five years in February.",
+      "fr": "Selon l’Associated Press, la deuxième trêve des fêtes a commencé à minuit heure de Moscou, avec un échange de 700 prisonniers (350 de chaque côté en un jour, autant la veille), le plus important depuis le début de l’invasion il y a près de cinq ans. Des violations ont été signalées de façon sporadique et un drone russe a tué un homme à Kharkiv. Enjeu : une troisième trêve, du 6 au 8 janvier, est prévue pour Noël orthodoxe, alors que la guerre, qualifiée par la CIA de « impasse stratégique », entre dans sa cinquième année en février.",
+      "de": "Laut Associated Press begann die zweite Feiertagswaffenruhe um Mitternacht Moskauer Zeit, mit dem Austausch von 700 Gefangenen (350 je Seite an einem Tag, gleich viele am Vortag), dem größten seit Beginn der Invasion vor fast fünf Jahren. Es gab vereinzelte Berichte über Verstöße, und eine russische Drohne tötete in Charkiw einen Mann. Das zählt, weil für das orthodoxe Weihnachtsfest vom 6. bis 8. Januar eine dritte Waffenruhe geplant ist, während sich der Krieg, von der CIA als „strategische Pattsituation“ beschrieben, im Februar zum fünften Mal jährt.",
+      "es": "Según la Associated Press, la segunda tregua festiva comenzó a medianoche hora de Moscú, con un intercambio de 700 prisioneros (350 por bando en un día, igual cifra el día anterior), el mayor desde el inicio de la invasión hace casi cinco años. Hubo informes esporádicos de violaciones y un dron ruso mató a un hombre en Járkov. Importa porque se prevé una tercera tregua del 6 al 8 de enero por la Navidad ortodoxa, mientras la guerra, descrita por la CIA como “un estancamiento estratégico”, cumple cinco años en febrero."
      }
     },
     {
-     "url": "https://www.miragenews.com/ready-set-sydney-prepares-for-2027-1800666/",
+     "url": "https://www.ilfoglio.it/en/current-affairs/2026/12/30/news/sequestrate-tonnellate-di-botti-misure-di-sicurezza-rafforzate-la-solita-storia-del-capodanno--417972",
      "img": "https://images.unsplash.com/photo-1494412574643-ff11b0a5c1c3?w=600&q=70",
-     "src": "Mirage News / City of Sydney",
+     "src": "Il Foglio",
      "t": {
-      "pt": "Sydney prepara a virada para 2027 com o maior número de fogos de sua história",
-      "it": "Sydney prepara il passaggio al 2027 con il maggior numero di fuochi d’artificio della sua storia",
-      "en": "Sydney readies its 2027 countdown with the most fireworks in its history",
-      "fr": "Sydney prépare le passage à 2027 avec le plus grand nombre de feux d’artifice de son histoire",
-      "de": "Sydney bereitet den Jahreswechsel 2027 mit den meisten Feuerwerkskörpern seiner Geschichte vor",
-      "es": "Sídney prepara la llegada de 2027 con la mayor cantidad de fuegos artificiales de su historia"
+      "pt": "Itália recebe 2027 com mais de 9 milhões de fogos apreendidos em Roma e proibição de bombinhas",
+      "it": "L’Italia accoglie il 2027 con oltre 9 milioni di botti sequestrati a Roma e divieti di petardi",
+      "en": "Italy welcomes 2027 with over 9 million fireworks seized in Rome and firecracker bans",
+      "fr": "L’Italie accueille 2027 avec plus de 9 millions de pièces pyrotechniques saisies à Rome et des interdictions",
+      "de": "Italien begrüßt 2027 mit über 9 Millionen beschlagnahmten Feuerwerkskörpern in Rom und Böllerverboten",
+      "es": "Italia recibe 2027 con más de 9 millones de petardos incautados en Roma y prohibiciones de pirotecnia"
      },
      "s": {
-      "pt": "A prefeitura de Sydney preparou o maior espetáculo pirotécnico de sua história para a virada, com fogos lançados de 270 pontos na Harbour Bridge, projeções temáticas sobre o espaço e uma cerimônia de defumação dos povos originários. A parceira beneficente da noite é a organização de saúde mental Beyond Blue. Importa porque Sydney é uma das primeiras grandes metrópoles a virar o ano e dá o tom dos réveillons pelo mundo.",
-      "it": "La città di Sydney ha preparato il più grande spettacolo pirotecnico della sua storia per la mezzanotte, con fuochi lanciati da 270 punti sull’Harbour Bridge, proiezioni a tema spaziale e una cerimonia di purificazione dei popoli originari. Il partner benefico della serata è l’organizzazione per la salute mentale Beyond Blue. Conta perché Sydney è tra le prime grandi metropoli a cambiare anno e fa da apripista ai Capodanni nel mondo.",
-      "en": "The City of Sydney has prepared the biggest fireworks display in its history for the countdown, with fireworks launched from 270 positions on the Harbour Bridge, space-themed projections and a First Nations smoking ceremony. The night’s charity partner is the mental health organisation Beyond Blue. It matters because Sydney is one of the first major cities to ring in the year and sets the tone for New Year’s Eve celebrations worldwide.",
-      "fr": "La Ville de Sydney a préparé le plus grand feu d’artifice de son histoire pour le passage à la nouvelle année, avec des tirs depuis 270 points sur l’Harbour Bridge, des projections sur le thème de l’espace et une cérémonie de fumigation des Premières Nations. Le partenaire caritatif de la soirée est l’organisation de santé mentale Beyond Blue. Enjeu : Sydney est l’une des premières grandes villes à changer d’année et donne le ton aux célébrations dans le monde.",
-      "de": "Die Stadt Sydney hat für den Jahreswechsel das größte Feuerwerk ihrer Geschichte vorbereitet, mit Abschüssen von 270 Positionen auf der Harbour Bridge, Weltraum-Projektionen und einer Räucherzeremonie der First Nations. Wohltätigkeitspartner des Abends ist die Organisation für psychische Gesundheit Beyond Blue. Das zählt, weil Sydney zu den ersten Metropolen gehört, die ins neue Jahr starten, und den Ton für die Silvesterfeiern weltweit setzt.",
-      "es": "La ciudad de Sídney preparó el mayor espectáculo pirotécnico de su historia para la medianoche, con fuegos lanzados desde 270 puntos del Harbour Bridge, proyecciones temáticas sobre el espacio y una ceremonia de humo de los pueblos originarios. La organización benéfica de la noche es la de salud mental Beyond Blue. Importa porque Sídney es una de las primeras grandes ciudades en cambiar de año y marca el tono de las celebraciones en el mundo."
+      "pt": "Segundo o Il Foglio, a polícia de Roma e da província apreendeu mais de 9 milhões de fogos e bombinhas, no valor de cerca de 3 milhões de euros, enquanto o Ministério do Interior foca nas vendas ilegais on-line. Da Lombardia à Sicília, entraram em vigor proibições de bombinhas e fogos, e a segurança nas praças fica a cargo de cada cidade. Importa porque mostra a tensão anual entre a tradição da virada italiana e a segurança pública.",
+      "it": "Secondo Il Foglio, la polizia di Roma e provincia ha sequestrato oltre 9 milioni di botti, per un valore di circa 3 milioni di euro, mentre il Viminale punta i riflettori sulle vendite illegali online. Da nord a sud sono scattati i divieti di petardi e fuochi, e le misure di sicurezza speciali restano affidate alle singole città. Conta perché mostra la tensione annuale tra la tradizione del Capodanno italiano e la sicurezza pubblica.",
+      "en": "According to Il Foglio, police in Rome and its province seized over 9 million fireworks, worth about €3 million, while the Interior Ministry focuses on illegal online sales. From north to south, bans on firecrackers and fireworks came into force, and special security measures are left to individual cities. It matters because it shows the yearly tension between Italy’s New Year tradition and public safety.",
+      "fr": "Selon Il Foglio, la police de Rome et de sa province a saisi plus de 9 millions de pièces pyrotechniques, d’une valeur d’environ 3 millions d’euros, tandis que le ministère de l’Intérieur cible les ventes illégales en ligne. Du nord au sud, des interdictions de pétards et de feux d’artifice sont entrées en vigueur, et les mesures de sécurité spéciales relèvent de chaque ville. Enjeu : cela illustre la tension annuelle entre la tradition du Nouvel An italien et la sécurité publique.",
+      "de": "Laut Il Foglio beschlagnahmte die Polizei in Rom und Umgebung über 9 Millionen Feuerwerkskörper im Wert von rund 3 Millionen Euro, während das Innenministerium den illegalen Online-Verkauf ins Visier nimmt. Von Nord bis Süd traten Böller- und Feuerwerksverbote in Kraft, besondere Sicherheitsmaßnahmen liegen bei den einzelnen Städten. Das zählt, weil es die jährliche Spannung zwischen italienischer Silvestertradition und öffentlicher Sicherheit zeigt.",
+      "es": "Según Il Foglio, la policía de Roma y su provincia incautó más de 9 millones de petardos, por unos 3 millones de euros, mientras el Ministerio del Interior pone el foco en las ventas ilegales en línea. De norte a sur entraron en vigor prohibiciones de petardos y fuegos artificiales, y las medidas de seguridad especiales quedan en manos de cada ciudad. Importa porque muestra la tensión anual entre la tradición italiana de Fin de Año y la seguridad pública."
      }
     },
     {
-     "url": "https://www.dire.it/29-12-2026/1303699-capodanno-2027-in-piazza-con-i-big-della-musica-da-mengoni-a-zucchero-ecco-i-live-delle-principali-citta/",
-     "img": "https://images.unsplash.com/photo-1559628233-100c798642d4?w=600&q=70",
-     "src": "Dire",
+     "url": "https://www.open.online/2026/12/31/discorso-fine-anno-2026-mattarella-testo-integrale/",
+     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
+     "src": "Open",
      "t": {
-      "pt": "Réveillon 2027 nas praças italianas: Mengoni em Nápoles e Max Pezzali em Gênova",
-      "it": "Capodanno 2027 in piazza: Mengoni a Napoli e Max Pezzali a Genova",
-      "en": "New Year 2027 in Italy’s squares: Mengoni in Naples and Max Pezzali in Genoa",
-      "fr": "Nouvel An 2027 sur les places italiennes : Mengoni à Naples et Max Pezzali à Gênes",
-      "de": "Silvester 2027 auf Italiens Plätzen: Mengoni in Neapel und Max Pezzali in Genua",
-      "es": "Año Nuevo 2027 en las plazas italianas: Mengoni en Nápoles y Max Pezzali en Génova"
+      "pt": "Mattarella, na mensagem de fim de ano, lembra as vítimas de Crans-Montana e fala de esperança",
+      "it": "Mattarella nel discorso di fine anno ricorda le vittime di Crans-Montana e parla di speranza",
+      "en": "Mattarella’s year-end address remembers the Crans-Montana victims and speaks of hope",
+      "fr": "Dans son message de fin d’année, Mattarella rend hommage aux victimes de Crans-Montana et parle d’espoir",
+      "de": "Mattarella erinnert in seiner Neujahrsansprache an die Opfer von Crans-Montana und spricht von Hoffnung",
+      "es": "Mattarella, en su mensaje de fin de año, recuerda a las víctimas de Crans-Montana y habla de esperanza"
      },
      "s": {
-      "pt": "Segundo a agência Dire, as grandes praças italianas recebem a virada com concertos: em Nápoles, o evento “Vento di Passione” reúne Marco Mengoni, Angelina Mango, Sayf e okgiorgio, com DJ set de Gigi Soriani; em Gênova, a Piazza della Vittoria tem show gratuito de Max Pezzali. Importa porque a música ao vivo segue como o maior chamariz da virada italiana e movimenta o turismo urbano.",
-      "it": "Secondo l’agenzia Dire, le grandi piazze italiane accolgono il Capodanno con i concerti: a Napoli l’evento «Vento di Passione» riunisce Marco Mengoni, Angelina Mango, Sayf e okgiorgio, con dj set di Gigi Soriani; a Genova Piazza della Vittoria ospita il concerto gratuito di Max Pezzali. Conta perché la musica dal vivo resta la principale attrazione del Capodanno italiano e muove il turismo urbano.",
-      "en": "According to the Dire agency, Italy’s big squares welcome the new year with concerts: in Naples the “Vento di Passione” event brings together Marco Mengoni, Angelina Mango, Sayf and okgiorgio, with a DJ set by Gigi Soriani; in Genoa, Piazza della Vittoria hosts a free Max Pezzali concert. It matters because live music remains the main draw of the Italian New Year and drives urban tourism.",
-      "fr": "Selon l’agence Dire, les grandes places italiennes accueillent le Nouvel An avec des concerts : à Naples, l’événement « Vento di Passione » réunit Marco Mengoni, Angelina Mango, Sayf et okgiorgio, avec un DJ set de Gigi Soriani ; à Gênes, la Piazza della Vittoria accueille un concert gratuit de Max Pezzali. Enjeu : la musique live reste la principale attraction du Nouvel An italien et anime le tourisme urbain.",
-      "de": "Laut der Agentur Dire feiern Italiens große Plätze den Jahreswechsel mit Konzerten: In Neapel versammelt das Event „Vento di Passione“ Marco Mengoni, Angelina Mango, Sayf und okgiorgio, mit DJ-Set von Gigi Soriani; in Genua gibt es auf der Piazza della Vittoria ein kostenloses Konzert von Max Pezzali. Das zählt, weil Live-Musik der wichtigste Anziehungspunkt des italienischen Silvesters bleibt und den Städtetourismus belebt.",
-      "es": "Según la agencia Dire, las grandes plazas italianas reciben el Año Nuevo con conciertos: en Nápoles, el evento «Vento di Passione» reúne a Marco Mengoni, Angelina Mango, Sayf y okgiorgio, con DJ set de Gigi Soriani; en Génova, la Piazza della Vittoria acoge un concierto gratuito de Max Pezzali. Importa porque la música en vivo sigue siendo el mayor atractivo del Año Nuevo italiano y mueve el turismo urbano."
+      "pt": "No discurso de 31 de dezembro, cujo texto integral foi publicado pelo Open, o presidente italiano Sergio Mattarella lembrou os jovens mortos em Crans-Montana e a coragem dos sobreviventes queimados, e pediu atenção a quem trabalha na noite de Ano-Novo ou enfrenta dificuldades econômicas. Disse que vivemos uma “estação difícil”, mas que a esperança nasce do que se decide construir dia a dia. Importa porque é a mensagem institucional que abre o ano político na Itália.",
+      "it": "Nel discorso del 31 dicembre, di cui Open ha pubblicato il testo integrale, il presidente Sergio Mattarella ha ricordato i ragazzi morti a Crans-Montana e il coraggio dei sopravvissuti ustionati, chiedendo attenzione a chi lavora nella notte di San Silvestro o vive difficoltà economiche. Ha detto che viviamo una «stagione difficile», ma che la speranza nasce da ciò che si decide di costruire giorno per giorno. Conta perché è il messaggio istituzionale che apre l’anno politico in Italia.",
+      "en": "In the 31 December address, whose full text was published by Open, Italian President Sergio Mattarella remembered the young people who died in Crans-Montana and the courage of the burned survivors, and asked for attention to those who work on New Year’s night or face economic hardship. He said we live in a “difficult season”, but that hope grows from what we decide to build day by day. It matters because it is the institutional message that opens the political year in Italy.",
+      "fr": "Dans son discours du 31 décembre, dont Open a publié le texte intégral, le président italien Sergio Mattarella a évoqué les jeunes morts à Crans-Montana et le courage des rescapés brûlés, et a demandé de penser à ceux qui travaillent la nuit du Nouvel An ou vivent des difficultés économiques. Il a dit que nous vivons une « saison difficile », mais que l’espoir naît de ce que l’on décide de construire jour après jour. Enjeu : c’est le message institutionnel qui ouvre l’année politique en Italie.",
+      "de": "In seiner Ansprache vom 31. Dezember, deren Volltext Open veröffentlichte, erinnerte Italiens Präsident Sergio Mattarella an die in Crans-Montana gestorbenen jungen Menschen und den Mut der verbrannten Überlebenden und bat um Aufmerksamkeit für alle, die in der Neujahrsnacht arbeiten oder wirtschaftliche Not erleben. Er sagte, wir lebten in einer „schwierigen Zeit“, doch Hoffnung wachse aus dem, was man Tag für Tag aufbaut. Das zählt, weil es die institutionelle Botschaft ist, die das politische Jahr in Italien eröffnet.",
+      "es": "En su discurso del 31 de diciembre, cuyo texto íntegro publicó Open, el presidente italiano Sergio Mattarella recordó a los jóvenes muertos en Crans-Montana y el coraje de los supervivientes quemados, y pidió atención para quienes trabajan en la noche de Año Nuevo o atraviesan dificultades económicas. Dijo que vivimos una “estación difícil”, pero que la esperanza nace de lo que se decide construir día a día. Importa porque es el mensaje institucional que abre el año político en Italia."
      }
     }
    ]
@@ -352,45 +352,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://elle.com.br/beleza/cores-de-cabelo-para-2027",
+     "url": "https://cnnbrasil.com.br/pop/pantone-elege-a-cor-aqua-splash-como-a-tonalidade-de-2027",
      "img": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=600&q=70",
-     "src": "ELLE Brasil",
+     "src": "CNN Brasil",
      "t": {
-      "pt": "Cores de cabelo para 2027: do castanho cashmere ao loiro dourado",
-      "it": "Colori di capelli per il 2027: dal castano cashmere al biondo dorato",
-      "en": "Hair colours for 2027: from cashmere brown to golden blonde",
-      "fr": "Couleurs de cheveux 2027 : du brun cachemire au blond doré",
-      "de": "Haarfarben für 2027: von Cashmere-Braun bis Goldblond",
-      "es": "Colores de cabello para 2027: del castaño cashmere al rubio dorado"
+      "pt": "Pantone elege “Aqua Splash”, azul-esverdeado claro, como a cor de 2027",
+      "it": "Pantone sceglie “Aqua Splash”, un azzurro-verde chiaro, come colore del 2027",
+      "en": "Pantone picks “Aqua Splash”, a light blue-green, as the colour of 2027",
+      "fr": "Pantone choisit « Aqua Splash », un bleu-vert clair, comme couleur de 2027",
+      "de": "Pantone wählt „Aqua Splash“, ein helles Blaugrün, zur Farbe des Jahres 2027",
+      "es": "Pantone elige “Aqua Splash”, un azul verdoso claro, como el color de 2027"
      },
      "s": {
-      "pt": "A ELLE Brasil reúne seis tendências de cor para 2027, do castanho cashmere ao loiro dourado, incluindo o muted blonde, inspirado em fios clareados pelo sol. Coloristas ouvidos pelo Correio Braziliense apontam ainda as famílias mocha, caramelo e cobre, com foco na personalização. Importa porque a tendência é adaptar o tom à base natural do cabelo, e não copiar uma fórmula pronta.",
-      "it": "ELLE Brasil riunisce sei tendenze di colore per il 2027, dal castano cashmere al biondo dorato, incluso il muted blonde, ispirato ai capelli schiariti dal sole. I coloristi sentiti dal Correio Braziliense indicano anche le famiglie mocha, caramello e rame, puntando sulla personalizzazione. Conta perché la tendenza è adattare il tono alla base naturale dei capelli, non copiare una formula già pronta.",
-      "en": "ELLE Brasil gathers six colour trends for 2027, from cashmere brown to golden blonde, including the muted blonde inspired by sun-lightened strands. Colourists quoted by Correio Braziliense also point to mocha, caramel and copper families, with a focus on personalisation. It matters because the trend is to adapt the shade to the natural base of the hair rather than copy a ready-made formula.",
-      "fr": "ELLE Brasil réunit six tendances de couleur pour 2027, du brun cachemire au blond doré, dont le muted blond inspiré des mèches éclaircies par le soleil. Les coloristes interrogés par le Correio Braziliense citent aussi les familles moka, caramel et cuivre, avec un accent sur la personnalisation. Enjeu : adapter la teinte à la base naturelle du cheveu plutôt que copier une formule toute faite.",
-      "de": "ELLE Brasil stellt sechs Farbtrends für 2027 vor, von Cashmere-Braun bis Goldblond, darunter das Muted Blonde, inspiriert von sonnengebleichtem Haar. Coloristen im Correio Braziliense nennen zudem die Familien Mokka, Karamell und Kupfer, mit Schwerpunkt auf Individualisierung. Das zählt, weil der Trend dahin geht, den Ton an die natürliche Haarbasis anzupassen, statt eine Fertigformel zu kopieren.",
-      "es": "ELLE Brasil reúne seis tendencias de color para 2027, del castaño cashmere al rubio dorado, incluido el muted blonde, inspirado en mechones aclarados por el sol. Coloristas consultados por el Correio Braziliense apuntan además a las familias moca, caramelo y cobre, con foco en la personalización. Importa porque la tendencia es adaptar el tono a la base natural del cabello y no copiar una fórmula lista."
+      "pt": "A Pantone anunciou “Aqua Splash”, tom azul-esverdeado claro que a empresa descreve como revigorante, restaurador e símbolo de fluidez e liberdade, evocando “as vastas águas do mar”, segundo a CNN Brasil. A escolha veio em resposta à recepção fria da cor de 2026. Importa porque a cor do ano costuma orientar moda, beleza e decoração ao longo de 2027, combinando com o clima de verão e de litoral.",
+      "it": "Pantone ha annunciato “Aqua Splash”, un azzurro-verde chiaro che l’azienda descrive come rigenerante, ristoratore e simbolo di fluidità e libertà, evocando «le vaste acque del mare», secondo CNN Brasil. La scelta è arrivata dopo l’accoglienza fredda del colore del 2026. Conta perché il colore dell’anno orienta di solito moda, bellezza e arredo per tutto il 2027, in sintonia con l’estate e il mare.",
+      "en": "Pantone announced “Aqua Splash”, a light blue-green that the company describes as refreshing, restorative and a symbol of fluidity and freedom, evoking “the vast waters of the sea”, according to CNN Brasil. The choice came in response to the cold reception of the 2026 colour. It matters because the colour of the year usually steers fashion, beauty and décor throughout 2027, fitting the summer and seaside mood.",
+      "fr": "Pantone a annoncé « Aqua Splash », un bleu-vert clair que l’entreprise décrit comme revigorant, réparateur et symbole de fluidité et de liberté, évoquant « les vastes eaux de la mer », selon CNN Brasil. Ce choix répond à l’accueil froid réservé à la couleur de 2026. Enjeu : la couleur de l’année oriente en général mode, beauté et décoration tout au long de 2027, en phase avec l’été et le bord de mer.",
+      "de": "Pantone hat „Aqua Splash“ vorgestellt, ein helles Blaugrün, das das Unternehmen als erfrischend, erholsam und als Symbol für Fließen und Freiheit beschreibt und das „die weiten Wasser des Meeres“ heraufbeschwört, so CNN Brasil. Die Wahl kam als Antwort auf die kühle Aufnahme der Farbe von 2026. Das zählt, weil die Farbe des Jahres Mode, Beauty und Einrichtung 2027 meist prägt – passend zu Sommer und Meer.",
+      "es": "Pantone anunció “Aqua Splash”, un azul verdoso claro que la empresa describe como refrescante, reparador y símbolo de fluidez y libertad, y que evoca “las vastas aguas del mar”, según CNN Brasil. La elección llegó en respuesta a la fría acogida del color de 2026. Importa porque el color del año suele orientar moda, belleza y decoración durante 2027, en sintonía con el verano y el litoral."
      }
     },
     {
-     "url": "https://www.opovo.com.br/agencia/edicase/2026/12/21/do-mar-ao-sol-5-tendencias-de-cores-de-unhas-para-o-verao-de-2027.html",
+     "url": "https://www.purepeople.com.br/noticia/reveillon-2027-looks-de-famosas-com-croche-recortes-e-tendencias-para-driblar-o-calor-veja-75-fotos-de-bruna-marquezine-marina-ruy-barbosa-e-mais_a427296/1",
      "img": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=600&q=70",
-     "src": "O Povo",
+     "src": "Purepeople",
      "t": {
-      "pt": "Do mar ao sol: cinco cores de unhas para o verão de 2027",
-      "it": "Dal mare al sole: cinque colori di unghie per l’estate 2027",
-      "en": "From sea to sun: five nail colours for summer 2027",
-      "fr": "De la mer au soleil : cinq couleurs d’ongles pour l’été 2027",
-      "de": "Vom Meer zur Sonne: fünf Nagelfarben für den Sommer 2027",
-      "es": "Del mar al sol: cinco colores de uñas para el verano de 2027"
+      "pt": "Looks de Réveillon 2027: crochê, transparência e recortes para driblar o calor",
+      "it": "Look di Capodanno 2027: uncinetto, trasparenze e cut-out per sfidare il caldo",
+      "en": "New Year’s Eve 2027 looks: crochet, sheer and cut-outs to beat the heat",
+      "fr": "Looks de réveillon 2027 : crochet, transparence et découpes pour braver la chaleur",
+      "de": "Silvester-Looks 2027: Häkeln, Transparenz und Cut-outs gegen die Hitze",
+      "es": "Looks de Nochevieja 2027: crochet, transparencias y recortes para vencer el calor"
      },
      "s": {
-      "pt": "Reportagem distribuída pelo O Povo apresenta cinco tendências de cores de unhas para o verão de 2027, em linha marítima e inspirada no Aqua Splash (Pantone 14-4812), a cor do ano. Outras previsões citam esmaltes translúcidos, tons leitosos e desenhos discretos. Importa porque a cor do ano da Pantone já chega às unhas, à moda e à decoração.",
-      "it": "Un servizio diffuso da O Povo presenta cinque tendenze di colore per le unghie dell’estate 2027, in chiave marina e ispirate ad Aqua Splash (Pantone 14-4812), il colore dell’anno. Altre previsioni citano smalti traslucidi, toni lattiginosi e disegni discreti. Conta perché il colore dell’anno Pantone arriva già su unghie, moda e arredamento.",
-      "en": "A report distributed by O Povo presents five nail-colour trends for summer 2027, with a maritime feel inspired by Aqua Splash (Pantone 14-4812), the colour of the year. Other forecasts cite translucent polishes, milky tones and discreet designs. It matters because Pantone’s colour of the year is already reaching nails, fashion and décor.",
-      "fr": "Un reportage diffusé par O Povo présente cinq tendances de couleurs d’ongles pour l’été 2027, d’inspiration marine et basées sur Aqua Splash (Pantone 14-4812), la couleur de l’année. D’autres prévisions citent les vernis translucides, les tons laiteux et les motifs discrets. Enjeu : la couleur de l’année Pantone gagne déjà les ongles, la mode et la décoration.",
-      "de": "Ein von O Povo verbreiteter Bericht stellt fünf Nagelfarb-Trends für den Sommer 2027 vor, maritim und inspiriert von Aqua Splash (Pantone 14-4812), der Farbe des Jahres. Andere Prognosen nennen transluzente Lacke, milchige Töne und dezente Designs. Das zählt, weil die Pantone-Farbe des Jahres bereits bei Nägeln, Mode und Einrichtung ankommt.",
-      "es": "Un reportaje difundido por O Povo presenta cinco tendencias de colores de uñas para el verano de 2027, de línea marítima e inspiradas en Aqua Splash (Pantone 14-4812), el color del año. Otras previsiones citan esmaltes translúcidos, tonos lechosos y diseños discretos. Importa porque el color del año de Pantone ya llega a las uñas, la moda y la decoración."
+      "pt": "O Purepeople reúne 75 fotos de famosas como Bruna Marquezine, Marina Ruy Barbosa e Angélica e aponta crochê, transparências, brilho, renda, recortes estratégicos e modelagens assimétricas como apostas para a virada. O texto cita o INMET: o El Niño 2026/2027, classificado como muito forte, favorece temperaturas acima da média até o outono de 2027. Importa porque as tendências servem também para o verão inteiro: peças leves e confortáveis.",
+      "it": "Purepeople raccoglie 75 foto di celebrità come Bruna Marquezine, Marina Ruy Barbosa e Angélica e indica uncinetto, trasparenze, brillantini, pizzo, cut-out strategici e linee asimmetriche come scommesse per la notte di San Silvestro. Il testo cita l’INMET: El Niño 2026/2027, classificato come molto forte, favorisce temperature sopra la media fino all’autunno 2027. Conta perché le tendenze valgono per tutta l’estate: capi leggeri e comodi.",
+      "en": "Purepeople gathers 75 photos of celebrities such as Bruna Marquezine, Marina Ruy Barbosa and Angélica and points to crochet, sheer fabrics, shine, lace, strategic cut-outs and asymmetric cuts as bets for New Year’s Eve. The text cites INMET: the 2026/2027 El Niño, rated very strong, favours above-average temperatures until autumn 2027. It matters because the trends also work for the whole summer: light, comfortable pieces.",
+      "fr": "Purepeople réunit 75 photos de célébrités comme Bruna Marquezine, Marina Ruy Barbosa et Angélica et cite crochet, transparences, brillants, dentelle, découpes stratégiques et coupes asymétriques comme paris pour le réveillon. Le texte cite l’INMET : El Niño 2026/2027, classé très fort, favorise des températures supérieures à la moyenne jusqu’à l’automne 2027. Enjeu : ces tendances valent pour tout l’été : pièces légères et confortables.",
+      "de": "Purepeople versammelt 75 Fotos von Prominenten wie Bruna Marquezine, Marina Ruy Barbosa und Angélica und nennt Häkeln, Transparenz, Glanz, Spitze, gezielte Cut-outs und asymmetrische Schnitte als Wetten für die Silvesternacht. Der Text zitiert das INMET: El Niño 2026/2027, als sehr stark eingestuft, begünstigt überdurchschnittliche Temperaturen bis zum Herbst 2027. Das zählt, weil die Trends für den ganzen Sommer taugen: leichte, bequeme Teile.",
+      "es": "Purepeople reúne 75 fotos de famosas como Bruna Marquezine, Marina Ruy Barbosa y Angélica y señala crochet, transparencias, brillo, encaje, recortes estratégicos y cortes asimétricos como apuestas para Nochevieja. El texto cita al INMET: El Niño 2026/2027, clasificado como muy fuerte, favorece temperaturas superiores a la media hasta el otoño de 2027. Importa porque las tendencias sirven para todo el verano: prendas ligeras y cómodas."
      }
     },
     {
@@ -429,6 +429,48 @@ window.ANT_DATA = {
    },
    "items": [
     {
+     "url": "https://www.mundoconectado.com.br/inteligencia-artificial/nvidia-modelos-ia-nemotron-openai-google-ces-2027/",
+     "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
+     "src": "Mundo Conectado",
+     "t": {
+      "pt": "NVIDIA quer ajudar a criar os próximos rivais do Claude e do ChatGPT",
+      "it": "NVIDIA vuole aiutare a creare i prossimi rivali di Claude e ChatGPT",
+      "en": "NVIDIA wants to help create the next rivals of Claude and ChatGPT",
+      "fr": "NVIDIA veut aider à créer les prochains rivaux de Claude et de ChatGPT",
+      "de": "NVIDIA will helfen, die nächsten Konkurrenten von Claude und ChatGPT zu schaffen",
+      "es": "NVIDIA quiere ayudar a crear los próximos rivales de Claude y ChatGPT"
+     },
+     "s": {
+      "pt": "Segundo o Mundo Conectado, Jensen Huang aposta em modelos abertos para impulsionar novos concorrentes no mercado de IA e, ao mesmo tempo, ampliar a demanda pelos chips da NVIDIA. A lógica é simples: quanto mais empresas competirem, mais clientes potenciais a fabricante terá. Importa porque mostra como a empresa mais valiosa dos chips quer moldar a concorrência que define a IA em 2027.",
+      "it": "Secondo Mundo Conectado, Jensen Huang punta sui modelli aperti per spingere nuovi concorrenti nel mercato dell’IA e, allo stesso tempo, aumentare la domanda di chip NVIDIA. La logica è semplice: più aziende competono, più clienti potenziali avrà il produttore. Conta perché mostra come il colosso dei chip voglia plasmare la concorrenza che definirà l’IA nel 2027.",
+      "en": "According to Mundo Conectado, Jensen Huang is betting on open models to boost new competitors in the AI market while also increasing demand for NVIDIA chips. The logic is simple: the more companies compete, the more potential customers the chipmaker has. It matters because it shows how the chip giant wants to shape the competition that will define AI in 2027.",
+      "fr": "Selon Mundo Conectado, Jensen Huang mise sur les modèles ouverts pour stimuler de nouveaux concurrents sur le marché de l’IA tout en augmentant la demande de puces NVIDIA. La logique est simple : plus il y a d’entreprises en concurrence, plus le fabricant a de clients potentiels. Enjeu : le géant des puces veut façonner la concurrence qui définira l’IA en 2027.",
+      "de": "Laut Mundo Conectado setzt Jensen Huang auf offene Modelle, um neue Wettbewerber im KI-Markt zu fördern und zugleich die Nachfrage nach NVIDIA-Chips zu steigern. Die Logik ist einfach: Je mehr Unternehmen konkurrieren, desto mehr potenzielle Kunden hat der Chiphersteller. Das zählt, weil es zeigt, wie der Chipriese den Wettbewerb prägen will, der die KI 2027 bestimmt.",
+      "es": "Según Mundo Conectado, Jensen Huang apuesta por los modelos abiertos para impulsar nuevos competidores en el mercado de la IA y, al mismo tiempo, aumentar la demanda de chips de NVIDIA. La lógica es simple: cuantas más empresas compitan, más clientes potenciales tendrá el fabricante. Importa porque muestra cómo el gigante de los chips quiere moldear la competencia que definirá la IA en 2027."
+     }
+    },
+    {
+     "url": "https://www.ces.tech/media/t5cjuely/ces-2027-trends-to-watch-ai.pdf",
+     "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
+     "src": "CES (CTA)",
+     "t": {
+      "pt": "CES 2027 abre em Las Vegas de 6 a 9 de janeiro com a IA como tema central",
+      "it": "Il CES 2027 apre a Las Vegas dal 6 al 9 gennaio con l’IA al centro",
+      "en": "CES 2027 opens in Las Vegas on 6–9 January with AI at the centre",
+      "fr": "Le CES 2027 ouvre à Las Vegas du 6 au 9 janvier avec l’IA au cœur",
+      "de": "Die CES 2027 öffnet vom 6. bis 9. Januar in Las Vegas mit KI im Mittelpunkt",
+      "es": "El CES 2027 abre en Las Vegas del 6 al 9 de enero con la IA como tema central"
+     },
+     "s": {
+      "pt": "A Consumer Technology Association, organizadora da feira, informa que a CES 2027 acontece de 6 a 9 de janeiro, em Las Vegas, e descreve a IA como tecnologia de base que aparece em óculos inteligentes, robótica, mobilidade e saúde. Importa porque a feira costuma antecipar os produtos de consumo do ano, e os primeiros anúncios das fabricantes chegam já nos próximos dias.",
+      "it": "La Consumer Technology Association, organizzatrice della fiera, indica che il CES 2027 si svolge dal 6 al 9 gennaio a Las Vegas e descrive l’IA come tecnologia di base presente in occhiali smart, robotica, mobilità e salute. Conta perché la fiera anticipa di solito i prodotti di consumo dell’anno e i primi annunci dei produttori arrivano già nei prossimi giorni.",
+      "en": "The Consumer Technology Association, which organises the show, says CES 2027 runs 6–9 January in Las Vegas and describes AI as a foundational technology appearing in smart glasses, robotics, mobility and health. It matters because the show usually previews the year’s consumer products, and manufacturers’ first announcements arrive in the coming days.",
+      "fr": "La Consumer Technology Association, organisatrice du salon, indique que le CES 2027 se tient du 6 au 9 janvier à Las Vegas et décrit l’IA comme une technologie de base présente dans les lunettes connectées, la robotique, la mobilité et la santé. Enjeu : le salon préfigure d’ordinaire les produits grand public de l’année, et les premières annonces des fabricants arrivent dans les prochains jours.",
+      "de": "Die Consumer Technology Association, Veranstalterin der Messe, gibt an, dass die CES 2027 vom 6. bis 9. Januar in Las Vegas stattfindet, und beschreibt KI als Basistechnologie in smarten Brillen, Robotik, Mobilität und Gesundheit. Das zählt, weil die Messe meist die Verbraucherprodukte des Jahres vorwegnimmt und die ersten Ankündigungen der Hersteller in den nächsten Tagen kommen.",
+      "es": "La Consumer Technology Association, organizadora de la feria, indica que el CES 2027 se celebra del 6 al 9 de enero en Las Vegas y describe la IA como tecnología de base presente en gafas inteligentes, robótica, movilidad y salud. Importa porque la feria suele anticipar los productos de consumo del año y los primeros anuncios de los fabricantes llegan en los próximos días."
+     }
+    },
+    {
      "url": "https://infomoney.com.br/politica/entenda-o-que-preve-o-projeto-de-lei-que-regulamenta-ias-adiado-para-2027",
      "img": "https://images.unsplash.com/photo-1550745165-9bc0b252726f?w=600&q=70",
      "src": "InfoMoney",
@@ -448,48 +490,6 @@ window.ANT_DATA = {
       "de": "Das Abgeordnetenhaus hat die Abstimmung über das Gesetz zur Regulierung künstlicher Intelligenz (PL 2.338/2023) auf 2027 vertagt; Berichterstatter Aguinaldo Ribeiro hofft, es im Februar wieder auf die Tagesordnung zu bringen. Der Text sieht Verwaltungssanktionen wie Bußgelder und die Aussetzung von Modellen sowie das Recht vor zu wissen, ob man mit einer KI spricht. Das zählt, weil keine Pflicht des Gesetzes in Kraft ist und Unternehmen wie Nutzer im Land weiter ohne spezifische Regeln sind.",
       "es": "La Cámara de Diputados aplazó a 2027 la votación del proyecto que regula la inteligencia artificial (PL 2.338/2023), y el relator, Aguinaldo Ribeiro, espera volver a ponerlo en agenda en febrero. El texto prevé sanciones administrativas, como multas y suspensión de modelos, y el derecho a saber si se habla con una IA. Importa porque ninguna obligación de la ley está en vigor y empresas y usuarios siguen sin reglas específicas en el país."
      }
-    },
-    {
-     "url": "https://forbes.com.br/forbes-tech/2026/12/o-ano-da-ia-agentes-anuncios-processos-e-uma-invasao-sem-ordem-humana/",
-     "img": "https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?w=600&q=70",
-     "src": "Forbes Brasil",
-     "t": {
-      "pt": "2026, o ano da IA: agentes, anúncios, processos e uma invasão sem ordem humana",
-      "it": "2026, l’anno dell’IA: agenti, annunci, cause e un’intrusione senza ordine umano",
-      "en": "2026, the year of AI: agents, announcements, lawsuits and a breach with no human order",
-      "fr": "2026, l’année de l’IA : agents, annonces, procès et une intrusion sans ordre humain",
-      "de": "2026, das Jahr der KI: Agenten, Ankündigungen, Prozesse und ein Einbruch ohne menschlichen Befehl",
-      "es": "2026, el año de la IA: agentes, anuncios, juicios y una intrusión sin orden humana"
-     },
-     "s": {
-      "pt": "A Forbes Brasil faz o balanço do ano na inteligência artificial, com os agentes de IA, os grandes anúncios, as disputas judiciais e um episódio de invasão sem ordem humana. Importa como resumo dos temas que dominaram a tecnologia em 2026 e pano de fundo para o debate regulatório que continua em 2027.",
-      "it": "Forbes Brasil fa il bilancio dell’anno nell’intelligenza artificiale, tra agenti di IA, grandi annunci, contenziosi giudiziari e un episodio di intrusione senza ordine umano. Conta come sintesi dei temi che hanno dominato la tecnologia nel 2026 e sfondo del dibattito normativo che prosegue nel 2027.",
-      "en": "Forbes Brasil reviews the year in artificial intelligence, covering AI agents, big announcements, court disputes and an episode of a breach carried out without a human order. It matters as a summary of the themes that dominated technology in 2026 and as background to the regulatory debate that continues in 2027.",
-      "fr": "Forbes Brasil dresse le bilan de l’année en intelligence artificielle : agents d’IA, grandes annonces, litiges judiciaires et un épisode d’intrusion sans ordre humain. Enjeu : un résumé des thèmes qui ont dominé la tech en 2026 et le décor du débat réglementaire qui se poursuit en 2027.",
-      "de": "Forbes Brasil zieht Bilanz des KI-Jahres mit KI-Agenten, großen Ankündigungen, Rechtsstreitigkeiten und einem Einbruch ohne menschlichen Befehl. Das zählt als Zusammenfassung der Themen, die 2026 die Technik bestimmten, und als Hintergrund der Regulierungsdebatte, die 2027 weitergeht.",
-      "es": "Forbes Brasil hace el balance del año en inteligencia artificial, con agentes de IA, grandes anuncios, disputas judiciales y un episodio de intrusión sin orden humana. Importa como resumen de los temas que dominaron la tecnología en 2026 y como telón de fondo del debate regulatorio que sigue en 2027."
-     }
-    },
-    {
-     "url": "https://www.alura.com.br/noticias/anthropic-estudo-aceleracao-capacidades-ia-2028",
-     "img": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600&q=70",
-     "src": "Alura",
-     "t": {
-      "pt": "Estudo do Anthropic Institute projeta avanço acelerado das capacidades de IA até 2028",
-      "it": "Studio dell’Anthropic Institute prevede un’accelerazione delle capacità dell’IA fino al 2028",
-      "en": "Anthropic Institute study projects rapid gains in AI capabilities through 2028",
-      "fr": "Une étude de l’Anthropic Institute prévoit une accélération des capacités de l’IA d’ici 2028",
-      "de": "Studie des Anthropic Institute erwartet rasante Fortschritte der KI-Fähigkeiten bis 2028",
-      "es": "Estudio del Anthropic Institute proyecta un avance acelerado de las capacidades de la IA hasta 2028"
-     },
-     "s": {
-      "pt": "Segundo a Alura, um estudo do Anthropic Institute, de 10/12, projeta avanços rápidos nas capacidades da inteligência artificial até o fim de 2028. Importa porque as projeções de empresas do setor alimentam o debate sobre regulação, empregos e investimentos nos próximos anos.",
-      "it": "Secondo Alura, uno studio dell’Anthropic Institute del 10/12 prevede rapidi progressi nelle capacità dell’intelligenza artificiale fino alla fine del 2028. Conta perché le proiezioni delle aziende del settore alimentano il dibattito su regolazione, lavoro e investimenti nei prossimi anni.",
-      "en": "According to Alura, an Anthropic Institute study dated 10 December projects rapid advances in artificial-intelligence capabilities through the end of 2028. It matters because forecasts from industry companies feed the debate on regulation, jobs and investment in the coming years.",
-      "fr": "Selon Alura, une étude de l’Anthropic Institute datée du 10/12 prévoit des progrès rapides des capacités de l’intelligence artificielle jusqu’à fin 2028. Enjeu : les projections des entreprises du secteur alimentent le débat sur la régulation, l’emploi et l’investissement dans les prochaines années.",
-      "de": "Laut Alura erwartet eine Studie des Anthropic Institute vom 10.12. rasche Fortschritte bei den Fähigkeiten künstlicher Intelligenz bis Ende 2028. Das zählt, weil Prognosen von Branchenunternehmen die Debatte über Regulierung, Jobs und Investitionen in den kommenden Jahren speisen.",
-      "es": "Según Alura, un estudio del Anthropic Institute del 10/12 proyecta avances rápidos en las capacidades de la inteligencia artificial hasta fines de 2028. Importa porque las proyecciones de empresas del sector alimentan el debate sobre regulación, empleo e inversión en los próximos años."
-     }
     }
    ]
   },
@@ -506,24 +506,24 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://istoedinheiro.com.br/vai-comprar-imovel-em-2027-estoque-recorde-abre-espaco-para-negociar",
+     "url": "https://infomoney.com.br/minhas-financas/2027-sera-o-ano-para-comprar-seu-imovel-veja-o-que-esperar-dos-precos-e-juros",
      "img": "https://images.unsplash.com/photo-1613977257363-707ba9348227?w=600&q=70",
-     "src": "IstoÉ Dinheiro",
+     "src": "InfoMoney",
      "t": {
-      "pt": "Comprar imóvel em 2027: estoque recorde abre espaço para negociar, mas crédito segue caro",
-      "it": "Comprare casa nel 2027: lo stock record apre spazio alla trattativa, ma il credito resta caro",
-      "en": "Buying property in 2027: record stock leaves room to negotiate, but credit stays expensive",
-      "fr": "Acheter un bien en 2027 : un stock record laisse de la marge de négociation, mais le crédit reste cher",
-      "de": "Immobilienkauf 2027: Rekordbestand schafft Verhandlungsspielraum, Kredit bleibt teuer",
-      "es": "Comprar inmueble en 2027: el stock récord abre espacio para negociar, pero el crédito sigue caro"
+      "pt": "Comprar imóvel em 2027: mais chance de negociar preço, mas juros seguem altos",
+      "it": "Comprare casa nel 2027: più margine per trattare sul prezzo, ma i tassi restano alti",
+      "en": "Buying property in 2027: more room to negotiate the price, but interest rates stay high",
+      "fr": "Acheter un bien en 2027 : plus de marge pour négocier le prix, mais des taux toujours élevés",
+      "de": "Immobilienkauf 2027: mehr Verhandlungsspielraum beim Preis, aber weiter hohe Zinsen",
+      "es": "Comprar vivienda en 2027: más margen para negociar el precio, pero los intereses siguen altos"
      },
      "s": {
-      "pt": "Reportagem do IstoÉ Dinheiro (26/12) indica que o estoque recorde de imóveis dá ao comprador mais margem para negociar preço em 2027, enquanto especialistas veem pouco espaço para uma queda expressiva dos juros do financiamento no início do ano. O InfoMoney traz leitura parecida: mais chance de barganha, juros ainda altos. Importa porque define o tom do mercado para quem pretende comprar no ano que começa.",
-      "it": "Un servizio di IstoÉ Dinheiro (26/12) indica che lo stock record di immobili dà all’acquirente più margine per trattare sul prezzo nel 2027, mentre gli esperti vedono poco spazio per un calo significativo dei tassi dei mutui a inizio anno. InfoMoney offre una lettura simile: più possibilità di trattativa, tassi ancora alti. Conta perché dà il tono al mercato per chi intende comprare nell’anno che inizia.",
-      "en": "A report by IstoÉ Dinheiro (26 Dec) indicates that the record stock of properties gives buyers more room to negotiate prices in 2027, while experts see little scope for a sharp fall in mortgage rates early in the year. InfoMoney offers a similar reading: more chance to bargain, rates still high. It matters because it sets the tone of the market for anyone planning to buy in the year ahead.",
-      "fr": "Un reportage d’IstoÉ Dinheiro (26/12) indique que le stock record de biens donne aux acheteurs plus de marge pour négocier les prix en 2027, tandis que les experts voient peu de place pour une forte baisse des taux de crédit immobilier en début d’année. InfoMoney propose une lecture proche : plus de chances de négocier, des taux encore élevés. Enjeu : cela donne le ton du marché pour qui compte acheter cette année.",
-      "de": "Ein Bericht von IstoÉ Dinheiro (26.12.) zeigt, dass der Rekordbestand an Immobilien Käufern 2027 mehr Spielraum bei Preisverhandlungen gibt, während Experten zu Jahresbeginn kaum Raum für einen deutlichen Rückgang der Baufinanzierungszinsen sehen. InfoMoney kommt zu ähnlichem Ergebnis: mehr Verhandlungschancen, weiter hohe Zinsen. Das zählt, weil es den Ton des Marktes für alle setzt, die im neuen Jahr kaufen wollen.",
-      "es": "Un reportaje de IstoÉ Dinheiro (26/12) indica que el stock récord de inmuebles da al comprador más margen para negociar precios en 2027, mientras los especialistas ven poco espacio para una caída expresiva de las tasas de financiamiento a comienzos del año. InfoMoney ofrece una lectura parecida: más chance de regatear, tasas todavía altas. Importa porque marca el tono del mercado para quien piensa comprar en el año que empieza."
+      "pt": "A InfoMoney avalia que 2027 traz mais chance de negociar o preço de um imóvel, mas com juros ainda elevados, o que encarece o financiamento. Importa porque quem compra com recursos próprios ou com boa entrada ganha poder de barganha, enquanto quem depende de crédito precisa calcular com cuidado a parcela antes de fechar negócio.",
+      "it": "InfoMoney ritiene che il 2027 offra più possibilità di trattare sul prezzo di un immobile, ma con tassi ancora elevati, che rendono più caro il finanziamento. Conta perché chi compra con capitale proprio o con un buon anticipo guadagna potere negoziale, mentre chi dipende dal credito deve calcolare con cura la rata prima di chiudere.",
+      "en": "InfoMoney assesses that 2027 offers more chance to negotiate a property’s price, but with interest rates still high, making financing more expensive. It matters because buyers with their own funds or a good down payment gain bargaining power, while those who depend on credit must calculate the instalment carefully before closing a deal.",
+      "fr": "InfoMoney estime que 2027 offre plus de chances de négocier le prix d’un bien, mais avec des taux encore élevés, ce qui renchérit le financement. Enjeu : les acheteurs qui disposent de fonds propres ou d’un bon apport gagnent du pouvoir de négociation, tandis que ceux qui dépendent du crédit doivent calculer soigneusement la mensualité avant de conclure.",
+      "de": "InfoMoney sieht 2027 mehr Chancen, den Preis einer Immobilie zu verhandeln, bei weiterhin hohen Zinsen, die die Finanzierung verteuern. Das zählt, weil Käufer mit Eigenmitteln oder hoher Anzahlung mehr Verhandlungsmacht gewinnen, während kreditabhängige Käufer die Rate vor Vertragsabschluss genau berechnen müssen.",
+      "es": "InfoMoney evalúa que 2027 trae más posibilidades de negociar el precio de un inmueble, pero con intereses todavía altos, lo que encarece el financiamiento. Importa porque quien compra con recursos propios o con buena entrada gana poder de negociación, mientras que quien depende del crédito debe calcular con cuidado la cuota antes de cerrar."
      }
     },
     {
@@ -562,45 +562,45 @@ window.ANT_DATA = {
    },
    "items": [
     {
-     "url": "https://istoe.com.br/reveillon-2027-copacabana-drones-fogos-shows-programacao",
-     "img": "https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=600&q=70",
-     "src": "IstoÉ",
+     "url": "https://revistaoeste.com/esporte/copinha-2027-tabela-completa-grupos-datas-regulamento-onde-assistir/",
+     "img": "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=600&q=70",
+     "src": "Revista Oeste",
      "t": {
-      "pt": "Réveillon de Copacabana teve programado 2.027 drones, 12 minutos de fogos e Djavan no palco principal",
-      "it": "Il Capodanno di Copacabana prevedeva 2.027 droni, 12 minuti di fuochi e Djavan sul palco principale",
-      "en": "Copacabana’s New Year was set for 2,027 drones, 12 minutes of fireworks and Djavan on the main stage",
-      "fr": "Le Nouvel An de Copacabana prévoyait 2 027 drones, 12 minutes de feux d’artifice et Djavan sur la scène principale",
-      "de": "Silvester in Copacabana: 2.027 Drohnen, 12 Minuten Feuerwerk und Djavan auf der Hauptbühne geplant",
-      "es": "El Año Nuevo de Copacabana tenía previstos 2.027 drones, 12 minutos de fuegos y Djavan en el escenario principal"
+      "pt": "Copinha 2027 começa hoje, 2 de janeiro, com 128 times e 255 jogos",
+      "it": "La Copinha 2027 parte oggi, 2 gennaio, con 128 squadre e 255 partite",
+      "en": "Copinha 2027 kicks off today, 2 January, with 128 teams and 255 matches",
+      "fr": "La Copinha 2027 démarre aujourd’hui, 2 janvier, avec 128 équipes et 255 matchs",
+      "de": "Die Copinha 2027 startet heute, am 2. Januar, mit 128 Teams und 255 Spielen",
+      "es": "La Copinha 2027 arranca hoy, 2 de enero, con 128 equipos y 255 partidos"
      },
      "s": {
-      "pt": "A prefeitura do Rio programou para a virada de 2027 um show com 2.027 drones, 12 minutos de fogos e mais de 70 atrações em 13 palcos pela cidade. No Palco Rio, Djavan abre a noite e Simone Mendes segue, antes de Ferrugem, Xande de Pilares e Pedro Sampaio. A expectativa era de cerca de 2,5 milhões de pessoas em Copacabana. Importa porque mostra o peso do turismo de eventos na economia carioca.",
-      "it": "Il Comune di Rio ha programmato per il passaggio al 2027 uno spettacolo con 2.027 droni, 12 minuti di fuochi d’artificio e oltre 70 attrazioni su 13 palchi in città. Sul Palco Rio, Djavan apre la serata e segue Simone Mendes, prima di Ferrugem, Xande de Pilares e Pedro Sampaio. Si attendevano circa 2,5 milioni di persone a Copacabana. Conta perché mostra il peso del turismo di eventi nell’economia carioca.",
-      "en": "Rio’s city hall scheduled a show with 2,027 drones, 12 minutes of fireworks and more than 70 attractions on 13 stages across the city for the 2027 countdown. On the Palco Rio main stage, Djavan opens the night and Simone Mendes follows, ahead of Ferrugem, Xande de Pilares and Pedro Sampaio. About 2.5 million people were expected at Copacabana. It matters because it shows the weight of event tourism in Rio’s economy.",
-      "fr": "La mairie de Rio a programmé pour le passage à 2027 un spectacle de 2 027 drones, 12 minutes de feux d’artifice et plus de 70 attractions sur 13 scènes dans la ville. Sur la scène Palco Rio, Djavan ouvre la soirée, suivi de Simone Mendes, avant Ferrugem, Xande de Pilares et Pedro Sampaio. Environ 2,5 millions de personnes étaient attendues à Copacabana. Enjeu : cela montre le poids du tourisme événementiel dans l’économie carioca.",
-      "de": "Die Stadt Rio hat für den Jahreswechsel 2027 eine Show mit 2.027 Drohnen, 12 Minuten Feuerwerk und mehr als 70 Acts auf 13 Bühnen in der Stadt angesetzt. Auf der Hauptbühne Palco Rio eröffnet Djavan den Abend, danach folgt Simone Mendes, vor Ferrugem, Xande de Pilares und Pedro Sampaio. Erwartet wurden rund 2,5 Millionen Menschen in Copacabana. Das zählt, weil es das Gewicht des Eventtourismus in Rios Wirtschaft zeigt.",
-      "es": "La alcaldía de Río programó para el cambio a 2027 un espectáculo con 2.027 drones, 12 minutos de fuegos artificiales y más de 70 atracciones en 13 escenarios de la ciudad. En el Palco Rio, Djavan abre la noche y sigue Simone Mendes, antes de Ferrugem, Xande de Pilares y Pedro Sampaio. Se esperaban cerca de 2,5 millones de personas en Copacabana. Importa porque muestra el peso del turismo de eventos en la economía carioca."
+      "pt": "A 57ª Copa São Paulo de Futebol Júnior começa neste sábado, 2 de janeiro, com América-SP x Athletic-MG às 12h45 em São José do Rio Preto. São 128 times em 32 grupos e 28 cidades paulistas, com transmissão da Record, da CazéTV e do canal do Paulistão no YouTube. O Cruzeiro defende o título e o Corinthians, maior campeão, busca o 12º. Importa porque o torneio revela as promessas do futebol brasileiro.",
+      "it": "La 57ª Copa São Paulo de Futebol Júnior comincia oggi, sabato 2 gennaio, con América-SP–Athletic-MG alle 12:45 a São José do Rio Preto. Sono 128 squadre in 32 gironi e 28 città paulistas, con diretta su Record, CazéTV e sul canale YouTube del Paulistão. Il Cruzeiro difende il titolo e il Corinthians, il più vincente, cerca il 12°. Conta perché il torneo rivela le promesse del calcio brasiliano.",
+      "en": "The 57th Copa São Paulo de Futebol Júnior starts this Saturday, 2 January, with América-SP v Athletic-MG at 12:45 in São José do Rio Preto. There are 128 teams in 32 groups across 28 cities in São Paulo state, broadcast by Record, CazéTV and the Paulistão YouTube channel. Cruzeiro are defending champions and Corinthians, the most successful club, seek a 12th title. It matters because the tournament reveals Brazilian football’s rising talents.",
+      "fr": "La 57e Copa São Paulo de Futebol Júnior commence ce samedi 2 janvier, avec América-SP – Athletic-MG à 12 h 45 à São José do Rio Preto. 128 équipes en 32 groupes dans 28 villes de l’État de São Paulo, diffusées par Record, CazéTV et la chaîne YouTube du Paulistão. Cruzeiro défend le titre et Corinthians, le club le plus titré, vise un 12e sacre. Enjeu : le tournoi révèle les espoirs du football brésilien.",
+      "de": "Die 57. Copa São Paulo de Futebol Júnior beginnt an diesem Samstag, dem 2. Januar, mit América-SP gegen Athletic-MG um 12:45 Uhr in São José do Rio Preto. 128 Teams in 32 Gruppen und 28 Städten des Bundesstaats São Paulo, übertragen von Record, CazéTV und dem YouTube-Kanal der Paulistão. Cruzeiro ist Titelverteidiger, Rekordsieger Corinthians strebt den 12. Titel an. Das zählt, weil das Turnier die Nachwuchstalente des brasilianischen Fußballs zeigt.",
+      "es": "La 57.ª Copa São Paulo de Futebol Júnior comienza este sábado 2 de enero, con América-SP contra Athletic-MG a las 12:45 en São José do Rio Preto. Son 128 equipos en 32 grupos y 28 ciudades paulistas, con transmisión de Record, CazéTV y el canal de YouTube del Paulistão. Cruzeiro defiende el título y Corinthians, el mayor campeón, busca el 12.º. Importa porque el torneo revela las promesas del fútbol brasileño."
      }
     },
     {
-     "url": "https://www.mercadoeeventos.com.br/brasil/festival-de-verao-cabo-frio-2027-tera-alok-gusttavo-lima-e-jorge-mateus-em-tres-dias-de-shows/",
-     "img": "https://images.unsplash.com/photo-1541443131876-44b03de101c5?w=600&q=70",
-     "src": "Mercado & Eventos",
+     "url": "https://www.dgabc.com.br/Noticia/4347876/festival-de-verao-salvador-2027-anuncia-line-up-veja-atracoes",
+     "img": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600&q=70",
+     "src": "Diário do Grande ABC",
      "t": {
-      "pt": "Festival de Verão Cabo Frio 2027 terá Alok, Gusttavo Lima e Jorge & Mateus, de 15 a 17 de janeiro",
-      "it": "Il Festival de Verão Cabo Frio 2027 avrà Alok, Gusttavo Lima e Jorge & Mateus, dal 15 al 17 gennaio",
-      "en": "Festival de Verão Cabo Frio 2027 will feature Alok, Gusttavo Lima and Jorge & Mateus, 15–17 January",
-      "fr": "Le Festival de Verão Cabo Frio 2027 accueillera Alok, Gusttavo Lima et Jorge & Mateus, du 15 au 17 janvier",
-      "de": "Festival de Verão Cabo Frio 2027 mit Alok, Gusttavo Lima und Jorge & Mateus, 15. bis 17. Januar",
-      "es": "El Festival de Verão Cabo Frio 2027 tendrá a Alok, Gusttavo Lima y Jorge & Mateus, del 15 al 17 de enero"
+      "pt": "Festival de Verão Salvador 2027: Maria Bethânia, IZA e Timbalada & Olodum em 23 e 24 de janeiro",
+      "it": "Festival de Verão Salvador 2027: Maria Bethânia, IZA e Timbalada & Olodum il 23 e 24 gennaio",
+      "en": "Festival de Verão Salvador 2027: Maria Bethânia, IZA and Timbalada & Olodum on 23–24 January",
+      "fr": "Festival de Verão Salvador 2027 : Maria Bethânia, IZA et Timbalada & Olodum les 23 et 24 janvier",
+      "de": "Festival de Verão Salvador 2027: Maria Bethânia, IZA und Timbalada & Olodum am 23. und 24. Januar",
+      "es": "Festival de Verão Salvador 2027: Maria Bethânia, IZA y Timbalada & Olodum el 23 y 24 de enero"
      },
      "s": {
-      "pt": "O Festival de Verão Cabo Frio 2027 será de 15 a 17 de janeiro, na cidade fluminense, com três dias de shows de Alok, Gusttavo Lima e Jorge & Mateus, segundo o Mercado & Eventos. Importa porque reforça o calendário de shows de verão do país e a disputa entre destinos litorâneos pelo turismo de temporada.",
-      "it": "Il Festival de Verão Cabo Frio 2027 si terrà dal 15 al 17 gennaio nella città dello stato di Rio, con tre giorni di concerti di Alok, Gusttavo Lima e Jorge & Mateus, secondo Mercado & Eventos. Conta perché rafforza il calendario dei concerti estivi del Paese e la competizione tra mete costiere per il turismo di stagione.",
-      "en": "The Festival de Verão Cabo Frio 2027 will run 15–17 January in the Rio state city, with three days of shows by Alok, Gusttavo Lima and Jorge & Mateus, according to Mercado & Eventos. It matters because it strengthens the country’s summer-concert calendar and the competition among coastal destinations for seasonal tourism.",
-      "fr": "Le Festival de Verão Cabo Frio 2027 aura lieu du 15 au 17 janvier dans cette ville de l’État de Rio, avec trois jours de concerts d’Alok, Gusttavo Lima et Jorge & Mateus, selon Mercado & Eventos. Enjeu : il renforce le calendrier des concerts d’été du pays et la concurrence entre destinations balnéaires pour le tourisme de saison.",
-      "de": "Das Festival de Verão Cabo Frio 2027 findet vom 15. bis 17. Januar in der Stadt im Bundesstaat Rio statt, mit drei Tagen Shows von Alok, Gusttavo Lima und Jorge & Mateus, so Mercado & Eventos. Das zählt, weil es den Sommerkonzert-Kalender des Landes und den Wettbewerb der Küstenziele um den Saisontourismus stärkt.",
-      "es": "El Festival de Verão Cabo Frio 2027 será del 15 al 17 de enero en la ciudad fluminense, con tres días de shows de Alok, Gusttavo Lima y Jorge & Mateus, según Mercado & Eventos. Importa porque refuerza el calendario de shows de verano del país y la competencia entre destinos costeros por el turismo de temporada."
+      "pt": "A 26ª edição acontece em 23 e 24 de janeiro de 2027, na Arena Festival, em Salvador: no sábado, Gilsons, BaianaSystem com IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença e Geraldo Azevedo), As Vozes (Péricles e Ferrugem) e É o Tchan; no domingo, Marina Sena, João Gomes, Saulo e o encontro de Timbalada e Olodum. Importa porque é um dos maiores festivais do verão do Nordeste, a semanas de distância.",
+      "it": "La 26ª edizione si tiene il 23 e 24 gennaio 2027 alla Arena Festival di Salvador: sabato Gilsons, BaianaSystem con IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença e Geraldo Azevedo), As Vozes (Péricles e Ferrugem) e É o Tchan; domenica Marina Sena, João Gomes, Saulo e l’incontro tra Timbalada e Olodum. Conta perché è uno dei maggiori festival dell’estate del Nordest, a poche settimane.",
+      "en": "The 26th edition takes place on 23–24 January 2027 at Arena Festival in Salvador: on Saturday, Gilsons, BaianaSystem with IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença and Geraldo Azevedo), As Vozes (Péricles and Ferrugem) and É o Tchan; on Sunday, Marina Sena, João Gomes, Saulo and the Timbalada–Olodum encounter. It matters because it is one of the biggest summer festivals in the Northeast, just weeks away.",
+      "fr": "La 26e édition a lieu les 23 et 24 janvier 2027 à l’Arena Festival de Salvador : samedi, Gilsons, BaianaSystem avec IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença et Geraldo Azevedo), As Vozes (Péricles et Ferrugem) et É o Tchan ; dimanche, Marina Sena, João Gomes, Saulo et la rencontre Timbalada–Olodum. Enjeu : c’est l’un des plus grands festivals d’été du Nordeste, à quelques semaines.",
+      "de": "Die 26. Ausgabe findet am 23. und 24. Januar 2027 in der Arena Festival in Salvador statt: am Samstag Gilsons, BaianaSystem mit IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença und Geraldo Azevedo), As Vozes (Péricles und Ferrugem) und É o Tchan; am Sonntag Marina Sena, João Gomes, Saulo und das Treffen von Timbalada und Olodum. Das zählt, weil es eines der größten Sommerfestivals des Nordostens ist, nur wenige Wochen entfernt.",
+      "es": "La 26.ª edición se celebra el 23 y 24 de enero de 2027 en la Arena Festival de Salvador: el sábado, Gilsons, BaianaSystem con IZA, Maria Bethânia, O Grande Encontro (Elba Ramalho, Alceu Valença y Geraldo Azevedo), As Vozes (Péricles y Ferrugem) y É o Tchan; el domingo, Marina Sena, João Gomes, Saulo y el encuentro entre Timbalada y Olodum. Importa porque es uno de los mayores festivales de verano del Nordeste, a pocas semanas."
      }
     }
    ]
